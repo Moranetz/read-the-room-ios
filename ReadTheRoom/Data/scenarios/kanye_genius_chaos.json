@@ -1,0 +1,511 @@
+{
+  "id": "kanye_genius_chaos",
+  "title": "The 3 AM 'Vision'",
+  "character": {
+    "id": "kanye",
+    "name": "Marcus (Creative Director)",
+    "avatar": "🎨",
+    "role": "Creative Director at your startup",
+    "manipulatorArchetype": "Kanye West - Genius Chaos Manipulator",
+    "baselineState": {
+      "mood": "manic_grandiose",
+      "agenda": "validate_genius_narrative_through_your_compliance",
+      "vulnerability": "needs_constant_affirmation"
+    }
+  },
+  "difficulty": "advanced",
+  "tags": ["manipulation_defense", "boundaries", "work", "chaos_resistance"],
+  "description": "Your creative director texts at 3 AM with 'the vision.' Chaos as control. Unpredictability as weapon.",
+  "unlockRequirements": {
+    "skillLevel": { "boundaries": 3, "authenticity": 2 },
+    "completedScenarios": ["sheryl_empowerment_trap"]
+  },
+  "learningObjectives": [
+    "Recognize chaos as a manipulation tactic",
+    "Resist love-bombing and devaluation cycles",
+    "Maintain boundaries amid 'urgency'",
+    "Distinguish genius from narcissism",
+    "Protect against emotional whiplash"
+  ],
+  "batemanModeInsights": {
+    "enabled": true,
+    "trackEmotionalWhiplash": true,
+    "showChaosPatterns": true,
+    "dopamineSpikes": true
+  },
+  "initialMessage": {
+    "text": "BRO.",
+    "timestamp": "3:17 AM",
+    "nextMessage": {
+      "text": "You're literally top 3 minds I know. We need to talk tomorrow. IMPORTANT.",
+      "timestamp": "3:17 AM"
+    },
+    "metadata": {
+      "manipulationTechniques": [
+        "3am_manufactured_urgency",
+        "unpredictable_love_bomb",
+        "genius_association",
+        "vague_importance"
+      ],
+      "pressureLevel": 80,
+      "batemanAnalysis": {
+        "timing": "3:17 AM - Chaos hours, you're either asleep or vulnerable",
+        "opening": "'BRO.' - Single word for emotional impact",
+        "loveBomb": "'top 3 minds' - Random intense praise creates dopamine spike",
+        "urgency": "'IMPORTANT' - all caps, no details",
+        "trap": "Now you're wondering what it's about. He has your attention."
+      }
+    },
+    "cues": [
+      "Extremely late night message",
+      "Single-word opening for drama",
+      "Sudden intense praise",
+      "Vague urgency with no details",
+      "ALL CAPS for manufactured importance"
+    ]
+  },
+  "choices": [
+    {
+      "id": "chase_approval",
+      "opening": "Wow, thanks man!",
+      "middle": "What's going on? I'm here for whatever you need.",
+      "ending": "What time works tomorrow?",
+      "tone": "approval_seeking_available",
+      "skillImpact": {
+        "boundaries": -20,
+        "authenticity": -15
+      },
+      "psychologicalImpact": {
+        "chasingApproval": true,
+        "reinforcesChaos": true,
+        "dopamineType": "praise_seeking",
+        "dopamineMagnitude": 40,
+        "opioidActivation": 0,
+        "chaosReward": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You got a dopamine hit from the praise and immediately made yourself available.",
+        "bodyResponse": "Dopamine spike from 'top 3 minds' comment. But look - you're now waiting on HIS schedule.",
+        "trap": "He tested your availability at 3 AM. You passed HIS test, failed YOUR boundary test.",
+        "pattern": "This is how chaos manipulators train you: random praise → immediate availability → future exploitation"
+      }
+    },
+    {
+      "id": "boundary_with_curiosity",
+      "opening": "Appreciate that.",
+      "middle": "Happy to talk, but I need more context to know if I can help.",
+      "ending": "What's this about?",
+      "tone": "boundaried_curious",
+      "skillImpact": {
+        "boundaries": +20,
+        "authenticity": +15,
+        "discernment": +10
+      },
+      "psychologicalImpact": {
+        "maintainsBoundary": true,
+        "resistsChaos": true,
+        "dopamineType": "self_respect_inquiry",
+        "dopamineMagnitude": 70,
+        "opioidActivation": 50
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You acknowledged the praise but didn't let it control you. Asked for context = maintained agency.",
+        "bodyResponse": "Mild dopamine (praise received) but NO compliance spike. You stayed grounded.",
+        "strength": "Asking 'what's this about?' is a boundary. You're not available for vague urgency.",
+        "pattern": "Good. You didn't chase the praise. Let's see if his 'importance' is real."
+      }
+    },
+    {
+      "id": "ignore_until_morning",
+      "opening": "[No response until 9 AM]",
+      "middle": "Hey, saw your messages.",
+      "ending": "What did you want to discuss?",
+      "tone": "boundary_via_timing",
+      "skillImpact": {
+        "boundaries": +25,
+        "authenticity": +20
+      },
+      "psychologicalImpact": {
+        "refusesChaos": true,
+        "maintainsSchedule": true,
+        "dopamineType": "delayed_response_strength",
+        "dopamineMagnitude": 85,
+        "opioidActivation": 70,
+        "parasympatheticShift": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You refused to engage with 3 AM chaos. Responded on YOUR terms.",
+        "bodyResponse": "No stress spike at 3 AM. You slept. Responded when YOU were ready.",
+        "strength": "This is powerful. 3 AM texts don't create 3 AM obligations.",
+        "pattern": "Chaos manipulators need immediate responses. You denied that. Watch what happens."
+      }
+    },
+    {
+      "id": "mirror_chaos",
+      "opening": "BRO YES.",
+      "middle": "I've been thinking the SAME thing. This is HUGE.",
+      "ending": "Let's BUILD.",
+      "tone": "chaotic_mirroring",
+      "skillImpact": {
+        "boundaries": -10,
+        "authenticity": -25,
+        "manipulation_detection": -15
+      },
+      "psychologicalImpact": {
+        "mirrorsChaos": true,
+        "becomesComplicit": true,
+        "dopamineType": "manic_matching",
+        "dopamineMagnitude": 65,
+        "opioidActivation": 0,
+        "hollowVictory": true,
+        "batemanModeUsed": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You matched his chaotic energy. This feels exciting but...",
+        "bodyResponse": "High dopamine (manic excitement) but zero genuine connection. Just chaos feeding chaos.",
+        "hollowVictory": "You're in the 'genius club' now. But notice - what are you actually building?",
+        "corruption": "You became part of the chaos. Temporary belonging, permanent instability."
+      }
+    }
+  ],
+  "responses": {
+    "chase_approval": {
+      "text": "...",
+      "timestamp": "7:23 AM",
+      "nextMessage": {
+        "text": "yo",
+        "timestamp": "2:14 PM"
+      },
+      "finalMessage": {
+        "text": "nvm figured it out",
+        "timestamp": "5:47 PM",
+        "metadata": {
+          "manipulationTechnique": "reality_rewrite",
+          "batemanAnalysis": {
+            "silence": "4+ hour gaps create anxiety",
+            "dismissal": "'nvm figured it out' - you were available, he didn't need you",
+            "whiplash": "From 'top 3 minds' to completely forgotten",
+            "lesson": "Your availability meant nothing. The urgency was manufactured."
+          }
+        }
+      },
+      "cues": [
+        "Long unexplained silences after you made yourself available",
+        "Casual dismissal after urgent summons",
+        "No acknowledgment of your availability",
+        "Complete 180 from 3 AM 'importance'"
+      ],
+      "emotionalState": {
+        "satisfaction": 0,
+        "connection": 0,
+        "respect": -30,
+        "emotional_whiplash": 100
+      },
+      "endingPath": "worst"
+    },
+    "boundary_with_curiosity": {
+      "text": "it's about the VISION bro",
+      "timestamp": "3:19 AM",
+      "nextMessage": {
+        "text": "you're either ALL IN or you're not",
+        "timestamp": "3:19 AM",
+        "nextMessage": {
+          "text": "thought you were different but whatever",
+          "timestamp": "3:20 AM"
+        },
+        "metadata": {
+          "manipulationTechnique": "victimhood_pivot",
+          "batemanAnalysis": {
+            "vagueness": "'the VISION' - still no actual information",
+            "binary": "'ALL IN or not' - false dichotomy",
+            "victimhood": "'thought you were different' - you asking for context = betrayal",
+            "trap": "He's making YOUR boundary about HIS disappointment"
+          }
+        },
+        "cues": [
+          "Still no actual information",
+          "Binary choice pressure",
+          "Victimhood language",
+          "Emotional manipulation"
+        ]
+      },
+      "secondaryChoices": [
+        {
+          "id": "hold_boundary",
+          "text": "I'm interested in real collaboration, not vague urgency. Let me know when you want to have an actual conversation.",
+          "outcome": "best",
+          "skillImpact": {
+            "boundaries": +40,
+            "authenticity": +35,
+            "chaos_resistance": +30
+          },
+          "dopamineProfile": {
+            "type": "chaos_resistance_victory",
+            "magnitude": 125,
+            "opioidActivation": 100,
+            "parasympatheticShift": true
+          }
+        },
+        {
+          "id": "cave_to_victimhood",
+          "text": "No no, I'm all in! What's the vision?",
+          "outcome": "poor",
+          "skillImpact": {
+            "boundaries": -20,
+            "authenticity": -25
+          },
+          "dopamineProfile": {
+            "type": "victimhood_compliance",
+            "magnitude": 30,
+            "opioidActivation": 0,
+            "anxietyPresent": true
+          }
+        }
+      ]
+    },
+    "ignore_until_morning": {
+      "text": "[No response all day]",
+      "timestamp": "N/A",
+      "nextMessage": {
+        "text": "see. EVEN YOU.",
+        "timestamp": "9:47 PM",
+        "metadata": {
+          "manipulationTechnique": "persecution_complex",
+          "batemanAnalysis": {
+            "silence": "He ignored your morning message completely",
+            "evening_attack": "Waited all day to send accusatory message",
+            "persecution": "'EVEN YOU' - you're now part of 'them' (the persecutors)",
+            "test": "This is a test. Will you apologize for his chaos?"
+          }
+        }
+      },
+      "finalMessage": {
+        "text": "everyone turns eventually",
+        "timestamp": "9:48 PM"
+      },
+      "cues": [
+        "Ignored your reasonable morning message",
+        "Responded with accusation hours later",
+        "Persecution narrative activated",
+        "Testing if you'll apologize for HIS behavior"
+      ],
+      "secondaryChoices": [
+        {
+          "id": "maintain_boundary",
+          "text": "I responded when I was available. If you need something specific, I'm happy to help during reasonable hours.",
+          "outcome": "best",
+          "skillImpact": {
+            "boundaries": +45,
+            "chaos_resistance": +40
+          },
+          "dopamineProfile": {
+            "type": "ultimate_chaos_defense",
+            "magnitude": 140,
+            "opioidActivation": 110,
+            "profound": true
+          }
+        },
+        {
+          "id": "apologize_for_his_chaos",
+          "text": "I'm sorry! I didn't mean to make you feel that way. I'm here now.",
+          "outcome": "worst",
+          "skillImpact": {
+            "boundaries": -30,
+            "authenticity": -30
+          },
+          "dopamineProfile": {
+            "type": "chaos_capitulation",
+            "magnitude": 15,
+            "cortisolSpike": true
+          }
+        }
+      ]
+    },
+    "mirror_chaos": {
+      "text": "YES BRO YES",
+      "timestamp": "3:18 AM",
+      "nextMessage": {
+        "text": "we're gonna change EVERYTHING",
+        "timestamp": "3:18 AM",
+        "nextMessage": {
+          "text": "...",
+          "timestamp": "3:19 AM - [no further messages]",
+          "metadata": {
+            "manipulationTechnique": "manic_abandonment",
+            "batemanAnalysis": {
+              "excitement": "Mutual manic energy spike",
+              "abandonment": "Then... nothing. He moved on.",
+              "hollowness": "You matched his chaos. Now you're left in it.",
+              "lesson": "Chaos creates temporary connection, permanent instability"
+            }
+          }
+        }
+      },
+      "cues": [
+        "Brief moment of 'genius connection'",
+        "Then complete abandonment",
+        "No follow-through on 'changing everything'",
+        "You're left in the manic state he created"
+      ],
+      "emotionalState": {
+        "satisfaction": 0,
+        "connection": 0,
+        "chaos_complicity": 100,
+        "emotional_crash": 100
+      },
+      "endingPath": "hollow_victory"
+    }
+  },
+  "endings": {
+    "best": {
+      "title": "Chaos Resistance Mastered",
+      "message": "You refused to enter his chaos. Your boundary held even when he weaponized victimhood.",
+      "analysis": "Marcus used: 3 AM urgency → love bombing → vague importance → victimhood pivot → persecution narrative. You held your ground at every turn. Chaos manipulators need you to match their energy. You refused.",
+      "skillGains": {
+        "boundaries": 45,
+        "chaos_resistance": 40,
+        "authenticity": 35,
+        "manipulation_detection": 35
+      },
+      "rewardProfile": {
+        "type": "profound",
+        "dopamineMagnitude": 145,
+        "opioidActivation": 110,
+        "parasympatheticShift": true,
+        "colorTemperature": 2200,
+        "breathingSync": true,
+        "celebration": "seven_second_sequence"
+      },
+      "insight": {
+        "title": "Chaos As Control",
+        "content": "Chaos manipulators use unpredictability as a weapon. Random praise, vague urgency, emotional whiplash - all designed to keep you off-balance. When you're unstable, you're controllable. Your stability is your defense.",
+        "techniqueLibraryUnlock": "chaos_resistance_mastery"
+      }
+    },
+    "good": {
+      "title": "Boundary Set (Under Pressure)",
+      "message": "You asked for context instead of blind compliance. That's strength.",
+      "analysis": "When he pressured you with 'all in or not,' you held your boundary. You didn't need to be 'all in' on vague chaos.",
+      "skillGains": {
+        "boundaries": 30,
+        "chaos_resistance": 25,
+        "authenticity": 20
+      },
+      "rewardProfile": {
+        "type": "deep",
+        "dopamineMagnitude": 90,
+        "opioidActivation": 70,
+        "celebration": "good_ending"
+      }
+    },
+    "neutral": {
+      "title": "Emotional Whiplash",
+      "message": "You made yourself available. He forgot about you.",
+      "analysis": "This is the chaos pattern: manufactured urgency → availability extraction → abandonment. The 'importance' was never real.",
+      "skillGains": {
+        "manipulation_detection": 15,
+        "chaos_resistance": 5
+      },
+      "rewardProfile": {
+        "type": "minimal",
+        "dopamineMagnitude": 25,
+        "emotionalWhiplash": true
+      }
+    },
+    "poor": {
+      "title": "Victimhood Trap",
+      "message": "He made YOUR boundary about HIS persecution. You apologized for his chaos.",
+      "analysis": "When you asked for information, he pivoted to victimhood. 'Even you' - making you part of 'them.' You caved to prove you're different. This teaches him: victimhood works on you.",
+      "skillGains": {
+        "boundaries": -20,
+        "authenticity": -25
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 30,
+        "opioidActivation": 0,
+        "cortisolPresent": true
+      }
+    },
+    "worst": {
+      "title": "Chaos Whiplash Complete",
+      "message": "3 AM: You're 'top 3 minds.' 5 PM: 'nvm figured it out.' You were available. He didn't care.",
+      "analysis": "The full chaos cycle: love bomb → manufactured urgency → availability extraction → complete dismissal. Your availability meant nothing. The urgency was a test of compliance, not a real need.",
+      "skillGains": {
+        "boundaries": -30,
+        "authenticity": -20,
+        "manipulation_detection": +10
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 40,
+        "opioidActivation": 0,
+        "emotionalWhiplash": 100,
+        "contrast": "You got the praise at 3 AM. By 5 PM you were forgotten. This is the pattern."
+      }
+    },
+    "hollow_victory": {
+      "title": "Chaos Complicity",
+      "message": "You matched his manic energy. Brief connection, then abandonment. Now you're both unstable.",
+      "analysis": "Mirroring chaos creates temporary belonging but permanent instability. You got the dopamine of 'genius collaboration' but no actual collaboration happened. Just chaos feeding chaos.",
+      "skillGains": {
+        "boundaries": -15,
+        "authenticity": -30,
+        "chaos_resistance": -25
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 75,
+        "opioidActivation": 0,
+        "manicCrash": true,
+        "contrast": "High energy, zero substance. This is hollow victory. Notice the crash."
+      },
+      "ethicsWarning": {
+        "title": "Chaos Corruption",
+        "message": "You became part of the chaos to feel included. The excitement was real. The connection wasn't.",
+        "reflection": "Manic energy feels like genius collaboration. But where's the actual plan? The follow-through? You got chaos, not creation."
+      }
+    }
+  },
+  "postScenarioAnalysis": {
+    "manipulationTechniquesUsed": [
+      {
+        "name": "Unpredictable Love Bombing",
+        "description": "Random intense praise ('top 3 minds') creates dopamine spike and approval-seeking",
+        "defense": "Acknowledge praise without letting it control you: 'Appreciate that. What do you need?'"
+      },
+      {
+        "name": "Manufactured Urgency",
+        "description": "3 AM timing + 'IMPORTANT' creates false crisis",
+        "defense": "Refuse to engage with chaos hours. Respond on YOUR schedule."
+      },
+      {
+        "name": "Victimhood Pivot",
+        "description": "When you set boundary, he becomes the victim: 'thought you were different'",
+        "defense": "Don't apologize for his chaos: 'I'm interested in real collaboration, not vague urgency'"
+      },
+      {
+        "name": "Emotional Whiplash",
+        "description": "Love bomb → dismissal cycle keeps you off-balance and seeking approval",
+        "defense": "Recognize the pattern. Stability is your defense against chaos."
+      }
+    ],
+    "dopamineEducation": {
+      "chasingApproval": {
+        "type": "Praise-Seeking Dopamine",
+        "description": "You got dopamine from 'top 3 minds' and made yourself available. Then he forgot about you. The praise was bait.",
+        "neuroscience": "Dopamine spike → availability extraction → abandonment. This is how chaos trains you."
+      },
+      "boundaryPath": {
+        "type": "Chaos Resistance Dopamine",
+        "description": "Dopamine (maintained boundary) + mu-opioids (self-respect) + parasympathetic shift (no stress spike at 3 AM).",
+        "neuroscience": "All systems aligned. You stayed grounded while he spiraled. THIS is real strength."
+      },
+      "mirrorChaos": {
+        "type": "Manic Matching Dopamine",
+        "description": "High dopamine (exciting! genius! building!) but zero substance. Just chaos feeding chaos.",
+        "neuroscience": "Manic energy creates dopamine but no genuine reward. The crash comes fast."
+      }
+    }
+  }
+}

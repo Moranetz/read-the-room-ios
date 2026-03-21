@@ -1,0 +1,114 @@
+import SwiftUI
+
+// MARK: - iMessage-Style Message Bubble
+
+struct MessageBubble: View {
+    let message: ChatMessage
+    let characterAvatar: String?
+
+    var body: some View {
+        if message.isAction {
+            actionView
+        } else {
+            bubbleView
+        }
+    }
+
+    // MARK: - Action (non-verbal event)
+
+    private var actionView: some View {
+        Text(message.text)
+            .font(.system(size: 11, weight: .medium))
+            .foregroundStyle(.white.opacity(0.4))
+            .italic()
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 8)
+    }
+
+    // MARK: - Message Bubble
+
+    private var bubbleView: some View {
+        HStack(alignment: .bottom, spacing: 6) {
+            if !message.isPlayer {
+                // NPC avatar
+                if let avatar = characterAvatar {
+                    Text(avatar)
+                        .font(.system(size: 20))
+                        .frame(width: 28, height: 28)
+                }
+            }
+
+            VStack(alignment: message.isPlayer ? .trailing : .leading, spacing: 3) {
+                // Bubble
+                Text(message.text)
+                    .font(.system(size: 14, weight: .regular))
+                    .foregroundStyle(.white.opacity(0.95))
+                    .padding(.horizontal, 14)
+                    .padding(.vertical, 9)
+                    .background(
+                        message.isPlayer
+                        ? AnyShapeStyle(
+                            LinearGradient(
+                                colors: [Color(hex: "764ba2"), Color(hex: "667eea")],
+                                startPoint: .topLeading, endPoint: .bottomTrailing
+                            )
+                        )
+                        : AnyShapeStyle(
+                            LinearGradient(
+                                colors: [Color.white.opacity(0.12), Color.white.opacity(0.04)],
+                                startPoint: .topLeading, endPoint: .bottomTrailing
+                            )
+                        )
+                    )
+                    .clipShape(BubbleShape(isPlayer: message.isPlayer))
+                    .overlay(
+                        BubbleShape(isPlayer: message.isPlayer)
+                            .stroke(.white.opacity(0.12), lineWidth: 0.5)
+                    )
+                    .shadow(color: .black.opacity(0.2), radius: 8, y: 4)
+
+                // Vibe tags
+                if !message.vibes.isEmpty {
+                    HStack(spacing: 3) {
+                        ForEach(message.vibes, id: \.self) { vibe in
+                            Text(vibe.uppercased())
+                                .font(.system(size: 7, weight: .heavy))
+                                .tracking(0.3)
+                                .foregroundStyle(VibeColor.color(for: vibe))
+                        }
+                    }
+                }
+            }
+            .frame(maxWidth: UIScreen.main.bounds.width * 0.75, alignment: message.isPlayer ? .trailing : .leading)
+
+            if message.isPlayer {
+                Spacer().frame(width: 4)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: message.isPlayer ? .trailing : .leading)
+    }
+}
+
+// MARK: - Bubble Shape (rounded with speech tail)
+
+struct BubbleShape: Shape {
+    let isPlayer: Bool
+
+    func path(in rect: CGRect) -> Path {
+        let r: CGFloat = 18
+        let tail: CGFloat = 4
+
+        var path = Path()
+        if isPlayer {
+            // All corners rounded except bottom-right (small radius)
+            path.addRoundedRect(in: rect, cornerRadii: RectangleCornerRadii(
+                topLeading: r, bottomLeading: r, bottomTrailing: tail, topTrailing: r
+            ))
+        } else {
+            path.addRoundedRect(in: rect, cornerRadii: RectangleCornerRadii(
+                topLeading: r, bottomLeading: tail, bottomTrailing: r, topTrailing: r
+            ))
+        }
+        return path
+    }
+}

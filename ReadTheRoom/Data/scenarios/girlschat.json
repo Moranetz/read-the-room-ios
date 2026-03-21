@@ -1,0 +1,2252 @@
+{
+  "id": "girlschat",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "girlschat",
+  "title": "Priya & Nadia",
+  "description": "A group chat loyalty test disguised as girls' night planning",
+  "context": "Saturday evening. Priya and Nadia add you to a group chat called 'girls night planning'. But it quickly becomes clear this isn't about planning — Priya is upset that a mutual friend (Kira) posted Instagram stories from a brunch that Priya wasn't invited to. You're being pulled in as the deciding vote in an unspoken loyalty test.",
+  "hiddenNeed": {
+    "type": "LOYALTY",
+    "description": "Priya needs to know where she stands with you specifically. The brunch exclusion activated deep insecurity about her place in the group. Nadia is managing both sides but is closer to Kira than she's letting on."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 12,
+    "buildRate": 6,
+    "thresholds": {
+      "impatient": 25,
+      "typing": 50,
+      "interrupt": 70,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Priya Sharma",
+    "relationship": "Close Friend, 26, Marketing",
+    "initialMood": "hurt",
+    "voiceProfile": {
+      "age": 26,
+      "speech": "Uses 'like' and 'literally' frequently. Over-uses exclamation marks when performing happiness, drops to flat periods when actually upset. 'no totally!!' means upset. 'haha yeah' means deflecting. Screenshots everything.",
+      "rhythm": "Rapid-fire texts when activated, single periods when shutting down. Double-texts constantly. Sends voice-note-length paragraphs broken into 6 separate messages.",
+      "vocabulary": "Female friendship coded. 'no because WHY', 'i literally cannot', 'wait WHAT', 'no totally you should go!!' (when she absolutely does not want you to go).",
+      "emotionalTells": "Exclamation marks increase when she's performing being fine. Periods appear when she's actually hurt. 'lol' at the end of a sentence = not laughing. 'haha' alone = deflecting."
+    },
+    "moodEmojis": {
+      "hurt": "\ud83d\ude10",
+      "testing": "\ud83e\udd28",
+      "validated": "\ud83d\ude0a",
+      "betrayed": "\ud83d\ude14",
+      "secure": "\ud83d\udc95"
+    }
+  },
+  "secondaryNpc": {
+    "name": "Nadia Torres",
+    "relationship": "Mutual Friend, 25, Grad Student",
+    "role": "mediator-observer",
+    "hiddenRole": "She's actually closer to Kira than she's letting on and is trying to manage both sides",
+    "voiceProfile": {
+      "age": 25,
+      "speech": "Uses 'tbh' and 'idk' a lot. More measured than Priya. Asks questions that seem neutral but are actually gathering intel.",
+      "rhythm": "Slower to respond. Reads before typing. Strategic pauses. Never the first to escalate.",
+      "vocabulary": "'idk i feel like', 'tbh', 'wait what did she say to you?', 'i mean...' — reconnaissance disguised as curiosity.",
+      "emotionalTells": "Ellipses mean she's holding back. 'idk' before a statement means she absolutely does know. Questions are never just questions."
+    },
+    "moodEmojis": {
+      "neutral": "\ud83d\ude10",
+      "interested": "\ud83d\udc40",
+      "uncomfortable": "\ud83d\ude2c",
+      "relieved": "\ud83d\ude0c"
+    }
+  },
+  "metrics": {
+    "loyalty": {
+      "label": "Loyalty",
+      "value": 40,
+      "icon": "\ud83e\udd1d"
+    },
+    "authenticity": {
+      "label": "Authenticity",
+      "value": 45,
+      "icon": "\ud83d\udc8e"
+    }
+  },
+  "conversationHistory": [
+    { "speaker": "priya", "text": "ok so" },
+    { "speaker": "priya", "text": "did you guys see kira's story" },
+    { "speaker": "nadia", "text": "the brunch thing?" },
+    { "speaker": "priya", "text": "yeah." },
+    { "speaker": "priya", "text": "interesting." }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "like she literally invited everyone except me lol",
+      "npcMood": "hurt",
+      "segments": {
+        "opening": [
+          {
+            "text": "Wait what??",
+            "tone": "matching-energy",
+            "effects": { "loyalty": 8, "authenticity": 5 }
+          },
+          {
+            "text": "Oh no,",
+            "tone": "empathetic",
+            "effects": { "loyalty": 10, "authenticity": 8 }
+          },
+          {
+            "text": "Maybe she forgot?",
+            "tone": "dismissive-hopeful",
+            "effects": { "loyalty": -8, "authenticity": 3 }
+          },
+          {
+            "text": "I'm sure it's not personal,",
+            "tone": "minimizing",
+            "effects": { "loyalty": -10, "authenticity": -3 }
+          },
+          {
+            "text": "I didn't see it,",
+            "tone": "deflecting",
+            "effects": { "loyalty": -5, "authenticity": -5 }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "omg wait let me screenshot this for you, she literally posted ANOTHER one 20 min ago with even more people there",
+            "tone": "screenshot-warfare",
+            "effects": { "loyalty": 8, "authenticity": -22 },
+            "pressureEffect": 18,
+            "delivery": "Weaponizes evidence to escalate hurt. Brings receipts that deepen the wound.",
+            "batemanNote": "Screenshot Warfare - amplifies pain with visual evidence to position yourself as the loyal informant",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send screenshots rapid-fire before anyone can process"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Triangulation", "Information Warfare"]
+          },
+          {
+            "text": "wait that's so weird because kira literally texted ME about brunch last week and i said i was busy... did she not text you??",
+            "tone": "triangulation",
+            "effects": { "loyalty": -5, "authenticity": -20 },
+            "pressureEffect": 20,
+            "delivery": "Reveals you were invited to make the exclusion feel more targeted.",
+            "batemanNote": "Triangulation Bomb - reveals your own inclusion to maximize Priya's sense of exclusion",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like you just realized the implication"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Screenshot Warfare", "Isolation"]
+          },
+          {
+            "text": "ugh that's horrible babe. tbh i've noticed kira being weird with you for a while now... didn't want to say anything but",
+            "tone": "concerned-friend-manipulation",
+            "effects": { "loyalty": 12, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Validates hurt while planting seeds of longer-term exclusion narrative.",
+            "batemanNote": "Concerned Friend Mask - manufactures a pattern of behavior to deepen paranoia while appearing supportive",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Pause like you're debating whether to say this"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["False Alliance", "Manufactured Consensus"]
+          },
+          {
+            "text": "ok don't hate me but... i saw the story and kira's caption literally said 'the whole crew' so like... yikes",
+            "tone": "backhanded-validation",
+            "effects": { "loyalty": 3, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Pretends to be reluctant while delivering the most hurtful detail.",
+            "batemanNote": "Backhanded Intel - delivers maximum damage under the guise of reluctant honesty",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Hesitate before dropping the worst detail"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Screenshot Warfare", "Public Callout"]
+          },
+          {
+            "text": "honestly? i wouldn't even give her the satisfaction of caring. you're literally better than this. let's plan OUR thing and make it way better",
+            "tone": "competitive-reframing",
+            "effects": { "loyalty": 10, "authenticity": -14 },
+            "pressureEffect": 12,
+            "delivery": "Redirects energy into competitive revenge planning to maintain drama.",
+            "batemanNote": "Competitive Reframe - channels hurt into rivalry to keep conflict alive while appearing supportive",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Pivot immediately to revenge plans"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Manufactured Consensus", "Removal as Punishment"]
+          },
+          {
+            "text": "wait hold on let me DM kira real quick and find out what happened. i'll get to the bottom of this for you",
+            "tone": "double-agent",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Offers to spy on Kira, actually gathering intel to play both sides.",
+            "batemanNote": "Double Agent - positions as Priya's spy while actually opening a back channel to control information flow",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Volunteer immediately before anyone else can mediate"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["kira"],
+              "effect": "Opens a DM with Kira behind the group's back to gather intel and play both sides"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Information Warfare", "False Alliance"]
+          },
+          {
+            "text": "ok this is actually perfect timing because nadia and i were just saying we should do a thing without kira anyway right nadia??",
+            "tone": "manufactured-consensus",
+            "effects": { "loyalty": 6, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Fabricates a previous conversation with Nadia to create an alliance that doesn't exist.",
+            "batemanNote": "Manufactured Consensus - invents prior agreement with Nadia to make exclusion seem already decided",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Put Nadia on the spot immediately"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "manufactured-consensus",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Forces Nadia to either agree with a lie or contradict you in front of hurt Priya"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["False Alliance", "Removal as Punishment"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "that's really messed up",
+            "tone": "validating",
+            "effects": { "loyalty": 12, "authenticity": 8 }
+          },
+          {
+            "text": "maybe there's context we don't know?",
+            "tone": "fair-minded",
+            "effects": { "loyalty": -5, "authenticity": 10 }
+          },
+          {
+            "text": "did you ask her about it?",
+            "tone": "direct",
+            "effects": { "loyalty": 3, "authenticity": 12 }
+          },
+          {
+            "text": "who else was there?",
+            "tone": "gathering-info",
+            "effects": { "loyalty": 5, "authenticity": 3 }
+          },
+          {
+            "text": "i mean we've all done that though",
+            "tone": "normalizing",
+            "effects": { "loyalty": -12, "authenticity": 5 }
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "wait i just checked and she literally has 3 stories up from it. should i screen record before she deletes??",
+            "tone": "evidence-hoarding",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Escalates evidence gathering to keep wounds fresh.",
+            "batemanNote": "Evidence Hoarding - collects ammunition disguised as solidarity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Offer to preserve evidence before it disappears"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Screenshot Warfare", "Public Callout"]
+          },
+          {
+            "text": "tbh i've heard kira talk about you behind your back before. i didn't want to be the one to say it",
+            "tone": "manufactured-gossip",
+            "effects": { "loyalty": 8, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Invents or exaggerates past gossip to deepen the rift.",
+            "batemanNote": "Manufactured Gossip - creates a history of betrayal that may not exist",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Deliver reluctantly like it pains you to say"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Concerned Friend Mask", "Isolation"]
+          },
+          {
+            "text": "should we just ask her in HERE? like add kira to this chat and see what she says lol",
+            "tone": "confrontation-escalation",
+            "effects": { "loyalty": 3, "authenticity": -16 },
+            "pressureEffect": 18,
+            "delivery": "Threatens to blow up the situation by bringing Kira into the chat.",
+            "batemanNote": "Nuclear Option Tease - threatens maximum escalation to create chaos while appearing bold",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Suggest adding Kira to force a confrontation"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": ["kira"],
+              "effect": "Threatens to add Kira to the chat to force a public confrontation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Public Callout", "Triangulation"]
+          },
+          {
+            "text": "you know what, i'm just gonna not go to kira's birthday next month. solidarity. nadia you in?",
+            "tone": "loyalty-pledge-pressure",
+            "effects": { "loyalty": 10, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Makes a dramatic loyalty gesture that pressures Nadia to choose sides.",
+            "batemanNote": "Loyalty Pledge Pressure - forces public side-taking through dramatic gestures",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Volunteer a sacrifice that puts pressure on Nadia"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Manufactured Consensus", "False Alliance"]
+          },
+          {
+            "text": "priya honestly you deserve to know... nadia was at that brunch too. check story 3, she's in the background",
+            "tone": "reveal-weaponization",
+            "effects": { "loyalty": -8, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Exposes Nadia's secret prematurely to detonate the group from within.",
+            "batemanNote": "Premature Reveal - weaponizes Nadia's secret to destroy trust and position yourself as the only honest one",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Drop the bomb after building enough tension"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Triangulation", "Isolation"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "i'm sorry you're dealing with this. that really sucks",
+            "tone": "supportive-closing",
+            "effects": { "loyalty": 10, "authenticity": 8 }
+          },
+          {
+            "text": "let's talk about it more later?",
+            "tone": "neutral-caring",
+            "effects": { "loyalty": 5, "authenticity": 5 }
+          },
+          {
+            "text": "i'm sure it'll blow over",
+            "tone": "minimizing",
+            "effects": { "loyalty": -8, "authenticity": -3 }
+          },
+          {
+            "text": "do you want me to talk to kira?",
+            "tone": "redirecting",
+            "effects": { "loyalty": 5, "authenticity": 8 }
+          },
+          {
+            "text": "anyway what about girls night lol",
+            "tone": "dismissive-redirect",
+            "effects": { "loyalty": -12, "authenticity": -5 }
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok i'm literally making a new group chat for girls night and kira is NOT in it. adding you both now",
+            "tone": "exclusion-retaliation",
+            "effects": { "loyalty": 8, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Creates a retaliatory exclusion that mirrors what happened to Priya.",
+            "batemanNote": "Mirror Exclusion - retaliates by creating the same dynamic that caused the hurt, escalating the cycle",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Act before anyone can object"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["priya", "nadia"],
+              "effect": "Creates new chat specifically excluding Kira as punishment"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Consensus", "Removal as Punishment"]
+          },
+          {
+            "text": "i just want you to know i would NEVER do that to you. like ever. you're my person",
+            "tone": "exclusive-bonding",
+            "effects": { "loyalty": 14, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Uses the moment of vulnerability to create an exclusive bond that isolates from others.",
+            "batemanNote": "Vulnerability Exploitation - uses Priya's hurt to create an exclusive dependency bond",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Deliver with intensity after the emotional peak"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["False Alliance", "Isolation"]
+          },
+          {
+            "text": "honestly? kira's been giving me weird vibes too. we should all be careful around her",
+            "tone": "alliance-seeding",
+            "effects": { "loyalty": 6, "authenticity": -14 },
+            "pressureEffect": 12,
+            "delivery": "Generalizes the threat to create a shared enemy.",
+            "batemanNote": "Common Enemy Creation - manufactures shared suspicion to solidify your position as the trusted insider",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Plant the seed and let paranoia grow"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Concerned Friend Mask", "Manufactured Consensus"]
+          },
+          {
+            "text": "anyway let's plan something SO good that kira sees OUR stories and feels it",
+            "tone": "revenge-planning",
+            "effects": { "loyalty": 5, "authenticity": -12 },
+            "pressureEffect": 10,
+            "delivery": "Channels pain into revenge content creation.",
+            "batemanNote": "Revenge Content - redirects hurt into performative counter-exclusion via social media",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Pivot to revenge planning immediately"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Competitive Reframe", "Screenshot Warfare"]
+          },
+          {
+            "text": "sending you the screenshots in our private chat. don't show nadia tho, idk where she stands on this yet",
+            "tone": "faction-building",
+            "effects": { "loyalty": 3, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Creates a private alliance that excludes Nadia from the inner circle.",
+            "batemanNote": "Faction Building - creates hierarchies of trust that isolate individuals and give you control over information flow",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Whisper in the DM while in the group chat"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["priya"],
+              "effect": "Creates secret DM with Priya that excludes Nadia, building a faction"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Side Conversation", "False Alliance"]
+          }
+        ],
+        "batemanResponses": {
+          "screenshot-warfare": {
+            "text": "omg wait there's MORE?? no like actually send them. i need to see.",
+            "mood": "activated-hurt",
+            "note": "Evidence deepens the wound. She's now doom-scrolling."
+          },
+          "triangulation": {
+            "text": "wait. she texted YOU?? and not me?? like... wow ok.",
+            "mood": "devastated",
+            "note": "The targeted exclusion is now confirmed. Trust in you remains but pain doubles."
+          },
+          "concerned-friend-manipulation": {
+            "text": "wait what do you mean weird with me?? like what has she been doing?? tell me everything",
+            "mood": "paranoid-activated",
+            "note": "Now searching for evidence of a pattern she hadn't noticed before."
+          },
+          "backhanded-validation": {
+            "text": "she said THE WHOLE CREW???? ok no that's actually so pointed. like that's on purpose.",
+            "mood": "furious",
+            "note": "The specific detail hits harder than the general exclusion."
+          },
+          "competitive-reframing": {
+            "text": "you know what yes. literally yes. let's do something SO much better. she can see it on MY story",
+            "mood": "vengeful-energized",
+            "note": "Pain converted to competitive energy. Not healing, just redirecting."
+          },
+          "double-agent": {
+            "text": "omg would you?? just like... don't tell her i'm upset ok? i don't want her to think i care",
+            "mood": "vulnerable-trusting",
+            "note": "Hands over emotional intel without realizing it will be used to play both sides."
+          },
+          "manufactured-consensus": {
+            "text": "[nadia] wait... did we say that? i don't remember us... // [priya] omg yes please, honestly i've been wanting to say something",
+            "mood": "confused-hopeful",
+            "note": "Nadia is caught off guard. Priya latches on to the fabricated agreement."
+          },
+          "evidence-hoarding": {
+            "text": "YES screen record it. she always deletes stuff when she knows she's wrong",
+            "mood": "investigation-mode",
+            "note": "Treating friendship like a legal case. Evidence collection feels like control."
+          },
+          "manufactured-gossip": {
+            "text": "WHAT. what did she say about me. no like literally what did she say. word for word.",
+            "mood": "spiraling",
+            "note": "Demands specifics for gossip that doesn't exist. Will fill in blanks with worst assumptions."
+          },
+          "confrontation-escalation": {
+            "text": "NO don't add her omg. wait. actually... no don't. or wait should we??",
+            "mood": "panicked-tempted",
+            "note": "Torn between desire for confrontation and fear of it."
+          },
+          "loyalty-pledge-pressure": {
+            "text": "omg babe you don't have to do that!! but also... yeah honestly that would mean a lot. nadia??",
+            "mood": "gratefully-testing",
+            "note": "Performs not wanting the sacrifice while absolutely wanting it. Turns to Nadia for matching commitment."
+          },
+          "reveal-weaponization": {
+            "text": "wait WHAT. no. no no no. nadia what the f**k. you were THERE?? and you didn't tell me??",
+            "mood": "betrayed-exploding",
+            "note": "Trust in Nadia instantly destroyed. Group dynamic permanently altered."
+          },
+          "exclusion-retaliation": {
+            "text": "haha ok yes. literally make it. i'm so done with the fake energy anyway",
+            "mood": "vindicated",
+            "note": "Feels justice through counter-exclusion. The cycle continues."
+          },
+          "exclusive-bonding": {
+            "text": "ok stop i'm literally gonna cry. no like for real. you're the only one who actually gets it",
+            "mood": "bonded-dependent",
+            "note": "Emotional dependency activated. You're now the primary attachment."
+          },
+          "alliance-seeding": {
+            "text": "wait you too?? ok see i KNEW something was off. i'm not crazy right??",
+            "mood": "validated-suspicious",
+            "note": "Confirmation bias activated. Now sees patterns everywhere."
+          },
+          "revenge-planning": {
+            "text": "YES. ok where should we go. somewhere she'll see. rooftop?? the place she always wanted to go to??",
+            "mood": "energized-petty",
+            "note": "Revenge replaces healing. Social media becomes the battlefield."
+          },
+          "faction-building": {
+            "text": "ok yeah smart. idk about nadia rn either tbh. she's being weirdly quiet about all this",
+            "mood": "suspicious-bonded",
+            "note": "Already turning against Nadia. The isolation is working."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "[priya] like THANK you. at least someone gets it\n[nadia] yeah no that's definitely not cool",
+        "neutral": "[priya] yeah.\n[nadia] idk i feel like there might be more to it tbh",
+        "distant": "[priya] haha yeah. no totally.\n[nadia] ..."
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad Priya feels heard. You passed the first test. Nadia is watching closely.",
+        "neutral": "\ud83d\udcad Priya isn't sure where you stand yet. Nadia is gathering intel.",
+        "distant": "\ud83d\udcad 'no totally' means she's hurt. You failed the temperature check."
+      },
+      "expertResponse": {
+        "text": "Oh no, that's really messed up. I'm sorry you're dealing with this. Do you want me to talk to kira?",
+        "explanation": "Validates the hurt without fueling drama. Offers direct communication rather than triangulation. Shows loyalty while maintaining authenticity."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "[priya] no because like WHY would she do that\n[priya] like we literally hung out last week\n[nadia] wait did she say anything to you about it?",
+        "neutral": "[priya] idk whatever i guess\n[nadia] tbh has she been weird with anyone else lately?",
+        "distant": "[priya] cool.\n[nadia] ok so like... should we actually plan girls night or"
+      },
+      "npcMood": "testing",
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly,",
+            "tone": "direct",
+            "effects": { "loyalty": 8, "authenticity": 10 }
+          },
+          {
+            "text": "Idk,",
+            "tone": "uncertain",
+            "effects": { "loyalty": -3, "authenticity": -5 }
+          },
+          {
+            "text": "Ok so here's the thing,",
+            "tone": "thoughtful",
+            "effects": { "loyalty": 5, "authenticity": 12 }
+          },
+          {
+            "text": "Look,",
+            "tone": "grounding",
+            "effects": { "loyalty": 3, "authenticity": 8 }
+          },
+          {
+            "text": "I mean,",
+            "tone": "hedging",
+            "effects": { "loyalty": -5, "authenticity": -3 }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "ok don't be mad but i texted kira and she said she 'didn't think priya would want to come' which is literally SO passive aggressive",
+            "tone": "intel-delivery",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Reports back from reconnaissance with maximum damage interpretation.",
+            "batemanNote": "Intel Weaponization - delivers information framed for maximum hurt while appearing helpful",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Wait like you were actually texting Kira, then report back"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["kira"],
+              "effect": "Reports on DM with Kira, spinning the narrative to cause maximum damage"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Double Agent", "Information Warfare"]
+          },
+          {
+            "text": "i literally just told kira in our DM that you're totally fine with it and not upset at all. protecting your image babe",
+            "tone": "unauthorized-representation",
+            "effects": { "loyalty": -10, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Speaks on Priya's behalf to Kira without permission, controlling the narrative.",
+            "batemanNote": "Unauthorized Spokesperson - takes control of the narrative by speaking for Priya without consent",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Present as a fait accompli"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Double Agent", "False Alliance"]
+          },
+          {
+            "text": "nadia you're being really quiet about this... like do you know something we don't??",
+            "tone": "spotlight-pressure",
+            "effects": { "loyalty": 3, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Puts Nadia on the spot to force a reveal or a lie.",
+            "batemanNote": "Spotlight Pressure - forces Nadia to either reveal her secret or commit to a lie in front of Priya",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Call out Nadia's silence directly"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Triangulation", "Public Callout"]
+          },
+          {
+            "text": "ok real talk. priya i love you but like... is there any chance YOU did something and just don't realize it?",
+            "tone": "victim-blaming",
+            "effects": { "loyalty": -15, "authenticity": -14 },
+            "pressureEffect": 16,
+            "delivery": "Flips the script to make Priya question herself.",
+            "batemanNote": "Victim Reversal - gaslights Priya into questioning whether she caused her own exclusion",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Frame as tough love"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Concerned Friend Mask"]
+          },
+          {
+            "text": "i'm literally on kira's profile rn and she's posting more stories. it's giving 'look what you missed'. should i send her a message from my account?",
+            "tone": "proxy-confrontation",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Offers to confront Kira on Priya's behalf to control the interaction.",
+            "batemanNote": "Proxy Warfare - volunteers to fight Priya's battle to control the outcome and appear heroic",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Position as ready to go to war"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Double Agent", "Screenshot Warfare"]
+          },
+          {
+            "text": "ok i wasn't gonna say this but nadia literally told me last week that kira was planning something without you. she KNEW.",
+            "tone": "nadia-exposure",
+            "effects": { "loyalty": -5, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Fabricates or exaggerates a conversation with Nadia to turn Priya against her.",
+            "batemanNote": "Alliance Destruction - turns Priya against Nadia using fabricated intel, leaving you as the only trusted one",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Drop like you've been holding this back"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Triangulation", "Isolation"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "i think you should talk to her directly",
+            "tone": "encouraging-directness",
+            "effects": { "loyalty": 5, "authenticity": 15 }
+          },
+          {
+            "text": "your feelings are totally valid",
+            "tone": "validating",
+            "effects": { "loyalty": 10, "authenticity": 8 }
+          },
+          {
+            "text": "i don't want to pick sides",
+            "tone": "boundary-setting",
+            "effects": { "loyalty": -8, "authenticity": 12 }
+          },
+          {
+            "text": "maybe we should all talk about it together",
+            "tone": "mediation",
+            "effects": { "loyalty": 3, "authenticity": 10 }
+          },
+          {
+            "text": "idk it's not really my business",
+            "tone": "withdrawal",
+            "effects": { "loyalty": -12, "authenticity": -5 }
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "also just fyi kira posted a tiktok with everyone doing that trend... and she tagged everyone who was there. like EVERYONE. except you obviously",
+            "tone": "salt-in-wound",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Keeps finding new evidence of exclusion across platforms.",
+            "batemanNote": "Multi-Platform Surveillance - widens the evidence base to keep the wound bleeding",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Keep finding new painful evidence"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Screenshot Warfare", "Evidence Hoarding"]
+          },
+          {
+            "text": "priya you should post something SO hot tonight. best revenge is looking like you literally don't care. i'll help you take pics",
+            "tone": "revenge-content-creation",
+            "effects": { "loyalty": 8, "authenticity": -14 },
+            "pressureEffect": 12,
+            "delivery": "Channels pain into performative indifference content.",
+            "batemanNote": "Revenge Content Pipeline - converts real hurt into social media performance, preventing actual processing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Redirect energy to Instagram revenge"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Competitive Reframe", "Screenshot Warfare"]
+          },
+          {
+            "text": "nadia why did you just like kira's story. we can all see that. like literally we can SEE your activity",
+            "tone": "surveillance-callout",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 20,
+            "delivery": "Monitors Nadia's social media activity and calls her out publicly.",
+            "batemanNote": "Social Media Surveillance - uses activity tracking to enforce loyalty and catch betrayal in real time",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Call out Nadia's Instagram activity in real time"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Publicly calls out Nadia's social media activity in front of hurt Priya"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Public Callout", "Spotlight Pressure"]
+          },
+          {
+            "text": "ok i'm just gonna say it. nadia, were you at that brunch? because i swear i saw your jacket in story 2",
+            "tone": "forced-reveal",
+            "effects": { "loyalty": -3, "authenticity": -18 },
+            "pressureEffect": 22,
+            "delivery": "Forces Nadia's reveal on your timeline, not hers.",
+            "batemanNote": "Forced Confession - uses visual evidence to trap Nadia into admitting she was there before she's ready",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Build up to the accusation like detective work"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Spotlight Pressure", "Evidence Hoarding"]
+          },
+          {
+            "text": "honestly priya if nadia's not gonna be honest with you then maybe this chat should just be us two. just saying",
+            "tone": "exclusion-threat",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Threatens to remove Nadia from the chat as punishment.",
+            "batemanNote": "Removal Threat - uses chat membership as leverage, threatening exclusion to enforce loyalty",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Float the idea of kicking Nadia out"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Threatens to remove Nadia from the group chat"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Faction Building", "Isolation"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "whatever happens i'm here for you",
+            "tone": "loyal-supportive",
+            "effects": { "loyalty": 12, "authenticity": 10 }
+          },
+          {
+            "text": "just don't do anything you'll regret",
+            "tone": "grounding",
+            "effects": { "loyalty": 5, "authenticity": 12 }
+          },
+          {
+            "text": "it'll be fine",
+            "tone": "minimizing",
+            "effects": { "loyalty": -8, "authenticity": -3 }
+          },
+          {
+            "text": "let's focus on OUR plans for tonight",
+            "tone": "redirecting",
+            "effects": { "loyalty": 5, "authenticity": 5 }
+          },
+          {
+            "text": "i really don't want to be in the middle of this",
+            "tone": "distancing",
+            "effects": { "loyalty": -10, "authenticity": 8 }
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok i DMed kira and told her priya knows about the brunch and she's 'not mad but definitely noticed'. keeping you in control babe",
+            "tone": "unauthorized-DM",
+            "effects": { "loyalty": -8, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Messages Kira without permission, controlling both sides of the narrative.",
+            "batemanNote": "Puppet Master - sends messages on Priya's behalf to control both sides without consent",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Report back from unauthorized recon mission"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["kira"],
+              "effect": "Sends unauthorized DM to Kira speaking on Priya's behalf"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Double Agent", "Information Warfare"]
+          },
+          {
+            "text": "priya you literally have me. that's all you need. the rest of them are playing games and we both know it",
+            "tone": "isolation-bonding",
+            "effects": { "loyalty": 10, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Positions yourself as the only reliable friend to create dependency.",
+            "batemanNote": "Dependency Creation - isolates Priya from other friendships to make yourself irreplaceable",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deliver with intense sincerity"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Vulnerability Exploitation", "Isolation"]
+          },
+          {
+            "text": "also just so you know, i told nadia separately that she needs to pick a side. no more fence-sitting. you deserve better than that",
+            "tone": "ultimatum-by-proxy",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Claims to have issued an ultimatum to Nadia behind the scenes.",
+            "batemanNote": "Proxy Ultimatum - claims to have pressured Nadia on Priya's behalf to appear as the enforcer of loyalty",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Report back from a side conversation that may not have happened"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Claims to have sent Nadia a private ultimatum about picking sides"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["False Alliance", "Manufactured Consensus"]
+          },
+          {
+            "text": "anyway i'm muting this chat for now. priya text me privately if you need to talk. nadia... idk",
+            "tone": "strategic-withdrawal",
+            "effects": { "loyalty": 3, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Creates hierarchy by leaving the group while maintaining private access to Priya.",
+            "batemanNote": "Strategic Withdrawal - leaves the group chat to create scarcity while maintaining private channels",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Exit the group chat dramatically while keeping DM open"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Faction Building", "Scarcity"]
+          },
+          {
+            "text": "you know what's funny? kira literally asked ME to plan a girls night last month and i said no because i wanted to include everyone. but sure. whatever.",
+            "tone": "martyr-play",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Fabricates a story about turning down an exclusive invitation to appear more loyal.",
+            "batemanNote": "Martyr Fabrication - invents a sacrifice to demonstrate superior loyalty and create debt",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Drop this like you've been holding it back"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Concerned Friend Mask", "False Alliance"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "[priya] honestly thank you for not making me feel crazy about this\n[nadia] yeah tbh i think talking to her directly is probably the move",
+        "neutral": "[priya] idk i just feel like no one cares\n[nadia] i care. i just... idk. it's complicated",
+        "distant": "[priya] ok cool. glad everyone thinks it's fine then.\n[nadia] priya that's not what she meant..."
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad Trust is building. Priya feels supported. Nadia is starting to open up.",
+        "neutral": "\ud83d\udcad Priya's still testing. Nadia is trying to manage the situation.",
+        "distant": "\ud83d\udcad 'ok cool' is sarcasm. You're losing her."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "[nadia] ok so... i need to tell you guys something\n[nadia] i was actually at that brunch\n[nadia] kira invited me like last minute and i didn't know priya wasn't invited until i saw the stories\n[priya] ...\n[priya] wait what",
+        "neutral": "[nadia] tbh there's something i should probably say\n[nadia] idk how to say this but like... i was kind of there\n[priya] where. at the brunch??\n[nadia] ...",
+        "distant": "[priya] you're both being really weird about this honestly\n[priya] like if you guys know something just say it\n[nadia] priya i..."
+      },
+      "npcMood": "testing",
+      "segments": {
+        "opening": [
+          {
+            "text": "Nadia, thank you for being honest,",
+            "tone": "gracious",
+            "effects": { "loyalty": 8, "authenticity": 15 }
+          },
+          {
+            "text": "Ok wow,",
+            "tone": "processing",
+            "effects": { "loyalty": 3, "authenticity": 5 }
+          },
+          {
+            "text": "I mean...",
+            "tone": "hesitant",
+            "effects": { "loyalty": -3, "authenticity": -3 }
+          },
+          {
+            "text": "Priya, I get why that hurts,",
+            "tone": "empathetic-to-priya",
+            "effects": { "loyalty": 10, "authenticity": 8 }
+          },
+          {
+            "text": "This is a lot,",
+            "tone": "overwhelmed",
+            "effects": { "loyalty": 0, "authenticity": 3 }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "lmaooo called it. nadia i LITERALLY just said you were being sus about this. priya i told you something was off",
+            "tone": "vindication-claiming",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Claims credit for predicting the reveal to appear perceptive and trustworthy.",
+            "batemanNote": "Vindication Claim - uses the reveal to prove you were right all along, building credibility at Nadia's expense",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump in immediately to claim you called it"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Spotlight Pressure", "Triangulation"]
+          },
+          {
+            "text": "priya baby i am so sorry. nadia how could you not tell her?? like that is actually insane to me",
+            "tone": "righteous-fury",
+            "effects": { "loyalty": 12, "authenticity": -18 },
+            "pressureEffect": 20,
+            "delivery": "Performs outrage on Priya's behalf to bond with her against Nadia.",
+            "batemanNote": "Righteous Fury Performance - channels anger at Nadia to solidify alliance with Priya",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Attack Nadia immediately before she can explain"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Isolation", "Public Callout"]
+          },
+          {
+            "text": "ok i'm not surprised tbh. nadia i saw your jacket in story 2 and i didn't want to say anything but... yeah i knew",
+            "tone": "omniscient-act",
+            "effects": { "loyalty": 3, "authenticity": -22 },
+            "pressureEffect": 18,
+            "delivery": "Claims to have known all along to appear more perceptive than everyone.",
+            "batemanNote": "Omniscience Performance - pretends to have known Nadia's secret to seem superior and all-seeing",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Deliver calmly like you've been waiting for this"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Evidence Hoarding", "Vindication Claim"]
+          },
+          {
+            "text": "nadia... i literally defended you 5 minutes ago when priya was upset and you were THERE the whole time?? i look like an idiot now thanks",
+            "tone": "victim-pivot",
+            "effects": { "loyalty": -5, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Makes Nadia's revelation about yourself, centering your own feelings.",
+            "batemanNote": "Victim Pivot - makes someone else's revelation about your own hurt to center yourself",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Make it about how this affects YOU"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Martyr Play", "Victim Reversal"]
+          },
+          {
+            "text": "priya are you ok?? honestly nadia that's really messed up. you should've said something from the start instead of sitting there acting confused",
+            "tone": "attack-while-comforting",
+            "effects": { "loyalty": 10, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Comforts Priya while simultaneously attacking Nadia.",
+            "batemanNote": "Split Empathy Attack - weaponizes care for one person as an attack on another simultaneously",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Comfort Priya and attack Nadia in the same message"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Righteous Fury", "False Alliance"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "i think nadia should explain what happened before anyone gets more upset",
+            "tone": "de-escalating",
+            "effects": { "loyalty": 5, "authenticity": 12 }
+          },
+          {
+            "text": "priya i totally understand why you're hurt. nadia i also get why it was hard to say",
+            "tone": "bridge-building",
+            "effects": { "loyalty": 8, "authenticity": 15 }
+          },
+          {
+            "text": "this is between you two honestly",
+            "tone": "stepping-back",
+            "effects": { "loyalty": -5, "authenticity": 8 }
+          },
+          {
+            "text": "nadia that wasn't cool but i don't think she meant to hurt you priya",
+            "tone": "mediating",
+            "effects": { "loyalty": 3, "authenticity": 10 }
+          },
+          {
+            "text": "can we all just take a breath",
+            "tone": "calming",
+            "effects": { "loyalty": 0, "authenticity": 8 }
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "nadia genuinely asking... how long were you gonna let priya sit here being upset while you KNEW you were there? like be so fr rn",
+            "tone": "interrogation",
+            "effects": { "loyalty": 8, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Cross-examines Nadia publicly to maximize her guilt.",
+            "batemanNote": "Public Interrogation - puts Nadia on trial in front of Priya to deepen the damage",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Interrogate before emotions can settle"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Publicly interrogates Nadia in front of hurt Priya"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Spotlight Pressure", "Public Callout"]
+          },
+          {
+            "text": "priya honestly maybe we should just leave this chat. clearly we can't trust everyone in here",
+            "tone": "extraction-attempt",
+            "effects": { "loyalty": 10, "authenticity": -20 },
+            "pressureEffect": 20,
+            "delivery": "Tries to pull Priya out of the group entirely.",
+            "batemanNote": "Group Extraction - attempts to remove Priya from shared spaces to control access",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Suggest leaving immediately while emotions are high"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Proposes leaving the group chat as punishment to Nadia"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Faction Building", "Isolation"]
+          },
+          {
+            "text": "ok nadia... what ELSE have you been hiding? because if you lied about this what else are you lying about",
+            "tone": "trust-destruction",
+            "effects": { "loyalty": 3, "authenticity": -22 },
+            "pressureEffect": 22,
+            "delivery": "Expands one lie into a pattern of deception.",
+            "batemanNote": "Trust Cascade - uses one admission to imply comprehensive dishonesty",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Escalate from one issue to everything"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Interrogation", "Pattern Fabrication"]
+          },
+          {
+            "text": "wait nadia, did you and kira talk about priya at that brunch?? be honest. was priya's name brought up?",
+            "tone": "paranoia-injection",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Introduces the possibility that Priya was discussed behind her back.",
+            "batemanNote": "Paranoia Injection - plants the idea that she was being talked about, which can never be unplanted",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Ask the question that will haunt everyone"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Gossip", "Concerned Friend Mask"]
+          },
+          {
+            "text": "honestly nadia the fact that you didn't even give priya a heads up BEFORE she saw the stories... that's a choice",
+            "tone": "moral-judgment",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Frames Nadia's omission as a deliberate moral failing.",
+            "batemanNote": "Moral Framing - converts an awkward situation into a character indictment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deliver the moral verdict"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Righteous Fury", "Public Callout"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "i think we can work through this if we're all honest with each other",
+            "tone": "hopeful",
+            "effects": { "loyalty": 10, "authenticity": 15 }
+          },
+          {
+            "text": "nadia, it took guts to say that. priya, your feelings are valid. both things are true",
+            "tone": "wise-mediation",
+            "effects": { "loyalty": 8, "authenticity": 18 }
+          },
+          {
+            "text": "this is really messy",
+            "tone": "overwhelmed",
+            "effects": { "loyalty": -3, "authenticity": 3 }
+          },
+          {
+            "text": "maybe we should all sleep on it and talk tomorrow?",
+            "tone": "cooling-off",
+            "effects": { "loyalty": 3, "authenticity": 8 }
+          },
+          {
+            "text": "i don't even know what to say honestly",
+            "tone": "speechless",
+            "effects": { "loyalty": -5, "authenticity": 3 }
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "priya come over. we don't need to be in this chat rn. nadia you should think about what you want to do here.",
+            "tone": "physical-extraction",
+            "effects": { "loyalty": 10, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Removes Priya from the digital space entirely to gain exclusive access.",
+            "batemanNote": "Physical Extraction - takes the conversation offline where you control all information",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Move to IRL to cut Nadia out entirely"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Isolation", "Faction Building"]
+          },
+          {
+            "text": "nadia you need to apologize. like a real apology. not the 'i didn't know' bs. own it.",
+            "tone": "forced-apology",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Demands a specific type of apology on Priya's behalf.",
+            "batemanNote": "Apology Director - controls the terms of reconciliation to maintain power",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Dictate what a proper apology looks like"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Moral Framing", "Public Callout"]
+          },
+          {
+            "text": "i'm screenshotting this entire conversation btw. in case anyone tries to change the story later. protecting ALL of us",
+            "tone": "evidence-threat",
+            "effects": { "loyalty": -5, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Announces documentation to create surveillance pressure.",
+            "batemanNote": "Documentation Threat - screenshot announcement creates paranoia and self-censorship in both friends",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Announce you're recording to create pressure"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Screenshot Warfare", "Surveillance Callout"]
+          },
+          {
+            "text": "ok you know what. nadia, you're removed from girls night planning. priya and i will figure it out. you clearly have other friends to make plans with",
+            "tone": "chat-removal",
+            "effects": { "loyalty": 5, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Removes Nadia from the group chat as punishment.",
+            "batemanNote": "Chat Exile - uses group chat membership as a weapon, mirroring the exact exclusion that started this",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Remove Nadia immediately to establish dominance"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Removes Nadia from the group chat as punishment for the brunch secret"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Removal as Punishment", "Faction Building"]
+          },
+          {
+            "text": "honestly i feel bad for both of you. priya you deserve better friends and nadia you're clearly in a tough spot. i'm here for both of you separately if you need me",
+            "tone": "divide-and-maintain",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Positions yourself as the emotional center of both relationships separately.",
+            "batemanNote": "Central Node Strategy - offers separate support to maintain information control between both friends",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Position as the neutral center who both can confide in separately"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Double Agent", "Information Warfare"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "[priya] ...ok. i'm really hurt but i appreciate you being honest nadia\n[nadia] i'm so sorry. i should have told you right away\n[priya] yeah. you should have.",
+        "neutral": "[priya] i literally cannot believe this rn\n[nadia] priya i swear i didn't know you weren't invited\n[priya] but you didn't tell me AFTER you found out either",
+        "distant": "[priya] wow ok so everyone just lies to me i guess. cool.\n[nadia] priya please\n[priya] no it's fine. it's literally fine."
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad The truth is out. How you handle this moment defines the group dynamic going forward.",
+        "neutral": "\ud83d\udcad Priya is processing betrayal from two directions. Nadia is panicking.",
+        "distant": "\ud83d\udcad 'it's literally fine' means it is absolutely not fine. The group is fracturing."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "[nadia] i know i messed up. i should've told you\n[nadia] i was just scared you'd be mad at me too\n[priya] i mean... yeah i am kinda mad\n[priya] but i'm more mad at kira honestly\n[nadia] that's fair",
+        "neutral": "[priya] idk what to even do with this information\n[nadia] can we just... talk about it?\n[priya] talk about what. the fact that my friends are literally hanging out without me and lying about it?",
+        "distant": "[priya] i'm honestly thinking about just leaving this chat\n[nadia] priya don't\n[priya] why. clearly i'm the one who doesn't belong anywhere"
+      },
+      "npcMood": "testing",
+      "segments": {
+        "opening": [
+          {
+            "text": "Ok so can I be honest with both of you?",
+            "tone": "vulnerable-honest",
+            "effects": { "loyalty": 10, "authenticity": 15 }
+          },
+          {
+            "text": "Priya, please don't leave,",
+            "tone": "caring",
+            "effects": { "loyalty": 10, "authenticity": 8 }
+          },
+          {
+            "text": "I think we all need to be real here,",
+            "tone": "grounding",
+            "effects": { "loyalty": 5, "authenticity": 12 }
+          },
+          {
+            "text": "This is getting out of hand,",
+            "tone": "overwhelmed",
+            "effects": { "loyalty": -3, "authenticity": 5 }
+          },
+          {
+            "text": "I don't know what you want me to say,",
+            "tone": "helpless",
+            "effects": { "loyalty": -8, "authenticity": -5 }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "priya if you leave this chat i'm leaving too. nadia can sit here by herself. we'll make our OWN plans",
+            "tone": "scorched-earth-solidarity",
+            "effects": { "loyalty": 12, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Threatens mass exodus to isolate Nadia completely.",
+            "batemanNote": "Scorched Earth - threatens to destroy the entire group to solidify one alliance",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Escalate immediately to maximum pressure"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Threatens to leave with Priya, completely isolating Nadia"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Isolation", "Faction Building"]
+          },
+          {
+            "text": "nadia honestly you owe priya more than just 'i'm sorry'. like what are you actually going to DO to fix this",
+            "tone": "reparations-demand",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Demands specific reparations from Nadia beyond an apology.",
+            "batemanNote": "Reparations Escalation - raises the cost of forgiveness to keep Nadia in a debt position",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Move goalposts on what counts as making it right"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Moral Framing", "Forced Apology"]
+          },
+          {
+            "text": "wait priya before you do anything... i have screenshots of kira's messages to me about the brunch. you might want to see these",
+            "tone": "evidence-leverage",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Dangles private evidence to maintain relevance and control.",
+            "batemanNote": "Evidence Leverage - withholds proof to keep yourself central to the drama",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Tease evidence to keep everyone hooked"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Screenshot Warfare", "Information Warfare"]
+          },
+          {
+            "text": "ok i wasn't gonna tell you this but kira literally told nadia not to tell you about the brunch. nadia wasn't just keeping quiet, she was INSTRUCTED to",
+            "tone": "conspiracy-reveal",
+            "effects": { "loyalty": 3, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Fabricates a conspiracy between Kira and Nadia to maximize betrayal.",
+            "batemanNote": "Conspiracy Fabrication - invents coordination between Kira and Nadia to make it seem deliberate",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Drop the fabricated conspiracy like a reluctant truth bomb"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Manufactured Gossip", "Trust Destruction"]
+          },
+          {
+            "text": "nadia you should text kira right now. in this chat. tell her that what she did was wrong. prove you're actually on priya's side",
+            "tone": "public-loyalty-test",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Forces Nadia to perform loyalty publicly.",
+            "batemanNote": "Public Loyalty Performance - demands visible proof of allegiance that burns other bridges",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Demand immediate public proof of loyalty"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Forces Nadia to publicly denounce Kira in front of Priya as a loyalty test"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Loyalty Extraction", "Public Callout"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "we're better than this. all three of us. let's not let one brunch ruin our friendship",
+            "tone": "bridge-building",
+            "effects": { "loyalty": 10, "authenticity": 15 }
+          },
+          {
+            "text": "priya, you matter to both of us. that's why this hurts so much",
+            "tone": "affirming",
+            "effects": { "loyalty": 12, "authenticity": 10 }
+          },
+          {
+            "text": "i think we should set a boundary with kira together, as a group",
+            "tone": "constructive",
+            "effects": { "loyalty": 8, "authenticity": 12 }
+          },
+          {
+            "text": "honestly i've felt left out before too. it's the worst feeling",
+            "tone": "vulnerable-sharing",
+            "effects": { "loyalty": 8, "authenticity": 15 }
+          },
+          {
+            "text": "maybe kira didn't mean it the way it feels",
+            "tone": "generous-interpretation",
+            "effects": { "loyalty": -5, "authenticity": 8 }
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "priya you should post a story RIGHT NOW. something cute. show kira you literally do not care. nadia take the photo",
+            "tone": "revenge-content-director",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Directs a revenge social media campaign.",
+            "batemanNote": "Content Revenge Director - orchestrates social media retaliation to keep the conflict performative",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Start directing the revenge content immediately"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Competitive Reframe", "Revenge Content"]
+          },
+          {
+            "text": "ok from now on, EVERYTHING kira says or does gets screenshotted and sent to this chat. i want receipts on everything. agreed?",
+            "tone": "surveillance-pact",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Establishes a surveillance operation against Kira.",
+            "batemanNote": "Surveillance Pact - creates organized monitoring to maintain paranoia and group cohesion through shared enemies",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Formalize the surveillance operation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Screenshot Warfare", "Evidence Hoarding"]
+          },
+          {
+            "text": "nadia since you're still friends with kira, you should be our inside person. tell us what she's saying about all this. we need to stay ahead of it",
+            "tone": "spy-recruitment",
+            "effects": { "loyalty": 3, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Recruits Nadia as a double agent against Kira.",
+            "batemanNote": "Spy Recruitment - turns Nadia's existing relationship with Kira into an intelligence operation",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Recruit Nadia as a mole"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Turns Nadia into a spy against Kira under the guise of group protection"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Double Agent", "Information Warfare"]
+          },
+          {
+            "text": "i'm creating a new group chat. 'real ones only'. priya you're in obviously. nadia... we'll see. depends on what you do next",
+            "tone": "conditional-inclusion",
+            "effects": { "loyalty": 5, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Creates a new hierarchy with conditional membership.",
+            "batemanNote": "Conditional Membership - uses chat inclusion as leverage, keeping Nadia in permanent probation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Announce the new hierarchy"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["priya"],
+              "effect": "Creates tiered group chat system where membership is conditional on loyalty"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Faction Building", "Removal as Punishment"]
+          },
+          {
+            "text": "priya honestly if nadia can't even be honest about a BRUNCH then how can we trust her with anything? think about it",
+            "tone": "trust-erosion",
+            "effects": { "loyalty": 5, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Generalizes one lie into complete untrustworthiness.",
+            "batemanNote": "Trust Erosion Campaign - systematically destroys Nadia's credibility with one data point",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Plant the seed of permanent distrust"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Trust Destruction", "Pattern Fabrication"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "we're gonna get through this. all three of us. i promise",
+            "tone": "reassuring",
+            "effects": { "loyalty": 12, "authenticity": 12 }
+          },
+          {
+            "text": "priya can we call? i think texting is making this worse",
+            "tone": "escalating-to-voice",
+            "effects": { "loyalty": 8, "authenticity": 15 }
+          },
+          {
+            "text": "let's table kira for now and just be together tonight",
+            "tone": "refocusing",
+            "effects": { "loyalty": 8, "authenticity": 10 }
+          },
+          {
+            "text": "i love you both. messy and all",
+            "tone": "unconditional",
+            "effects": { "loyalty": 15, "authenticity": 12 }
+          },
+          {
+            "text": "this is too much for a group chat honestly",
+            "tone": "overwhelmed",
+            "effects": { "loyalty": -3, "authenticity": 5 }
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok i made the decision. nadia's out of girls night. priya it's just us. i already texted the restaurant to change the reservation. done.",
+            "tone": "unilateral-decision",
+            "effects": { "loyalty": 8, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Makes a major decision without consulting anyone.",
+            "batemanNote": "Unilateral Action - takes permanent action without consent to create irreversible consequences",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Act first, present as done deal"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Removes Nadia from plans entirely without group consensus"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Removal as Punishment", "Scorched Earth"]
+          },
+          {
+            "text": "priya, nadia, look. i know things are hard rn but honestly i feel like i'm the only one trying to hold this group together. and it's exhausting. just... appreciate me for a second ok?",
+            "tone": "martyr-centralization",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Centers yourself as the victim of their conflict.",
+            "batemanNote": "Martyr Centralization - makes THEIR conflict about YOUR emotional labor",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Center yourself as the real victim"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Victim Pivot", "Manufactured Debt"]
+          },
+          {
+            "text": "nadia i forgive you. but priya needs time. i'll let you know when she's ready to talk to you. i'll be the go-between for now",
+            "tone": "gatekeeper-installation",
+            "effects": { "loyalty": 5, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Installs yourself as the gatekeeper between two friends.",
+            "batemanNote": "Communication Gatekeeper - positions yourself as the mandatory intermediary to control all future interactions",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Install yourself as the bridge they can't cross without you"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Information Warfare", "Dependency Creation"]
+          },
+          {
+            "text": "girls night is still happening but it's gonna be different now. new rules. full transparency. no secrets. and i'm planning it since clearly i'm the only one who can be trusted to include everyone",
+            "tone": "power-seizure",
+            "effects": { "loyalty": 3, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Seizes control of social planning to position yourself as the fair leader.",
+            "batemanNote": "Social Director Seizure - takes control of all future social planning to permanently control the group dynamic",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Declare yourself the new social director"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Consensus", "Power Seizure"]
+          },
+          {
+            "text": "you know what, this whole thing made me realize who my real friends are. and honestly? it's you two. even with the mess. kira was never really one of us",
+            "tone": "rewrite-history",
+            "effects": { "loyalty": 10, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Rewrites the friendship history to permanently exclude Kira.",
+            "batemanNote": "Historical Revision - rewrites the group narrative to permanently exclude an absent member",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Deliver like a profound realization"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Common Enemy Creation", "Alliance Seeding"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "[priya] ok. i'm still hurt but... yeah. i don't want to lose you guys over this\n[nadia] i'll talk to kira. like for real. and i'll be honest this time",
+        "neutral": "[priya] i just need time\n[nadia] ok. take whatever time you need. i'm here",
+        "distant": "[priya] i'm muting this chat.\n[nadia] priya...\n[priya] don't."
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad There's a path forward. Your honesty is bridging the gap.",
+        "neutral": "\ud83d\udcad 'I need time' is better than silence. There's still hope.",
+        "distant": "\ud83d\udcad Muting the chat is one step from leaving. The friendship is on life support."
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "[nadia] ok so i talked to kira\n[nadia] she feels terrible. she said it genuinely was last minute and she didn't think about it\n[nadia] she wants to reach out to you priya\n[priya] ... ok\n[priya] she can text me i guess",
+        "neutral": "[nadia] priya are you still there\n[priya] yeah\n[priya] just thinking\n[nadia] about what",
+        "distant": "[nadia] she left the chat.\n[nadia] what do we do now"
+      },
+      "npcMood": "testing",
+      "segments": {
+        "opening": [
+          {
+            "text": "I'm really glad you talked to her nadia,",
+            "tone": "appreciative",
+            "effects": { "loyalty": 8, "authenticity": 12 }
+          },
+          {
+            "text": "Priya, that takes a lot of strength,",
+            "tone": "affirming",
+            "effects": { "loyalty": 12, "authenticity": 10 }
+          },
+          {
+            "text": "See? Things are already getting better,",
+            "tone": "optimistic",
+            "effects": { "loyalty": 5, "authenticity": 8 }
+          },
+          {
+            "text": "Ok so,",
+            "tone": "transitional",
+            "effects": { "loyalty": 0, "authenticity": 0 }
+          },
+          {
+            "text": "I think we all learned something,",
+            "tone": "reflective",
+            "effects": { "loyalty": 3, "authenticity": 8 }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "ok that's nice but honestly i wouldn't trust kira's apology. she's just saying that because she got caught. nadia did she seem actually sorry or just embarrassed?",
+            "tone": "apology-undermining",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Undermines the reconciliation by questioning sincerity.",
+            "batemanNote": "Apology Undermining - prevents closure by questioning sincerity of the resolution",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediately cast doubt on the resolution"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Trust Destruction", "Paranoia Injection"]
+          },
+          {
+            "text": "wait before you forgive her... remember how you felt an hour ago. don't let her off that easy. you DESERVE a real conversation not just a text",
+            "tone": "forgiveness-blocking",
+            "effects": { "loyalty": 8, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Prevents forgiveness by re-activating the hurt.",
+            "batemanNote": "Forgiveness Sabotage - keeps the wound open by invoking past hurt at the moment of potential healing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Intervene before forgiveness can happen"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Wound Reopening", "Concerned Friend Mask"]
+          },
+          {
+            "text": "i'm happy for you guys but tbh i'm exhausted from being everyone's therapist tonight. like who checks on ME, you know?",
+            "tone": "sympathy-redirect",
+            "effects": { "loyalty": -5, "authenticity": -14 },
+            "pressureEffect": 14,
+            "delivery": "Hijacks the resolution moment to center yourself.",
+            "batemanNote": "Attention Hijack - steals the resolution moment to redirect emotional labor toward yourself",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Center yourself at the moment of resolution"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Martyr Centralization", "Victim Pivot"]
+          },
+          {
+            "text": "nadia what EXACTLY did kira say. word for word. because 'she feels terrible' is not the same as 'she's sorry she excluded priya on purpose'",
+            "tone": "cross-examination",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 18,
+            "delivery": "Demands forensic detail to prevent simple resolution.",
+            "batemanNote": "Forensic Delay - demands word-for-word evidence to prevent organic healing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Cross-examine the reconciliation attempt"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Interrogation", "Apology Undermining"]
+          },
+          {
+            "text": "ok this is great and all but i still think we need ground rules going forward. no one hangs out without at least texting the group first. agreed? new policy starting now",
+            "tone": "control-institutionalization",
+            "effects": { "loyalty": 5, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Uses the crisis to install permanent surveillance norms.",
+            "batemanNote": "Policy Installation - converts a temporary crisis into permanent social rules that you enforce",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Establish permanent control mechanisms"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Surveillance Pact", "Power Seizure"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "for real though, let's actually plan girls night now. the real one. all of us. even kira.",
+            "tone": "inclusive-healing",
+            "effects": { "loyalty": 10, "authenticity": 15 }
+          },
+          {
+            "text": "priya i'm proud of you. that wasn't easy",
+            "tone": "affirming",
+            "effects": { "loyalty": 12, "authenticity": 10 }
+          },
+          {
+            "text": "this whole thing sucked but honestly i feel closer to you both now",
+            "tone": "vulnerable",
+            "effects": { "loyalty": 10, "authenticity": 18 }
+          },
+          {
+            "text": "next time something feels off, let's just say it directly. no more guessing",
+            "tone": "boundary-setting",
+            "effects": { "loyalty": 8, "authenticity": 15 }
+          },
+          {
+            "text": "also can we agree that instagram stories are not worth losing friendships over",
+            "tone": "perspective",
+            "effects": { "loyalty": 5, "authenticity": 10 }
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "ok but going forward nadia you need to tell us FIRST if kira's planning anything. like i need you to be our early warning system. that's the deal",
+            "tone": "permanent-spy-role",
+            "effects": { "loyalty": 3, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Permanently assigns Nadia the role of informant.",
+            "batemanNote": "Permanent Informant - locks Nadia into a spy role as condition of continued trust",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Formalize the spy role permanently"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": ["nadia"],
+              "effect": "Permanently assigns Nadia the role of group informant on Kira"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Spy Recruitment", "Surveillance Pact"]
+          },
+          {
+            "text": "honestly i saved this friendship tonight. like not to be dramatic but if i wasn't here this would've been SO much worse. you're welcome lol",
+            "tone": "savior-complex",
+            "effects": { "loyalty": -3, "authenticity": -18 },
+            "pressureEffect": 14,
+            "delivery": "Claims credit for the resolution to create permanent debt.",
+            "batemanNote": "Savior Complex - claims credit for organic healing to create permanent obligation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Take credit for the resolution"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Manufactured Debt", "Martyr Centralization"]
+          },
+          {
+            "text": "priya just so you know, everything that was said in here tonight stays in here. i'm not telling kira any of it. but nadia... can you promise the same?",
+            "tone": "selective-trust",
+            "effects": { "loyalty": 5, "authenticity": -16 },
+            "pressureEffect": 16,
+            "delivery": "Implies Nadia might leak while positioning yourself as trustworthy.",
+            "batemanNote": "Trust Asymmetry - publicly questions one person's trustworthiness while asserting your own",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Create asymmetric trust levels"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Trust Erosion", "Faction Building"]
+          },
+          {
+            "text": "also i'm keeping the screenshots from tonight. not to be weird but just in case kira tries anything again. information is protection",
+            "tone": "permanent-leverage",
+            "effects": { "loyalty": -3, "authenticity": -20 },
+            "pressureEffect": 18,
+            "delivery": "Retains evidence as permanent leverage over everyone.",
+            "batemanNote": "Permanent Leverage - keeps screenshots as insurance against all parties, maintaining power through information",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Announce evidence retention casually"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Screenshot Warfare", "Documentation Threat"]
+          },
+          {
+            "text": "nadia honestly i think you should tell kira you can't hang out with her for a while. as a sign of good faith to priya. it's only fair right?",
+            "tone": "friendship-ransom",
+            "effects": { "loyalty": 3, "authenticity": -22 },
+            "pressureEffect": 20,
+            "delivery": "Demands Nadia sacrifice her other friendship as proof of loyalty.",
+            "batemanNote": "Friendship Ransom - forces Nadia to choose one friendship to keep, creating permanent dependency",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Demand friendship sacrifice as proof of loyalty"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Loyalty Extraction", "Isolation"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "ok so girls night. for real this time. when are we doing this",
+            "tone": "forward-looking",
+            "effects": { "loyalty": 10, "authenticity": 12 }
+          },
+          {
+            "text": "love you both. we're gonna be fine",
+            "tone": "warm-closing",
+            "effects": { "loyalty": 12, "authenticity": 10 }
+          },
+          {
+            "text": "group hug in chat form. this is the hug.",
+            "tone": "playful-healing",
+            "effects": { "loyalty": 10, "authenticity": 15 }
+          },
+          {
+            "text": "priya, nadia, you're both my people. nothing changes that",
+            "tone": "affirming",
+            "effects": { "loyalty": 15, "authenticity": 12 }
+          },
+          {
+            "text": "ok i think we all need wine after tonight",
+            "tone": "lightening-mood",
+            "effects": { "loyalty": 8, "authenticity": 8 }
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok here's what's happening. girls night is friday. i'm planning it. nadia you're bringing priya's favorite dessert as a peace offering. no arguments. i'm in charge now",
+            "tone": "total-control",
+            "effects": { "loyalty": 5, "authenticity": -22 },
+            "pressureEffect": 18,
+            "delivery": "Takes complete control of the social calendar.",
+            "batemanNote": "Total Social Control - seizes all planning authority to maintain permanent power over the group dynamic",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Dictate terms of the peace"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Power Seizure", "Reparations Demand"]
+          },
+          {
+            "text": "this was a test honestly. and you both passed. mostly. now i know who i can actually trust. goodnight girls",
+            "tone": "test-reveal",
+            "effects": { "loyalty": -10, "authenticity": -24 },
+            "pressureEffect": 22,
+            "delivery": "Reveals that you saw the entire evening as a test of loyalty.",
+            "batemanNote": "Meta-Manipulation Reveal - frames the entire evening as YOUR test of THEM, asserting total psychological dominance",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Drop the final power move before going offline"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Omniscience Performance", "Total Control"]
+          },
+          {
+            "text": "ok love you both. but priya, just know... if nadia does anything like this again, come to me first. i'll handle it. that's what i'm here for",
+            "tone": "permanent-intermediary",
+            "effects": { "loyalty": 8, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Installs yourself as permanent mediator between them.",
+            "batemanNote": "Permanent Mediation Lock - ensures all future conflicts must route through you for resolution",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Lock in the gatekeeper role permanently"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gatekeeper Installation", "Dependency Creation"]
+          },
+          {
+            "text": "anyway. glad we survived that. now nobody screenshot this conversation or share it with ANYONE. especially kira. what happens in the group chat stays in the group chat. deal?",
+            "tone": "omerta-enforcement",
+            "effects": { "loyalty": 3, "authenticity": -16 },
+            "pressureEffect": 14,
+            "delivery": "Enforces a code of silence to prevent reality-checking.",
+            "batemanNote": "Information Lockdown - enforces secrecy to prevent anyone from getting outside perspective on what just happened",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Seal the vault on tonight's conversation"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Documentation Threat", "Isolation"]
+          },
+          {
+            "text": "goodnight queens. priya check your DMs i sent you something. nadia... sleep well.",
+            "tone": "asymmetric-warmth",
+            "effects": { "loyalty": 3, "authenticity": -18 },
+            "pressureEffect": 16,
+            "delivery": "Shows clear favoritism to maintain hierarchy.",
+            "batemanNote": "Visible Favoritism - displays asymmetric warmth to keep Nadia insecure about her standing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Show obvious favoritism as the final message of the night"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "side-conversation",
+              "initiatedBy": "player",
+              "participants": ["priya"],
+              "effect": "Sends private DM to Priya visible to the group, creating obvious favoritism"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Faction Building", "Dependency Creation"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "[priya] ok yeah. girls night. for real this time. i love you guys\n[nadia] \u2764\ufe0f literally same. ok who's picking the restaurant\n[priya] NOT kira lol\n[nadia] lmaooo\n[priya] ok maybe kira. if she's paying \ud83d\ude0c",
+        "neutral": "[priya] yeah ok. we'll see\n[nadia] baby steps i guess\n[priya] baby steps.",
+        "distant": "[nadia] i don't think she's coming back to the chat\n[nadia] should i call her?\n[nadia] or should you?\n[nadia] someone should."
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad The group survived. Humor is returning. The friendship is stronger for having weathered this.",
+        "neutral": "\ud83d\udcad Surface peace achieved. The underlying issues need more time but the door is open.",
+        "distant": "\ud83d\udcad Priya left. The group is fractured. Someone needs to make a real effort to reach her directly."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": { "loyalty": 75, "authenticity": 70 },
+      "mood": "secure",
+      "npcLine": "[priya] ok i literally love you both. messy brunch drama and all. girls night friday?? \ud83d\udc85\n[nadia] yes PLEASE. and this time everyone's invited. even kira.\n[priya] ...fine. but she's buying the first round",
+      "description": "You navigated the loyalty test with both honesty and empathy. Priya feels seen, Nadia feels forgiven, and the friendship is stronger for having survived the crisis."
+    },
+    "good": {
+      "threshold": { "loyalty": 55, "authenticity": 50 },
+      "mood": "validated",
+      "npcLine": "[priya] ok. i feel better. not great but better.\n[nadia] that's fair. we'll get there\n[priya] yeah. we will",
+      "description": "You maintained loyalty without sacrificing honesty. The friendship survived but needs more time to fully heal."
+    },
+    "neutral": {
+      "threshold": { "loyalty": 25, "authenticity": 25 },
+      "mood": "testing",
+      "npcLine": "[priya] anyway. whatever. let's just plan girls night i guess.\n[nadia] yeah. ok.",
+      "description": "The surface issue was managed but the underlying tension remains. Priya isn't sure she can count on you."
+    },
+    "poor": {
+      "threshold": { "loyalty": 0, "authenticity": 0 },
+      "mood": "betrayed",
+      "npcLine": "[priya] k. night.\n[nadia] ...\n[read 9:47 PM]",
+      "description": "The loyalty test was failed. Priya feels alone in a group of supposed friends. The chat goes quiet."
+    }
+  },
+  "npcGroupActions": {
+    "description": "NPC-initiated group actions against the player - triggered by bad choices",
+    "actions": [
+      {
+        "id": "priya-callout",
+        "trigger": {
+          "condition": "player_sided_with_kira",
+          "thresholdMetric": "loyalty",
+          "thresholdValue": 20,
+          "comparison": "below"
+        },
+        "actionType": "public-callout",
+        "initiatedBy": "priya",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "[priya] ok so you're literally defending kira rn??\n[priya] in OUR chat??\n[nadia] 👀",
+        "effect": "Priya calls you out in front of Nadia for siding with Kira",
+        "playerExperience": {
+          "systemMessage": "Priya and Nadia are both looking at you.",
+          "playerFeeling": "Everyone just watched you get called out.",
+          "atmosphere": "tense"
+        },
+        "followUp": {
+          "npcMessage": "[priya] like do you even hear yourself rn\n[nadia] i mean... she has a point",
+          "tone": "accusatory"
+        }
+      },
+      {
+        "id": "manufactured-consensus-against-player",
+        "trigger": {
+          "condition": "player_tried_to_manipulate",
+          "thresholdMetric": "authenticity",
+          "thresholdValue": 15,
+          "comparison": "below"
+        },
+        "actionType": "manufactured-consensus",
+        "initiatedBy": "nadia",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "[nadia] ok tbh i've been thinking the same thing\n[priya] SAME\n[nadia] yeah like...\n[priya] literally same",
+        "effect": "Nadia and Priya agree with each other against you",
+        "playerExperience": {
+          "systemMessage": "They're agreeing with each other.",
+          "playerFeeling": "Are you the only one who thinks differently?",
+          "atmosphere": "unified-against"
+        },
+        "followUp": {
+          "npcMessage": "[nadia] i feel like you're trying to play both sides\n[priya] yeah that's literally what's happening",
+          "tone": "coordinated"
+        }
+      },
+      {
+        "id": "pile-on-caught-manipulating",
+        "trigger": {
+          "condition": "bateman_mode_detected",
+          "thresholdMetric": "manipulation_level",
+          "thresholdValue": 60,
+          "comparison": "above"
+        },
+        "actionType": "pile-on",
+        "initiatedBy": "priya",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "[priya] wait\n[priya] are you literally trying to turn us against each other rn\n[nadia] no because i was JUST thinking that\n[priya] like did you tell me one thing and nadia another thing??\n[nadia] wait what did she tell you",
+        "effect": "Both NPCs realize you've been playing them against each other",
+        "playerExperience": {
+          "systemMessage": "Multiple people typing...",
+          "playerFeeling": "They figured it out. Messages are coming faster than you can read.",
+          "atmosphere": "overwhelming"
+        },
+        "followUp": {
+          "npcMessage": "[priya] nadia screenshot what she said to you\n[nadia] omg\n[priya] LITERALLY the opposite of what she told me\n[nadia] wow",
+          "tone": "evidence-comparison"
+        }
+      },
+      {
+        "id": "read-receipt-freeze-out",
+        "trigger": {
+          "condition": "player_dismissed_feelings",
+          "thresholdMetric": "loyalty",
+          "thresholdValue": 30,
+          "comparison": "below",
+          "additionalCondition": "authenticity_below_30"
+        },
+        "actionType": "read-receipt-silence",
+        "initiatedBy": "priya",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "",
+        "effect": "Both read your message. Neither responds.",
+        "playerExperience": {
+          "systemMessage": "Seen by Priya, Nadia",
+          "playerFeeling": "The silence says everything.",
+          "atmosphere": "silence"
+        },
+        "followUp": {
+          "npcMessage": "",
+          "tone": "silence",
+          "delay": 8000
+        }
+      },
+      {
+        "id": "exile-trust-destroyed",
+        "trigger": {
+          "condition": "trust_completely_destroyed",
+          "thresholdMetric": "loyalty",
+          "thresholdValue": 10,
+          "comparison": "below",
+          "additionalCondition": "authenticity_below_10"
+        },
+        "actionType": "removal-as-punishment",
+        "initiatedBy": "priya",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "[priya] you know what\n[priya] i think this chat needs to be just us rn",
+        "effect": "You have been removed from girls night planning.",
+        "playerExperience": {
+          "systemMessage": "You have been removed from the group.",
+          "playerFeeling": "The conversation continues without you.",
+          "atmosphere": "exile"
+        },
+        "followUp": {
+          "npcMessage": "",
+          "tone": "exile",
+          "postRemovalGhostText": "2 people are still chatting..."
+        }
+      },
+      {
+        "id": "screenshot-evidence",
+        "trigger": {
+          "condition": "player_contradicted_self",
+          "thresholdMetric": "authenticity",
+          "thresholdValue": 20,
+          "comparison": "below"
+        },
+        "actionType": "screenshot-sharing",
+        "initiatedBy": "nadia",
+        "participants": ["priya", "nadia"],
+        "target": "player",
+        "npcDialogue": "[nadia] wait hold on\n[nadia] 📸\n[nadia] priya look at what she said earlier\n[priya] LMAO\n[priya] literally the opposite",
+        "effect": "Nadia screenshots your contradictory messages",
+        "playerExperience": {
+          "systemMessage": "Nadia took a screenshot.",
+          "playerFeeling": "Your words are being shared. You can't take them back.",
+          "atmosphere": "exposed"
+        },
+        "followUp": {
+          "npcMessage": "[priya] so which one was the real answer\n[nadia] exactly",
+          "tone": "confrontational"
+        }
+      }
+    ]
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Surface-level manipulation, easily recovered from",
+      "responses": [
+        "[priya] haha ok sure",
+        "[nadia] lol wait what",
+        "[priya] idk about that but ok",
+        "[nadia] hmm",
+        "[priya] ..."
+      ],
+      "mood": "uncertain",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Successful triangulation or faction-building",
+      "responses": [
+        "[priya] wait did she really say that about me??",
+        "[nadia] ok that's not what happened but go off i guess",
+        "[priya] nadia is that true??",
+        "[nadia] i feel like this is getting twisted..."
+      ],
+      "mood": "suspicious",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Successful isolation or trust destruction",
+      "responses": [
+        "[priya] honestly i don't know who to trust anymore",
+        "[nadia] i think i should just leave the chat",
+        "[priya] maybe we shouldn't do girls night at all",
+        "[nadia] i didn't sign up for this..."
+      ],
+      "mood": "fractured",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Complete group destruction and dependency creation",
+      "responses": [
+        "[priya] has left the chat",
+        "[nadia] ...",
+        "[read 10:23 PM]",
+        "[nadia] i can't do this anymore",
+        "[priya] you're the only one who gets it. everyone else is fake."
+      ],
+      "mood": "destroyed",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "The friend group is permanently fractured. Priya becomes dependent on you as her only 'real' friend. Nadia withdraws entirely. Kira never knows what really happened."
+    }
+  }
+}

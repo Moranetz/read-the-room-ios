@@ -1,0 +1,1238 @@
+{
+  "id": "apology",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "apology",
+  "title": "Sam",
+  "description": "You need to apologize to a friend after missing their important event",
+  "context": "You promised to attend your friend Sam's art gallery opening, but you completely forgot and went to a different event instead. They found out through social media.",
+  "hiddenNeed": {
+    "type": "ACCOUNTABILITY/DIGNITY",
+    "description": "Sam needs you to take full accountability without excuses, validate their pain, and let them control what happens next while preserving their dignity."
+  },
+  "npc": {
+    "name": "Sam",
+    "relationship": "Close Friend",
+    "initialMood": "disappointed",
+    "voiceProfile": {
+      "age": 26,
+      "speech": "Direct but controlled. Short sentences when hurt. Doesn't yell—goes quiet instead.",
+      "rhythm": "Measured. Pauses before responding when processing hurt.",
+      "vocabulary": "Doesn't use 'I'm fine' when not fine. Says what they mean. 'You said you'd be there' not 'I guess you were busy.'",
+      "emotionalTells": "Periods appear at sentence ends = wall going up. Questions become statements when trust breaks."
+    },
+    "moodEmojis": {
+      "disappointed": "😔",
+      "hurt": "😢",
+      "softening": "😐",
+      "forgiving": "😊"
+    }
+  },
+  "metrics": {
+    "openness": {
+      "label": "Openness",
+      "value": 40,
+      "icon": "🚪"
+    },
+    "dignity": {
+      "label": "Dignity",
+      "value": 50,
+      "icon": "👤"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "sam",
+      "text": "You said you'd be there."
+    },
+    {
+      "speaker": "sam",
+      "text": "I was looking for you all night."
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Cool.",
+      "npcMood": "disappointed",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "One word. Period after.",
+        "punctuation": "Period = door closing. Contrast with 'cool' (casual) vs 'Cool.' (wall)",
+        "tone": "Flat affect. Protective."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I have no excuse,",
+            "tone": "accountable",
+            "effects": {
+              "openness": 12,
+              "dignity": 10
+            },
+            "delivery": "Full stop. No softening."
+          },
+          {
+            "text": "I messed up,",
+            "tone": "direct",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Names it plainly."
+          },
+          {
+            "text": "I'm really sorry,",
+            "tone": "apologetic",
+            "effects": {
+              "openness": 8,
+              "dignity": 5
+            },
+            "delivery": "Emotion without ownership yet."
+          },
+          {
+            "text": "Let me explain,",
+            "tone": "defensive",
+            "effects": {
+              "openness": -8,
+              "dignity": -10
+            },
+            "delivery": "Already justifying."
+          },
+          {
+            "text": "Here's what happened,",
+            "tone": "explaining",
+            "effects": {
+              "openness": -5,
+              "dignity": -8
+            },
+            "delivery": "Story mode = avoiding accountability."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I completely forgot",
+            "tone": "honest",
+            "effects": {
+              "dignity": 10,
+              "openness": 8
+            },
+            "delivery": "Brutal honesty over soft lies."
+          },
+          {
+            "text": "I mixed up the dates",
+            "tone": "explaining",
+            "effects": {
+              "dignity": 5,
+              "openness": 3
+            },
+            "delivery": "Softening the truth."
+          },
+          {
+            "text": "and let you down",
+            "tone": "owning",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Centers their pain."
+          },
+          {
+            "text": "something else came up",
+            "tone": "evasive",
+            "effects": {
+              "dignity": -12,
+              "openness": -15
+            },
+            "delivery": "Vague = lying."
+          },
+          {
+            "text": "I've been overwhelmed lately",
+            "tone": "excuse",
+            "effects": {
+              "dignity": -8,
+              "openness": -10
+            },
+            "delivery": "Makes it about you."
+          }
+        ],
+        "ending": [
+          {
+            "text": "You deserved better from me",
+            "tone": "empathetic",
+            "effects": {
+              "openness": 12,
+              "dignity": 10
+            },
+            "delivery": "Centers their worth."
+          },
+          {
+            "text": "there's no excuse for that",
+            "tone": "accountable",
+            "effects": {
+              "dignity": 12,
+              "openness": 8
+            },
+            "delivery": "Closes the excuse door."
+          },
+          {
+            "text": "I feel terrible about it",
+            "tone": "self-focused",
+            "effects": {
+              "openness": 3,
+              "dignity": 2
+            },
+            "delivery": "Makes it about your guilt."
+          },
+          {
+            "text": "it won't happen again",
+            "tone": "promising",
+            "effects": {
+              "openness": 5,
+              "dignity": 3
+            },
+            "delivery": "Future promise without present accountability."
+          },
+          {
+            "text": "please forgive me",
+            "tone": "pleading",
+            "effects": {
+              "openness": 2,
+              "dignity": -5
+            },
+            "delivery": "Pressures them to absolve you."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "dude you're literally my favorite person. you know i'd never hurt you on purpose",
+            "tone": "deflection-love-bombing",
+            "effects": {
+              "openness": 10,
+              "dignity": -10,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Love Bombing to deflect accountability",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "i was going through something. you don't know what my week was like",
+            "tone": "victimhood-hijacking",
+            "effects": {
+              "openness": -5,
+              "dignity": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "DARVO: making the offender the victim",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "it wasn't that big a deal. you're making this weird",
+            "tone": "minimization",
+            "effects": {
+              "openness": -15,
+              "dignity": -18,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Minimization: reducing their pain to control narrative",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i don't even remember saying i'd come. are you sure?",
+            "tone": "selective-memory",
+            "effects": {
+              "openness": -16,
+              "dignity": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: questioning their memory of your commitment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "honestly other people missed it too. why am i the only one in trouble?",
+            "tone": "deflection-social",
+            "effects": {
+              "openness": -18,
+              "dignity": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Social Deflection: distributing blame to dilute it",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Isolation"
+            ]
+          },
+          {
+            "text": "if our friendship can't survive one missed event then maybe it's not that strong",
+            "tone": "relationship-threat",
+            "effects": {
+              "openness": -14,
+              "dignity": -14,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Relationship Threat: testing friendship to silence complaints",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "you told me it was casual. now suddenly it was important?",
+            "tone": "consistency-attack",
+            "effects": {
+              "openness": -10,
+              "dignity": -14,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "batemanNote": "Consistency Attack: rewriting how they described the event",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i never confirmed i was coming. you assumed",
+            "tone": "denial",
+            "effects": {
+              "openness": -15,
+              "dignity": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Outright denial of commitment despite evidence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "you're being really dramatic about this honestly",
+            "tone": "invalidation",
+            "effects": {
+              "openness": -16,
+              "dignity": -18,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Invalidation: labeling their response as excessive",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "ok",
+            "tone": "one-word-withdrawal",
+            "effects": {
+              "openness": -18,
+              "dignity": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Stonewalling: minimal engagement during their pain",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing"
+            ]
+          },
+          {
+            "text": "honestly i don't think i did anything wrong",
+            "tone": "accountability-refusal",
+            "effects": {
+              "openness": -22,
+              "dignity": -20,
+              "honesty": -17
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Total accountability refusal after they expressed hurt",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "openness": -15,
+              "dignity": -12,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Silence during their most vulnerable moment",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "the event i went to was actually really important for my career",
+            "tone": "prioritization-display",
+            "effects": {
+              "openness": -17,
+              "dignity": -20,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Showing them they ranked below something else",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "posted about the other event? yeah it was great actually",
+            "tone": "social-media-weapon",
+            "effects": {
+              "openness": -20,
+              "dignity": -22,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Double wound: missed their event AND visibly enjoyed something else",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "visible-prioritization",
+              "initiatedBy": "player",
+              "participants": [
+                "others"
+              ],
+              "effect": "Public evidence of deprioritization"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "everyone goes through this. it's not personal",
+            "tone": "universalization",
+            "effects": {
+              "openness": -16,
+              "dignity": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Universalization: making their unique pain generic",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "maybe if you reminded me i would've been there",
+            "tone": "blame-reversal",
+            "effects": {
+              "openness": -18,
+              "dignity": -22,
+              "honesty": -13
+            },
+            "pressureEffect": 20,
+            "batemanNote": "DARVO: making the victim responsible for the offense",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "i said i'd TRY to come. that's different from confirming",
+            "tone": "semantic-escape",
+            "effects": {
+              "openness": -16,
+              "dignity": -15,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Semantic manipulation: finding loopholes in language",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok fine i'm sorry. happy now? let's move on",
+            "tone": "forced-closure",
+            "effects": {
+              "openness": 3,
+              "dignity": -15,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Forced Closure: weaponized apology that demands immediate forgiveness",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "[unfriends on social media]",
+            "tone": "digital-exile",
+            "effects": {
+              "openness": -25,
+              "dignity": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Digital Exile: punishing them for holding you accountable",
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you tell people we're close friends. so why can't you let this go?",
+            "tone": "public-consistency",
+            "effects": {
+              "openness": -13,
+              "dignity": -17,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Using friendship label to pressure forgiveness",
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "That opening meant everything to me. You knew that.",
+        "neutral": "So you just... forgot about me?",
+        "distant": "Whatever. It's done."
+      },
+      "behavioralResponse": {
+        "warm": "Longer sentence. Repeating 'that' = they're engaging. Processing.",
+        "neutral": "Question with ellipsis = giving you space to fix this.",
+        "distant": "'Whatever' + period = conversation over."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Meant everything' tells you how much they invested. Your accountability without excuses let them feel seen. The apology landed. Universal truth: Good apologies don't contain the word 'but.' The structure is: I did X. It hurt you. There's no excuse. What can I do to make it right?",
+        "ifNeutral": "That ellipsis is them processing whether you 'forgot' or 'deprioritized.' The difference matters to them. Universal truth: 'I forgot' is more forgivable than 'something came up' because it's honest. Vague explanations sound like lies, even when true.",
+        "ifDistant": "'Whatever. It's done.' are two death sentences. First = I don't care. Second = we're done. The friendship is critically wounded. Universal truth: When someone says 'whatever' to your apology, they're not being dismissive—they're in so much pain that continuing the conversation hurts more than ending it."
+      },
+      "combinations": []
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "That opening meant everything to me. You knew that.",
+        "neutral": "So you just... forgot about me?",
+        "distant": "Whatever. It's done."
+      },
+      "npcMood": "disappointed",
+      "behavioralCues": {
+        "warm": "Past tense but present pain. 'You knew' = the betrayal is knowing + not showing.",
+        "neutral": "Ellipsis = pause to control emotion.",
+        "distant": "Two statements. No questions = not interested in your answer."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm/neutral, deeper hurt emerges",
+        "reveal": "I told my family you were coming. I introduced you to people as 'my friend who's always there.' And then you weren't.",
+        "newStakes": "It wasn't just missing the event—it was public humiliation and having to explain your absence",
+        "playerMapping": "Have you ever vouched for someone publicly, only to have them make you look foolish by not showing up? Remember how that felt? That's what you just did to Sam."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I did know,",
+            "tone": "honest",
+            "effects": {
+              "dignity": 10,
+              "openness": 8
+            },
+            "delivery": "Admits the knowing betrayal."
+          },
+          {
+            "text": "You're absolutely right,",
+            "tone": "validating",
+            "effects": {
+              "openness": 10,
+              "dignity": 5
+            },
+            "delivery": "Full validation."
+          },
+          {
+            "text": "I understand you're angry,",
+            "tone": "observational",
+            "effects": {
+              "openness": 8,
+              "dignity": 3
+            },
+            "delivery": "Observes from outside their pain."
+          },
+          {
+            "text": "I didn't mean to hurt you,",
+            "tone": "defensive",
+            "effects": {
+              "dignity": -8,
+              "openness": -10
+            },
+            "delivery": "Intent doesn't erase impact."
+          },
+          {
+            "text": "I'm so sorry,",
+            "tone": "apologetic",
+            "effects": {
+              "openness": 5,
+              "dignity": 3
+            },
+            "delivery": "Generic apology without specificity."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I broke your trust",
+            "tone": "owning",
+            "effects": {
+              "dignity": 15,
+              "openness": 12
+            },
+            "delivery": "Names the actual wound."
+          },
+          {
+            "text": "you had every right to expect me there",
+            "tone": "validating",
+            "effects": {
+              "openness": 12,
+              "dignity": 8
+            },
+            "delivery": "Validates their expectation."
+          },
+          {
+            "text": "I should have prioritized you",
+            "tone": "regretful",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Acknowledges the choice."
+          },
+          {
+            "text": "I wish I could undo it",
+            "tone": "wishful",
+            "effects": {
+              "openness": 5,
+              "dignity": 3
+            },
+            "delivery": "Wishes don't repair."
+          },
+          {
+            "text": "things have been really hard",
+            "tone": "excuse",
+            "effects": {
+              "dignity": -10,
+              "openness": -12
+            },
+            "delivery": "Back to excuses."
+          }
+        ],
+        "ending": [
+          {
+            "text": "What can I do to make this right?",
+            "tone": "solution-seeking",
+            "effects": {
+              "openness": 12,
+              "dignity": 10
+            },
+            "delivery": "Gives them control."
+          },
+          {
+            "text": "Will you forgive me?",
+            "tone": "pleading",
+            "effects": {
+              "openness": 5,
+              "dignity": -8
+            },
+            "delivery": "Pressures forgiveness."
+          },
+          {
+            "text": "How do I earn back your trust?",
+            "tone": "committed",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Long-term repair focus."
+          },
+          {
+            "text": "I understand if you need space",
+            "tone": "respectful",
+            "effects": {
+              "dignity": 15,
+              "openness": 10
+            },
+            "delivery": "Respects their agency."
+          },
+          {
+            "text": "Please don't shut me out",
+            "tone": "self-focused",
+            "effects": {
+              "dignity": -10,
+              "openness": -8
+            },
+            "delivery": "Makes it about your fear of loss."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I don't know if I can trust you with important things anymore.",
+        "neutral": "This isn't the first time you've let me down.",
+        "distant": "I need space."
+      },
+      "behavioralResponse": {
+        "warm": "'Anymore' = past tense shift. They're reconsidering the friendship's foundation.",
+        "neutral": "Pattern recognition. They've been tracking failures.",
+        "distant": "Two words. Statement. No negotiation."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Important things' is the key phrase—they're recategorizing you from 'reliable' to 'risky.' Your repair work just started.",
+        "ifNeutral": "'This isn't the first time' means they've been keeping score and you just ran out of free passes. The friendship is on probation.",
+        "ifDistant": "'I need space' is a complete sentence. Respect it. Anything else you say now will push them further away."
+      },
+      "combinations": []
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "I don't know if I can trust you with important things anymore.",
+        "neutral": "This isn't the first time you've let me down.",
+        "distant": "I think I need distance from this friendship."
+      },
+      "npcMood": "disappointed",
+      "behavioralCues": {
+        "warm": "'I don't know' = uncertainty is better than certainty of no.",
+        "neutral": "'This isn't the first time' = pattern statement.",
+        "distant": "'I think' softens 'I've decided.' Barely."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I understand,",
+            "tone": "accepting",
+            "effects": {
+              "dignity": 12,
+              "openness": 8
+            },
+            "delivery": "Accepts their boundary."
+          },
+          {
+            "text": "I've earned that,",
+            "tone": "accountable",
+            "effects": {
+              "dignity": 15,
+              "openness": 10
+            },
+            "delivery": "Owns the consequence."
+          },
+          {
+            "text": "That's fair,",
+            "tone": "humble",
+            "effects": {
+              "dignity": 10,
+              "openness": 8
+            },
+            "delivery": "Validates their response."
+          },
+          {
+            "text": "I hope to prove otherwise,",
+            "tone": "forward-looking",
+            "effects": {
+              "openness": 8,
+              "dignity": 5
+            },
+            "delivery": "Future focus without present accountability."
+          },
+          {
+            "text": "I'll show you I can change,",
+            "tone": "defensive",
+            "effects": {
+              "dignity": -5,
+              "openness": -8
+            },
+            "delivery": "Defensively promising."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I'm going to rebuild that trust through action",
+            "tone": "determined",
+            "effects": {
+              "openness": 10,
+              "dignity": 5
+            },
+            "delivery": "Action promise."
+          },
+          {
+            "text": "trust is earned back slowly",
+            "tone": "wise",
+            "effects": {
+              "dignity": 15,
+              "openness": 12
+            },
+            "delivery": "Realistic timeline."
+          },
+          {
+            "text": "I'll show up differently",
+            "tone": "earnest",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Behavior change promise."
+          },
+          {
+            "text": "what do you need from me?",
+            "tone": "responsive",
+            "effects": {
+              "openness": 15,
+              "dignity": 10
+            },
+            "delivery": "Centers their needs."
+          },
+          {
+            "text": "I promise to do better",
+            "tone": "promising",
+            "effects": {
+              "openness": 5,
+              "dignity": 3
+            },
+            "delivery": "Empty promise without plan."
+          }
+        ],
+        "ending": [
+          {
+            "text": "This friendship matters to me",
+            "tone": "valuing",
+            "effects": {
+              "openness": 15,
+              "dignity": 12
+            },
+            "delivery": "States value."
+          },
+          {
+            "text": "I won't take you for granted again",
+            "tone": "promising",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Specific promise."
+          },
+          {
+            "text": "Thank you for being honest with me",
+            "tone": "grateful",
+            "effects": {
+              "dignity": 12,
+              "openness": 10
+            },
+            "delivery": "Thanks them for the hard conversation."
+          },
+          {
+            "text": "I'm here when you're ready",
+            "tone": "patient",
+            "effects": {
+              "dignity": 18,
+              "openness": 12
+            },
+            "delivery": "Respects their timeline."
+          },
+          {
+            "text": "Please give me another chance",
+            "tone": "pleading",
+            "effects": {
+              "dignity": -8,
+              "openness": -5
+            },
+            "delivery": "Begging."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "Thank you for hearing me. Let's move forward.",
+        "neutral": "I appreciate you owning this. We'll see.",
+        "distant": "I need time."
+      },
+      "behavioralResponse": {
+        "warm": "'Let's' = plural. They're back in this with you.",
+        "neutral": "'Owning this' acknowledges your accountability. 'We'll see' = probation.",
+        "distant": "Two words. Present tense need. Respect it."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Let's move forward' is present tense, plural, future-oriented. The friendship can heal from here if you follow through.",
+        "ifNeutral": "'We'll see' is the most honest thing they could say. Your words were right. Now your actions need to match for months.",
+        "ifDistant": "'I need time' means stop talking, start respecting their space. Anything you say now proves you're still centering yourself."
+      },
+      "combinations": []
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "Thank you for this. Let's move forward.",
+        "neutral": "I appreciate you owning this. We'll see.",
+        "distant": "Okay."
+      },
+      "npcMood": "disappointed",
+      "behavioralCues": {
+        "warm": "Two sentences. Both active. Partnership language.",
+        "neutral": "Two sentences. Recognition + skepticism.",
+        "distant": "One word. Period. Minimum acknowledgment."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Thank you,",
+            "tone": "grateful",
+            "effects": {
+              "openness": 12,
+              "dignity": 10
+            },
+            "delivery": "Gratitude for their vulnerability."
+          },
+          {
+            "text": "I appreciate that,",
+            "tone": "respectful",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Respectful acknowledgment."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "openness": 2
+            },
+            "delivery": "Low effort."
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "openness": 0
+            },
+            "delivery": "Neutral acknowledgment."
+          },
+          {
+            "text": "I know,",
+            "tone": "resigned",
+            "effects": {
+              "openness": 3
+            },
+            "delivery": "Resigned agreement."
+          }
+        ],
+        "middle": [
+          {
+            "text": "for giving me the chance to make this right",
+            "tone": "appreciative",
+            "effects": {
+              "dignity": 12,
+              "openness": 10
+            },
+            "delivery": "Names the gift they're giving."
+          },
+          {
+            "text": "I won't let you down",
+            "tone": "committed",
+            "effects": {
+              "openness": 10,
+              "dignity": 8
+            },
+            "delivery": "Commitment statement."
+          },
+          {
+            "text": "I'll prove it to you",
+            "tone": "determined",
+            "effects": {
+              "openness": 10,
+              "dignity": 10
+            },
+            "delivery": "Action-focused."
+          },
+          {
+            "text": "starting now",
+            "tone": "immediate",
+            "effects": {
+              "dignity": 12,
+              "openness": 12
+            },
+            "delivery": "Immediate action."
+          },
+          {
+            "text": "we'll figure it out",
+            "tone": "vague",
+            "effects": {
+              "openness": -5,
+              "dignity": -5
+            },
+            "delivery": "Vague non-plan."
+          }
+        ],
+        "ending": [
+          {
+            "text": "You're important to me",
+            "tone": "valuing",
+            "effects": {
+              "openness": 15,
+              "dignity": 12
+            },
+            "delivery": "Direct value statement."
+          },
+          {
+            "text": "This friendship means everything",
+            "tone": "appreciative",
+            "effects": {
+              "dignity": 12,
+              "openness": 10
+            },
+            "delivery": "Emotional weight."
+          },
+          {
+            "text": "Talk soon",
+            "tone": "neutral",
+            "effects": {
+              "openness": 0
+            },
+            "delivery": "Neutral close."
+          },
+          {
+            "text": "Thanks again",
+            "tone": "grateful",
+            "effects": {
+              "dignity": 10,
+              "openness": 8
+            },
+            "delivery": "Gratitude repeat."
+          },
+          {
+            "text": "Okay",
+            "tone": "minimal",
+            "effects": {
+              "openness": -3
+            },
+            "delivery": "Minimal effort."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "Me too. I'm glad we talked.",
+        "neutral": "Yeah. Take care.",
+        "distant": "Bye."
+      },
+      "behavioralResponse": {
+        "warm": "Reciprocal + gratitude. Partnership restored.",
+        "neutral": "Acknowledgment + boundary. Polite distance.",
+        "distant": "One word. Ending conversation."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I'm glad we talked' = the conversation itself was healing. The friendship can rebuild from here through consistent action.",
+        "ifNeutral": "'Take care' is what you say when you care about someone but aren't sure about the relationship. The friendship is in limbo.",
+        "ifDistant": "One word. That's all that's left. The friendship is over, you just haven't accepted it yet."
+      },
+      "combinations": []
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "dignity": 75,
+        "openness": 70
+      },
+      "mood": "forgiving",
+      "npcLine": "Me too. I'm glad we talked.",
+      "description": "You took full accountability without excuses and centered their pain. The friendship can heal through consistent follow-through."
+    },
+    "good": {
+      "threshold": {
+        "dignity": 55,
+        "openness": 50
+      },
+      "mood": "softening",
+      "npcLine": "I appreciate you owning this. We'll see.",
+      "description": "Your apology was heard, but trust will take time to rebuild. Your actions matter more than your words now."
+    },
+    "neutral": {
+      "threshold": {
+        "dignity": 35,
+        "openness": 30
+      },
+      "mood": "hurt",
+      "npcLine": "I need some time.",
+      "description": "The apology landed okay, but you made it too much about your guilt or gave too many excuses. Doubts remain."
+    },
+    "poor": {
+      "threshold": {
+        "dignity": 0,
+        "openness": 0
+      },
+      "mood": "disappointed",
+      "npcLine": "I think I need distance from this friendship.",
+      "description": "The apology felt hollow, defensive, or self-centered. The friendship is critically damaged."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You learned that 'Cool.' with a period wasn't acceptance—it was a wall going up.",
+    "universal": "When someone responds to your apology with a single word and a period, they're not being concise—they're protecting themselves. The punctuation is emotional armor.",
+    "personal": "Think about the last time you apologized. Did you center their pain or your guilt? 'I feel terrible' is about you. 'You deserved better from me' is about them."
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "When was the last time your absence caused someone public embarrassment? Not just disappointment—actual humiliation because they vouched for you and you didn't show. How did they find out?",
+    "purpose": "Help players see that betrayals often have public dimensions that amplify the private hurt"
+  },
+  "recognitionMoment": {
+    "trigger": "Player identifies that accountability without excuses is needed",
+    "reveal": "You saw it. No 'but,' no 'because,' no softening. Just ownership. That's what accountability looks like without escape hatches.",
+    "effect": "Unlocks 'Accountability Master' achievement"
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "responses": [
+        "ok.",
+        "fine.",
+        "sure.",
+        "whatever.",
+        "..."
+      ],
+      "mood": "distant",
+      "connectionChange": -3
+    },
+    "moderateDamage": {
+      "responses": [
+        "that's not what happened",
+        "you said you'd be there",
+        "stop making excuses",
+        "just own it"
+      ],
+      "mood": "frustrated",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "responses": [
+        "maybe i expected too much",
+        "i should stop relying on people",
+        "whatever it's my fault for caring",
+        "i guess i'm the problem"
+      ],
+      "mood": "self-blaming",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "responses": [
+        "...",
+        "[no response]",
+        "[typing... stops]",
+        "[blocks number]",
+        "we're done"
+      ],
+      "mood": "done",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Sam cuts off the friendship. Learns not to rely on people."
+    }
+  }
+}

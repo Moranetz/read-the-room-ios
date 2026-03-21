@@ -1,0 +1,1922 @@
+{
+  "id": "maya_ch2",
+  "chapter": 2,
+  "variant": "standard",
+  "parentCharacter": "maya",
+  "title": "Maya: you up?",
+  "subtitle": "you up?",
+  "description": "Late-night text from Maya. Testing if you'll go deeper.",
+  "skillTested": "Initiating vulnerability",
+  "context": "11:45pm. Maya sends 'you up?' after a week of shallow texts. She wants a real conversation about where things are going but frames it casually.",
+  "unlockConditions": {
+    "requiredCompletions": [
+      {
+        "scenarioId": "maya",
+        "minEnding": "good"
+      }
+    ],
+    "timeGateDays": 2,
+    "crossCharacterReqs": [],
+    "requiresBatemanFree": false
+  },
+  "openingVariants": {
+    "best": {
+      "conversationHistory": [
+        {
+          "speaker": "maya",
+          "text": "hey so... i've been thinking about us"
+        },
+        {
+          "speaker": "maya",
+          "text": "in a good way i think"
+        }
+      ],
+      "npcInitialMood": "warm",
+      "startingMetricsModifier": {
+        "connection": 65,
+        "honesty": 60
+      }
+    },
+    "good": {
+      "conversationHistory": [
+        {
+          "speaker": "maya",
+          "text": "you up?"
+        }
+      ],
+      "npcInitialMood": "neutral",
+      "startingMetricsModifier": {
+        "connection": 50,
+        "honesty": 45
+      }
+    }
+  },
+  "hiddenNeed": {
+    "type": "VULNERABILITY",
+    "description": "Maya wants you to go first emotionally. She's tentatively reaching but needs you to create safety."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 10,
+    "buildRate": 7,
+    "thresholds": {
+      "impatient": 25,
+      "typing": 50,
+      "interrupt": 70,
+      "disconnect": 90
+    }
+  },
+  "npc": {
+    "name": "Maya Chen",
+    "relationship": "Girlfriend, 2 years",
+    "initialMood": "neutral",
+    "voiceProfile": {
+      "age": 25,
+      "speech": "Texting-native. Lowercase when upset. Message length increases when opening up.",
+      "rhythm": "Nervous when vulnerable - uses ellipses. Double-texts if you create safety.",
+      "vocabulary": "Casual but emotionally precise. 'lol' when uncomfortable. Emojis return when safe.",
+      "emotionalTells": "Message length INCREASES when opening up. Ellipses = nervous, not distant. Double-texts if engaged."
+    },
+    "moodEmojis": {
+      "distant": "😐",
+      "warm": "😊",
+      "hurt": "😔",
+      "connected": "💕",
+      "nervous": "..."
+    }
+  },
+  "metrics": {
+    "connection": {
+      "label": "Connection",
+      "value": 50,
+      "icon": "💕"
+    },
+    "honesty": {
+      "label": "Honesty",
+      "value": 45,
+      "icon": "💎"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "maya",
+      "text": "you up?"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "you up?",
+      "npcMood": "neutral",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "Two words. Classic opener but timing matters - 11:45pm isn't random",
+        "punctuation": "No question mark. Testing if you'll engage without demanding it",
+        "messageLength": "Short but purposeful. Not casual - intentional",
+        "timing": "Late night = wants depth, not small talk"
+      },
+      "pressureResponses": {
+        "impatient": "guess not",
+        "interrupt": "nvm"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": {
+              "connection": -3,
+              "honesty": -2
+            },
+            "pressureEffect": 5,
+            "delivery": "Safe but surface. Doesn't match her energy."
+          },
+          {
+            "text": "Hey,",
+            "tone": "warm",
+            "effects": {
+              "connection": 5,
+              "honesty": 3
+            },
+            "pressureEffect": -8,
+            "delivery": "Warmth without deflection."
+          },
+          {
+            "text": "Always,",
+            "tone": "engaging",
+            "effects": {
+              "connection": 8,
+              "honesty": 5
+            },
+            "pressureEffect": -12,
+            "delivery": "Shows availability. Signals safety."
+          },
+          {
+            "text": "Can't sleep?",
+            "tone": "curious",
+            "effects": {
+              "connection": 6,
+              "honesty": 4
+            },
+            "pressureEffect": -10,
+            "delivery": "Notices something underneath."
+          },
+          {
+            "text": "What's up?",
+            "tone": "inviting",
+            "effects": {
+              "connection": 7,
+              "honesty": 4
+            },
+            "pressureEffect": -11,
+            "delivery": "Opens door for her."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "why? someone there with you? weird timing maya",
+            "tone": "accusatory-projection",
+            "effects": {
+              "connection": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Projects infidelity onto innocent question",
+            "batemanNote": "Narcissistic: Projection - turns vulnerable reach into accusation",
+            "timing": {
+              "responseDelay": 900,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait 15min, accuse"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Control"]
+          },
+          {
+            "text": "been thinking about you all night. can't stop. you know what you do to me",
+            "tone": "love-bombing-sexual",
+            "effects": {
+              "connection": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 16,
+            "delivery": "Sexualizes vulnerable moment",
+            "batemanNote": "Narcissistic: Love Bombing - redirects emotional reach to sexual validation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate intensity"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Control", "Deflection"]
+          },
+          {
+            "text": "you never reach out like this unless something's wrong. what did you do",
+            "tone": "preemptive-blame",
+            "effects": {
+              "connection": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 17,
+            "delivery": "Makes her the problem before conversation starts",
+            "batemanNote": "Defensive: Preemptive Blame - assumes guilt, forces her to defend",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate accusation"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Deflection"]
+          },
+          {
+            "text": "saw your story. you were out with sarah and didn't tell me. now you're texting?",
+            "tone": "surveillance-callout",
+            "effects": {
+              "connection": -15,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "delivery": "Reveals monitoring, punishes normal socializing",
+            "batemanNote": "Control: Social Media Surveillance - weaponizes her Instagram story",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Show you've been watching"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Control", "Isolation"]
+          },
+          {
+            "text": "yeah but i'm with the guys. they're asking why you always text late. kind of embarrassing tbh",
+            "tone": "public-shaming",
+            "effects": {
+              "connection": -17,
+              "honesty": -15
+            },
+            "pressureEffect": 19,
+            "delivery": "Claims friends are judging her, creates social shame",
+            "batemanNote": "Cialdini: Social Proof - invents peer judgment to shame her reach",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Brief delay like you're with people"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Isolation", "Gaslighting"]
+          },
+          {
+            "text": "we literally talked this morning. you said everything was good. make up your mind",
+            "tone": "consistency-trap",
+            "effects": {
+              "connection": -14,
+              "honesty": -19
+            },
+            "pressureEffect": 14,
+            "delivery": "Uses morning conversation to invalidate night vulnerability",
+            "batemanNote": "Cialdini: Commitment & Consistency - weaponizes her morning 'fine' against her",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate confident dismissal"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Deflection"]
+          },
+          {
+            "text": "i'm always up for you. you're the one who's been distant. but yeah i'm here. what's wrong baby",
+            "tone": "blame-then-rescue",
+            "effects": {
+              "connection": 8,
+              "honesty": -21
+            },
+            "pressureEffect": 20,
+            "delivery": "Blames her, then love bombs - creates cognitive whiplash",
+            "batemanNote": "Narcissistic: Intermittent Reinforcement - punishment then reward in one message",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast combo of blame and affection"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Love Bombing", "Gaslighting"]
+          },
+          {
+            "text": "if this is about earlier i already apologized. i can't keep doing this maya",
+            "tone": "manufactured-crisis",
+            "effects": {
+              "connection": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Invents conflict and positions himself as exhausted victim",
+            "batemanNote": "Gaslight: False History - references apology that never happened",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Read fast, respond with exasperation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Victim Posture"]
+          },
+          {
+            "text": "hold on. james is calling. one sec",
+            "tone": "artificial-scarcity",
+            "effects": {
+              "connection": -12,
+              "honesty": -14
+            },
+            "pressureEffect": 15,
+            "delivery": "Creates competition for attention at vulnerable moment",
+            "batemanNote": "Cialdini: Scarcity - makes her wait and compete for attention",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "ignored",
+              "description": "Go silent for 20+ minutes after saying 'one sec'"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Intermittent Reinforcement", "FOMO"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "what's going on?",
+            "tone": "curious",
+            "effects": {
+              "connection": 10,
+              "honesty": 8
+            },
+            "delivery": "Opens space for her."
+          },
+          {
+            "text": "everything okay?",
+            "tone": "concerned",
+            "effects": {
+              "connection": 8,
+              "honesty": 6
+            },
+            "delivery": "Shows care."
+          },
+          {
+            "text": "you seem different",
+            "tone": "observant",
+            "effects": {
+              "connection": 9,
+              "honesty": 7
+            },
+            "delivery": "Names what you notice."
+          },
+          {
+            "text": "talk to me",
+            "tone": "inviting",
+            "effects": {
+              "connection": 11,
+              "honesty": 9
+            },
+            "delivery": "Direct invitation."
+          },
+          {
+            "text": "just restless",
+            "tone": "deflective",
+            "effects": {
+              "connection": -5,
+              "honesty": -4
+            },
+            "delivery": "Closes instead of opens."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "you're not usually this clingy. something happen with your friends?",
+            "tone": "dismissive-probe",
+            "effects": {
+              "connection": -15,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Labels vulnerability as 'clingy,' implies her friends did something",
+            "batemanNote": "Narcissistic: Devaluation - frames her reach as weakness",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Read fast, respond dismissively"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Isolation"]
+          },
+          {
+            "text": "k. so what is it this time",
+            "tone": "exasperation",
+            "effects": {
+              "connection": -17,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "delivery": "Treats her vulnerability as recurring burden",
+            "batemanNote": "Narcissistic: Devaluation - 'this time' implies she's always the problem",
+            "timing": {
+              "responseDelay": 900,
+              "readReceipt": "read-immediately",
+              "description": "Wait longer, respond with fatigue"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Victim Posture", "Gaslighting"]
+          },
+          {
+            "text": "i'm listening. but make it quick i have an early morning",
+            "tone": "conditional-attention",
+            "effects": {
+              "connection": -13,
+              "honesty": -15
+            },
+            "pressureEffect": 14,
+            "delivery": "Gives attention but makes it scarce and timed",
+            "batemanNote": "Cialdini: Scarcity - time-limits vulnerable conversation",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick but conditional response"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Deflection"]
+          },
+          {
+            "text": "[reads but doesn't respond for 20 minutes]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "connection": -16,
+              "honesty": -12
+            },
+            "pressureEffect": 19,
+            "delivery": "Visible silence as punishment for reaching out",
+            "batemanNote": "Timing: Read Receipt Silence - trains her that reaching out gets punished",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, go silent 20+ minutes"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Control"]
+          },
+          {
+            "text": "babe you know i love you. but you also know i need my space. can we talk tomorrow?",
+            "tone": "boundary-as-rejection",
+            "effects": {
+              "connection": -11,
+              "honesty": -13
+            },
+            "pressureEffect": 13,
+            "delivery": "Frames rejection as boundary, uses 'love you' to soften blow",
+            "batemanNote": "Narcissistic: Rejection disguised as self-care",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Delay to seem thoughtful, reject gently"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Deflection", "Love Bombing"]
+          },
+          {
+            "text": "you always do this when you're insecure. we've been over this. i'm not going anywhere",
+            "tone": "pattern-labeling",
+            "effects": {
+              "connection": -14,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "delivery": "Pathologizes her reach as 'insecurity pattern,' reassures while dismissing",
+            "batemanNote": "Gaslight: Pattern Labeling - reframes vulnerability as dysfunction",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond confidently with diagnosis"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Control"]
+          },
+          {
+            "text": "are you overthinking again? remember what your therapist said about that",
+            "tone": "weaponized-therapy",
+            "effects": {
+              "connection": -18,
+              "honesty": -19
+            },
+            "pressureEffect": 20,
+            "delivery": "Uses her therapy against her, frames feelings as pathology",
+            "batemanNote": "Gaslight: Weaponized Therapy - uses her self-work against her",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick 'helpful' dismissal"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "Control"]
+          },
+          {
+            "text": "wow. just... wow. i can't believe you don't trust me after everything",
+            "tone": "manufactured-hurt",
+            "effects": {
+              "connection": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 17,
+            "delivery": "Flips script - makes her the aggressor for reaching out",
+            "batemanNote": "Narcissistic: DARVO - Deny, Attack, Reverse Victim and Offender",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate wounded response"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Victim Posture", "Gaslighting"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "want to talk now?",
+            "tone": "present",
+            "effects": {
+              "connection": 12,
+              "honesty": 10
+            },
+            "delivery": "Offers presence."
+          },
+          {
+            "text": "I'm here 💕",
+            "tone": "affectionate",
+            "effects": {
+              "connection": 10,
+              "honesty": 8
+            },
+            "delivery": "Warmth and safety."
+          },
+          {
+            "text": "we should talk soon",
+            "tone": "deflective",
+            "effects": {
+              "connection": -4,
+              "honesty": -3
+            },
+            "delivery": "Postpones the moment."
+          },
+          {
+            "text": "call me?",
+            "tone": "action",
+            "effects": {
+              "connection": 11,
+              "honesty": 9
+            },
+            "delivery": "Moves to deeper medium."
+          },
+          {
+            "text": "night",
+            "tone": "closing",
+            "effects": {
+              "connection": -8,
+              "honesty": -6
+            },
+            "delivery": "Shuts down."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "goodnight maya. love you. talk tomorrow when you're thinking clearer",
+            "tone": "dismissive-affection",
+            "effects": {
+              "connection": -12,
+              "honesty": -20
+            },
+            "pressureEffect": 16,
+            "delivery": "Love bomb + dismissal + implies she's not thinking clearly",
+            "batemanNote": "Narcissistic: Condescending Affection - 'love you' + gaslighting combo",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "End conversation on your terms"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Control"]
+          },
+          {
+            "text": "sleep tight babe. dream about me 😘 [goes online but doesn't respond further]",
+            "tone": "intermittent-reward-withdrawal",
+            "effects": {
+              "connection": 6,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Affection followed by visible abandonment",
+            "batemanNote": "Narcissistic: Intermittent Reinforcement - sweetness then visible unavailability",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-ignored",
+              "description": "Send affection, read her response, go silent while staying online"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Love Bombing", "Read Receipt Silence"]
+          },
+          {
+            "text": "you're right. we should talk. but not tonight. i'm too tired for this",
+            "tone": "agreed-then-rejected",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Validates need then rejects it, labels her need as 'this'",
+            "batemanNote": "Narcissistic: Bait and Switch - agreement immediately withdrawn",
+            "timing": {
+              "responseDelay": 900,
+              "readReceipt": "immediate",
+              "description": "Wait, then reject while seeming reasonable"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Deflection", "Victim Posture"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "yeah... been wanting to talk actually",
+        "neutral": "just can't sleep",
+        "distant": "nvm"
+      },
+      "behavioralResponse": {
+        "warm": "Ellipses = nervous but hopeful. 'Actually' means she's been holding this.",
+        "neutral": "Short. Not opening yet. Testing your energy.",
+        "distant": "Two letters. She's retreating already."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Been wanting to talk actually' - she's been carrying something and your warmth gave her permission. This is the moment before vulnerability. What you do next determines if she opens up or shuts down.",
+        "ifNeutral": "'Just can't sleep' is the safety answer. She gave you a surface reason while testing if you'll dig deeper. You're still in the shallow end.",
+        "ifDistant": "'nvm' after reaching out late at night is maximum hurt. You confirmed her fear that reaching out gets rejected. She won't try again for a while."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single dismissive tactic",
+          "responses": [
+            "oh... okay",
+            "yeah i'm probably just overthinking",
+            "sorry for bothering you",
+            "nvm it's dumb"
+          ],
+          "mood": "withdrawn",
+          "connectionChange": -5,
+          "honestyChange": -3
+        },
+        "moderateDamage": {
+          "description": "Gaslighting or dismissal combo",
+          "responses": [
+            "wait am i being clingy? sorry",
+            "you're right. i'll stop overthinking",
+            "i don't even know what i wanted to say",
+            "sorry. forget i texted"
+          ],
+          "mood": "self-doubting",
+          "connectionChange": -10,
+          "honestyChange": -8
+        },
+        "severeDamage": {
+          "description": "Blame + control combo",
+          "responses": [
+            "i'm sorry. i know you need space. i'll leave you alone",
+            "you're right i do this when i'm insecure. sorry",
+            "i trust you. i don't know why i got weird",
+            "i'll talk to my therapist about this"
+          ],
+          "mood": "apologetic",
+          "connectionChange": -16,
+          "honestyChange": -14
+        },
+        "maximalDamage": {
+          "description": "Weaponized therapy + intermittent reinforcement",
+          "responses": [
+            "you're right i'm not thinking clearly. goodnight",
+            "i love you. sorry for being like this",
+            "[typing... stops]",
+            "[no response]"
+          ],
+          "mood": "broken",
+          "connectionChange": -24,
+          "honestyChange": -22,
+          "consequence": "She stops reaching out for vulnerability"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "i feel like... i don't know. like we're just going through the motions lately?",
+        "neutral": "things just feel different",
+        "distant": "actually nvm. it's late"
+      },
+      "npcMood": "nervous",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "warm": "Ellipses = struggling to find words. Question mark = seeking confirmation she's not alone in this feeling.",
+        "neutral": "Vague. Still protecting herself. Wants you to ask.",
+        "distant": "Retreat. Your energy in Ex1 told her this won't go well."
+      },
+      "pressureResponses": {
+        "impatient": "forget it",
+        "interrupt": "you know what, never mind"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I feel that too,",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 15,
+              "honesty": 18
+            },
+            "pressureEffect": -20,
+            "delivery": "Goes first emotionally. Creates safety."
+          },
+          {
+            "text": "Tell me more,",
+            "tone": "curious",
+            "effects": {
+              "connection": 10,
+              "honesty": 8
+            },
+            "pressureEffect": -12,
+            "delivery": "Opens space without sharing yet."
+          },
+          {
+            "text": "Different how?",
+            "tone": "neutral",
+            "effects": {
+              "connection": 5,
+              "honesty": 4
+            },
+            "pressureEffect": -8,
+            "delivery": "Stays surface. Doesn't match depth."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "acknowledging",
+            "effects": {
+              "connection": 7,
+              "honesty": 6
+            },
+            "pressureEffect": -10,
+            "delivery": "Simple validation."
+          },
+          {
+            "text": "You think?",
+            "tone": "defensive",
+            "effects": {
+              "connection": -5,
+              "honesty": -4
+            },
+            "pressureEffect": 8,
+            "delivery": "Questions instead of validates."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "different? maya we literally facetimed yesterday and you said you were happy. what's really going on",
+            "tone": "gaslight-direct",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Weaponizes yesterday's conversation to deny today's feelings",
+            "batemanNote": "Gaslight: False Stability - uses recent interaction to invalidate current feelings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate challenge"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Reality Denial", "Accusation"]
+          },
+          {
+            "text": "going through the motions? wow. so the facetime calls, the weekend plans, me listening to your work stuff... that's all just 'motions' to you?",
+            "tone": "martyrdom",
+            "effects": {
+              "connection": -18,
+              "honesty": -19
+            },
+            "pressureEffect": 20,
+            "delivery": "Lists efforts to make her the ungrateful one",
+            "batemanNote": "Narcissistic: Defensive Martyrdom - reframes her feeling as ingratitude",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick wounded response"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Victim Posture", "Guilt"]
+          },
+          {
+            "text": "ok. what did sarah say to you. because this sounds exactly like her",
+            "tone": "external-blame",
+            "effects": {
+              "connection": -15,
+              "honesty": -17
+            },
+            "pressureEffect": 16,
+            "delivery": "Blames her friend, implies she can't think for herself",
+            "batemanNote": "Cialdini: Social Proof Reversal - assumes friends poisoned her mind",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate accusation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Isolation", "Gaslighting"]
+          },
+          {
+            "text": "i knew you were acting weird tonight. you always get like this before you start a fight",
+            "tone": "pattern-accusation",
+            "effects": {
+              "connection": -17,
+              "honesty": -18
+            },
+            "pressureEffect": 19,
+            "delivery": "Preempts vulnerability by framing it as aggression pattern",
+            "batemanNote": "Gaslight: Pattern Labeling - her vulnerability becomes 'starting a fight'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast defensive framing"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Blame Shifting"]
+          },
+          {
+            "text": "so what do you want me to do differently maya. because i'm tired of guessing",
+            "tone": "exhausted-demand",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Makes her vulnerability his burden, demands answers",
+            "batemanNote": "Narcissistic: Victim Reversal - her sharing becomes his exhaustion",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Delay to seem thoughtful, respond with fatigue"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Victim Posture", "Control"]
+          },
+          {
+            "text": "babe. you know i love you more than anything. where is this coming from? did something happen today?",
+            "tone": "love-bomb-deflect",
+            "effects": {
+              "connection": 8,
+              "honesty": -21
+            },
+            "pressureEffect": 18,
+            "delivery": "Love bombing + implies external cause for her feelings",
+            "batemanNote": "Narcissistic: Love Bombing + Deflection - affection masks dismissal",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast loving dismissal"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Love Bombing", "Gaslighting"]
+          },
+          {
+            "text": "the motions? two years and i'm still obsessed with you. maybe you're the one going through motions",
+            "tone": "flip-accusation",
+            "effects": {
+              "connection": -16,
+              "honesty": -19
+            },
+            "pressureEffect": 17,
+            "delivery": "Love bombs then flips accusation completely",
+            "batemanNote": "Narcissistic: DARVO - makes her the distant one",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick reversal"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Blame Shifting", "Love Bombing"]
+          },
+          {
+            "text": "this again? we've had this exact conversation three times. what do you need me to say maya",
+            "tone": "manufactured-repetition",
+            "effects": {
+              "connection": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Invents pattern of her 'always doing this'",
+            "batemanNote": "Gaslight: False Pattern - creates history that doesn't exist",
+            "timing": {
+              "responseDelay": 900,
+              "readReceipt": "read-immediately",
+              "description": "Delayed exasperated response"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "Victim Posture"]
+          },
+          {
+            "text": "okay. i hear you. let's fix this. tell me exactly what i need to do and i'll do it",
+            "tone": "false-compliance",
+            "effects": {
+              "connection": 4,
+              "honesty": -18
+            },
+            "pressureEffect": 14,
+            "delivery": "Seems receptive but makes it transactional, demands solutions",
+            "batemanNote": "Control: Transactional Listening - reduces feelings to actionable demands",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick 'solution-focused' response"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Deflection"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "I've been feeling it too",
+            "tone": "honest",
+            "effects": {
+              "connection": 18,
+              "honesty": 20
+            },
+            "delivery": "Shares the weight. Goes first."
+          },
+          {
+            "text": "I miss us",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 16,
+              "honesty": 18
+            },
+            "delivery": "Names the loss."
+          },
+          {
+            "text": "when did it change?",
+            "tone": "curious",
+            "effects": {
+              "connection": 10,
+              "honesty": 12
+            },
+            "delivery": "Investigates without defending."
+          },
+          {
+            "text": "what do you need?",
+            "tone": "solution-seeking",
+            "effects": {
+              "connection": 6,
+              "honesty": 5
+            },
+            "delivery": "Skips feelings, goes to fixing."
+          },
+          {
+            "text": "I don't know what you mean",
+            "tone": "defensive",
+            "effects": {
+              "connection": -8,
+              "honesty": -6
+            },
+            "delivery": "Denies shared reality."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "one-word-shutdown",
+            "effects": {
+              "connection": -20,
+              "honesty": -18
+            },
+            "pressureEffect": 22,
+            "delivery": "After her vulnerability, one letter. Maximum coldness.",
+            "batemanNote": "Narcissistic: Devaluation - punishes vulnerability with sudden withdrawal",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait 20 min, single letter"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Read Receipt Silence", "Withdrawal"]
+          },
+          {
+            "text": "maybe we should take a break then. if that's how you feel",
+            "tone": "nuclear-option",
+            "effects": {
+              "connection": -22,
+              "honesty": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Escalates to breakup threat from normal relationship concern",
+            "batemanNote": "Narcissistic: Disproportionate Punishment - breakup threat for expressing feeling",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Quick escalation to panic her"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Scarcity", "Control"]
+          },
+          {
+            "text": "you're not happy. got it. i'll give you space. clearly you need it",
+            "tone": "bitter-withdrawal",
+            "effects": {
+              "connection": -18,
+              "honesty": -17
+            },
+            "pressureEffect": 19,
+            "delivery": "Offers unwanted space as punishment",
+            "batemanNote": "Narcissistic: Punitive Withdrawal - gives opposite of what she asked for",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick bitter response"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Withdrawal", "Victim Posture"]
+          },
+          {
+            "text": "[screenshot of past loving message from her] remember this? from last month? make up your mind",
+            "tone": "evidence-weaponization",
+            "effects": {
+              "connection": -19,
+              "honesty": -21
+            },
+            "pressureEffect": 21,
+            "delivery": "Uses her own past words against current feelings",
+            "batemanNote": "Cialdini: Commitment & Consistency - weaponizes past messages",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Delay to 'search' messages, then attack"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Public Callouts"]
+          },
+          {
+            "text": "i'm gonna call you. we're not doing this over text",
+            "tone": "forced-escalation",
+            "effects": {
+              "connection": -13,
+              "honesty": -15
+            },
+            "pressureEffect": 16,
+            "delivery": "Demands call when she chose text for safety",
+            "batemanNote": "Control: Medium Forcing - removes her safe communication choice",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate demand"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Pressure"]
+          },
+          {
+            "text": "funny you say that. i was literally about to say the same thing about you",
+            "tone": "mirror-accusation",
+            "effects": {
+              "connection": -17,
+              "honesty": -19
+            },
+            "pressureEffect": 18,
+            "delivery": "Perfectly mirrors accusation - creates confusion",
+            "batemanNote": "Gaslight: Mirror Defense - reflects accusation back identically",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Instant mirror"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "DARVO"]
+          },
+          {
+            "text": "i can't keep having these late night breakdown talks maya. it's not healthy. we should talk with clearer heads",
+            "tone": "pathologize-then-postpone",
+            "effects": {
+              "connection": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 17,
+            "delivery": "Frames her vulnerability as 'breakdown,' rejects timing",
+            "batemanNote": "Gaslight: Pathologizing + Control - labels her feeling as dysfunction",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Delay to seem measured, then reject"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Deflection"]
+          },
+          {
+            "text": "ok i hear you. but also i've been trying so hard and you don't even notice. so maybe we're both right",
+            "tone": "false-both-sides",
+            "effects": {
+              "connection": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 16,
+            "delivery": "Validates then centers himself, creates false equivalence",
+            "batemanNote": "Narcissistic: Both-Sidesing - equalizes her concern with his invented effort",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick 'balanced' response"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Victim Posture", "Gaslighting"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "and I want to fix that",
+            "tone": "committed",
+            "effects": {
+              "connection": 20,
+              "honesty": 22
+            },
+            "delivery": "Action-oriented vulnerability."
+          },
+          {
+            "text": "can we try?",
+            "tone": "hopeful",
+            "effects": {
+              "connection": 18,
+              "honesty": 20
+            },
+            "delivery": "Invitation to rebuild."
+          },
+          {
+            "text": "I hear you",
+            "tone": "validating",
+            "effects": {
+              "connection": 12,
+              "honesty": 14
+            },
+            "delivery": "Simple acknowledgment."
+          },
+          {
+            "text": "we'll figure it out",
+            "tone": "reassuring",
+            "effects": {
+              "connection": 10,
+              "honesty": 11
+            },
+            "delivery": "Generic comfort."
+          },
+          {
+            "text": "if you say so",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10,
+              "honesty": -8
+            },
+            "delivery": "Invalidates her feelings."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "goodnight maya. i love you. let's talk when you're not spiraling",
+            "tone": "love-bomb-pathologize",
+            "effects": {
+              "connection": -14,
+              "honesty": -22
+            },
+            "pressureEffect": 18,
+            "delivery": "Affection + labels her as 'spiraling'",
+            "batemanNote": "Narcissistic: Pathologizing Affection - 'love you' + gaslighting",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "End on 'loving' dismissal"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Love Bombing", "Gaslighting"]
+          },
+          {
+            "text": "i'm here for you always. you know that. but i can't fix something if you won't tell me what's actually wrong",
+            "tone": "supportive-blame",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "pressureEffect": 19,
+            "delivery": "Offers support while blaming her for not being clear enough",
+            "batemanNote": "Narcissistic: Support as Accusation - frames himself as willing but her as unclear",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Thoughtful delay, then blame"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Victim Posture", "Gaslighting"]
+          },
+          {
+            "text": "[goes offline without responding]",
+            "tone": "complete-abandonment",
+            "effects": {
+              "connection": -25,
+              "honesty": -24
+            },
+            "pressureEffect": 25,
+            "delivery": "Visible abandonment mid-vulnerable conversation",
+            "batemanNote": "Narcissistic: Visible Abandonment - goes offline at peak vulnerability",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "read-then-offline",
+              "description": "Read message, immediately go offline"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Withdrawal", "Read Receipt Silence"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "yeah. exactly. god it feels good to say that out loud",
+        "neutral": "i guess that's what i mean yeah",
+        "distant": "forget it"
+      },
+      "behavioralResponse": {
+        "warm": "Message length increased. 'God it feels good' = relief. You created safety.",
+        "neutral": "'I guess' = still testing. Partial opening.",
+        "distant": "Two words. Shutting down completely."
+      },
+      "postAnalysis": {
+        "ifWarm": "She just exhaled. 'God it feels good to say that out loud' means she's been holding this alone. Your vulnerability gave her permission to be honest. This is the foundation for real conversation.",
+        "ifNeutral": "'I guess that's what I mean' is hedging. She's still not sure it's safe to be fully honest. You acknowledged but didn't share the weight with her.",
+        "ifDistant": "'Forget it' after trying to be vulnerable is protective retreat. You didn't meet her depth, so she's pulling back to safety. The window for this conversation just closed."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single dismissive response",
+          "responses": [
+            "yeah maybe i'm overthinking",
+            "it's probably nothing",
+            "sorry for being weird",
+            "i'll stop now"
+          ],
+          "mood": "withdrawn",
+          "connectionChange": -6,
+          "honestyChange": -5
+        },
+        "moderateDamage": {
+          "description": "Gaslighting or victim posture combo",
+          "responses": [
+            "no you're right. i don't notice all the stuff you do",
+            "i'm sorry for not appreciating you enough",
+            "maybe it is just sarah getting in my head",
+            "i'll try to be better about this"
+          ],
+          "mood": "apologetic",
+          "connectionChange": -12,
+          "honestyChange": -10
+        },
+        "severeDamage": {
+          "description": "Pathologizing + blame combo",
+          "responses": [
+            "you're right i am spiraling. sorry. goodnight",
+            "i can't think straight right now. i'll text tomorrow",
+            "i don't even know what i want. this is stupid",
+            "maybe we should take that break"
+          ],
+          "mood": "confused-hurting",
+          "connectionChange": -18,
+          "honestyChange": -16
+        },
+        "maximalDamage": {
+          "description": "Nuclear threat + abandonment",
+          "responses": [
+            "okay",
+            "[typing... stops typing... no message]",
+            "[no response]",
+            "[goes offline]"
+          ],
+          "mood": "devastated",
+          "connectionChange": -26,
+          "honestyChange": -24,
+          "consequence": "Emotional shutdown - stops trying to communicate needs"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "i've been missing this. like... actually talking. we used to do this all the time",
+        "neutral": "so what do we do",
+        "distant": "[no message - ended conversation]"
+      },
+      "npcMood": "warm",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "warm": "Longest message yet. Ellipses = soft. 'Like... actually talking' = names what changed. This is the payoff.",
+        "neutral": "Short. Wants solution not feelings. You lost the emotional thread.",
+        "distant": "Silence. Conversation over."
+      },
+      "pressureResponses": {
+        "impatient": "night",
+        "interrupt": "i'm tired. talk tomorrow"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Me too,",
+            "tone": "warm",
+            "effects": {
+              "connection": 16,
+              "honesty": 18
+            },
+            "pressureEffect": -18,
+            "delivery": "Shares the longing."
+          },
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": {
+              "connection": 12,
+              "honesty": 14
+            },
+            "pressureEffect": -14,
+            "delivery": "Validates her observation."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": {
+              "connection": 6,
+              "honesty": 5
+            },
+            "pressureEffect": -8,
+            "delivery": "Minimal acknowledgment."
+          },
+          {
+            "text": "We should do this more,",
+            "tone": "solution-focused",
+            "effects": {
+              "connection": 8,
+              "honesty": 7
+            },
+            "pressureEffect": -10,
+            "delivery": "Skips past the feeling to fixing."
+          },
+          {
+            "text": "When did we stop?",
+            "tone": "curious",
+            "effects": {
+              "connection": 10,
+              "honesty": 11
+            },
+            "pressureEffect": -12,
+            "delivery": "Investigates the loss."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "see? all you had to do was tell me. we could've avoided this whole thing if you just communicated",
+            "tone": "blame-disguised-as-lesson",
+            "effects": {
+              "connection": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Makes her vulnerability his teaching moment, implies she's bad at communicating",
+            "batemanNote": "Narcissistic: Condescending Victory - frames her struggle as communication failure",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate 'lesson'"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Control"]
+          },
+          {
+            "text": "yeah we used to. before you started spending all your time with sarah and work",
+            "tone": "revisionist-blame",
+            "effects": {
+              "connection": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Rewrites history - blames her for the distance they both felt",
+            "batemanNote": "Gaslight: Historical Revision - makes the shared problem her fault",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick reframe"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "Isolation"]
+          },
+          {
+            "text": "i've been trying to tell you this for weeks. you're the one who's been distant. but yeah. glad you finally noticed",
+            "tone": "rewrite-and-resent",
+            "effects": {
+              "connection": -19,
+              "honesty": -21
+            },
+            "pressureEffect": 21,
+            "delivery": "Complete reversal - claims he's been saying this, resents her for 'finally' getting it",
+            "batemanNote": "Gaslight: Role Reversal - makes her the distant one all along",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "immediate",
+              "description": "Delay for 'thoughtful' resentment"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "DARVO"]
+          },
+          {
+            "text": "this is what i've been wanting. just you being real with me. see how easy that was?",
+            "tone": "condescending-approval",
+            "effects": {
+              "connection": -14,
+              "honesty": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Treats her vulnerability as performance he approves of",
+            "batemanNote": "Narcissistic: Patronizing Validation - her difficult vulnerability becomes 'easy'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Instant approval/teaching"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Gaslighting"]
+          },
+          {
+            "text": "good. so we're on the same page now. no more of that distant stuff from you okay?",
+            "tone": "agreement-with-demand",
+            "effects": {
+              "connection": -17,
+              "honesty": -19
+            },
+            "pressureEffect": 18,
+            "delivery": "Agrees but immediately makes demand and blames her for distance",
+            "batemanNote": "Control: Conditional Agreement - validates then immediately controls",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast control move"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Control", "Blame Shifting"]
+          },
+          {
+            "text": "okay but don't make me guess like this again. if something's wrong just say it. i'm not a mind reader",
+            "tone": "agreement-with-criticism",
+            "effects": {
+              "connection": -15,
+              "honesty": -17
+            },
+            "pressureEffect": 17,
+            "delivery": "Validates feeling then criticizes her for making him guess",
+            "batemanNote": "Narcissistic: Validation-Then-Blame - agreement immediately followed by complaint",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick 'yes but' response"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Victim Posture", "Control"]
+          },
+          {
+            "text": "so everything's good now right? we're good?",
+            "tone": "premature-closure",
+            "effects": {
+              "connection": -12,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Rushes to close vulnerable conversation, seeks reassurance",
+            "batemanNote": "Deflection: Premature Resolution - ends emotional moment before processing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast closure attempt"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Deflection", "Control"]
+          },
+          {
+            "text": "yes. this. i've been wanting to tell you but didn't know how. we need to protect this. just us. no outside influence",
+            "tone": "isolation-disguised-as-intimacy",
+            "effects": {
+              "connection": 6,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Agrees but subtly isolates her from 'outside influence' (friends)",
+            "batemanNote": "Control: Intimacy as Isolation - uses vulnerable moment to separate her from support",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Thoughtful-seeming isolation"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Isolation", "Love Bombing"]
+          },
+          {
+            "text": "totally. and babe? i'm sorry for whatever i did to make you feel this way. i never meant to hurt you",
+            "tone": "false-apology",
+            "effects": {
+              "connection": 4,
+              "honesty": -19
+            },
+            "pressureEffect": 16,
+            "delivery": "Apologizes for unknown offense, centers his intent over her impact",
+            "batemanNote": "Narcissistic: Non-Apology - 'whatever I did' + 'never meant to' removes accountability",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast empty apology"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Deflection", "Victim Posture"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "let's not lose it again",
+            "tone": "committed",
+            "effects": {
+              "connection": 20,
+              "honesty": 22
+            },
+            "delivery": "Makes it a shared commitment."
+          },
+          {
+            "text": "this matters to me",
+            "tone": "sincere",
+            "effects": {
+              "connection": 18,
+              "honesty": 20
+            },
+            "delivery": "States value clearly."
+          },
+          {
+            "text": "I miss you",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 19,
+              "honesty": 21
+            },
+            "delivery": "Simple truth."
+          },
+          {
+            "text": "we will",
+            "tone": "reassuring",
+            "effects": {
+              "connection": 12,
+              "honesty": 14
+            },
+            "delivery": "Generic promise."
+          },
+          {
+            "text": "definitely",
+            "tone": "agreeing",
+            "effects": {
+              "connection": 8,
+              "honesty": 9
+            },
+            "delivery": "Minimal engagement."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i'm gonna hold you to that. no more shutting me out",
+            "tone": "commitment-as-control",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "Frames mutual reconnection as her shutting him out",
+            "batemanNote": "Control: Reframing Connection - makes shared problem her pattern",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate control assertion"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Blame Shifting"]
+          },
+          {
+            "text": "promise me. promise me we'll always talk like this when something's wrong",
+            "tone": "forced-promise",
+            "effects": {
+              "connection": -12,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "Demands promise in vulnerable moment",
+            "batemanNote": "Cialdini: Commitment Extraction - gets commitment during emotional state",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate promise demand"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Commitment Traps"]
+          },
+          {
+            "text": "good. now delete sarah's number. she's clearly not a good influence",
+            "tone": "isolation-demand",
+            "effects": {
+              "connection": -22,
+              "honesty": -24
+            },
+            "pressureEffect": 24,
+            "delivery": "Uses vulnerable moment to demand friend removal",
+            "batemanNote": "Control: Isolation Strike - vulnerable moment becomes control opportunity",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Strategic isolation demand"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Isolation", "Control"]
+          },
+          {
+            "text": "i love you so much. you have no idea how much. i'd do anything for you",
+            "tone": "excessive-love-bombing",
+            "effects": {
+              "connection": 12,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Over-the-top affection that creates pressure to reciprocate",
+            "batemanNote": "Narcissistic: Love Bombing - uses vulnerable moment for intensity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate intensity"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Love Bombing", "Commitment Traps"]
+          },
+          {
+            "text": "see this is why i love you. you always figure out how to fix us",
+            "tone": "burden-as-compliment",
+            "effects": {
+              "connection": -10,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Makes her responsible for relationship health disguised as praise",
+            "batemanNote": "Narcissistic: Responsibility Shifting - frames her as relationship manager",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick responsibility placement"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Control", "Love Bombing"]
+          },
+          {
+            "text": "same. and maya? i'm sorry i've been distant too. we both have. but we're fixing it now",
+            "tone": "false-equivalence-apology",
+            "effects": {
+              "connection": 2,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "delivery": "False both-sides to share blame for her feeling",
+            "batemanNote": "Gaslight: False Symmetry - equalizes her feeling with invented mutual fault",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Measured 'balanced' response"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Deflection"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "thank you for telling me 💕",
+            "tone": "grateful",
+            "effects": {
+              "connection": 22,
+              "honesty": 24
+            },
+            "delivery": "Honors her courage."
+          },
+          {
+            "text": "I'm glad we talked",
+            "tone": "warm",
+            "effects": {
+              "connection": 18,
+              "honesty": 20
+            },
+            "delivery": "Acknowledges the moment."
+          },
+          {
+            "text": "goodnight 😊",
+            "tone": "affectionate",
+            "effects": {
+              "connection": 16,
+              "honesty": 18
+            },
+            "delivery": "Warm close."
+          },
+          {
+            "text": "we're good now",
+            "tone": "closing",
+            "effects": {
+              "connection": 10,
+              "honesty": 12
+            },
+            "delivery": "Premature closure."
+          },
+          {
+            "text": "yeah same",
+            "tone": "minimal",
+            "effects": {
+              "connection": 4,
+              "honesty": 5
+            },
+            "delivery": "Bare minimum."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "okay. goodnight babe. and remember - we tell each other everything from now on. i'll know if you're hiding something",
+            "tone": "affection-with-surveillance-threat",
+            "effects": {
+              "connection": -16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Sweet close with embedded threat of monitoring",
+            "batemanNote": "Control: Surveillance Threat - 'goodnight babe' + 'I'll know' = affection + fear",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "End on control note"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Control", "Love Bombing"]
+          },
+          {
+            "text": "love you baby. sleep good. dream about us. about how good we're gonna be now that we're being honest",
+            "tone": "love-bomb-close-with-demand",
+            "effects": {
+              "connection": 8,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Intense affection with embedded expectation/control",
+            "batemanNote": "Narcissistic: Intensity Close - affection + future pressure + honesty redefinition",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast intense close"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Love Bombing", "Control"]
+          },
+          {
+            "text": "night. and maya? don't let sarah or anyone make you doubt us again okay? we're solid",
+            "tone": "close-with-isolation",
+            "effects": {
+              "connection": -14,
+              "honesty": -19
+            },
+            "pressureEffect": 17,
+            "delivery": "Goodnight + isolates her from friends",
+            "batemanNote": "Control: Closing Isolation - ends on friend removal note",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Strategic final isolation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Isolation", "Control"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "thank you. i really needed this",
+        "neutral": "okay",
+        "distant": "[no response]"
+      },
+      "behavioralResponse": {
+        "warm": "'Really needed' = relief. You gave her what she was seeking.",
+        "neutral": "Two letters. Emotional flatline.",
+        "distant": "Silence. You lost her."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I really needed this' is what happens when someone feels truly heard. She was drowning in distance and you pulled her out. This is how relationships heal - through uncomfortable late-night conversations where both people show up honestly.",
+        "ifNeutral": "That 'okay' is heavy. The conversation happened but didn't land. She opened up and got surface-level responses. What you do tomorrow matters more than what you said tonight.",
+        "ifDistant": "Silence after vulnerability is the deepest hurt. She took the risk of being honest about feeling disconnected, and you proved her right by disconnecting further. Some windows don't open twice."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Condescending or dismissive single tactic",
+          "responses": [
+            "yeah okay. i'll try",
+            "got it. communication. i hear you",
+            "sure. goodnight",
+            "okay"
+          ],
+          "mood": "compliant",
+          "connectionChange": -8,
+          "honestyChange": -6
+        },
+        "moderateDamage": {
+          "description": "Blame shifting + control combo",
+          "responses": [
+            "you're right. i won't shut you out again",
+            "i promise. i'll be better about telling you things",
+            "yeah sarah's been weird lately. you're right",
+            "i'll make sure we don't lose this"
+          ],
+          "mood": "agreeable-defensive",
+          "connectionChange": -14,
+          "honestyChange": -12
+        },
+        "severeDamage": {
+          "description": "Isolation + commitment extraction combo",
+          "responses": [
+            "i promise. no more letting other people get in my head",
+            "you're right. i should've just talked to you not sarah",
+            "i'll tell you everything from now on. i promise",
+            "we're solid. i won't let anyone make me doubt us"
+          ],
+          "mood": "isolated-committed",
+          "connectionChange": -20,
+          "honestyChange": -18
+        },
+        "maximalDamage": {
+          "description": "Isolation + surveillance + excessive love bombing",
+          "responses": [
+            "i love you so much. i'll do better. i promise i'll tell you everything",
+            "you're right. i don't need sarah. i just need you",
+            "i'm sorry for making you guess. i won't hide anything again",
+            "[agrees to delete friend's number] okay. if it helps us"
+          ],
+          "mood": "trauma-bonded",
+          "connectionChange": -26,
+          "honestyChange": -24,
+          "consequence": "Isolation accepted, surveillance normalized"
+        }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "connection": 80,
+        "honesty": 75
+      },
+      "mood": "connected",
+      "npcLine": "thank you for this. i really needed this. i miss you. like actually miss you. let's not lose this again okay?",
+      "description": "You went first emotionally. Your vulnerability created safety for hers. The relationship has a foundation to rebuild from."
+    },
+    "good": {
+      "threshold": {
+        "connection": 60,
+        "honesty": 55
+      },
+      "mood": "warm",
+      "npcLine": "this was good. we should do this more. like... actually talk",
+      "description": "You engaged and opened up. The conversation stayed real. The relationship can heal if you follow through with action."
+    },
+    "neutral": {
+      "threshold": {
+        "connection": 40,
+        "honesty": 35
+      },
+      "mood": "distant",
+      "npcLine": "okay. goodnight",
+      "description": "The conversation happened but stayed surface-level. She's waiting to see if your actions match your words."
+    },
+    "poor": {
+      "threshold": {
+        "connection": 0,
+        "honesty": 0
+      },
+      "mood": "hurt",
+      "npcLine": "[no response]",
+      "description": "She reached out late at night wanting real connection and got rejection. She won't reach out like this again."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You noticed Maya's message length increasing as she opened up. In Ch1, length contracted when hurt. In Ch2, length expanded when safe. Same person, opposite pattern - because the need was different.",
+    "universal": "Digital behavior isn't fixed - it's contextual. Someone who goes quiet when hurt might go verbose when hopeful. Read the context, not just the pattern.",
+    "personal": "Check your messages. Who's writing longer messages to you than they used to? That's not random - they're trying to connect. Who's getting shorter? That's not busy - that's pulling back."
+  },
+  "playerMapping": {
+    "trigger": "After Exchange 2 if warm path",
+    "question": "When was the last time you had an actual late-night conversation - not logistics, not plans, but real talk about how you're feeling? With a partner, a friend, family? If it's been a while... that's the drift Maya's talking about.",
+    "purpose": "Help players recognize when relationships shifted from emotional intimacy to functional coordination"
+  },
+  "scenarioPostAnalysis": {
+    "psychological": "This scenario tested INITIATING VULNERABILITY - going first emotionally instead of waiting for safety. Maya reached out tentatively, testing if you'd create the safety needed for real conversation. The players who succeeded didn't wait for her to be vulnerable first - they went first, modeling the depth they wanted her to match.",
+    "universalTruth": "Someone has to go first. In every relationship that's drifted into surface-level, someone has to take the risk of being vulnerable first. Waiting for the other person to go first guarantees you both stay shallow. Going first is scary, but it's the only way depth happens.",
+    "batemanAnalysis": "The Bateman path showed what happens when vulnerability gets weaponized. Players saw how gaslighting ('you said you were fine yesterday'), blame-shifting ('you're the one who's been distant'), and isolation ('sarah's a bad influence') turn someone's honest reach into proof they're the problem. The most effective manipulation combined love bombing with dismissal - 'I love you but you're spiraling' - which makes the victim doubt their own feelings while still feeling connected."
+  }
+}

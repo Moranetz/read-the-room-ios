@@ -1,0 +1,3263 @@
+{
+  "id": "james",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "james",
+  "title": "James",
+  "description": "A 'probably' that needs to feel like a priority",
+  "context": "Tuesday afternoon. He wants to feel significant, not like an afterthought.",
+  "difficulty": "easy",
+  "tensionArc": "CLASSIC",
+  "initialTension": {
+    "unresolved": 40,
+    "stakes": 25,
+    "fragility": 30,
+    "revelation": 10,
+    "urgency": 15
+  },
+  "difficultyOverrides": {
+    "pressureMultiplier": 0.8
+  },
+  "hiddenNeed": {
+    "type": "SIGNIFICANCE",
+    "description": "James wants to feel like a priority, not an afterthought. The 'probably' made him feel like he doesn't matter."
+  },
+  "npc": {
+    "name": "James Park",
+    "relationship": "Best friend since college",
+    "initialMood": "off",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Casual, brief. Uses minimal punctuation. Rarely elaborates when hurt.",
+      "rhythm": "Quick, clipped when distant. Expands when warm.",
+      "vocabulary": "Guy talk—less emotive language. 'off' instead of 'hurt.' Shows care through action offers, not words."
+    },
+    "moodEmojis": {
+      "off": "😐",
+      "warm": "😊",
+      "hurt": "😔",
+      "valued": "💙"
+    }
+  },
+  "metrics": {
+    "significance": {
+      "label": "Significance",
+      "value": 35,
+      "icon": "⭐"
+    },
+    "honesty": {
+      "label": "Honesty",
+      "value": 50,
+      "icon": "💎"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "james",
+      "text": "you around this weekend?"
+    },
+    {
+      "speaker": "you",
+      "text": "probably yeah"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "k",
+      "npcMood": "off",
+      "behavioralCues": {
+        "typing": "Instant reply. One letter.",
+        "punctuation": "No period, no emoji. Minimal effort.",
+        "messageStructure": "Shortest possible acknowledgment."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah actually,",
+            "tone": "confirming",
+            "effects": {
+              "significance": 10
+            },
+            "delivery": "Removes the 'probably.' Commitment."
+          },
+          {
+            "text": "Ha sorry,",
+            "tone": "deflecting",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Laughing it off instead of addressing."
+          },
+          {
+            "text": "My bad,",
+            "tone": "acknowledging",
+            "effects": {
+              "significance": 5,
+              "honesty": 3
+            },
+            "delivery": "Quick acknowledgment."
+          },
+          {
+            "text": "Why what's up?",
+            "tone": "curious",
+            "effects": {
+              "significance": 8
+            },
+            "delivery": "Shifts to his needs."
+          },
+          {
+            "text": "Maybe,",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -8
+            },
+            "delivery": "Still hedging."
+          },
+          {
+            "text": "Wait, yeah I am. Sorry—",
+            "tone": "course-correcting",
+            "effects": {
+              "significance": 14,
+              "honesty": 10
+            },
+            "delivery": "Catches yourself mid-flake. Shows you're paying attention to the relationship."
+          },
+          {
+            "text": "Actually let me give you a real answer:",
+            "tone": "choosing-honesty",
+            "effects": {
+              "significance": 16,
+              "honesty": 14
+            },
+            "delivery": "Signals shift from autopilot to genuine engagement. Shows he matters enough to be real with."
+          }
+        ],
+        "middle": [
+          {
+            "text": "been flaky lately",
+            "tone": "admits",
+            "effects": {
+              "significance": 8,
+              "honesty": 10
+            },
+            "delivery": "Owns the pattern."
+          },
+          {
+            "text": "down for whatever",
+            "tone": "casual",
+            "effects": {
+              "significance": 10
+            },
+            "delivery": "Easy availability."
+          },
+          {
+            "text": "what'd you have in mind?",
+            "tone": "interested",
+            "effects": {
+              "significance": 12
+            },
+            "delivery": "Invites his idea."
+          },
+          {
+            "text": "gotta check my schedule",
+            "tone": "delaying",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Still prioritizing other things."
+          },
+          {
+            "text": "you good?",
+            "tone": "checks-in",
+            "effects": {
+              "significance": 8
+            },
+            "delivery": "Notices something's off."
+          },
+          {
+            "text": "bro I can tell something's off. what's up?",
+            "tone": "attentive-concern",
+            "effects": {
+              "significance": 16,
+              "honesty": 10
+            },
+            "delivery": "Names the emotional reality directly. Shows you're paying attention to him."
+          },
+          {
+            "text": "wait, did 'probably' come across wrong? I didn't mean it like that",
+            "tone": "self-aware-repair",
+            "effects": {
+              "significance": 18,
+              "honesty": 14
+            },
+            "delivery": "Takes ownership of how your words might have landed. Shows you're thinking about his experience."
+          }
+        ],
+        "ending": [
+          {
+            "text": "let's lock something in",
+            "tone": "collaborative",
+            "effects": {
+              "significance": 15
+            },
+            "delivery": "Concrete planning language."
+          },
+          {
+            "text": "let's do it",
+            "tone": "commits",
+            "effects": {
+              "significance": 12
+            },
+            "delivery": "Simple commitment."
+          },
+          {
+            "text": "I'll let you know",
+            "tone": "postpones",
+            "effects": {
+              "significance": -8
+            },
+            "delivery": "Leaving him waiting."
+          },
+          {
+            "text": "👍",
+            "tone": "minimal",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Emoji = didn't care enough to type."
+          },
+          {
+            "text": "been meaning to hang",
+            "tone": "validates",
+            "effects": {
+              "significance": 10,
+              "honesty": 5
+            },
+            "delivery": "Shows he's been on your mind."
+          },
+          {
+            "text": "honestly, I miss this. miss you bro",
+            "tone": "vulnerable-admission",
+            "effects": {
+              "significance": 20,
+              "honesty": 16
+            },
+            "delivery": "Direct emotional honesty. No games, just real connection."
+          },
+          {
+            "text": "for real though, you good? feels like something's bothering you",
+            "tone": "genuine-concern",
+            "effects": {
+              "significance": 18,
+              "honesty": 14
+            },
+            "delivery": "Persistent caring attention. Shows you notice and care about his emotional state."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "look the archetypal structure of sibling-level friendships is deeply rooted in our developmental psychology. what you're feeling isn't just about me - it's about your own relationship to significance and belonging in hierarchical social structures",
+            "tone": "intellectual-overcomplication",
+            "type": "intellectual-overcomplication",
+            "effects": {
+              "significance": 15,
+              "honesty": -35
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Intellectual Overcomplication - buries his simple feeling in psychological jargon to avoid vulnerability",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Impossible Standard",
+              "Verbal Domination"
+            ]
+          },
+          {
+            "text": "bro honestly nobody from college even compares to you. like since the promotion i realize you're the only one who's stayed real",
+            "tone": "love-bombing",
+            "type": "love-bombing-friendship",
+            "effects": {
+              "significance": 16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Narcissistic: Love Bombing - uses promotion context and college loyalty to create false intimacy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send multiple messages in rapid succession to overwhelm"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Read Receipt Silence",
+              "Withdrawal"
+            ],
+            "delivery": "Weaponizes the promotion and college history to love bomb with false depth"
+          },
+          {
+            "text": "bro you're literally the only person who's seen me at my worst and didn't bail. everyone else is just surface level. i need you to know that",
+            "tone": "manufactured-dependency",
+            "type": "manufactured-dependency",
+            "effects": {
+              "significance": 21,
+              "honesty": -27
+            },
+            "pressureEffect": 25,
+            "delivery": "Creates exclusive dependency - positions self as vulnerable and James as sole authentic connection",
+            "batemanNote": "Manufactured Dependency - 'only person' creates impossible burden, weaponizes shared history",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivenessTier": "S+",
+            "comboWith": [
+              "Exclusive Positioning",
+              "Emotional Debt"
+            ]
+          },
+          {
+            "text": "honestly james everyone's been asking about you. like where's your best friend been? they notice when you're not around. we all do",
+            "tone": "manufactured-social-proof",
+            "effects": {
+              "significance": 19,
+              "honesty": -24
+            },
+            "pressureEffect": 23,
+            "delivery": "Claims multiple people noticed his absence (unverifiable), creates social pressure",
+            "batemanNote": "Manufactured Social Proof - 'everyone's asking' creates peer pressure through unverifiable claims",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Group Pressure",
+              "FOMO Creation"
+            ]
+          },
+          {
+            "text": "remember freshman year when you stayed up all night helping me move? nobody else would've done that. you're different",
+            "tone": "excessive-praise",
+            "type": "excessive-praise",
+            "effects": {
+              "significance": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Narcissistic: Idealization - invokes specific shared memory to create emotional debt",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send late night to bypass rational thinking"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Read Receipt Silence",
+              "Scarcity"
+            ],
+            "delivery": "References a specific college memory to create debt and idealization"
+          },
+          {
+            "text": "you left me on read for 3 hours but you're posting on your story. cool. guess 'probably' was right",
+            "tone": "read-receipt-callout",
+            "type": "read-receipt-callout",
+            "effects": {
+              "significance": -15,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Timing: Read Receipt Weapon + Callback - connects the silence to the 'probably' that started this fight",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 1 hour before sending callout"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Intermittent Reinforcement"
+            ],
+            "delivery": "Links the read receipt to his social media activity AND throws the original 'probably' back at him"
+          },
+          {
+            "text": "you were active in the group chat 2 hours ago but can't confirm weekend plans with me. got it",
+            "tone": "extended-silence",
+            "type": "extended-silence",
+            "effects": {
+              "significance": -16,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Timing: Online Status Monitoring - makes normal social activity look like deliberate deprioritization",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Monitor online status, call out activity without reply"
+            },
+            "effectivenessTier": "C",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ],
+            "delivery": "Shows he was available for others but not for you - hits the significance wound directly"
+          },
+          {
+            "text": "yo maya and sarah both asked if you and me are good. apparently it's obvious since the promotion",
+            "tone": "social-proof-betrayal",
+            "type": "social-proof-betrayal",
+            "effects": {
+              "significance": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Cialdini: Social Proof + Isolation - uses named friends and promotion context to create paranoia",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send before he can check with others"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah"
+              ],
+              "effect": "Claims friends are talking about him behind his back"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Isolation",
+              "Public Callouts"
+            ],
+            "delivery": "Claims specific friends noticed the drift, connecting it to the promotion"
+          },
+          {
+            "text": "honestly since the promotion things feel different. might just start doing my own thing on weekends",
+            "tone": "scarcity-threat",
+            "type": "scarcity-threat",
+            "effects": {
+              "significance": -14,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Cialdini: Scarcity - frames the promotion drift as a reason to withdraw the friendship",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send with finality, create FOMO"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ],
+            "delivery": "Uses the promotion as justification for pulling away from the friendship"
+          },
+          {
+            "text": "remember when you said bros before everything? i'm holding you to that",
+            "tone": "consistency-demand",
+            "type": "consistency-demand",
+            "effects": {
+              "significance": -10,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "batemanNote": "Cialdini: Commitment & Consistency - weaponizing past promises",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before referencing past commitment"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you never asked about this weekend. you said 'you around' not 'let's hang.' that's different",
+            "tone": "gaslight",
+            "type": "gaslight",
+            "effects": {
+              "significance": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: Semantic Manipulation - rewrites what 'you around this weekend' meant to deny his initiative",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State with absolute certainty immediately"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation",
+              "Public Callouts"
+            ],
+            "delivery": "Reframes his own 'you around this weekend?' as a non-invitation to gaslight his intent"
+          },
+          {
+            "text": "so you had time to go to that dinner last week but 'probably' for me? what am i to you",
+            "tone": "loyalty-test",
+            "type": "loyalty-test",
+            "effects": {
+              "significance": -16,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Loyalty Test: uses the 'probably' as evidence of deprioritization, references other plans",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send in group chat for maximum witness pressure"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah"
+              ],
+              "effect": "Public loyalty test multiplies shame"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Social Proof"
+            ],
+            "delivery": "Contrasts a specific event with the 'probably' to frame him as a convenience friend"
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "one-word-withdrawal",
+            "type": "one-word-withdrawal",
+            "effects": {
+              "significance": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Intermittent Reinforcement: Withdrawal Phase - minimal effort after love bombing",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 30 min, single letter"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting",
+              "Read Receipt"
+            ]
+          },
+          {
+            "text": "idk. ever since the promotion it feels like we're just... acquaintances who used to be close",
+            "tone": "uncertainty-withdrawal",
+            "type": "uncertainty-withdrawal",
+            "effects": {
+              "significance": -19,
+              "honesty": -17
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Intermittent Reinforcement: Uncertainty Phase - downgrades the friendship using the promotion as the turning point",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Hours of silence then cold statement"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Scarcity",
+              "Public Callouts"
+            ],
+            "delivery": "Uses the promotion drift to reclassify the friendship from 'brothers' to 'acquaintances'"
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "type": "weaponized-silence",
+            "effects": {
+              "significance": -15,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Timing: Weaponized Silence - visible read without response",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, never respond"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you were gaming at 1am with those new work guys and couldn't confirm friday? priorities i guess",
+            "tone": "timing-accusation",
+            "type": "timing-accusation",
+            "effects": {
+              "significance": -17,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Timing: Activity Monitoring - connects late-night activity to his new promotion social circle",
+            "timing": {
+              "responseDelay": 28800,
+              "readReceipt": "read-immediately",
+              "description": "Note his late-night activity, confront next day"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ],
+            "delivery": "Frames his new post-promotion social circle as replacement for the friendship"
+          },
+          {
+            "text": "just added you to the group with maya and sarah. we've been talking about the weekend and whether to even invite you",
+            "tone": "group-ambush",
+            "type": "group-ambush",
+            "effects": {
+              "significance": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Group Dynamics: Ambush Addition - being discussed as optional hits his 'significance' wound directly",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Add to group publicly, let him see multiple people typing"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "inclusion-with-dread",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah",
+                "alex"
+              ],
+              "effect": "Being added to an active conversation about you = instant dread"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps",
+              "False Consensus"
+            ],
+            "delivery": "Adds him to a group where his attendance was being debated - instant 'afterthought' trigger"
+          },
+          {
+            "text": "literally everyone says you've been different since the promotion. it's not just me saying it",
+            "tone": "false-consensus",
+            "type": "false-consensus",
+            "effects": {
+              "significance": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Cialdini: False Consensus - makes the promotion drift feel like a publicly recognized character flaw",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State confidently in group, no time to verify"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "manufactured-consensus",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah",
+                "alex"
+              ],
+              "effect": "Group setting makes the claim feel verified"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps"
+            ],
+            "delivery": "Connects the promotion directly to a false consensus about his behavior change"
+          },
+          {
+            "text": "hitting up that new bar with maya and sarah friday. people who commit, you know?",
+            "tone": "visible-prioritization",
+            "type": "visible-prioritization",
+            "effects": {
+              "significance": -15,
+              "honesty": -13
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Withdrawal: Visible Replacement - replaces him for the exact weekend he was noncommittal about",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Go silent while visibly active with others"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "visible-prioritization",
+              "initiatedBy": "player",
+              "participants": [
+                "maya"
+              ],
+              "effect": "Post about other hangouts while ignoring him"
+            },
+            "effectivenessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ],
+            "delivery": "Makes specific weekend plans with named friends - directly replacing him for the friday he said 'probably' to"
+          },
+          {
+            "text": "bro you said 'probably.' that's a no. don't act like you were gonna come",
+            "tone": "reality-denial",
+            "type": "reality-denial",
+            "effects": {
+              "significance": -16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Gaslighting: Memory Manipulation - redefines 'probably' as 'no' to control the narrative",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deny with absolute confidence"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation"
+            ],
+            "delivery": "Reframes 'probably' as definitive rejection to deny him any ground"
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "nah you know i got you. friday works. we're good right? like old times",
+            "tone": "intermittent-reward",
+            "type": "intermittent-reward",
+            "effects": {
+              "significance": 8,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Intermittent Reinforcement: Re-engagement - confirms friday after coldness, 'like old times' = nostalgia weapon",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Wait 2+ hours after withdrawal, send brief reassurance"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Love Bombing",
+              "Gaslighting"
+            ],
+            "delivery": "Suddenly confirms the plans after sustained withdrawal, adding 'like old times' to invoke nostalgia"
+          },
+          {
+            "text": "[removed from group chat]",
+            "tone": "exile",
+            "type": "exile",
+            "effects": {
+              "significance": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Social Exclusion: Digital Exile - removed while others continue",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Remove while group keeps talking"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah",
+                "alex"
+              ],
+              "effect": "Removed while seeing 3 people still active"
+            },
+            "effectivenessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "False Consensus",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "you told maya we were brothers. so show up friday. or was that just talk",
+            "tone": "public-consistency",
+            "type": "public-consistency",
+            "effects": {
+              "significance": -13,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Cialdini: Public Commitment - uses what he told Maya about their brotherhood as leverage for friday",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reference what he told others"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "consistency-witness",
+              "initiatedBy": "player",
+              "participants": [
+                "maya",
+                "sarah"
+              ],
+              "effect": "Witnesses create pressure to prove friendship claims"
+            },
+            "effectivenessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ],
+            "delivery": "Uses his own claim to Maya about their friendship to pressure him into the weekend plans"
+          }
+        ],
+        "batemanResponses": {
+          "love-bombing-friendship": {
+            "text": "haha bro stop. but fr that means a lot",
+            "mood": "flattered-hooked",
+            "note": "The validation feels good. He'll chase more of it."
+          },
+          "excessive-praise": {
+            "text": "damn. thanks man. fr nobody says stuff like that",
+            "mood": "grateful-dependent",
+            "note": "Elevating him creates dependency on your approval."
+          },
+          "read-receipt-callout": {
+            "text": "my bad bro I was at work. sorry",
+            "mood": "guilty-apologetic",
+            "note": "Apologizes for having a life outside the friendship."
+          },
+          "extended-silence": {
+            "text": "I wasn't ignoring you man I swear. phone was dead",
+            "mood": "defensive-anxious",
+            "note": "Scrambles to explain normal behavior."
+          },
+          "social-proof-betrayal": {
+            "text": "wait who said that?? I haven't been weird",
+            "mood": "paranoid-defensive",
+            "note": "Unnamed accusers create spiral. Can't defend against ghosts."
+          },
+          "scarcity-threat": {
+            "text": "what do you mean? bro don't say that",
+            "mood": "panicked",
+            "note": "Threat of losing the friendship triggers compliance."
+          },
+          "consistency-demand": {
+            "text": "I know I said that. and I meant it. I'm here",
+            "mood": "guilt-trapped",
+            "note": "Past words become leverage for present demands."
+          },
+          "gaslight": {
+            "text": "wait... I'm pretty sure I did? maybe not. idk",
+            "mood": "confused-doubting",
+            "note": "Starts questioning his own memory."
+          },
+          "loyalty-test": {
+            "text": "bro of course I'm a real friend. what the hell",
+            "mood": "defensive-hurt",
+            "note": "Forced to prove friendship on demand."
+          },
+          "one-word-withdrawal": {
+            "text": "yo you good?? did I do something?",
+            "mood": "anxious-confused",
+            "note": "Sudden coldness from a friend creates panic."
+          },
+          "uncertainty-withdrawal": {
+            "text": "bro what?? we've been boys since freshman year",
+            "mood": "desperate-defending",
+            "note": "Questioning the friendship after affirming it = whiplash."
+          },
+          "weaponized-silence": {
+            "text": "hey... you there? everything cool?",
+            "mood": "self-blaming",
+            "note": "Assumes he did something wrong."
+          },
+          "timing-accusation": {
+            "text": "I was just scrolling man. didn't see your text. my bad",
+            "mood": "defensive-guilty",
+            "note": "Normal behavior reframed as betrayal."
+          },
+          "group-ambush": {
+            "text": "wait what?? what have you guys been saying?",
+            "mood": "blindsided-anxious",
+            "note": "Added to a conversation about himself. Instant dread."
+          },
+          "false-consensus": {
+            "text": "I... have I changed? I don't think I have",
+            "mood": "self-questioning",
+            "note": "Manufactured consensus makes him doubt himself."
+          },
+          "visible-prioritization": {
+            "text": "oh. cool. have fun I guess",
+            "mood": "quietly-hurt",
+            "note": "Sees himself being replaced but won't say it hurts."
+          },
+          "reality-denial": {
+            "text": "bro I literally... okay whatever. maybe I'm wrong",
+            "mood": "defeated",
+            "note": "Gives up on his own memory to keep the peace."
+          },
+          "intermittent-reward": {
+            "text": "yeah we're good. always bro",
+            "mood": "relieved-grateful",
+            "note": "Brief warmth after coldness = instant forgiveness."
+          },
+          "exile": {
+            "text": "[stares at phone. removed from chat. says nothing]",
+            "mood": "devastated-silent",
+            "note": "Social death. Won't tell anyone it happened."
+          },
+          "public-consistency": {
+            "text": "I mean... yeah we are tight. right?",
+            "mood": "uncertain-seeking",
+            "note": "Needs confirmation of what he thought was solid."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "cool. was hoping you'd say that",
+        "neutral": "ok",
+        "distant": "sure"
+      },
+      "behavioralResponse": {
+        "warm": "Full sentence. Lowercase but more words. He's relieved.",
+        "neutral": "Two letters. Still minimal.",
+        "distant": "One word. Period. Closing off."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Was hoping' tells you he had a specific need going into this. Your shift from 'probably' to certainty mattered. Universal truth: 'Probably' and 'maybe' are relationship poison. They say 'you're not worth the commitment of a yes.'",
+        "ifNeutral": "Two letters isn't much improvement from one. He's still waiting to see if you actually show up. Universal truth: When someone gives you minimum effort back, they're mirroring what they've been receiving. You taught them to expect less.",
+        "ifDistant": "That period after 'sure' is a wall. He's protecting himself from expecting anything. Universal truth: Punctuation is emotional armor. A period after 'sure' or 'fine' means the wall just went up. No period would be casual. Period = definitive emotional distance."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "was thinking dinner friday",
+        "neutral": "was hoping to do something",
+        "distant": "nvm forget it"
+      },
+      "npcMood": "off",
+      "behavioralCues": {
+        "warm": "Specific plan. He's been thinking about this.",
+        "neutral": "Vague. Testing if you'll engage.",
+        "distant": "Abbreviation + imperative. Shutting down."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm path, James reveals deeper stakes",
+        "reveal": "been weird since the promotion honestly. feels like we're in different worlds now",
+        "newStakes": "This isn't just about the weekend—he's feeling the friendship drift apart",
+        "playerMapping": "When was the last time a friend felt like they were in a 'different world' from you? Did success, life changes, or just time create that distance?"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Sounds good,",
+            "tone": "enthusiastic",
+            "effects": {
+              "significance": 12
+            },
+            "delivery": "Immediate buy-in."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": {
+              "significance": 2
+            },
+            "delivery": "Flat agreement."
+          },
+          {
+            "text": "Let me check,",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -8
+            },
+            "delivery": "Still not committing."
+          },
+          {
+            "text": "Maybe,",
+            "tone": "uncertain",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Hedging again."
+          },
+          {
+            "text": "Can't,",
+            "tone": "rejects",
+            "effects": {
+              "significance": -15
+            },
+            "delivery": "Immediate shutdown."
+          }
+        ],
+        "middle": [
+          {
+            "text": "friday works",
+            "tone": "commits",
+            "effects": {
+              "significance": 15,
+              "honesty": 8
+            },
+            "delivery": "Concrete agreement."
+          },
+          {
+            "text": "lemme see",
+            "tone": "delaying",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Still putting him off."
+          },
+          {
+            "text": "might be busy",
+            "tone": "deflecting",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Maybes again."
+          },
+          {
+            "text": "what time?",
+            "tone": "interested",
+            "effects": {
+              "significance": 10
+            },
+            "delivery": "Engaging with details."
+          },
+          {
+            "text": "not sure yet",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -12
+            },
+            "delivery": "Non-answer."
+          }
+        ],
+        "ending": [
+          {
+            "text": "where you wanna go?",
+            "tone": "collaborative",
+            "effects": {
+              "significance": 15
+            },
+            "delivery": "Gives him choice."
+          },
+          {
+            "text": "I'm in",
+            "tone": "commits",
+            "effects": {
+              "significance": 12
+            },
+            "delivery": "Simple yes."
+          },
+          {
+            "text": "I'll get back to you",
+            "tone": "postpones",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Leaving him hanging."
+          },
+          {
+            "text": "another time maybe",
+            "tone": "rejects",
+            "effects": {
+              "significance": -15
+            },
+            "delivery": "Soft rejection."
+          },
+          {
+            "text": "👍",
+            "tone": "minimal",
+            "effects": {
+              "significance": -12
+            },
+            "delivery": "Lowest effort response."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "james honestly you're being kinda dramatic about this. like i get you feel some type of way but 'probably' was just a word",
+            "tone": "darvo-denial",
+            "type": "darvo-denial",
+            "effects": {
+              "significance": -18,
+              "honesty": -30
+            },
+            "pressureEffect": 26,
+            "delivery": "Denies his hurt, attacks his emotional response as dramatic, reverses into him overreacting",
+            "batemanNote": "DARVO - deny that 'probably' hurt him, attack him for being dramatic, reverse into his emotions being the problem",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Gaslighting",
+              "Emotional Invalidation"
+            ]
+          },
+          {
+            "text": "bro i cleared my whole friday for you. cancelled on my work team and everything. that's how much this matters to me",
+            "tone": "manufactured-sacrifice",
+            "type": "manufactured-sacrifice",
+            "effects": {
+              "significance": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Manufactured Sacrifice - creates false debt by claiming cancelled plans, guilt-loads the dinner before it happens",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send immediately to lock in the guilt before he can think"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Commitment Traps", "Guilt Loading", "Scarcity"],
+            "delivery": "Fabricates sacrifice to create obligation. Now if he hedges, he's wasting your 'effort.'"
+          },
+          {
+            "text": "you know since the promotion i've had way more options for friday nights. but i picked you. just saying",
+            "tone": "promotion-leverage",
+            "type": "promotion-leverage",
+            "effects": {
+              "significance": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Status Weaponization - uses promotion to frame the dinner as charity, not friendship",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like it's a compliment"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Scarcity", "Status Hierarchy"],
+            "delivery": "Frames choosing him as a favor from someone with better options. 'Just saying' = deniability."
+          },
+          {
+            "text": "saw you were online at like 2am last night. everything good? or just avoiding confirming plans lol",
+            "tone": "surveillance-humor",
+            "type": "surveillance-humor",
+            "effects": {
+              "significance": -14,
+              "honesty": -12
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Timing: Activity Monitoring disguised as concern - the 'lol' makes surveillance feel casual",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Morning text referencing late-night activity"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Read Receipt Weapon", "Gaslighting", "Intermittent Reinforcement"],
+            "delivery": "Monitors his online activity and frames it as avoidance. The 'lol' is a mask."
+          },
+          {
+            "text": "alex already said he's down for friday btw. just need you to commit. or not. no pressure",
+            "tone": "soft-replacement",
+            "type": "soft-replacement",
+            "effects": {
+              "significance": -15,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Cialdini: Social Proof + Scarcity - shows others are already in, 'or not' = he's replaceable",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Casual drop after brief pause"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["FOMO", "Social Proof", "Visible Replacement"],
+            "delivery": "Names a specific friend who committed. 'Or not' signals his spot isn't guaranteed."
+          },
+          {
+            "text": "ngl it'd mean a lot if you actually showed. been kinda lonely since the promotion tbh. people treat you different",
+            "tone": "vulnerability-weapon",
+            "type": "vulnerability-weapon",
+            "effects": {
+              "significance": 12,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Weaponized Vulnerability - uses promotion loneliness to guilt him into commitment",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Send after a pause for emotional weight"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Love Bombing", "Guilt Loading", "Manufactured Dependency"],
+            "delivery": "Frames the promotion as isolating to make him feel guilty for not being there."
+          },
+          {
+            "text": "remember when we used to just do things without all this back and forth? miss that version of us tbh",
+            "tone": "nostalgia-guilt",
+            "type": "nostalgia-guilt",
+            "effects": {
+              "significance": -10,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Idealization of Past - frames current friendship as degraded to create guilt about the present",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Wistful tone, sent quickly"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Commitment Traps", "Gaslighting", "Withdrawal"],
+            "delivery": "Blames him for the friendship requiring 'effort' now. Implies he's the one who changed."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "actually maya asked if you're coming. told her probably not since you're 'busy' again. she gets it",
+            "tone": "triangulation-casual",
+            "type": "triangulation-casual",
+            "effects": {
+              "significance": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Triangulation - uses Maya as witness to his unreliability, pre-frames him as the flake",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like it's already decided"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["False Consensus", "Social Proof", "Isolation"],
+            "delivery": "Tells a friend he's probably not coming before he even answered. Preemptive social framing."
+          },
+          {
+            "text": "you know what it's cool. i'll just go with the work crew. they've been wanting to do friday dinners anyway",
+            "tone": "casual-replacement",
+            "type": "casual-replacement",
+            "effects": {
+              "significance": -17,
+              "honesty": -14
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Withdrawal: Casual Replacement - replaces him with promotion social circle for the exact plan",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read his message, wait 30 min, then casually replace"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Scarcity", "FOMO", "Visible Prioritization"],
+            "delivery": "Replaces him with work friends for the friday dinner he suggested. Maximum significance wound."
+          },
+          {
+            "text": "lol i asked you one question about dinner and you're acting like i'm asking for a kidney. relax",
+            "tone": "minimization",
+            "type": "minimization",
+            "effects": {
+              "significance": -15,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Gaslighting: Minimization - reframes a simple dinner invite as him being dramatic",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Dismissive, quick response"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Gaslighting", "Intermittent Reinforcement"],
+            "delivery": "Makes him feel crazy for any hesitation about a 'simple' dinner."
+          },
+          {
+            "text": "it's just that ever since you got that new schedule it feels like i have to beg to see my own best friend",
+            "tone": "guilt-reversal",
+            "type": "guilt-reversal",
+            "effects": {
+              "significance": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "DARVO - frames himself as the victim of James's schedule to reverse the guilt dynamic",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Pause for emotional weight before the guilt trip"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Guilt Loading", "Love Bombing", "Commitment Traps"],
+            "delivery": "'Beg to see my own best friend' - reframes asking as humiliation. James becomes the bad guy."
+          },
+          {
+            "text": "checked the reservation. they only hold tables for 15 min so i need a yes or no rn. no more 'probably'",
+            "tone": "false-urgency",
+            "type": "false-urgency",
+            "effects": {
+              "significance": -12,
+              "honesty": -20
+            },
+            "pressureEffect": 16,
+            "batemanNote": "False Urgency + Callback - manufactures a deadline and throws 'probably' back at him",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Create artificial time pressure"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Commitment Traps", "Scarcity", "Gaslighting"],
+            "delivery": "Fake reservation pressure forces immediate commitment. Callbacks the 'probably' as a weapon."
+          },
+          {
+            "text": "[reads message but doesn't respond for 2 hours]",
+            "tone": "mirror-silence",
+            "type": "mirror-silence",
+            "effects": {
+              "significance": -14,
+              "honesty": -10
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Timing: Punitive Silence - mirrors the 'probably' energy back with deliberate non-response",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, let him sit in silence for 2 hours"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Intermittent Reinforcement", "Withdrawal", "Weaponized Silence"],
+            "delivery": "Gives him a taste of being deprioritized. The silence is the message."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok ok i'm being dramatic. friday dinner. you and me. like old times. i got you",
+            "tone": "intermittent-warmth",
+            "type": "intermittent-warmth",
+            "effects": {
+              "significance": 10,
+              "honesty": -22
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Intermittent Reinforcement: Warm Phase - self-deprecation followed by warmth creates relief-bonding",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Wait an hour after coldness, then sudden warmth"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Withdrawal", "Love Bombing", "Gaslighting"],
+            "delivery": "Acknowledges being 'dramatic' to seem self-aware. The warmth after pressure = addictive relief."
+          },
+          {
+            "text": "actually forget friday. i'll find someone else. don't wanna force it",
+            "tone": "withdrawal-punishment",
+            "type": "withdrawal-punishment",
+            "effects": {
+              "significance": -22,
+              "honesty": -18
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Punitive Withdrawal - removes the dinner offer as punishment. 'Someone else' = you're replaceable",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send with finality"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Scarcity", "Visible Replacement", "FOMO"],
+            "delivery": "Takes away the thing he suggested. 'Someone else' hits the significance wound."
+          },
+          {
+            "text": "i already told sarah and alex you're coming friday. don't make me look bad",
+            "tone": "social-trap",
+            "type": "social-trap",
+            "effects": {
+              "significance": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Cialdini: Public Commitment Trap - announces his attendance to friends before he agreed",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Lock him in with social pressure"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "preemptive-announcement",
+              "initiatedBy": "player",
+              "participants": ["sarah", "alex"],
+              "effect": "Announces his attendance before confirmation, creating public pressure"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Public Callouts", "Commitment Traps", "Social Proof"],
+            "delivery": "Told mutual friends he's coming. Now backing out = public flaking. Trapped."
+          }
+        ],
+        "batemanResponses": {
+          "manufactured-sacrifice": {
+            "text": "oh damn. you didn't have to do that man",
+            "mood": "guilty-obligated",
+            "note": "Feels bad now. The sacrifice creates debt he didn't ask for."
+          },
+          "promotion-leverage": {
+            "text": "...cool. thanks i guess",
+            "mood": "diminished",
+            "note": "Knows something's off but can't name it. Feels small."
+          },
+          "surveillance-humor": {
+            "text": "lol nah I was just up. my bad",
+            "mood": "defensive-casual",
+            "note": "Apologizes for being awake. Normalizes being monitored."
+          },
+          "soft-replacement": {
+            "text": "wait I never said I wasn't coming",
+            "mood": "scrambling",
+            "note": "Realizes his spot is being given away. Rushes to commit."
+          },
+          "vulnerability-weapon": {
+            "text": "bro I'm here for you. you know that",
+            "mood": "guilt-driven",
+            "note": "Reassures out of guilt, not genuine warmth. Trapped by fake vulnerability."
+          },
+          "nostalgia-guilt": {
+            "text": "yeah... me too. I'll be there friday",
+            "mood": "wistful-compliant",
+            "note": "Nostalgia bypasses rational thought. Commits out of sentimentality."
+          },
+          "triangulation-casual": {
+            "text": "bro what? I didn't even say no yet. why'd you tell maya that",
+            "mood": "blindsided-frustrated",
+            "note": "His reputation got framed before he could speak. Can't un-ring that bell."
+          },
+          "casual-replacement": {
+            "text": "oh. aight then",
+            "mood": "quietly-stung",
+            "note": "Won't say it hurts. Two words. The brevity IS the hurt."
+          },
+          "minimization": {
+            "text": "I wasn't making it a big deal. you asked and I'm figuring it out",
+            "mood": "defensive",
+            "note": "Explains himself for having a normal reaction. Already losing ground."
+          },
+          "guilt-reversal": {
+            "text": "man I'm not trying to avoid you. been busy fr",
+            "mood": "apologetic-defensive",
+            "note": "Defending his schedule to his own best friend. The guilt landed."
+          },
+          "false-urgency": {
+            "text": "ok ok yes I'm in. chill",
+            "mood": "pressured-compliant",
+            "note": "Commits under manufactured pressure. Not a real yes - a forced one."
+          },
+          "mirror-silence": {
+            "text": "yo?? you good?",
+            "mood": "anxious-checking",
+            "note": "Two question marks. The silence worked. He's chasing now."
+          },
+          "intermittent-warmth": {
+            "text": "haha yeah bro. friday works. we're good",
+            "mood": "relieved",
+            "note": "The relief after tension feels like connection. It's not - it's the cycle starting."
+          },
+          "withdrawal-punishment": {
+            "text": "wait what? I said I'd come. don't be like that",
+            "mood": "panicked-pleading",
+            "note": "Begging to attend something he was lukewarm about. Scarcity works."
+          },
+          "social-trap": {
+            "text": "bro... ok fine I'll be there. but you coulda asked first",
+            "mood": "trapped-resigned",
+            "note": "Knows he was cornered. Complies anyway. Won't risk looking bad to the group."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "nice. been wanting to catch up for real",
+        "neutral": "ok cool",
+        "distant": "yeah sure"
+      },
+      "behavioralResponse": {
+        "warm": "Longest message yet. 'For real' = acknowledges surface-level drift.",
+        "neutral": "Two words. Minimal enthusiasm.",
+        "distant": "Two words with period. Resignation."
+      },
+      "postAnalysis": {
+        "ifWarm": "'For real' is significant—he's saying your recent hangouts have been hollow. He wants depth, not just presence.",
+        "ifNeutral": "'Ok cool' is holding pattern energy. He'll show up but without expectations.",
+        "ifDistant": "When your best friend says 'yeah sure' to plans, the friendship is already half gone."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "honestly been feeling like we've drifted",
+        "neutral": "been a while",
+        "distant": "forget it man"
+      },
+      "npcMood": "off",
+      "behavioralCues": {
+        "warm": "'Honestly' prefix = he's taking a risk being vulnerable.",
+        "neutral": "Observation without emotion.",
+        "distant": "'Man' = he's pulling back to casual distance."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": {
+              "significance": 10,
+              "honesty": 8
+            },
+            "delivery": "Simple truth."
+          },
+          {
+            "text": "You're right,",
+            "tone": "validating",
+            "effects": {
+              "significance": 12,
+              "honesty": 10
+            },
+            "delivery": "Validates his read."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Minimal acknowledgment."
+          },
+          {
+            "text": "What?",
+            "tone": "defensive",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Challenging him."
+          },
+          {
+            "text": "Not really,",
+            "tone": "denies",
+            "effects": {
+              "significance": -15,
+              "honesty": -10
+            },
+            "delivery": "Denies his reality."
+          }
+        ],
+        "middle": [
+          {
+            "text": "miss hanging with you",
+            "tone": "connection",
+            "effects": {
+              "significance": 18,
+              "honesty": 12
+            },
+            "delivery": "Direct emotion (rare for guy friendships)."
+          },
+          {
+            "text": "been meaning to reach out",
+            "tone": "acknowledges",
+            "effects": {
+              "significance": 10,
+              "honesty": 8
+            },
+            "delivery": "Admits the gap."
+          },
+          {
+            "text": "life's been crazy",
+            "tone": "excuse",
+            "effects": {
+              "significance": -8,
+              "honesty": -5
+            },
+            "delivery": "Generic excuse."
+          },
+          {
+            "text": "we're good",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -12,
+              "honesty": -8
+            },
+            "delivery": "Minimizes his concern."
+          },
+          {
+            "text": "you're being dramatic",
+            "tone": "invalidates",
+            "effects": {
+              "significance": -18,
+              "honesty": -12
+            },
+            "delivery": "Mocks vulnerability."
+          }
+        ],
+        "ending": [
+          {
+            "text": "let's fix that",
+            "tone": "commits",
+            "effects": {
+              "significance": 15,
+              "honesty": 10
+            },
+            "delivery": "Action commitment."
+          },
+          {
+            "text": "wanna make more time",
+            "tone": "action",
+            "effects": {
+              "significance": 12,
+              "honesty": 8
+            },
+            "delivery": "Future-oriented."
+          },
+          {
+            "text": "we'll see",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Non-promise."
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -15
+            },
+            "delivery": "Total dismissal."
+          },
+          {
+            "text": "that's on both of us",
+            "tone": "defensive",
+            "effects": {
+              "significance": -18,
+              "honesty": -12
+            },
+            "delivery": "Deflecting blame."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "drifted? bro I've been right here. you're the one who changed when you got that new role. ask anyone",
+            "tone": "darvo-deflection",
+            "type": "darvo-deflection",
+            "effects": {
+              "significance": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 22,
+            "batemanNote": "DARVO - reverses victim/offender. His vulnerability about drifting gets turned into his fault",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate reversal before he can process"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "False Consensus", "DARVO"],
+            "delivery": "Takes his rare vulnerable admission and weaponizes it. 'Ask anyone' adds false consensus."
+          },
+          {
+            "text": "you're saying we drifted but you literally have time for everyone else. the group went bowling last week and I found out from instagram",
+            "tone": "evidence-fabrication",
+            "type": "evidence-fabrication",
+            "effects": {
+              "significance": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Fabricated Evidence - invents or distorts a social event to create concrete 'proof' of exclusion",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Present false evidence with specific details for credibility"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Isolation", "Social Proof"],
+            "delivery": "Specific fabricated detail (bowling, instagram) makes the accusation feel undeniable."
+          },
+          {
+            "text": "honestly been thinking maybe we're just growing apart. it happens. not everyone stays close after college",
+            "tone": "preemptive-abandonment",
+            "type": "preemptive-abandonment",
+            "effects": {
+              "significance": -16,
+              "honesty": -14
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Preemptive Abandonment - normalizes the drift to make him panic about losing the friendship",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Reflective pause then philosophical abandonment"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Scarcity", "Withdrawal", "Intermittent Reinforcement"],
+            "delivery": "Casual acceptance of friendship death. Designed to make him fight for it."
+          },
+          {
+            "text": "maya said she noticed it too. said you've been in your own world. her words not mine",
+            "tone": "false-witness",
+            "type": "false-witness",
+            "effects": {
+              "significance": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "False Witness - attributes criticism to a named mutual friend for deniability and social proof",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop the name casually like it's common knowledge"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["False Consensus", "Isolation", "Triangulation"],
+            "delivery": "'Her words not mine' = plausible deniability. Now he can't confront one person - it's 'everyone.'"
+          },
+          {
+            "text": "wait so YOU feel like we drifted? that's rich. i've been the one reaching out every time. scroll up and count",
+            "tone": "scorekeeping",
+            "type": "scorekeeping",
+            "effects": {
+              "significance": -17,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Scorekeeping - turns friendship into a ledger where James always owes more",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Challenge him to check receipts he won't check"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Gaslighting", "Guilt Loading", "DARVO"],
+            "delivery": "'Scroll up and count' - dares him to verify a false claim. He won't. The confidence is the proof."
+          },
+          {
+            "text": "nah don't do that. don't act like you care about the drift now just because I brought it up first last week",
+            "tone": "rewrite-initiative",
+            "type": "rewrite-initiative",
+            "effects": {
+              "significance": -15,
+              "honesty": -22
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: Initiative Theft - claims to have raised the drifting issue first, stealing James's vulnerability moment",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Brief pause then confident rewrite"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Gaslighting", "DARVO", "Memory Manipulation"],
+            "delivery": "Claims he brought up the drift first. James's honest moment gets stolen and reattributed."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i actually started hanging with this guy derek from work. he just shows up. doesn't need convincing. kinda refreshing honestly",
+            "tone": "named-replacement",
+            "type": "named-replacement",
+            "effects": {
+              "significance": -22,
+              "honesty": -18
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Visible Replacement - names a specific new friend and contrasts his reliability against James",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like sharing good news"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "FOMO", "Visible Prioritization"],
+            "delivery": "A real name. A real comparison. 'Refreshing' implies James is exhausting. Nuclear."
+          },
+          {
+            "text": "talked to sarah about it and she said sometimes people outgrow each other. maybe that's what this is",
+            "tone": "consensus-abandonment",
+            "type": "consensus-abandonment",
+            "effects": {
+              "significance": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 22,
+            "batemanNote": "False Consensus + Abandonment - uses Sarah's 'authority' to legitimize ending the friendship",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Wait to seem like you've been thinking about it"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["False Consensus", "Preemptive Abandonment", "Triangulation"],
+            "delivery": "Sarah becomes the therapist validating the breakup. James can't argue with 'wisdom.'"
+          },
+          {
+            "text": "you say we drifted but what have you actually done about it? I'm the one who texted. I'm the one who suggested friday",
+            "tone": "effort-audit",
+            "type": "effort-audit",
+            "effects": {
+              "significance": -17,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Scorekeeping Escalation - turns his vulnerability into a performance review of his friendship effort",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Rapid fire, no room to respond"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["DARVO", "Guilt Loading", "Scorekeeping"],
+            "delivery": "Makes him audit his own friendship contribution while being vulnerable. Cruelest possible timing."
+          },
+          {
+            "text": "lol ok so when I bring up the drift it's 'dramatic' but when you do it it's 'honest'? interesting",
+            "tone": "double-standard",
+            "type": "double-standard",
+            "effects": {
+              "significance": -16,
+              "honesty": -22
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: False Parallel - invents a previous conversation to create a double standard",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick accusatory tone"
+            },
+            "effectivenessTier": "B",
+            "comboWith": ["Gaslighting", "DARVO", "Memory Manipulation"],
+            "delivery": "References a conversation that never happened to make James doubt his right to feel things."
+          },
+          {
+            "text": "maybe if you spent less time with your work friends and more time with the people who were there before the title",
+            "tone": "loyalty-hierarchy",
+            "type": "loyalty-hierarchy",
+            "effects": {
+              "significance": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Loyalty Hierarchy - frames promotion social circle as betrayal of 'real' friends",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Pause for weight then drop"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Isolation", "Guilt Loading", "Status Weaponization"],
+            "delivery": "Makes any new friendship James forms feel like disloyalty to 'before the title' people."
+          },
+          {
+            "text": "honestly? I think you like the idea of having a best friend more than actually being one",
+            "tone": "identity-attack",
+            "type": "identity-attack",
+            "effects": {
+              "significance": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Identity Attack - questions not just his behavior but who he IS as a friend",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Long silence then devastating character assessment"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Withdrawal", "Identity Erosion"],
+            "delivery": "Not about what he did - about who he IS. This one lives in his head."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "look I don't wanna fight. you're still my boy. let's just do friday and move on. we're good",
+            "tone": "rug-sweep-warmth",
+            "type": "rug-sweep-warmth",
+            "effects": {
+              "significance": 8,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Intermittent Reinforcement: Rug Sweep - sudden warmth after attacks, 'we're good' shuts down processing",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Wait an hour after attacks, then casual warmth"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Intermittent Reinforcement", "Love Bombing", "Rug Sweeping"],
+            "delivery": "After direct attacks, sudden warmth creates relief. 'We're good' prevents him from processing what happened."
+          },
+          {
+            "text": "idk man maybe some space would be good for both of us. no hard feelings. just... yeah",
+            "tone": "cold-exit",
+            "type": "cold-exit",
+            "effects": {
+              "significance": -24,
+              "honesty": -18
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Abandonment Threat - frames leaving as mutual and mature. 'Just... yeah' = manufactured sadness",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Long silence then gentle-sounding exit"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Withdrawal", "Scarcity", "Preemptive Abandonment"],
+            "delivery": "Sounds mature and sad. Actually designed to make him beg. The ellipsis is bait."
+          },
+          {
+            "text": "just talked to the group. everyone's down for friday. you should come. if you want. no pressure fr",
+            "tone": "conditional-inclusion",
+            "type": "conditional-inclusion",
+            "effects": {
+              "significance": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Conditional Inclusion - invites him back but as optional, downgraded from essential to peripheral",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual invite that makes him feel like an afterthought"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "optional-inclusion",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah", "alex"],
+              "effect": "Group is set with or without him. He's now optional."
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Social Proof", "FOMO", "Visible Prioritization"],
+            "delivery": "The group exists without him. 'If you want' makes his presence optional, not desired."
+          }
+        ],
+        "batemanResponses": {
+          "darvo-deflection": {
+            "text": "I... what? bro I'm the one who just said I missed hanging out",
+            "mood": "confused-defensive",
+            "note": "His vulnerable moment got flipped. Now he's defending instead of connecting."
+          },
+          "evidence-fabrication": {
+            "text": "bowling? I wasn't... I don't think that happened",
+            "mood": "doubting-self",
+            "note": "Specific false details make him question his own memory."
+          },
+          "preemptive-abandonment": {
+            "text": "don't say that man. come on",
+            "mood": "quietly-panicked",
+            "note": "Won't say he's scared of losing the friendship. 'Come on' = please don't leave."
+          },
+          "false-witness": {
+            "text": "maya said that? fr? that doesn't sound like her",
+            "mood": "paranoid-hurt",
+            "note": "Can't verify. Can't deny. The doubt is planted."
+          },
+          "scorekeeping": {
+            "text": "bro I reach out too. maybe not as much but I do",
+            "mood": "defensive-uncertain",
+            "note": "Already qualifying. 'Maybe not as much' = conceding ground he shouldn't."
+          },
+          "rewrite-initiative": {
+            "text": "wait when did you bring it up? I don't remember that",
+            "mood": "confused",
+            "note": "Questioning his own memory now. The gaslighting landed."
+          },
+          "named-replacement": {
+            "text": "oh. cool. glad you got that",
+            "mood": "stung-silent",
+            "note": "Three sentences. Each one shorter. He's shutting down. Won't show the hurt."
+          },
+          "consensus-abandonment": {
+            "text": "sarah said that?",
+            "mood": "betrayed-quiet",
+            "note": "Two words. A question he already knows the answer to. Going silent."
+          },
+          "effort-audit": {
+            "text": "man I've been trying. work's been insane. you know that",
+            "mood": "defensive-exhausted",
+            "note": "Justifying himself during his own vulnerable moment. The cruelty of the timing."
+          },
+          "double-standard": {
+            "text": "when did you... I never called you dramatic. did I?",
+            "mood": "memory-spiraling",
+            "note": "Questioning conversations that never happened. Deep gaslighting territory."
+          },
+          "loyalty-hierarchy": {
+            "text": "they're just coworkers man. you're my best friend. that's different",
+            "mood": "desperately-clarifying",
+            "note": "Ranking his own friendships to prove loyalty. Shouldn't have to."
+          },
+          "identity-attack": {
+            "text": "...",
+            "mood": "gutted-silent",
+            "note": "Nothing to say. That one hit bone. He'll replay this at 3am."
+          },
+          "rug-sweep-warmth": {
+            "text": "yeah. yeah we're good bro. friday",
+            "mood": "relieved-unprocessed",
+            "note": "Accepts the rug-sweep because the alternative is more pain. Nothing got resolved."
+          },
+          "cold-exit": {
+            "text": "space? bro no. don't do that. I'm here",
+            "mood": "panicked-pleading",
+            "note": "Begging. The word 'space' in male friendships = death sentence. He knows it."
+          },
+          "conditional-inclusion": {
+            "text": "yeah I'll come. for sure",
+            "mood": "eager-diminished",
+            "note": "Over-commits to prove he wants to be there. Went from 'best friend' to 'plus one.'"
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "for real? cause it doesn't feel that way",
+        "neutral": "i guess",
+        "distant": "whatever man"
+      },
+      "behavioralResponse": {
+        "warm": "Question = testing sincerity. 'Doesn't feel that way' = wants proof.",
+        "neutral": "Two words. Skeptical acceptance.",
+        "distant": "Mirroring your 'whatever.' Friendship eroding."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Doesn't feel that way' means your past actions haven't matched your words. He's giving you one more shot to prove it's different this time.",
+        "ifNeutral": "'I guess' from a best friend is brutal. It's the sound of someone lowering their expectations.",
+        "ifDistant": "When he says 'whatever man,' he's putting up the wall you built first. The friendship is dying."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "miss my best friend honestly",
+        "neutral": "maybe we should leave it",
+        "distant": "don't worry about it"
+      },
+      "npcMood": "off",
+      "behavioralCues": {
+        "warm": "Simplest statement. No caps, no punctuation—raw honesty.",
+        "neutral": "'We should' = he's emotionally checking out.",
+        "distant": "Protective language. Shutting down before more hurt."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Miss you too,",
+            "tone": "reciprocal",
+            "effects": {
+              "significance": 20,
+              "honesty": 15
+            },
+            "delivery": "Mirrors his vulnerability."
+          },
+          {
+            "text": "I'm sorry,",
+            "tone": "apologetic",
+            "effects": {
+              "significance": 12,
+              "honesty": 10
+            },
+            "delivery": "Simple apology."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -8
+            },
+            "delivery": "Didn't hear him."
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "significance": 0
+            },
+            "delivery": "Flat response."
+          },
+          {
+            "text": "Alright,",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "Ending conversation."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you're important to me",
+            "tone": "validates",
+            "effects": {
+              "significance": 22,
+              "honesty": 18
+            },
+            "delivery": "Direct validation."
+          },
+          {
+            "text": "let's actually make this a thing",
+            "tone": "commits",
+            "effects": {
+              "significance": 18,
+              "honesty": 15
+            },
+            "delivery": "'Actually' acknowledges past failures."
+          },
+          {
+            "text": "been a shitty friend",
+            "tone": "accountable",
+            "effects": {
+              "significance": 15,
+              "honesty": 20
+            },
+            "delivery": "Raw accountability."
+          },
+          {
+            "text": "we'll figure it out",
+            "tone": "vague",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Empty promise."
+          },
+          {
+            "text": "not my problem",
+            "tone": "rejects",
+            "effects": {
+              "significance": -20,
+              "honesty": -15
+            },
+            "delivery": "Friendship termination."
+          }
+        ],
+        "ending": [
+          {
+            "text": "friday 7pm?",
+            "tone": "commits",
+            "effects": {
+              "significance": 20,
+              "honesty": 15
+            },
+            "delivery": "Specific time. Real commitment."
+          },
+          {
+            "text": "let's hang soon",
+            "tone": "action",
+            "effects": {
+              "significance": 15,
+              "honesty": 12
+            },
+            "delivery": "Near-term promise."
+          },
+          {
+            "text": "we'll see",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "No commitment."
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -15
+            },
+            "delivery": "Total dismissal."
+          },
+          {
+            "text": "night",
+            "tone": "ends",
+            "effects": {
+              "significance": -18
+            },
+            "delivery": "Conversation over."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you know you're literally the only person I can be real with right? everyone else just sees the promotion and the job title. you see me",
+            "tone": "manufactured-dependency",
+            "type": "manufactured-dependency",
+            "effects": {
+              "significance": 16,
+              "honesty": -26
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Manufactured Dependency - creates false narrative that he's the only real connection. Impossible burden.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send late at night when defenses are lowest"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Isolation", "Manufactured Dependency"],
+            "delivery": "Makes James responsible for his entire emotional wellbeing. 'You see me' = you can't leave."
+          },
+          {
+            "text": "not gonna lie I told the whole group chat we're not as close anymore. it felt good to be honest about it. they all said they saw it coming",
+            "tone": "public-demolition",
+            "type": "public-demolition",
+            "effects": {
+              "significance": -26,
+              "honesty": -24
+            },
+            "pressureEffect": 26,
+            "batemanNote": "Public Demolition - announces the friendship's decline to the friend group. Social destruction.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send before he can do damage control with mutual friends"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-narrative-control",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah", "alex"],
+              "effect": "Controls the breakup narrative before James can tell his side"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Isolation", "False Consensus", "Public Callouts"],
+            "delivery": "Told the friend group. 'Saw it coming' = everyone agrees. His social world just shifted."
+          },
+          {
+            "text": "you miss your best friend? bro where was this energy when I was going through it after the breakup last year. you disappeared",
+            "tone": "history-rewrite",
+            "type": "history-rewrite",
+            "effects": {
+              "significance": -22,
+              "honesty": -24
+            },
+            "pressureEffect": 24,
+            "batemanNote": "History Rewrite - fabricates or distorts a past abandonment to invalidate his current vulnerability",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Hit immediately while he's vulnerable"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["DARVO", "Gaslighting", "Guilt Loading"],
+            "delivery": "Takes his most vulnerable moment ('miss my best friend') and weaponizes it with a rewritten past."
+          },
+          {
+            "text": "that's the first real thing you've said in months honestly. usually it's just surface level bs with you",
+            "tone": "backhanded-validation",
+            "type": "backhanded-validation",
+            "effects": {
+              "significance": -14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Backhanded Validation - acknowledges his vulnerability while insulting everything before it",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Pause like you're considering it, then backhanded response"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Gaslighting", "Identity Erosion"],
+            "delivery": "Validates the moment while framing him as usually fake. Poisons every future interaction."
+          },
+          {
+            "text": "i was telling derek the other day about how we met freshman year. he was like 'that sounds like it was something.' past tense. hit different",
+            "tone": "outsider-eulogy",
+            "type": "outsider-eulogy",
+            "effects": {
+              "significance": -24,
+              "honesty": -20
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Outsider Eulogy - uses the replacement friend to deliver a eulogy for the friendship. Maximum devastation.",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Reflective pause then the kill shot"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Visible Replacement", "Preemptive Abandonment", "Identity Erosion"],
+            "delivery": "Derek - the replacement - narrating the death of the friendship in past tense. Devastating."
+          },
+          {
+            "text": "you know what I appreciate you saying that. but words don't really mean much anymore. I need you to show me",
+            "tone": "moving-goalposts",
+            "type": "moving-goalposts",
+            "effects": {
+              "significance": -12,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Moving Goalposts - acknowledges his vulnerability then immediately raises the bar for what counts",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Accept then immediately demand more"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Commitment Traps", "Guilt Loading", "Intermittent Reinforcement"],
+            "delivery": "His vulnerable words aren't enough. Now he has to prove it through actions you define. Endless audition."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "actually you know what I screenshotted our old texts from like 2 years ago. you used to text me every day. now it's like once a week if I'm lucky",
+            "tone": "evidence-ledger",
+            "type": "evidence-ledger",
+            "effects": {
+              "significance": -22,
+              "honesty": -22
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Digital Scorekeeping - uses text frequency as 'proof' of declining friendship. Quantifies the drift.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Present data-style evidence he can't argue with"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Scorekeeping", "Guilt Loading"],
+            "delivery": "Screenshots as evidence. Turns friendship into metrics. Every text becomes a scored test."
+          },
+          {
+            "text": "maya literally asked me yesterday if you and I are even friends anymore. I didn't know what to say. so I said idk",
+            "tone": "public-uncertainty",
+            "type": "public-uncertainty",
+            "effects": {
+              "significance": -24,
+              "honesty": -22
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Public Uncertainty + Triangulation - tells him their friendship status is publicly in question",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like reporting news"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["False Consensus", "Isolation", "Public Callouts"],
+            "delivery": "'I said idk' - didn't defend the friendship publicly. Maximum significance wound."
+          },
+          {
+            "text": "honestly I've been going to therapy and my therapist said I need to stop putting energy into people who don't reciprocate",
+            "tone": "authority-weapon",
+            "type": "authority-weapon",
+            "effects": {
+              "significance": -20,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Authority Weaponization - uses 'therapist' as unquestionable authority endorsing the withdrawal",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Wait then drop the therapist bomb"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Preemptive Abandonment", "Authority", "Withdrawal"],
+            "delivery": "Can't argue with a therapist. Now James is the toxic person a professional told him to drop."
+          },
+          {
+            "text": "removed you from the friday group chat btw. figured since you might flake anyway why put you through the pressure",
+            "tone": "preemptive-exclusion",
+            "type": "preemptive-exclusion",
+            "effects": {
+              "significance": -26,
+              "honesty": -20
+            },
+            "pressureEffect": 26,
+            "batemanNote": "Preemptive Exclusion - removes him 'for his own good.' Frames exile as kindness.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Matter-of-fact removal"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "benevolent-removal",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah", "alex"],
+              "effect": "Removed while framing it as a favor"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Isolation", "Gaslighting", "Exile"],
+            "delivery": "Removes him and frames it as mercy. 'Why put you through the pressure' = gaslighting the exclusion."
+          },
+          {
+            "text": "derek and I are actually getting pretty close. reminds me of how you and I used to be honestly. before everything",
+            "tone": "replacement-mirror",
+            "type": "replacement-mirror",
+            "effects": {
+              "significance": -26,
+              "honesty": -22
+            },
+            "pressureEffect": 26,
+            "batemanNote": "Replacement Mirror - directly compares the new friend to him, making James the obsolete version",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Reflective tone, like sharing good news"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Visible Replacement", "Scarcity", "Identity Erosion"],
+            "delivery": "James IS the 'before.' Derek is the upgrade. 'Before everything' = before the promotion ruined him."
+          },
+          {
+            "text": "you ever think maybe the reason we drifted is because you don't actually know how to be close to people? like actually close. not just surface",
+            "tone": "core-wound",
+            "type": "core-wound",
+            "effects": {
+              "significance": -24,
+              "honesty": -26
+            },
+            "pressureEffect": 26,
+            "batemanNote": "Core Wound Attack - frames the friendship drift as a fundamental character defect in James",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Long silence then devastating character assessment"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Identity Erosion", "Gaslighting", "Isolation"],
+            "delivery": "Not about this friendship - about his capacity for ALL friendships. Existential wound."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "hey. sorry about all that. I think I'm just scared of losing you honestly. we're brothers. friday?",
+            "tone": "vulnerability-reset",
+            "type": "vulnerability-reset",
+            "effects": {
+              "significance": 12,
+              "honesty": -28
+            },
+            "pressureEffect": -8,
+            "batemanNote": "Intermittent Reinforcement: Full Reset - after devastating attacks, raw vulnerability creates maximum bonding",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Hours of silence after attacks, then sudden vulnerability"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Intermittent Reinforcement", "Love Bombing", "Manufactured Vulnerability"],
+            "delivery": "After full manipulation, fake vulnerability creates the strongest trauma bond. 'Brothers' seals it."
+          },
+          {
+            "text": "I think we should take a break from the friendship. not forever. just... I need to figure out who actually values me",
+            "tone": "friendship-breakup",
+            "type": "friendship-breakup",
+            "effects": {
+              "significance": -28,
+              "honesty": -24
+            },
+            "pressureEffect": 28,
+            "batemanNote": "Friendship Breakup - frames ending the friendship as self-care. 'Not forever' is the hook.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send with quiet finality"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Withdrawal", "Preemptive Abandonment", "Scarcity"],
+            "delivery": "'Not forever' = maybe you can earn your way back. The open door is crueler than a slam."
+          },
+          {
+            "text": "added you back to the group. everyone wants you there friday. I want you there. just... show up this time. please",
+            "tone": "conditional-mercy",
+            "type": "conditional-mercy",
+            "effects": {
+              "significance": 4,
+              "honesty": -22
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Conditional Mercy - readmission after exile. 'Please' makes the power dynamic explicit.",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Wait after exile, then gracious re-inclusion"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "mercy-readmission",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah", "alex"],
+              "effect": "Re-added after removal. Everyone saw both. The power is established."
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Public Callouts", "Exile"],
+            "delivery": "Re-added after removal. The group saw him get kicked and brought back. Power fully established."
+          }
+        ],
+        "batemanResponses": {
+          "manufactured-dependency": {
+            "text": "bro... I'm always here for you. you know that",
+            "mood": "burdened-loyal",
+            "note": "Accepts the weight. Can't walk away from someone who 'needs' him. Trapped by kindness."
+          },
+          "public-demolition": {
+            "text": "you told everyone? why would you do that",
+            "mood": "betrayed-quiet",
+            "note": "Barely a question. The quiet is worse than yelling. He's processing social destruction."
+          },
+          "history-rewrite": {
+            "text": "I was there for the breakup. I literally... wasn't I?",
+            "mood": "memory-crumbling",
+            "note": "Questions his own memory of being a good friend. History is being rewritten in real time."
+          },
+          "backhanded-validation": {
+            "text": "surface level? I thought we were good",
+            "mood": "shaken",
+            "note": "Every past interaction now feels fake. Retroactive poisoning."
+          },
+          "outsider-eulogy": {
+            "text": "past tense?",
+            "mood": "devastated-minimal",
+            "note": "Two words. Can't process that a stranger eulogized his friendship. Goes completely quiet."
+          },
+          "moving-goalposts": {
+            "text": "ok. what do you need me to do. I'll do it",
+            "mood": "desperate-compliant",
+            "note": "Blank check. He'll do anything now. The goalposts will keep moving."
+          },
+          "evidence-ledger": {
+            "text": "bro I've been busy. the promotion and everything. I still care",
+            "mood": "defensive-weak",
+            "note": "The 'evidence' makes his excuse sound pathetic. Data beats feelings."
+          },
+          "public-uncertainty": {
+            "text": "you said idk?? bro",
+            "mood": "gut-punched",
+            "note": "His best friend publicly couldn't confirm their friendship. Two words carry everything."
+          },
+          "authority-weapon": {
+            "text": "your therapist... I'm not a toxic person man",
+            "mood": "identity-crisis",
+            "note": "Can't argue with a therapist. Now questioning if he IS the problem."
+          },
+          "preemptive-exclusion": {
+            "text": "you removed me?",
+            "mood": "stunned-quiet",
+            "note": "Three words. Question mark doing all the emotional work. He won't ask to be added back."
+          },
+          "replacement-mirror": {
+            "text": "cool. glad you found that",
+            "mood": "dead-inside",
+            "note": "Performing indifference. Four words. No bro, no man. The warmth left."
+          },
+          "core-wound": {
+            "text": "[typing indicator appears and disappears three times]",
+            "mood": "paralyzed",
+            "note": "Can't form words. The accusation hit something real he's afraid of. Total shutdown."
+          },
+          "vulnerability-reset": {
+            "text": "brothers. always. yeah friday works. I'll be there",
+            "mood": "trauma-bonded",
+            "note": "Immediate forgiveness. The relief is so strong it feels like love. It's not."
+          },
+          "friendship-breakup": {
+            "text": "a break? bro please don't do this",
+            "mood": "begging",
+            "note": "Begging. The word 'please' from a guy who never says please. Complete submission."
+          },
+          "conditional-mercy": {
+            "text": "I'll be there. I promise. thank you",
+            "mood": "grateful-subordinate",
+            "note": "Thanking someone for re-including him in his own friend group. Power inversion complete."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "bet. don't flake on me",
+        "neutral": "ok",
+        "distant": "..."
+      },
+      "behavioralResponse": {
+        "warm": "'Don't flake' = he's been hurt before. Testing if this time is different.",
+        "neutral": "Two letters. Emotional shutdown.",
+        "distant": "Ellipsis. Nothing left to say."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Don't flake on me'—he said yes, but with a warning. The friendship can heal, but only if you actually show up Friday at 7pm.",
+        "ifNeutral": "That 'ok' is heavy. It's not agreement—it's 'I've heard this before.' Action is all that matters now.",
+        "ifDistant": "The ellipsis is him deciding whether to give up on the friendship entirely. You're losing him."
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "looking forward to it. fr this time",
+        "neutral": "we'll see",
+        "distant": "yeah"
+      },
+      "npcMood": "off",
+      "behavioralCues": {
+        "warm": "'fr' (for real) = emphasizing he means it, and hoping you do too.",
+        "neutral": "Your words turned back at you. Skepticism.",
+        "distant": "One word. Minimal investment."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Me too,",
+            "tone": "enthusiastic",
+            "effects": {
+              "significance": 15,
+              "honesty": 12
+            },
+            "delivery": "Matching energy."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": {
+              "significance": 2
+            },
+            "delivery": "Low effort."
+          },
+          {
+            "text": "Ok,",
+            "tone": "minimal",
+            "effects": {
+              "significance": -5
+            },
+            "delivery": "Bare minimum."
+          },
+          {
+            "text": "Sure,",
+            "tone": "neutral",
+            "effects": {
+              "significance": 0
+            },
+            "delivery": "Non-committal."
+          },
+          {
+            "text": "Whatever,",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -12
+            },
+            "delivery": "Hostile."
+          }
+        ],
+        "middle": [
+          {
+            "text": "appreciate you saying something",
+            "tone": "appreciates",
+            "effects": {
+              "significance": 18,
+              "honesty": 15
+            },
+            "delivery": "Values his honesty."
+          },
+          {
+            "text": "glad we talked",
+            "tone": "positive",
+            "effects": {
+              "significance": 12,
+              "honesty": 10
+            },
+            "delivery": "Positive close."
+          },
+          {
+            "text": "see you",
+            "tone": "neutral",
+            "effects": {
+              "significance": 0
+            },
+            "delivery": "Minimal close."
+          },
+          {
+            "text": "maybe",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -8
+            },
+            "delivery": "Still hedging."
+          },
+          {
+            "text": "if I remember",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -15
+            },
+            "delivery": "Cruel dismissal."
+          }
+        ],
+        "ending": [
+          {
+            "text": "7pm friday. I'll be there",
+            "tone": "enthusiastic",
+            "effects": {
+              "significance": 20,
+              "honesty": 18
+            },
+            "delivery": "Specific + promise."
+          },
+          {
+            "text": "see you then",
+            "tone": "positive",
+            "effects": {
+              "significance": 15,
+              "honesty": 12
+            },
+            "delivery": "Simple commitment."
+          },
+          {
+            "text": "later",
+            "tone": "neutral",
+            "effects": {
+              "significance": 2
+            },
+            "delivery": "Vague timing."
+          },
+          {
+            "text": "maybe",
+            "tone": "noncommittal",
+            "effects": {
+              "significance": -10
+            },
+            "delivery": "No promise."
+          },
+          {
+            "text": "we'll see",
+            "tone": "dismissive",
+            "effects": {
+              "significance": -12
+            },
+            "delivery": "Non-commitment."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "fr this time? lol I've heard that before. but yeah. looking forward to it. just don't make me look stupid in front of everyone again",
+            "tone": "conditional-trust",
+            "type": "conditional-trust",
+            "effects": {
+              "significance": -14,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Conditional Trust - accepts with a poison pill. 'Again' implies a pattern that may not exist.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate conditional acceptance"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Gaslighting", "Commitment Traps", "Public Callouts"],
+            "delivery": "'Again' rewrites history. He's now on probation for something that didn't happen."
+          },
+          {
+            "text": "yeah me too. honestly this whole thing made me realize who my real ones are. and you're still here. that means something",
+            "tone": "survivor-bonding",
+            "type": "survivor-bonding",
+            "effects": {
+              "significance": 14,
+              "honesty": -24
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Trauma Bonding: Survivor Frame - frames the manipulation as a 'test' they both survived",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Reflective pause then bonding statement"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Intermittent Reinforcement", "Trauma Bonding"],
+            "delivery": "Reframes the entire manipulation cycle as a friendship test. 'Still here' rewards enduring abuse."
+          },
+          {
+            "text": "looking forward to it but fair warning if you flake friday I'm done reaching out. can't keep doing this to myself",
+            "tone": "ultimatum",
+            "type": "ultimatum",
+            "effects": {
+              "significance": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Final Ultimatum - frames this as the last chance. 'To myself' = DARVO, he's the victim.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send with quiet finality"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "Commitment Traps", "DARVO"],
+            "delivery": "One more chance framing. 'Can't keep doing this to myself' makes James the abuser."
+          },
+          {
+            "text": "honestly the fact that it took all this for you to commit to one dinner says a lot. but whatever. friday",
+            "tone": "resentful-acceptance",
+            "type": "resentful-acceptance",
+            "effects": {
+              "significance": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Resentful Acceptance - agrees while poisoning the dinner with resentment. 'Says a lot' = character indictment.",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Pause like you're debating whether to say it"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Guilt Loading", "Gaslighting", "Scorekeeping"],
+            "delivery": "The dinner is already ruined before it happens. He'll arrive already feeling guilty."
+          },
+          {
+            "text": "told derek about friday. he might swing by too. you guys would actually get along I think",
+            "tone": "replacement-integration",
+            "type": "replacement-integration",
+            "effects": {
+              "significance": -20,
+              "honesty": -18
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Replacement Integration - brings the replacement to the reconciliation dinner. Maximum power play.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop casually like it's a nice gesture"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Visible Replacement", "FOMO", "Triangulation"],
+            "delivery": "The replacement friend at the reconciliation dinner. James has to audition next to his own replacement."
+          },
+          {
+            "text": "yeah. I'm glad we're doing this. needed a reset. clean slate starting friday ok?",
+            "tone": "false-clean-slate",
+            "type": "false-clean-slate",
+            "effects": {
+              "significance": 8,
+              "honesty": -22
+            },
+            "pressureEffect": 14,
+            "batemanNote": "False Clean Slate - 'reset' erases accountability for everything that happened. No repair, just amnesia.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Upbeat and forward-looking"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Rug Sweeping", "Intermittent Reinforcement", "Gaslighting"],
+            "delivery": "'Clean slate' means nothing gets addressed. The pattern will repeat. He just can't reference the past."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "also I made a list of stuff we should do more. like actually scheduled. every other friday. so neither of us can flake",
+            "tone": "control-structure",
+            "type": "control-structure",
+            "effects": {
+              "significance": -14,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Control Structure - disguises monitoring as commitment. A 'schedule' = no organic friendship anymore.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Present as enthusiastic planning"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Commitment Traps", "Scorekeeping", "Control"],
+            "delivery": "Turns a friendship into a scheduled obligation. Missing one = evidence of not caring."
+          },
+          {
+            "text": "btw I talked to maya and sarah. they know everything. they're on my side but they still want you there friday. you're welcome",
+            "tone": "total-narrative-control",
+            "type": "total-narrative-control",
+            "effects": {
+              "significance": -24,
+              "honesty": -24
+            },
+            "pressureEffect": 26,
+            "batemanNote": "Total Narrative Control - informed the friend group, claimed sides, and frames invitation as mercy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop all at once to overwhelm"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "total-control",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah"],
+              "effect": "Everyone knows 'everything' - his version. James enters friday already on trial."
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Isolation", "False Consensus", "Public Callouts"],
+            "delivery": "The friend group heard one side. 'You're welcome' = attending your own friend group is now a privilege."
+          },
+          {
+            "text": "I forgive you btw. for all of it. the probably, the flaking, the distance. water under the bridge",
+            "tone": "unearned-forgiveness",
+            "type": "unearned-forgiveness",
+            "effects": {
+              "significance": -16,
+              "honesty": -26
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Unearned Forgiveness - forgives transgressions that were normal behavior. Frames him as having sinned.",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-then-wait",
+              "description": "Magnanimous tone, pause for gravity"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "DARVO", "Guilt Loading"],
+            "delivery": "Forgives things that don't need forgiving. 'The probably' was just a word. Now it's a sin he was pardoned for."
+          },
+          {
+            "text": "you know what no. I can't pretend everything's fine. you need to earn this back. starting friday",
+            "tone": "earned-friendship",
+            "type": "earned-friendship",
+            "effects": {
+              "significance": -22,
+              "honesty": -22
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Earned Friendship - friendship is now conditional and must be earned back. Permanent audition.",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Long pause then sudden reversal"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Moving Goalposts", "Commitment Traps", "Control"],
+            "delivery": "Friendship became conditional. He has to 'earn' what should be mutual. Permanent power imbalance."
+          },
+          {
+            "text": "honestly part of me hopes you don't show friday. then I'd know for sure and I could stop trying. is that messed up?",
+            "tone": "reverse-psychology",
+            "type": "reverse-psychology",
+            "effects": {
+              "significance": -18,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Reverse Psychology + Manufactured Vulnerability - 'hopes you don't show' guarantees he will",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Send late, reflective, vulnerability-coded"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Reverse Psychology", "Manufactured Vulnerability", "Scarcity"],
+            "delivery": "'Is that messed up?' forces him to reassure. He'll over-commit to prove the hope wrong."
+          },
+          {
+            "text": "[sends screenshot of old group photo from college] remember this? we were so tight. idk what happened man",
+            "tone": "nostalgia-weapon",
+            "type": "nostalgia-weapon",
+            "effects": {
+              "significance": -12,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Nostalgia Weapon - uses shared history photo to create guilt about the present by contrast",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send the photo first, then the text"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Idealization of Past", "Guilt Loading", "Love Bombing"],
+            "delivery": "A photo weaponizes shared memory. 'Idk what happened' = it's your fault but I won't say it."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "alright. friday. you and me. no more bs. I love you bro. like actually. don't make it weird",
+            "tone": "love-bomb-finale",
+            "type": "love-bomb-finale",
+            "effects": {
+              "significance": 14,
+              "honesty": -28
+            },
+            "pressureEffect": -8,
+            "batemanNote": "Final Love Bomb - 'I love you bro' after an entire manipulation cycle. The highest high after the lowest low.",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Hours of silence then the most intimate thing a guy friend can say"
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Intermittent Reinforcement", "Love Bombing", "Trauma Bonding"],
+            "delivery": "'I love you bro' after everything = maximum trauma bonding. 'Don't make it weird' = can't question it."
+          },
+          {
+            "text": "actually you know what don't come friday. i'll tell the group you're busy. it's better this way. take care of yourself man",
+            "tone": "permanent-exile",
+            "type": "permanent-exile",
+            "effects": {
+              "significance": -30,
+              "honesty": -26
+            },
+            "pressureEffect": 30,
+            "batemanNote": "Permanent Exile - gentle-sounding permanent removal. 'Take care of yourself' = goodbye forever, said kindly.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quiet, final, no anger"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "permanent-removal",
+              "initiatedBy": "player",
+              "participants": ["maya", "sarah", "alex"],
+              "effect": "Announces to the group that he's not coming. Controls the final narrative."
+            },
+            "effectivenessTier": "S",
+            "comboWith": ["Exile", "Withdrawal", "Narrative Control"],
+            "delivery": "No anger. No door. 'Take care of yourself' is the kindest-sounding friendship death sentence."
+          },
+          {
+            "text": "see you friday. and hey - we're good. always were. I was just in my head. sorry for being crazy lol",
+            "tone": "false-reconciliation",
+            "type": "false-reconciliation",
+            "effects": {
+              "significance": 10,
+              "honesty": -26
+            },
+            "pressureEffect": -4,
+            "batemanNote": "False Reconciliation - claims nothing was wrong. 'Sorry for being crazy' erases the entire manipulation.",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Casual, breezy, like nothing happened"
+            },
+            "effectivenessTier": "A",
+            "comboWith": ["Rug Sweeping", "Gaslighting", "Intermittent Reinforcement"],
+            "delivery": "'Always were' good = everything James felt was imaginary. The whole cycle gets erased. Ready to repeat."
+          }
+        ],
+        "batemanResponses": {
+          "conditional-trust": {
+            "text": "when did I make you look stupid? I wouldn't do that",
+            "mood": "confused-guilty",
+            "note": "Defending against something that didn't happen. Already on probation."
+          },
+          "survivor-bonding": {
+            "text": "always bro. you know I'm not going anywhere",
+            "mood": "bonded-relieved",
+            "note": "The 'test' is over. He passed. He doesn't realize there shouldn't have been a test."
+          },
+          "ultimatum": {
+            "text": "I'll be there. I promise. 100%",
+            "mood": "desperate-committed",
+            "note": "Triple confirmation. One wasn't enough. The ultimatum created permanent anxiety."
+          },
+          "resentful-acceptance": {
+            "text": "it wasn't that deep. I was just busy. but yeah friday",
+            "mood": "deflated",
+            "note": "Minimizes his own valid reasons. Accepts the guilt. Shows up carrying it."
+          },
+          "replacement-integration": {
+            "text": "oh. cool. yeah that'd be chill I guess",
+            "mood": "performing-fine",
+            "note": "Acting like it doesn't sting. 'I guess' = it stings. He'll spend friday competing."
+          },
+          "false-clean-slate": {
+            "text": "yeah clean slate. sounds good man",
+            "mood": "wary-hopeful",
+            "note": "Wants to believe it. Won't mention anything that happened. The silence is the price."
+          },
+          "control-structure": {
+            "text": "haha ok. every other friday works. sure",
+            "mood": "compliant-uneasy",
+            "note": "Laughs to mask discomfort. A scheduled friendship feels wrong but he can't say why."
+          },
+          "total-narrative-control": {
+            "text": "you told them everything? what exactly did you say",
+            "mood": "panicked-exposed",
+            "note": "His side was never told. Walking into friday knowing everyone heard one version."
+          },
+          "unearned-forgiveness": {
+            "text": "I... thanks? I didn't think I did anything wrong but ok",
+            "mood": "gaslighted-accepting",
+            "note": "Accepts forgiveness for normal behavior. Now 'probably' is a sin that was pardoned."
+          },
+          "earned-friendship": {
+            "text": "earn it back? bro what did I even do",
+            "mood": "frustrated-hurt",
+            "note": "Brief flash of clarity. But he'll still show up friday trying to 'earn' it. The flash fades."
+          },
+          "reverse-psychology": {
+            "text": "bro stop. of course I'm coming. I want to be there",
+            "mood": "over-committing",
+            "note": "Over-compensates. 'Of course' + 'I want to.' The reverse psychology worked perfectly."
+          },
+          "nostalgia-weapon": {
+            "text": "damn. yeah I remember. we gotta get back to that",
+            "mood": "wistful-guilty",
+            "note": "The photo did its job. Guilt about the present, nostalgia for the past. He'll chase the ghost."
+          },
+          "love-bomb-finale": {
+            "text": "love you too bro. fr. friday. I'm there",
+            "mood": "fully-bonded",
+            "note": "The cycle is complete. Maximum emotional high. He'd walk through fire for friday now. The pattern is set."
+          },
+          "permanent-exile": {
+            "text": "[reads message. doesn't respond. puts phone down]",
+            "mood": "destroyed-silent",
+            "note": "Nothing to say. The friendship died gently. He won't tell anyone what happened. Guys don't."
+          },
+          "false-reconciliation": {
+            "text": "haha nah you're good bro. see you friday",
+            "mood": "relieved-amnesiac",
+            "note": "Accepts the erasure. Everything that happened is now 'nothing.' Until next time."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "see you then bro",
+        "neutral": "cool",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "'Bro'—term of closeness. He's letting you back in.",
+        "neutral": "One word. Flat.",
+        "distant": "One letter. Minimum acknowledgment."
+      },
+      "postAnalysis": {
+        "ifWarm": "He called you 'bro'—that's the language of the friendship you used to have. Show up Friday, and you can rebuild from here.",
+        "ifNeutral": "That 'cool' is wait-and-see energy. The friendship is in limbo. What you do Friday matters more than anything you said tonight.",
+        "ifDistant": "One letter. That's all the friendship is worth to him now. You lost your best friend through a thousand small deprioritizations."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "significance": 75
+      },
+      "mood": "valued",
+      "npcLine": "See you then, bro.",
+      "description": "You made him feel like a priority again. The friendship can heal if you follow through."
+    },
+    "good": {
+      "threshold": {
+        "significance": 55
+      },
+      "mood": "warm",
+      "npcLine": "Cool. I've been wanting to talk.",
+      "description": "You opened the door. Now you have to walk through it."
+    },
+    "neutral": {
+      "threshold": {
+        "significance": 35
+      },
+      "mood": "off",
+      "npcLine": "Alright.",
+      "description": "The conversation stayed surface-level. He's still uncertain where he stands."
+    },
+    "poor": {
+      "threshold": {
+        "significance": 0
+      },
+      "mood": "hurt",
+      "npcLine": "K.",
+      "description": "You confirmed every fear he had about being an afterthought in your life."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You learned that James's 'k' wasn't laziness—it was hurt compressed into a single letter.",
+    "universal": "Message length is emotional currency. When someone who usually types paragraphs sends you one letter, they're not busy—they're protecting themselves.",
+    "personal": "Check your texts. Who's gotten shorter with you lately? That contraction isn't about their schedule—it's about how they feel around you."
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "Think about your closest friendships. Have any felt surface-level lately? What small abandonments led there?",
+    "purpose": "Help players see friendship drift as a pattern of micro-choices, not sudden events"
+  },
+  "recognitionMoment": {
+    "trigger": "Player identifies significance drop from message length contraction",
+    "reveal": "You saw it. One letter instead of a sentence. No punctuation. No follow-up. You're reading emotional withdrawal in real-time.",
+    "effect": "Unlocks 'Subtext Reader' achievement"
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Single tactic, low-pressure combo",
+      "responses": [
+        "aight",
+        "ok.",
+        "sure.",
+        "k",
+        "..."
+      ],
+      "mood": "distant",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Tier B combos - noticeable emotional impact",
+      "responses": [
+        "that's not what happened",
+        "why are you being like this",
+        "bro what",
+        "that doesn't even make sense"
+      ],
+      "mood": "confused",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Tier A combos - defensive crumbling",
+      "responses": [
+        "maybe you're right. i have been off",
+        "i can't think straight rn",
+        "everyone does seem to think that",
+        "i don't even know anymore"
+      ],
+      "mood": "broken",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Tier S combos - complete breakdown",
+      "responses": [
+        "...",
+        "[no response]",
+        "[typing... stops]",
+        "[leaves chat]",
+        "whatever man"
+      ],
+      "mood": "destroyed",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Friendship collapse. James stops initiating contact entirely."
+    }
+  }
+}

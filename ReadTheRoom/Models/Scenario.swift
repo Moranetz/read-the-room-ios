@@ -1,0 +1,90 @@
+import Foundation
+
+// MARK: - Scenario (merged RTR node tree + Charisma modular segments)
+// RTR scenarios use o/m/e arrays (opening/middle/ending) per node
+// Charisma scenarios use exchanges with segments dict
+
+struct Scenario: Identifiable {
+    let id: String
+    let characterId: String
+    let firstMessage: String?
+    let firstAction: String?     // e.g. "[1:04 AM — She watched your story]"
+    let conversationHistory: [HistoryMessage]?
+    let nodes: [ConversationNode]
+}
+
+struct HistoryMessage {
+    let speaker: String
+    let text: String
+}
+
+// MARK: - Conversation Node (one NPC turn + player response segments)
+
+struct ConversationNode: Identifiable {
+    let id = UUID()
+    let npcMessage: String?
+    let npcAction: String?       // non-verbal action description
+    let thought: String?         // player's internal monologue
+    let innerState: String?      // NPC's hidden emotional state
+
+    // Three-segment player response (opening / middle / ending)
+    let opening: [ResponseOption]
+    let middle: [ResponseOption]
+    let ending: [ResponseOption]
+}
+
+// MARK: - Response Option (a single word-choice in the sentence builder)
+
+struct ResponseOption: Identifiable {
+    let id = UUID()
+    let text: String
+    let vibe: String             // warm, sharp, vulnerable, bold, calculated, trap, weak
+    let scores: SkillScores
+    let technique: String?       // "[LABELING]", "[PACING]", etc.
+    let npcInnerReaction: String? // How NPC feels about this choice
+    let mayaInner: String?       // For dual-audience scenarios
+
+    // Charisma extensions
+    let tone: String?            // warm/neutral/distant for branching
+    let isBateman: Bool
+    let batemanNote: String?
+    let combosWith: [String]?
+
+    init(text: String, vibe: String, scores: SkillScores, technique: String? = nil,
+         npcInnerReaction: String? = nil, mayaInner: String? = nil,
+         tone: String? = nil, isBateman: Bool = false, batemanNote: String? = nil,
+         combosWith: [String]? = nil) {
+        self.text = text
+        self.vibe = vibe
+        self.scores = scores
+        self.technique = technique
+        self.npcInnerReaction = npcInnerReaction
+        self.mayaInner = mayaInner
+        self.tone = tone
+        self.isBateman = isBateman
+        self.batemanNote = batemanNote
+        self.combosWith = combosWith
+    }
+}
+
+// MARK: - Skill Scores
+
+struct SkillScores {
+    var charm: Int
+    var framing: Int
+    var leverage: Int
+    var empathy: Int
+    var timing: Int
+
+    var total: Int { charm + framing + leverage + empathy + timing }
+
+    static let zero = SkillScores(charm: 0, framing: 0, leverage: 0, empathy: 0, timing: 0)
+
+    init(charm: Int = 0, framing: Int = 0, leverage: Int = 0, empathy: Int = 0, timing: Int = 0) {
+        self.charm = charm
+        self.framing = framing
+        self.leverage = leverage
+        self.empathy = empathy
+        self.timing = timing
+    }
+}

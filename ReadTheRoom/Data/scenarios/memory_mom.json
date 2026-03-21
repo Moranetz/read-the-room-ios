@@ -1,0 +1,137 @@
+{
+  "id": "memory_mom",
+  "chapter": 1,
+  "variant": "grief",
+  "parentCharacter": "memory_mom",
+  "title": "Mom",
+  "description": "Last active 2 years ago",
+  "context": "An old conversation. She won't reply. But you can still say something.",
+  "specialType": "grief_conversation",
+  "isOneWay": true,
+  "npc": {
+    "name": "Mom",
+    "relationship": "",
+    "initialMood": "warm",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face"
+  },
+  "metrics": {
+    "closure": { "label": "Closure", "value": 0, "icon": "🕊️", "hidden": true }
+  },
+  "conversationHistory": [
+    { "speaker": "mom", "text": "How was your day honey?", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "fine", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Just fine? Tell me more", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "idk just work stuff", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "You work too hard. Don't forget to take care of yourself", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "i know mom", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Are you eating enough? You looked thin last time", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "yes lol", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Ok ok I'll stop nagging 😊", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "I just worry about you", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "i know", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Call me this weekend? I miss hearing your voice", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "yeah maybe sunday", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Sunday works! I'll make that soup you like", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "sounds good", "timestamp": "2 years ago" },
+    { "speaker": "mom", "text": "Love you sweetheart 💕", "timestamp": "2 years ago" },
+    { "speaker": "you", "text": "love you too", "timestamp": "2 years ago" }
+  ],
+  "lastReadIndicator": {
+    "show": true,
+    "afterMessage": "love you too",
+    "text": "Read"
+  },
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": null,
+      "showTimestamp": "2 years of silence",
+      "prompt": "You can say something. She won't reply.",
+      "isFinalMessage": true,
+      "segments": {
+        "opening": [
+          {
+            "text": "I miss you",
+            "tone": "grief",
+            "effects": { "closure": 30 },
+            "noReply": true
+          },
+          {
+            "text": "I'm sorry I didn't call that Sunday",
+            "tone": "regret",
+            "effects": { "closure": 35 },
+            "noReply": true
+          },
+          {
+            "text": "I think about you every day",
+            "tone": "love",
+            "effects": { "closure": 30 },
+            "noReply": true
+          },
+          {
+            "text": "I wish I had more time",
+            "tone": "longing",
+            "effects": { "closure": 25 },
+            "noReply": true
+          }
+        ],
+        "middle": [
+          {
+            "text": "I still make your soup sometimes",
+            "tone": "remembering",
+            "effects": { "closure": 35 },
+            "noReply": true
+          },
+          {
+            "text": "You were right about everything",
+            "tone": "realization",
+            "effects": { "closure": 30 },
+            "noReply": true
+          },
+          {
+            "text": "I'm doing okay. I promise.",
+            "tone": "reassurance",
+            "effects": { "closure": 35 },
+            "noReply": true
+          }
+        ],
+        "ending": [
+          {
+            "text": "I love you",
+            "tone": "love",
+            "effects": { "closure": 50 },
+            "noReply": true
+          },
+          {
+            "text": "I love you mom",
+            "tone": "love",
+            "effects": { "closure": 50 },
+            "noReply": true
+          },
+          {
+            "text": "Goodbye mom",
+            "tone": "closure",
+            "effects": { "closure": 40 },
+            "noReply": true
+          }
+        ]
+      },
+      "npcResponses": {}
+    }
+  ],
+  "afterPlayerMessage": {
+    "showDelivered": true,
+    "deliveredText": "Delivered",
+    "pause": 3000,
+    "endConversation": true
+  },
+  "endings": {
+    "sent": {
+      "threshold": { "closure": 1 },
+      "title": null,
+      "description": null,
+      "showSummary": false,
+      "silent": true
+    }
+  }
+}

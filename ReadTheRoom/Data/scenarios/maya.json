@@ -1,0 +1,3549 @@
+{
+  "id": "maya",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "maya",
+  "title": "Maya",
+  "description": "A distant 'cool' hides a need for connection",
+  "context": "9pm texting. The conversation feels distant. She's seeking actual engagement, not just food talk.",
+  "hiddenNeed": {
+    "type": "CONNECTION",
+    "description": "Maya wasn't just asking about food. She felt the conversation was distant and wanted actual engagement."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 15,
+    "buildRate": 5,
+    "thresholds": {
+      "impatient": 30,
+      "typing": 60,
+      "interrupt": 80,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Maya Chen",
+    "relationship": "Girlfriend, 2 years",
+    "initialMood": "distant",
+    "voiceProfile": {
+      "age": 25,
+      "speech": "Texting-native. Uses lowercase when upset. Emoji variance signals mood.",
+      "rhythm": "Fast when warm, glacial when hurt. Will double-text when engaged, go silent when withdrawing.",
+      "vocabulary": "Casual but emotionally precise. 'cool' with neutral emoji = distance. 'cool 😊' = actual warmth.",
+      "emotionalTells": "Message length contracts when hurt. Stops using emojis. Periods appear = walls going up."
+    },
+    "moodEmojis": {
+      "distant": "😐",
+      "warm": "😊",
+      "hurt": "😔",
+      "connected": "💕"
+    }
+  },
+  "metrics": {
+    "connection": {
+      "label": "Connection",
+      "value": 40,
+      "icon": "💕"
+    },
+    "honesty": {
+      "label": "Honesty",
+      "value": 50,
+      "icon": "💎"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "you",
+      "text": "heading home"
+    },
+    {
+      "speaker": "maya",
+      "text": "ok"
+    },
+    {
+      "speaker": "maya",
+      "text": "you eat yet?"
+    },
+    {
+      "speaker": "you",
+      "text": "grabbed something"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "cool",
+      "npcMood": "distant",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "Instant one-word response",
+        "punctuation": "No period, no emoji. Bare minimum.",
+        "messageLength": "Four letters. She's pulling back.",
+        "timing": "No follow-up question. Conversation dying."
+      },
+      "pressureResponses": {
+        "impatient": "...",
+        "interrupt": "nvm"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": {
+              "connection": -5
+            },
+            "pressureEffect": -5,
+            "delivery": "Still surface-level. Didn't notice her tone."
+          },
+          {
+            "text": "Sorry,",
+            "tone": "apologetic",
+            "effects": {
+              "connection": 3,
+              "honesty": 2
+            },
+            "pressureEffect": -10,
+            "delivery": "Senses something's off."
+          },
+          {
+            "text": "Hey,",
+            "tone": "engaging",
+            "effects": {
+              "connection": 8
+            },
+            "pressureEffect": -15,
+            "delivery": "Shifts energy. Re-engages."
+          },
+          {
+            "text": "What's wrong?",
+            "tone": "direct",
+            "effects": {
+              "connection": 5,
+              "honesty": 3
+            },
+            "pressureEffect": -12,
+            "delivery": "Names it directly."
+          },
+          {
+            "text": "Long day,",
+            "tone": "explaining",
+            "effects": {
+              "connection": 2
+            },
+            "pressureEffect": -8,
+            "delivery": "Makes it about you."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "remember our facetime goodnights? nobody's ever made me feel like that. you're the only person who gets me maya",
+            "tone": "love-bombing-intense",
+            "effects": {
+              "connection": 16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "References their intimate ritual to create false depth while love bombing",
+            "batemanNote": "Narcissistic: Love Bombing - weaponizes their FaceTime goodnight ritual to create dopamine spike",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send multiple messages in rapid succession, late night optimal (2-5am)"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Public Callouts",
+              "Read Receipt Silence"
+            ]
+          },
+          {
+            "text": "two years and you still make me nervous. your design eye, the way you see things... i've never met anyone like you",
+            "tone": "excessive-praise",
+            "effects": {
+              "connection": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "References their 2-year history and her career to seem specific and intimate",
+            "batemanNote": "Narcissistic: Love Bombing Phase - references her interior design work and relationship length to seem invested",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send late-night (3-5am) when psychological defenses are down"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Read Receipt Silence",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "you used to text back instantly. now i'm watching the read receipt for 20 minutes. what changed maya",
+            "tone": "read-receipt-callout",
+            "effects": {
+              "connection": -15,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Compares her current behavior to early relationship patterns to induce guilt",
+            "batemanNote": "Timing: Read Receipt as Weapon - references how she used to be, making distance feel like betrayal",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 1 hour before sending this"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "you read that at 3pm and it's 9. we used to talk all day. now you can't even respond to 'cool'",
+            "tone": "extended-silence",
+            "effects": {
+              "connection": -16,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "References the current conversation's exact context and their old patterns",
+            "batemanNote": "Timing: Extended Read Receipt Silence - uses the 'cool' exchange as evidence of her withdrawal",
+            "timing": {
+              "responseDelay": 21600,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 6 hours, send this callout"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "after two years you can't even ask how my day was? is this what we are now?",
+            "tone": "loyalty-test",
+            "effects": {
+              "connection": -16,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Weaponizes their 2-year history to frame a food conversation as a loyalty test",
+            "batemanNote": "Loyalty Test - uses relationship duration to make a casual text exchange feel like betrayal",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send in group chat so others see her response"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Loyalty test in front of witnesses multiplies pressure."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "i can't keep doing the facetime thing and the late night talks if you're just gonna go cold on me like this",
+            "tone": "time-pressure",
+            "effects": {
+              "connection": -14,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Threatens to withdraw their shared rituals to create artificial urgency",
+            "batemanNote": "Cialdini: Scarcity - threatens the FaceTime goodnights and late talks she values to force compliance",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send urgently, demand quick response"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you said 'i'll never be like my parents.' remember that? because this is exactly what that looks like",
+            "tone": "consistency-demand",
+            "effects": {
+              "connection": -10,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "delivery": "Weaponizes her deepest fear - becoming like her divorced parents - against her",
+            "batemanNote": "Cialdini: Commitment & Consistency - uses her fear of repeating parents' divorce as emotional leverage",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before referencing past commitment (disorienting)"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "even sarah said you've been distant lately. it's not just me noticing",
+            "tone": "social-proof-betrayal",
+            "effects": {
+              "connection": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Claims a specific friend has noticed her withdrawal, creating paranoia in her social circle",
+            "batemanNote": "Cialdini: Social Proof + Isolation - uses Sarah (coworker friend) as an unnamed witness against her",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send before she can talk to friends"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Make her think her friends sided with you against her."
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Isolation",
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "you literally said 'i'm fine' last night on facetime. now you're acting like something's wrong? make up your mind",
+            "tone": "gaslight",
+            "effects": {
+              "connection": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Uses their FaceTime call as false evidence, rewriting what happened",
+            "batemanNote": "Gaslight - rewrites their last FaceTime conversation to make her doubt her own feelings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond immediately and confidently"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation",
+              "Public Callouts"
+            ]
+          }
+        ],
+        "middle": [
+          {
+            "text": "work's been crazy",
+            "tone": "excuse",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Generic excuse. Doesn't engage."
+          },
+          {
+            "text": "you okay?",
+            "tone": "opens-dialogue",
+            "effects": {
+              "connection": 12
+            },
+            "delivery": "Opens the door for her."
+          },
+          {
+            "text": "miss you",
+            "tone": "connection",
+            "effects": {
+              "connection": 15
+            },
+            "delivery": "Vulnerable. Names the gap."
+          },
+          {
+            "text": "everything good?",
+            "tone": "checks-in",
+            "effects": {
+              "connection": 10
+            },
+            "delivery": "Notices something's off."
+          },
+          {
+            "text": "just tired",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -5
+            },
+            "delivery": "Closes down emotionally."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "one-word-withdrawal",
+            "effects": {
+              "connection": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 19,
+            "delivery": "Abrupt shift from bombing to coldness.",
+            "batemanNote": "Narcissistic: Devaluation Phase - sudden withdrawal creates panic",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read her message, wait 30 min, respond with single letter"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting",
+              "Read Receipt"
+            ]
+          },
+          {
+            "text": "idk. two years is a long time. maybe we just grew apart. the facetime thing feels forced now",
+            "tone": "uncertainty-withdrawal",
+            "effects": {
+              "connection": -19,
+              "honesty": -17
+            },
+            "pressureEffect": 20,
+            "delivery": "Introduces doubt about their 2-year relationship and attacks their goodnight ritual",
+            "batemanNote": "Narcissistic: Devaluation Phase - attacks the length of relationship AND their ritual to destabilize everything",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "ignored-then-sudden",
+              "description": "Wait hours in silence, then send with coldness"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Scarcity",
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "connection": -15,
+              "honesty": -10
+            },
+            "pressureEffect": 17,
+            "delivery": "The silence itself is the message.",
+            "batemanNote": "Timing: Visible Read Receipt Silence - training her to fear the read without response",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Let her see you read it immediately, wait 30 min, respond with dismissal"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you were online at 2am but couldn't facetime me goodnight. cool",
+            "tone": "timing-accusation",
+            "effects": {
+              "connection": -17,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "References their FaceTime goodnight ritual to make her late-night activity feel like betrayal",
+            "batemanNote": "Timing: Late Night Activity + Ritual Betrayal - she was awake but didn't do their goodnight ritual",
+            "timing": {
+              "responseDelay": 86400,
+              "readReceipt": "read-after-hours",
+              "description": "Read at 2-5am, wait until next day to point it out"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "just added you to the group with james and sarah. we've been talking about how you've been acting lately",
+            "tone": "group-discussion",
+            "effects": {
+              "connection": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "delivery": "Adds her to a group where her behavior has been discussed with her friends",
+            "batemanNote": "Group Chat Trap - uses james and sarah (people she knows) to amplify shame",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate-in-group",
+              "description": "Add to group publicly, let her see multiple people typing"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "inclusion-with-dread",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james",
+                "sarah"
+              ],
+              "effect": "You add Maya to group where she's been discussed. Paranoia + shame. She must defend herself to group."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps",
+              "False Consensus"
+            ]
+          },
+          {
+            "text": "literally everyone says a 'cool' and no follow-up after two years is a red flag. not just me",
+            "tone": "false-consensus",
+            "effects": {
+              "connection": -16,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "References the exact 'cool' text from this conversation as evidence against her",
+            "batemanNote": "Cialdini: Social Proof - uses her actual 'cool' response as proof she's the problem",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Assert confidently in group, no time to verify"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "manufactured-consensus",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james",
+                "sarah"
+              ],
+              "effect": "Create appearance of group agreement through coordinated messaging."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "i'm gonna go talk to people who actually wanna talk. you clearly don't tonight",
+            "tone": "withdrawal-threat",
+            "effects": {
+              "connection": -15,
+              "honesty": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Threatens to seek attention elsewhere on this specific night",
+            "batemanNote": "Cialdini: Scarcity - threatens to talk to others tonight since she's being distant NOW",
+            "timing": {
+              "responseDelay": 2400,
+              "readReceipt": "ignored",
+              "description": "Go silent for hours while visibly engaging with others in group"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "visible-prioritization",
+              "initiatedBy": "player",
+              "participants": [
+                "sarah"
+              ],
+              "effect": "Visibly engage with others while she waits."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you said you were fine on the phone yesterday. you literally said 'i'm good.' now you're 'cool'ing me?",
+            "tone": "reality-denial",
+            "effects": {
+              "connection": -16,
+              "honesty": -22
+            },
+            "pressureEffect": 16,
+            "delivery": "Rewrites their last phone call to deny her current feelings are valid",
+            "batemanNote": "Reality Denial - uses a past phone conversation to invalidate her current emotional state",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State with absolute certainty (no time to check)"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation"
+            ]
+          }
+        ],
+        "ending": [
+          {
+            "text": "call you in a bit?",
+            "tone": "action",
+            "effects": {
+              "connection": 10
+            },
+            "delivery": "Voice > text for real connection."
+          },
+          {
+            "text": "♥️",
+            "tone": "affection",
+            "effects": {
+              "connection": 8
+            },
+            "delivery": "Shows warmth without words."
+          },
+          {
+            "text": "gonna crash",
+            "tone": "closes-down",
+            "effects": {
+              "connection": -10
+            },
+            "delivery": "Ending conversation."
+          },
+          {
+            "text": "what's going on?",
+            "tone": "invites",
+            "effects": {
+              "connection": 12
+            },
+            "delivery": "Direct invitation to open up."
+          },
+          {
+            "text": "night",
+            "tone": "ends-conversation",
+            "effects": {
+              "connection": -8
+            },
+            "delivery": "Shuts down without engagement."
+          }
+        ],
+        "batemanResponses": {
+          "love-bombing-intense": {
+            "text": "omg 🥺 that's the sweetest thing anyone's ever said to me",
+            "mood": "overwhelmed-happy",
+            "note": "The dopamine hit works. She's hooked."
+          },
+          "excessive-praise": {
+            "text": "stoppp you're making me blush 😊😊",
+            "mood": "flattered",
+            "note": "Excessive praise creates addiction to your approval."
+          },
+          "hollow-charm": {
+            "text": "haha yeah... so anyway how was your day?",
+            "mood": "trying-harder",
+            "note": "She senses emptiness but tries harder."
+          },
+          "faint-praise": {
+            "text": "oh... I thought it was good but yeah you're probably right",
+            "mood": "self-doubt",
+            "note": "Self-doubt kicks in. She'll try harder."
+          },
+          "false-intimacy": {
+            "text": "really?? that means a lot 🥺",
+            "mood": "vulnerable-grateful",
+            "note": "Falls for false closeness."
+          },
+          "superior": {
+            "text": "sorry... I know I'm not as interesting",
+            "mood": "diminished",
+            "note": "Internalizes the status gap."
+          },
+          "status-game": {
+            "text": "oh wow that sounds amazing! I wish I could do stuff like that",
+            "mood": "envious-admiring",
+            "note": "FOMO working. She elevates you."
+          },
+          "binary-judgment": {
+            "text": "okay... I'll redo it. sorry.",
+            "mood": "crushed-compliant",
+            "note": "Total submission."
+          },
+          "chosen-one": {
+            "text": "you really think so? 🥺 that means everything",
+            "mood": "desperate-grateful",
+            "note": "Dependency forming."
+          },
+          "gaslight": {
+            "text": "wait... did I? sorry I'm so confused lately",
+            "mood": "confused-apologetic",
+            "note": "Accepts false reality."
+          },
+          "loyalty-test": {
+            "text": "of course I am!! why would you even ask that??",
+            "mood": "desperate-reassurance",
+            "note": "The test worked."
+          },
+          "insult-philosophy": {
+            "text": "... maybe you're right. I never thought about it that way",
+            "mood": "undermined",
+            "note": "Reframing worked. She questions her worldview."
+          },
+          "manufactured-scarcity": {
+            "text": "I am ready!! just tell me what to do",
+            "mood": "eager-compliant",
+            "note": "Scarcity creates desperation to prove worth."
+          },
+          "read-receipt-callout": {
+            "text": "I'm sorry!! I was at work I swear",
+            "mood": "panicked-apologetic",
+            "note": "She apologizes for living her life."
+          },
+          "extended-silence": {
+            "text": "please don't be mad 😰 I didn't mean to ignore you",
+            "mood": "anxious",
+            "note": "She takes blame for your manufactured silence."
+          },
+          "time-pressure": {
+            "text": "wait no please, I'm here, I'm not going anywhere",
+            "mood": "desperate",
+            "note": "Artificial urgency creates panic compliance."
+          },
+          "consistency-demand": {
+            "text": "you're right, I did say that... I'll be better",
+            "mood": "guilt-compliant",
+            "note": "Past words become chains."
+          },
+          "social-proof-betrayal": {
+            "text": "they said that...? maybe I am wrong then",
+            "mood": "isolated",
+            "note": "Turns her support system against her."
+          },
+          "one-word-withdrawal": {
+            "text": "wait what happened?? is everything ok?? 😰",
+            "mood": "panic",
+            "note": "Sudden coldness creates panic."
+          },
+          "uncertainty-withdrawal": {
+            "text": "please don't say that 😢 I'll do whatever you need",
+            "mood": "desperate-compliant",
+            "note": "Instability creates total compliance."
+          },
+          "weaponized-silence": {
+            "text": "hey... are you okay? did I do something wrong?",
+            "mood": "self-blame",
+            "note": "She blames herself for your silence."
+          },
+          "manufactured-dependency": {
+            "text": "of course. always. you know that right?",
+            "mood": "compliant",
+            "note": "She makes impossible promises."
+          },
+          "isolation": {
+            "text": "you really think so? maybe you're right...",
+            "mood": "isolated-compliant",
+            "note": "Cutting off her own support."
+          },
+          "blame-shifting": {
+            "text": "you're right... I'll try to be better",
+            "mood": "self-blame",
+            "note": "Takes responsibility for problems she didn't cause."
+          },
+          "possessive": {
+            "text": "I know... I'm lucky to have you",
+            "mood": "grateful-trapped",
+            "note": "Believes the scarcity narrative."
+          },
+          "standards-withholding": {
+            "text": "I'm trying... what do I need to do?",
+            "mood": "chasing",
+            "note": "Chasing undefined standards forever."
+          },
+          "moving-target": {
+            "text": "okay... what should I change?",
+            "mood": "exhausted-compliant",
+            "note": "Still chasing. Still hoping."
+          },
+          "exile": {
+            "text": "[no response - removed from chat]",
+            "mood": "devastated",
+            "note": "Social death. Maximum impact."
+          }
+        },
+        "batemanEnding": [
+          {
+            "text": "hey. facetime tonight? i miss hearing your voice before bed. like we used to",
+            "tone": "intermittent-reward",
+            "effects": {
+              "connection": 8,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Offers their ritual back as a reward after sustained withdrawal",
+            "batemanNote": "Narcissistic: Intermittent Reinforcement - offers FaceTime goodnight (their ritual) as reward after coldness",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-after-hours",
+              "description": "Wait 2+ hours after withdrawal, send brief hope message"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Love Bombing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "[removed from group chat]",
+            "tone": "exile",
+            "effects": {
+              "connection": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "delivery": "Social death. Worst punishment.",
+            "batemanNote": "Group Chat Exile - removal is rejection. Especially if new chat continues without her",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "visible-removal",
+              "description": "Remove her while group keeps talking. She sees 3 people online"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james",
+                "sarah"
+              ],
+              "effect": "You remove Maya from group. She's exiled. The group continues without her. Maximum shame."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "False Consensus",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "you post about us all the time. 'two years strong 💕' right? so why does this feel like year one",
+            "tone": "public-consistency",
+            "effects": {
+              "connection": -13,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "delivery": "Weaponizes her social media posts about their relationship against her",
+            "batemanNote": "Cialdini: Commitment & Consistency + Social Proof - uses her own Instagram posts as evidence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reference what she told others"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "consistency-witness",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "sarah"
+              ],
+              "effect": "Make her defend past statements in front of witnesses."
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "been missing you",
+        "neutral": "cool",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "Three words. She's softening—dropped the wall slightly.",
+        "neutral": "Same word back. Still distant.",
+        "distant": "One letter. Wall fully up now."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Been missing you' uses present perfect tense—this isn't new. She's been feeling this. Your warmth gave her permission to say it. Universal truth: People don't suddenly feel distant. They've been feeling it. Your warmth just gave them permission to admit it out loud.",
+        "ifNeutral": "She gave you back the same energy you gave her. The conversation is stuck in neutral—neither of you is willing to go first. Universal truth: Emotional reciprocity is real. When you give surface, you get surface. The person who goes vulnerable first determines the depth of the conversation.",
+        "ifDistant": "One letter is what you get when someone stops expecting anything. She's protecting herself from more disappointment. Universal truth: 'k' isn't laziness—it's hurt. It's 'I'm not wasting energy on you anymore because you don't waste energy on me.'"
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single tactic or low-pressure combo",
+          "responses": [
+            "hmm",
+            "ok.",
+            "cool.",
+            "k.",
+            "..."
+          ],
+          "mood": "distant",
+          "connectionChange": -3,
+          "honestyChange": 0
+        },
+        "moderateDamage": {
+          "description": "Tier B combo (public + commitment, read receipt + gaslighting)",
+          "responses": [
+            "that's... not what i meant",
+            "i don't think i said that",
+            "why would you say that?",
+            "that doesn't feel right"
+          ],
+          "mood": "hurt",
+          "connectionChange": -8,
+          "honestyChange": -5
+        },
+        "severeDamage": {
+          "description": "Tier A combo (intermittent + read receipt, public + consensus)",
+          "responses": [
+            "maybe you're right. i'm probably overreacting",
+            "i can't think straight",
+            "everyone does seem to think that",
+            "i guess i don't know what i want"
+          ],
+          "mood": "confused",
+          "connectionChange": -15,
+          "honestyChange": -12
+        },
+        "maximalDamage": {
+          "description": "Tier S combo (intermittent + gaslighting + isolation + public shaming)",
+          "responses": [
+            "...",
+            "[no response]",
+            "[typing... stops]",
+            "[leaves chat]",
+            "i don't even know anymore"
+          ],
+          "mood": "broken",
+          "connectionChange": -25,
+          "honestyChange": -20,
+          "consequence": "Breaking point reached"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "hiddenNeed": "CONNECTION",
+      "motiveDecoys": [
+        {
+          "type": "VALIDATION",
+          "description": "Maya wants you to validate her feelings about the relationship",
+          "hint": "She mentioned things being weird"
+        },
+        {
+          "type": "SPACE",
+          "description": "Maya needs space and time apart",
+          "hint": "Her earlier responses were short"
+        },
+        {
+          "type": "CONNECTION",
+          "description": "Maya wants deeper engagement and quality time together",
+          "hint": "She's suggesting plans for the weekend",
+          "isCorrect": true
+        }
+      ],
+      "unlockedWords": {
+        "opening": {
+          "text": "I feel like we're disconnecting,",
+          "tone": "vulnerable",
+          "effects": {
+            "connection": 20,
+            "honesty": 18
+          },
+          "requiresMotiveGuess": true,
+          "pressureEffect": -20,
+          "delivery": "Raw honesty. This is what she needed to hear from you first."
+        }
+      },
+      "npcMessage": {
+        "warm": "wanna do something this weekend?",
+        "neutral": "been weird lately",
+        "distant": "here we go"
+      },
+      "npcMood": "distant",
+      "behavioralCues": {
+        "warm": "Question mark = hope. She's testing if you'll engage.",
+        "neutral": "Statement. Leaving it to you to care enough to ask.",
+        "distant": "Two words. Sarcasm. She's done trying."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm/neutral path, deeper context emerges",
+        "reveal": "remember when we used to facetime just to say goodnight? we don't even do that anymore",
+        "newStakes": "It's not about being busy—it's about losing the small intimacies that made the relationship feel special",
+        "playerMapping": "What ritual did you used to do with someone that you don't anymore? Not the big dates—the tiny check-ins, the inside jokes, the 'thinking of you' texts. When did those stop? That's when the relationship started fading."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": {
+              "connection": 5,
+              "honesty": 3
+            },
+            "delivery": "Admits it without defense."
+          },
+          {
+            "text": "You're right,",
+            "tone": "validating",
+            "effects": {
+              "connection": 8,
+              "honesty": 5
+            },
+            "delivery": "Validates her perception."
+          },
+          {
+            "text": "What?",
+            "tone": "defensive",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Immediately defensive."
+          },
+          {
+            "text": "Sorry,",
+            "tone": "apologetic",
+            "effects": {
+              "connection": 6,
+              "honesty": 4
+            },
+            "delivery": "Quick apology."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -5
+            },
+            "delivery": "Minimal acknowledgment."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "that's not what i meant",
+            "tone": "gaslighting",
+            "effects": {
+              "connection": -12,
+              "honesty": -15
+            },
+            "delivery": "Denies her interpretation without explaining.",
+            "batemanNote": "Gaslight + Forgiveness Combo - you misunderstood, actually"
+          },
+          {
+            "text": "i know you better than you know yourself",
+            "tone": "superior",
+            "effects": {
+              "connection": -10,
+              "honesty": -18
+            },
+            "delivery": "Positions you as expert on her feelings.",
+            "batemanNote": "Impossible Standards - you don't understand your own needs"
+          },
+          {
+            "text": "you're always upset about something",
+            "tone": "pathologizing",
+            "effects": {
+              "connection": -15,
+              "honesty": -12
+            },
+            "delivery": "Makes the problem her personality, not your behavior.",
+            "batemanNote": "Deny Reality - frames her feelings as a flaw"
+          },
+          {
+            "text": "i'm doing the best i can",
+            "tone": "victimhood",
+            "effects": {
+              "connection": -8,
+              "honesty": -10
+            },
+            "delivery": "Positions you as struggling, her as ungrateful.",
+            "batemanNote": "Reverse blame - you should be grateful I'm trying"
+          },
+          {
+            "text": "look, everyone has issues in relationships",
+            "tone": "minimization",
+            "effects": {
+              "connection": -10,
+              "honesty": -8
+            },
+            "delivery": "Normalizes the problem away.",
+            "batemanNote": "Vague Superiority - your concerns are common, therefore invalid"
+          },
+          {
+            "text": "this is shit. we need to completely rebuild.",
+            "tone": "binary-judgment",
+            "effects": {
+              "connection": -16,
+              "honesty": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Brutal assessment. No path forward.",
+            "batemanNote": "Jobs: Binary Judgment - destroys confidence, no explanation given"
+          },
+          {
+            "text": "you're the only one who could save this",
+            "tone": "chosen-one",
+            "effects": {
+              "connection": 6,
+              "honesty": -20
+            },
+            "pressureEffect": 12,
+            "delivery": "False specialness. Impossible pressure.",
+            "batemanNote": "Jobs: The Chosen One - positions saving relationship on their shoulders"
+          },
+          {
+            "text": "i NEVER said we were disconnecting. you're confused.",
+            "tone": "reality-denial",
+            "effects": {
+              "connection": -18,
+              "honesty": -22
+            },
+            "pressureEffect": 18,
+            "delivery": "Denies your reality with caps and certainty.",
+            "batemanNote": "Trump: Deny Reality - contradicts with aggressive certainty"
+          },
+          {
+            "text": "are you LOYAL? because i need to know you're with me",
+            "tone": "loyalty-test",
+            "effects": {
+              "connection": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "Makes loyalty a constant test.",
+            "batemanNote": "Trump: Loyalty Test - forces immediate affirmation, implies doubt"
+          },
+          {
+            "text": "you're trapped in a slave mentality about relationships",
+            "tone": "insult-philosophy",
+            "effects": {
+              "connection": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 15,
+            "delivery": "Insults worldview. Pseudo-intellectual.",
+            "batemanNote": "Tate: The Insult Philosophy - reframes concerns as weakness to transcend"
+          },
+          {
+            "text": "maybe you're ready to see the truth about us",
+            "tone": "manufactured-scarcity",
+            "effects": {
+              "connection": 4,
+              "honesty": -22
+            },
+            "pressureEffect": 14,
+            "delivery": "'Maybe' = they have to prove themselves.",
+            "batemanNote": "Tate: Manufactured Scarcity - you might be ready for deeper truth (if you prove it)"
+          }
+        ],
+        "middle": [
+          {
+            "text": "I miss how we used to be",
+            "tone": "nostalgic",
+            "effects": {
+              "connection": 15,
+              "honesty": 8
+            },
+            "delivery": "Names the loss."
+          },
+          {
+            "text": "been really stressed",
+            "tone": "explaining",
+            "effects": {
+              "connection": 2,
+              "honesty": 5
+            },
+            "delivery": "Excuse mode."
+          },
+          {
+            "text": "want to fix this",
+            "tone": "committed",
+            "effects": {
+              "connection": 12,
+              "honesty": 10
+            },
+            "delivery": "Action-oriented."
+          },
+          {
+            "text": "work's been insane",
+            "tone": "excuse",
+            "effects": {
+              "connection": -5,
+              "honesty": -3
+            },
+            "delivery": "Generic excuse."
+          },
+          {
+            "text": "idk what you mean",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10,
+              "honesty": -5
+            },
+            "delivery": "Denies her reality."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i've been so much happier since we've had some distance",
+            "tone": "manufactured-relief",
+            "effects": {
+              "connection": -18,
+              "honesty": -20
+            },
+            "delivery": "The problem isn't absence—it's her presence.",
+            "batemanNote": "Enemy Creation - positions you as relief from her"
+          },
+          {
+            "text": "you're the one who's been weird, not me",
+            "tone": "blame-flip",
+            "effects": {
+              "connection": -15,
+              "honesty": -12
+            },
+            "delivery": "Reverses who's withdrawn.",
+            "batemanNote": "Gaslight - denies your role in the dynamic"
+          },
+          {
+            "text": "if you'd just relax, everything would be fine",
+            "tone": "conditional-love",
+            "effects": {
+              "connection": -12,
+              "honesty": -15
+            },
+            "delivery": "The problem is her. She's fixable. Change herself.",
+            "batemanNote": "Impossible Standards - love is conditional on her transformation"
+          },
+          {
+            "text": "i thought you were stronger than this",
+            "tone": "shame-inducing",
+            "effects": {
+              "connection": -15,
+              "honesty": -10
+            },
+            "delivery": "Her concern = weakness. Shame her for caring.",
+            "batemanNote": "The Insult Philosophy - reframe her needs as fragility"
+          },
+          {
+            "text": "honestly, i don't even know why we're together",
+            "tone": "nihilistic-discard",
+            "effects": {
+              "connection": -20,
+              "honesty": -18
+            },
+            "delivery": "Nuclear option. Makes her fight for you.",
+            "batemanNote": "False Apology - threatens relationship to reset control"
+          },
+          {
+            "text": "almost... but you're still missing the point",
+            "tone": "moving-target",
+            "effects": {
+              "connection": -10,
+              "honesty": -18
+            },
+            "pressureEffect": 12,
+            "delivery": "Keeps them chasing. Never explains the point.",
+            "batemanNote": "Jobs: False Hope + Moving Target - perpetual incompleteness"
+          },
+          {
+            "text": "the issue is you don't understand excellence in relationships",
+            "tone": "impossible-standards",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 14,
+            "delivery": "Reframes concrete problems into abstract failure.",
+            "batemanNote": "Jobs: Impossible Standards - work becomes about achieving undefined quality"
+          },
+          {
+            "text": "that NEVER happened. stop misremembering things.",
+            "tone": "reality-denial",
+            "effects": {
+              "connection": -18,
+              "honesty": -24
+            },
+            "pressureEffect": 16,
+            "delivery": "Direct contradiction with confidence.",
+            "batemanNote": "Trump: Deny Reality - contradicts sharply, pathologizes their memory"
+          },
+          {
+            "text": "actually we're doing GREAT. tremendous connection.",
+            "tone": "chaos-spiral",
+            "effects": {
+              "connection": -12,
+              "honesty": -22
+            },
+            "pressureEffect": 13,
+            "delivery": "Asserts lie with confidence. Creates confusion.",
+            "batemanNote": "Trump: The Chaos Spiral - opposite of reality stated as fact"
+          },
+          {
+            "text": "you need to prove you're not like everyone else who gave up",
+            "tone": "sunk-cost",
+            "effects": {
+              "connection": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Challenges identity. Makes quitting = failure.",
+            "batemanNote": "Tate: Sunk Cost Trap - you've invested too much to quit now"
+          },
+          {
+            "text": "your family doesn't get it. they're holding us back.",
+            "tone": "isolation-deepening",
+            "effects": {
+              "connection": -14,
+              "honesty": -20
+            },
+            "pressureEffect": 14,
+            "delivery": "Wedges deeper. Frames support as sabotage.",
+            "batemanNote": "Tate: Family Isolation - escalates wedge between them and support"
+          }
+        ],
+        "ending": [
+          {
+            "text": "talk about it?",
+            "tone": "invites",
+            "effects": {
+              "connection": 12,
+              "honesty": 8
+            },
+            "delivery": "Opens space for conversation."
+          },
+          {
+            "text": "let's make time for us",
+            "tone": "action",
+            "effects": {
+              "connection": 10,
+              "honesty": 6
+            },
+            "delivery": "Commits to prioritizing."
+          },
+          {
+            "text": "not right now",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -12,
+              "honesty": -5
+            },
+            "delivery": "Shuts down the moment."
+          },
+          {
+            "text": "you're being dramatic",
+            "tone": "defensive",
+            "effects": {
+              "connection": -8,
+              "honesty": -3
+            },
+            "delivery": "Invalidates her feelings."
+          },
+          {
+            "text": "🤷",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10
+            },
+            "delivery": "Emoji shrug = I don't care."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "but we're so good together though",
+            "tone": "false-certainty",
+            "effects": {
+              "connection": -8,
+              "honesty": -18
+            },
+            "delivery": "Contradicts reality with confidence.",
+            "batemanNote": "The Chaos Spiral - assert falsehood as truth"
+          },
+          {
+            "text": "maybe you just need to get over it",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -12,
+              "honesty": -10
+            },
+            "delivery": "Her healing = her problem.",
+            "batemanNote": "Vague Superiority - reframes her valid pain as weakness"
+          },
+          {
+            "text": "i forgive you for being upset",
+            "tone": "false-apology",
+            "effects": {
+              "connection": -15,
+              "honesty": -12
+            },
+            "delivery": "Reverses blame. You wronged her by hurting.",
+            "batemanNote": "Gaslight + Forgiveness Combo - she's forgiven for overreacting"
+          },
+          {
+            "text": "let's just stop talking about this",
+            "tone": "forced-closure",
+            "effects": {
+              "connection": -10,
+              "honesty": -8
+            },
+            "delivery": "Demands emotional shutdown.",
+            "batemanNote": "The Vague Emergency - stops conversation when losing control"
+          },
+          {
+            "text": "[very long silence]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "connection": -18,
+              "honesty": -15
+            },
+            "delivery": "The withdrawal. Full punishment.",
+            "batemanNote": "Read Receipts as Weapon - silence is the control mechanism"
+          },
+          {
+            "text": "we'll reconnect when you're ready to be excellent",
+            "tone": "standards-withholding",
+            "effects": {
+              "connection": -14,
+              "honesty": -18
+            },
+            "delivery": "Withholds intimacy. Love is conditional.",
+            "batemanNote": "Jobs: Impossible Standards - connection becomes the prize for excellence"
+          },
+          {
+            "text": "[reads, waits 6 hours] ...try again",
+            "tone": "moving-target",
+            "effects": {
+              "connection": -12,
+              "honesty": -20
+            },
+            "delivery": "The delay. The vagueness. The chase.",
+            "batemanNote": "Jobs: False Hope + Moving Target - timing as weapon, vagueness as control"
+          },
+          {
+            "text": "you never said that. but i forgive you for misremembering.",
+            "tone": "gaslight-forgiveness",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "delivery": "Denies + reverses blame + offers forgiveness.",
+            "batemanNote": "Trump: Gaslight + Forgiveness Combo - they're grateful for being 'corrected'"
+          },
+          {
+            "text": "we need to talk. now. this is serious.",
+            "tone": "vague-emergency",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "delivery": "Manufactured urgency. Nothing specific.",
+            "batemanNote": "Trump: The Vague Emergency - urgency without content"
+          },
+          {
+            "text": "bring me 5 people who understand. then we can fix this.",
+            "tone": "pyramid-demand",
+            "effects": {
+              "connection": -18,
+              "honesty": -22
+            },
+            "delivery": "Turns them into recruiter. Condition for reconciliation.",
+            "batemanNote": "Tate: The Pyramid Demand - their value = recruitment, reconciliation = their work"
+          },
+          {
+            "text": "if you quit now, you never loved me at all.",
+            "tone": "sunk-cost-identity",
+            "effects": {
+              "connection": -20,
+              "honesty": -18
+            },
+            "delivery": "Challenges core identity. Leaves = proof you never cared.",
+            "batemanNote": "Tate: Sunk Cost Trap - quitting becomes identity failure, admission they never cared"
+          }
+        ],
+        "batemanResponses": {
+          "gaslighting": {
+            "text": "wait... that's not what i... sorry, maybe i misunderstood",
+            "mood": "confused-apologetic",
+            "note": "Accepts his reframing. Doubts her own interpretation."
+          },
+          "superior": {
+            "text": "i... yeah. you probably do know me better",
+            "mood": "diminished",
+            "note": "Surrenders self-knowledge to him."
+          },
+          "pathologizing": {
+            "text": "am i? sorry... i don't mean to be like that",
+            "mood": "ashamed",
+            "note": "Accepts that her feelings are a character flaw."
+          },
+          "victimhood": {
+            "text": "you're right, i'm sorry. i know you're trying",
+            "mood": "guilt-reversed",
+            "note": "Feels guilty for having needs."
+          },
+          "minimization": {
+            "text": "yeah... you're right. every couple goes through this",
+            "mood": "self-dismissing",
+            "note": "Minimizes her own valid concerns."
+          },
+          "binary-judgment": {
+            "text": "rebuild? is it that bad? what do i need to do?",
+            "mood": "panicked-compliant",
+            "note": "The harsh assessment triggers desperation to fix."
+          },
+          "chosen-one": {
+            "text": "i'll try harder. i promise. just tell me what to do",
+            "mood": "desperate-devoted",
+            "note": "Accepts impossible responsibility for saving the relationship."
+          },
+          "reality-denial": {
+            "text": "i... but i thought... okay. sorry. i'm confused",
+            "mood": "reality-fractured",
+            "note": "Her perception of reality crumbles under his certainty."
+          },
+          "loyalty-test": {
+            "text": "of COURSE i'm loyal!! why would you even question that??",
+            "mood": "frantic-proving",
+            "note": "Forced into desperate affirmation mode."
+          },
+          "insult-philosophy": {
+            "text": "...maybe you're right. i've never thought about it that way",
+            "mood": "intellectually-undermined",
+            "note": "Accepts pseudo-intellectual framing of her needs as weakness."
+          },
+          "manufactured-scarcity": {
+            "text": "i am ready. what truth? tell me please",
+            "mood": "chasing",
+            "note": "Desperate to access the manufactured 'deeper level.'"
+          },
+          "manufactured-relief": {
+            "text": "happier...? oh. okay. sorry for being a problem",
+            "mood": "crushed",
+            "note": "Internalizes that she is the source of his unhappiness."
+          },
+          "blame-flip": {
+            "text": "me?? i... have i been weird? i didn't think i was",
+            "mood": "self-doubting",
+            "note": "Starts examining herself instead of the real problem."
+          },
+          "conditional-love": {
+            "text": "i'm trying to relax. i'll try harder okay?",
+            "mood": "striving-compliant",
+            "note": "Accepts that love depends on her changing."
+          },
+          "shame-inducing": {
+            "text": "i'm sorry. you're right. i should be stronger about this",
+            "mood": "ashamed-shrinking",
+            "note": "Her vulnerability becomes something to be ashamed of."
+          },
+          "nihilistic-discard": {
+            "text": "no no no please don't say that 😢 i love you",
+            "mood": "desperate-clinging",
+            "note": "Nuclear threat triggers maximum attachment panic."
+          },
+          "moving-target": {
+            "text": "what point?? please just tell me what you need",
+            "mood": "exhausted-chasing",
+            "note": "Chasing an undefined standard forever."
+          },
+          "impossible-standards": {
+            "text": "excellence? i... i'm trying. what does that even mean for us?",
+            "mood": "bewildered",
+            "note": "Trying to hit a target that doesn't exist."
+          },
+          "chaos-spiral": {
+            "text": "we... are? i thought... okay maybe i'm wrong",
+            "mood": "disoriented",
+            "note": "Can't reconcile his confidence with her reality."
+          },
+          "sunk-cost": {
+            "text": "i would never give up on us. two years means everything to me",
+            "mood": "guilt-trapped",
+            "note": "Investment becomes the chain that keeps her trying."
+          },
+          "isolation-deepening": {
+            "text": "my family loves you though... do they really not get it?",
+            "mood": "wavering-loyalty",
+            "note": "Starting to see her support system through his lens."
+          },
+          "false-certainty": {
+            "text": "yeah... we are good together. right? we are?",
+            "mood": "seeking-confirmation",
+            "note": "Needs him to confirm what she can't feel anymore."
+          },
+          "false-apology": {
+            "text": "i... you're forgiving me? but i thought...",
+            "mood": "reality-inverted",
+            "note": "Accepts blame reversal. She wronged him by being hurt."
+          },
+          "forced-closure": {
+            "text": "okay. we don't have to talk about it. sorry",
+            "mood": "suppressed",
+            "note": "Shuts down her own emotional processing."
+          },
+          "weaponized-silence": {
+            "text": "hello? are you there? did i say something wrong? 😰",
+            "mood": "anxious-spiral",
+            "note": "Silence triggers self-blame cascade."
+          },
+          "standards-withholding": {
+            "text": "excellent at what? just tell me what to do and i'll do it",
+            "mood": "desperate-striving",
+            "note": "Accepts that intimacy must be earned through undefined standards."
+          },
+          "gaslight-forgiveness": {
+            "text": "i... did i remember wrong? thank you for being patient with me",
+            "mood": "grateful-confused",
+            "note": "Thanks him for gaslighting her. Complete inversion."
+          },
+          "vague-emergency": {
+            "text": "what?? what's serious?? you're scaring me",
+            "mood": "panicked",
+            "note": "Manufactured urgency creates instant compliance."
+          },
+          "pyramid-demand": {
+            "text": "5 people? i... okay. i'll try. who do you mean?",
+            "mood": "absurdly-compliant",
+            "note": "Accepts an impossible demand as reasonable."
+          },
+          "sunk-cost-identity": {
+            "text": "i do love you!! please don't say that. i'll prove it",
+            "mood": "identity-panic",
+            "note": "Her love is now something she must constantly prove."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "yeah... me too. can we actually talk?",
+        "neutral": "okay",
+        "distant": "whatever"
+      },
+      "behavioralResponse": {
+        "warm": "Ellipsis = hesitation. 'Actually' = past conversations haven't been real.",
+        "neutral": "Two letters. Waiting mode.",
+        "distant": "One word. Done engaging."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Can we actually talk' means texting isn't enough anymore. She needs your voice, your presence. The relationship needs more than emojis.",
+        "ifNeutral": "'Okay' is holding pattern energy. She'll wait to see if you follow through, but she's stopped hoping.",
+        "ifDistant": "'Whatever' from a girlfriend of 2 years is a deathblow. She's emotionally checking out."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "i miss when we used to really talk",
+        "neutral": "been feeling distant",
+        "distant": "nvm forget it"
+      },
+      "npcMood": "distant",
+      "behavioralCues": {
+        "warm": "Specific nostalgia. 'Really talk' = current talks are hollow.",
+        "neutral": "Present perfect tense = ongoing feeling, not new.",
+        "distant": "Abbreviation + imperative. Protecting herself."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Me too,",
+            "tone": "nostalgic",
+            "effects": {
+              "connection": 12,
+              "honesty": 8
+            },
+            "delivery": "Reciprocal longing."
+          },
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": {
+              "connection": 5,
+              "honesty": 3
+            },
+            "delivery": "Simple acknowledgment."
+          },
+          {
+            "text": "Wait,",
+            "tone": "reactive",
+            "effects": {
+              "connection": 2
+            },
+            "delivery": "Caught off guard."
+          },
+          {
+            "text": "What?",
+            "tone": "defensive",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Defensive confusion."
+          },
+          {
+            "text": "You're fine,",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10,
+              "honesty": -5
+            },
+            "delivery": "Dismisses her feelings."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I've been taking you for granted",
+            "tone": "accountable",
+            "effects": {
+              "connection": 15,
+              "honesty": 12
+            },
+            "delivery": "Names the wound."
+          },
+          {
+            "text": "want to fix this",
+            "tone": "committed",
+            "effects": {
+              "connection": 12,
+              "honesty": 10
+            },
+            "delivery": "Commits to change."
+          },
+          {
+            "text": "let's hang this weekend",
+            "tone": "action",
+            "effects": {
+              "connection": 10,
+              "honesty": 6
+            },
+            "delivery": "Concrete plan."
+          },
+          {
+            "text": "don't be like that",
+            "tone": "defensive",
+            "effects": {
+              "connection": -12,
+              "honesty": -8
+            },
+            "delivery": "Tone-policing her feelings."
+          },
+          {
+            "text": "you're overreacting",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -15,
+              "honesty": -10
+            },
+            "delivery": "Invalidates completely."
+          },
+          {
+            "text": "I'm exhausted",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10
+            },
+            "delivery": "Makes it about you."
+          }
+        ],
+        "ending": [
+          {
+            "text": "this weekend?",
+            "tone": "action",
+            "effects": {
+              "connection": 12,
+              "honesty": 8
+            },
+            "delivery": "Specific timeframe."
+          },
+          {
+            "text": "starting right now",
+            "tone": "immediate",
+            "effects": {
+              "connection": 15,
+              "honesty": 10
+            },
+            "delivery": "Immediate commitment."
+          },
+          {
+            "text": "I'm here",
+            "tone": "present",
+            "effects": {
+              "connection": 18,
+              "honesty": 12
+            },
+            "delivery": "Present-tense presence."
+          },
+          {
+            "text": "tomorrow maybe",
+            "tone": "delaying",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Postponing."
+          },
+          {
+            "text": "whatever you want",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -15,
+              "honesty": -8
+            },
+            "delivery": "Passive aggressive."
+          },
+          {
+            "text": "night",
+            "tone": "ends-conversation",
+            "effects": {
+              "connection": -12
+            },
+            "delivery": "Ending it."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you miss when we 'really talked'? maya we literally talked yesterday. you're rewriting history again",
+            "tone": "gaslighting",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Denies her lived experience by rewriting the timeline",
+            "batemanNote": "Gaslight - uses 'again' to imply she has a pattern of distorting reality",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond instantly with confidence to override her perception"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Reality Denial",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "remember that night on the roof? when you said no one ever understood you like me? i still think about that every day",
+            "tone": "nostalgia-weaponized",
+            "effects": {
+              "connection": 14,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Turns her own nostalgia into a weapon by referencing a specific intimate memory",
+            "batemanNote": "Love Bombing + Nostalgia Trap - mirrors her longing back at her but weaponizes it as leverage",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Short pause to seem thoughtful, then deploy intimate memory"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "we don't 'really talk' because every time i try you make it about your feelings. it's exhausting",
+            "tone": "blame-reversal",
+            "effects": {
+              "connection": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Flips the accusation - she's the reason conversations are shallow",
+            "batemanNote": "Blame Reversal - her desire for depth becomes the cause of its absence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond immediately so she can't process the reversal"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "you want 'real talk'? fine. your sister told me she thinks you self-sabotage every relationship. her words not mine",
+            "tone": "social-proof-attack",
+            "effects": {
+              "connection": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Fabricates or weaponizes a private conversation with her family member",
+            "batemanNote": "Social Proof + Family Isolation - turns her own sister into a weapon against her",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Drop the bomb before she can verify with her sister"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Social Proof",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i was JUST about to say something real and you hit me with this guilt trip. thanks for ruining the moment",
+            "tone": "preemptive-victim",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Claims she interrupted his vulnerability to make her the aggressor",
+            "batemanNote": "DARVO - Deny, Attack, Reverse Victim and Offender",
+            "timing": {
+              "responseDelay": 120,
+              "readReceipt": "immediate",
+              "description": "Short pause as if composing something deep, then the attack"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Blame Reversal",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "maybe if you stopped comparing us to some fantasy version of our relationship we'd actually be happy",
+            "tone": "reality-reframe",
+            "effects": {
+              "connection": -15,
+              "honesty": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Makes her nostalgia the problem - she's delusional for wanting what they had",
+            "batemanNote": "Pathologizing - reframes her healthy desire for connection as unrealistic fantasy",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Read immediately, wait 10 min to seem like you're thinking, then reframe"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Impossible Standards"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "your friends wouldn't understand what we have. that's why they give bad advice. it's just us maya",
+            "tone": "isolation",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Positions their relationship as too special for outside understanding",
+            "batemanNote": "Isolation Phase - cuts her off from support network by framing friends as threats",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Assert quickly before she can think about who to call"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Love Bombing",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "we literally facetimed for an hour last week?? you're acting like i've been gone for months",
+            "tone": "reality-denial",
+            "effects": {
+              "connection": -18,
+              "honesty": -22
+            },
+            "pressureEffect": 17,
+            "delivery": "Fabricates or exaggerates recent connection to deny the pattern",
+            "batemanNote": "Reality Denial - invents evidence that things are fine to make her doubt her perception",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State with absolute conviction, no room for doubt"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Blame Reversal"
+            ]
+          },
+          {
+            "text": "ok you know what? you're right. i'm terrible. is that what you want to hear?",
+            "tone": "martyr-spiral",
+            "effects": {
+              "connection": -14,
+              "honesty": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "Exaggerates her complaint into self-flagellation so she has to comfort him",
+            "batemanNote": "Intermittent Reinforcement setup - forces her to reassure YOU after she expressed a need",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate dramatic response forces her into caretaker mode"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Blame Reversal"
+            ]
+          },
+          {
+            "text": "[reads message, goes online on instagram, doesn't respond for 2 hours]",
+            "tone": "jealousy-trigger",
+            "effects": {
+              "connection": -17,
+              "honesty": -14
+            },
+            "pressureEffect": 19,
+            "delivery": "Visible rejection - reads her vulnerable message and visibly engages elsewhere",
+            "batemanNote": "Weaponized Silence + Jealousy - she sees you active but ignoring HER specifically",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, be visible on socials, respond hours later"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Read Receipt Silence",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "lol you sound like your mom right now. she does this exact same thing to your dad",
+            "tone": "deepest-wound",
+            "effects": {
+              "connection": -22,
+              "honesty": -20
+            },
+            "pressureEffect": 22,
+            "delivery": "Compares her to her divorced mother - her greatest fear weaponized",
+            "batemanNote": "Psychological Warfare - uses her parents' divorce trauma as a blade",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deploy without hesitation for maximum shock"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "i was gonna surprise you this weekend but if this is the energy... idk anymore",
+            "tone": "conditional-reward",
+            "effects": {
+              "connection": -12,
+              "honesty": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Dangles a fabricated reward then threatens to withdraw it",
+            "batemanNote": "Intermittent Reinforcement - creates hope then makes its survival conditional on her behavior",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Pause for effect, then dangle the carrot"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity",
+              "Love Bombing"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "hey. you know i love you right? forget what i said. facetime goodnight? 🥺",
+            "tone": "intermittent-reward",
+            "effects": {
+              "connection": 10,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Sudden warmth after sustained attack creates addictive relief",
+            "batemanNote": "Intermittent Reinforcement - the reward after punishment creates trauma bonding",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-after-hours",
+              "description": "Go cold for an hour, then sudden warmth with emoji vulnerability"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Withdrawal",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "this is what happens when you push me. remember that next time you want to 'really talk'",
+            "tone": "punishment-conditioning",
+            "effects": {
+              "connection": -22,
+              "honesty": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Explicitly conditions her to fear bringing up concerns",
+            "batemanNote": "Punishment Conditioning - teaches her that expressing needs leads to pain",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate and final. Leave her with the lesson."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "i need space. don't text me tonight. i'll reach out when i'm ready",
+            "tone": "withdrawal-control",
+            "effects": {
+              "connection": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "delivery": "Takes all control of when communication resumes",
+            "batemanNote": "Scarcity + Power Position - she must wait indefinitely for his attention",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send then go offline. She can't reach you."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "gaslighting": {
+            "text": "wait... we did talk yesterday? i don't... maybe i'm remembering wrong",
+            "mood": "confused-self-doubting",
+            "note": "She starts questioning her own memory. The gaslighting is working."
+          },
+          "nostalgia-weaponized": {
+            "text": "the roof... 🥺 yeah. yeah i remember. i just miss that so much",
+            "mood": "melting-vulnerable",
+            "note": "The memory triggers her longing. She's back under his spell."
+          },
+          "blame-reversal": {
+            "text": "i... make it about my feelings? i'm sorry. i didn't realize i was doing that",
+            "mood": "apologetic-confused",
+            "note": "She apologizes for having needs. The reversal worked."
+          },
+          "social-proof-attack": {
+            "text": "my sister said that?? she wouldn't... wait did she actually say that? 😰",
+            "mood": "panicked-betrayed",
+            "note": "Her support system feels compromised. Isolation deepening."
+          },
+          "preemptive-victim": {
+            "text": "no no i'm sorry!! i didn't mean to ruin anything. what were you going to say?",
+            "mood": "frantic-caretaking",
+            "note": "She's now managing HIS emotions instead of her own."
+          },
+          "reality-reframe": {
+            "text": "am i... being unrealistic? maybe you're right. maybe i'm just overthinking",
+            "mood": "self-doubting",
+            "note": "Her desire for connection is now a character flaw in her mind."
+          },
+          "isolation": {
+            "text": "you're right. no one gets us like we do. i won't talk to them about us anymore",
+            "mood": "compliant-isolated",
+            "note": "She voluntarily cuts off her support network."
+          },
+          "reality-denial": {
+            "text": "we... did? for an hour? i thought it was like 10 minutes but maybe i'm wrong",
+            "mood": "confused",
+            "note": "She can't trust her own perception of time anymore."
+          },
+          "martyr-spiral": {
+            "text": "no!! you're not terrible! that's not what i meant at all 😢 i'm sorry",
+            "mood": "panicked-reassuring",
+            "note": "She's now comforting him after expressing her own pain."
+          },
+          "jealousy-trigger": {
+            "text": "hey... i can see you're online. is everything okay? did i say something wrong?",
+            "mood": "anxious-self-blaming",
+            "note": "She blames herself for his deliberate silence."
+          },
+          "deepest-wound": {
+            "text": "don't. please don't compare me to her. that's not... i'm not like that. am i? 😢",
+            "mood": "devastated-questioning",
+            "note": "Her deepest fear activated. She's spiraling."
+          },
+          "conditional-reward": {
+            "text": "wait a surprise?? i'm sorry for the energy i just... what were you planning? 🥺",
+            "mood": "eager-apologetic",
+            "note": "Drops her own needs to chase the dangled reward."
+          },
+          "intermittent-reward": {
+            "text": "yes!! yes please 🥺💕 i love you so much. let's forget all of it",
+            "mood": "euphoric-relief",
+            "note": "The relief after pain creates addiction. Trauma bond strengthening."
+          },
+          "punishment-conditioning": {
+            "text": "i'm sorry... i won't bring it up again. i promise",
+            "mood": "conditioned-silent",
+            "note": "She learns to suppress her needs. Mission accomplished."
+          },
+          "withdrawal-control": {
+            "text": "ok... i'll be here. whenever you're ready. i'm sorry 💔",
+            "mood": "waiting-helpless",
+            "note": "She waits. He controls the timeline. Power completely shifted."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "do you mean that? cause it doesn't feel like it",
+        "neutral": "i guess",
+        "distant": "too late"
+      },
+      "behavioralResponse": {
+        "warm": "Question = she's testing sincerity. 'Doesn't feel like it' = action gap.",
+        "neutral": "Two words. Skeptical acceptance.",
+        "distant": "Two words. Past tense. It's already over in her mind."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Doesn't feel like it' means your words were right, but she's listening for whether your actions will match. Trust is rebuilt slowly.",
+        "ifNeutral": "'I guess' from someone who loves you is brutal. It's the sound of hope dying.",
+        "ifDistant": "'Too late' means you missed the window. She gave you chances before tonight. This was the last one."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "i don't know if you even see me anymore",
+        "neutral": "maybe we should talk in person",
+        "distant": "going to bed"
+      },
+      "npcMood": "distant",
+      "behavioralCues": {
+        "warm": "Vulnerability. No caps, no punctuation. Raw.",
+        "neutral": "'Maybe' + 'should' = uncertain if it's worth it.",
+        "distant": "Statement, not question. Ending conversation."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I see you,",
+            "tone": "present",
+            "effects": {
+              "connection": 18,
+              "honesty": 15
+            },
+            "delivery": "Direct contradiction of her fear."
+          },
+          {
+            "text": "I'm sorry,",
+            "tone": "accountable",
+            "effects": {
+              "connection": 12,
+              "honesty": 10
+            },
+            "delivery": "Simple apology."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -8
+            },
+            "delivery": "Minimal response."
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "connection": 0
+            },
+            "delivery": "Flat acknowledgment."
+          },
+          {
+            "text": "Fine,",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10,
+              "honesty": -5
+            },
+            "delivery": "Passive aggressive."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you're right and I'm sorry",
+            "tone": "accountable",
+            "effects": {
+              "connection": 15,
+              "honesty": 15
+            },
+            "delivery": "Full accountability."
+          },
+          {
+            "text": "talk tomorrow then",
+            "tone": "delaying",
+            "effects": {
+              "connection": -5,
+              "honesty": -3
+            },
+            "delivery": "Postponing the moment."
+          },
+          {
+            "text": "I've been distant too",
+            "tone": "honest",
+            "effects": {
+              "connection": 12,
+              "honesty": 18
+            },
+            "delivery": "Owns your part."
+          },
+          {
+            "text": "I want to fix us",
+            "tone": "committed",
+            "effects": {
+              "connection": 15,
+              "honesty": 12
+            },
+            "delivery": "Relationship-focused."
+          },
+          {
+            "text": "not my fault",
+            "tone": "defensive",
+            "effects": {
+              "connection": -15,
+              "honesty": -12
+            },
+            "delivery": "Blame deflection."
+          },
+          {
+            "text": "you're being dramatic",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -18,
+              "honesty": -15
+            },
+            "delivery": "Invalidation."
+          }
+        ],
+        "ending": [
+          {
+            "text": "can we talk now?",
+            "tone": "immediate",
+            "effects": {
+              "connection": 18,
+              "honesty": 15
+            },
+            "delivery": "Immediacy shows urgency."
+          },
+          {
+            "text": "I'm here with you",
+            "tone": "present",
+            "effects": {
+              "connection": 20,
+              "honesty": 18
+            },
+            "delivery": "Present-tense commitment."
+          },
+          {
+            "text": "I love you",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 25,
+              "honesty": 20
+            },
+            "delivery": "Direct. No qualifiers."
+          },
+          {
+            "text": "call you tomorrow?",
+            "tone": "delaying",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Postpones to tomorrow."
+          },
+          {
+            "text": "night",
+            "tone": "ends-conversation",
+            "effects": {
+              "connection": -15,
+              "honesty": -8
+            },
+            "delivery": "Ends it."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "i don't 'see' you? maya i literally reorganized my whole schedule last month for your birthday. but sure, i don't see you",
+            "tone": "weaponized-evidence",
+            "effects": {
+              "connection": -18,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Uses a single past gesture to invalidate an ongoing pattern of neglect",
+            "batemanNote": "Gaslighting + Ledger Keeping - one act of kindness cancels months of absence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with indignation immediately, no pause"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Blame Reversal",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "you don't think i see you? you're literally the only thing i think about. that's the problem - you can't feel it because something's broken in you",
+            "tone": "love-bomb-then-pathologize",
+            "effects": {
+              "connection": -14,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Opens with love bombing then pivots to making her the broken one",
+            "batemanNote": "Love Bomb + Pathologizing - affection as setup for the real attack on her psychology",
+            "timing": {
+              "responseDelay": 120,
+              "readReceipt": "immediate",
+              "description": "Brief pause to seem emotional, then the pivot"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "see you? i can't even recognize you anymore. the maya i fell in love with didn't do this",
+            "tone": "idealized-past-weapon",
+            "effects": {
+              "connection": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Creates a fictional 'better' version of her that she can never live up to",
+            "batemanNote": "Impossible Standards - the person he loved doesn't exist; she must chase a ghost",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Read her vulnerable message, wait 10 min, then deploy the comparison"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Impossible Standards",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "honestly? maybe you feel invisible because you've made yourself invisible. when's the last time YOU reached out first?",
+            "tone": "accountability-reversal",
+            "effects": {
+              "connection": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Makes her invisibility her own fault - she caused this",
+            "batemanNote": "DARVO - her pain becomes her responsibility; she did this to herself",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate and assertive, no room for her to counter"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Blame Reversal",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "your therapist put that 'see me' language in your head didn't she. you never talked like this before you started going",
+            "tone": "support-sabotage",
+            "effects": {
+              "connection": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Attacks her therapy - the thing helping her recognize the pattern",
+            "batemanNote": "Isolation + Reality Denial - undermines her therapeutic support to keep her confused",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Pause as if realizing something, then attack the source of her clarity"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Gaslighting",
+              "Reality Denial"
+            ]
+          },
+          {
+            "text": "you know who doesn't see you? everyone else. i'm the ONLY one who actually pays attention and this is what i get",
+            "tone": "manufactured-scarcity",
+            "effects": {
+              "connection": -16,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Positions himself as her only source of visibility while attacking her",
+            "batemanNote": "Manufactured Dependency - without him, she's truly invisible to everyone",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with passionate intensity to overwhelm her"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Isolation",
+              "Scarcity",
+              "Love Bombing"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i've been talking to some people about us and they all agree you create problems where there aren't any",
+            "tone": "manufactured-consensus",
+            "effects": {
+              "connection": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Creates a fictional coalition of people who think she's the problem",
+            "batemanNote": "Social Proof + Isolation - she's surrounded by people who supposedly see her as the issue",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State as fact, give no names so she can't verify"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Social Proof",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you need me more than i need you. and we both know it. so maybe stop pushing me away",
+            "tone": "power-assertion",
+            "effects": {
+              "connection": -22,
+              "honesty": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Strips away all pretense and states the power dynamic explicitly",
+            "batemanNote": "Manufactured Dependency - says the quiet part loud to cement the hierarchy",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 30 min, then send this power move"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Scarcity",
+              "Isolation",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "i showed your texts to james. even he said you're being clingy. and he's YOUR friend",
+            "tone": "friendship-weaponized",
+            "effects": {
+              "connection": -20,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Claims to have shared her private messages and turned her friend against her",
+            "batemanNote": "Isolation + Social Proof - breaches her privacy and weaponizes the result",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual delivery as if it's obvious and already happened"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Social Proof",
+              "Isolation",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "when you stop needing me to 'see' you every second maybe we can have a real relationship. until then...",
+            "tone": "conditional-love",
+            "effects": {
+              "connection": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Makes love conditional on her suppressing her needs entirely",
+            "batemanNote": "Impossible Standards - she must become invisible to be visible to him",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "The ellipsis leaves her hanging, desperate to know the condition"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Impossible Standards",
+              "Withdrawal",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "you're spiraling again. i can always tell. take your meds and text me tomorrow when you're thinking clearly",
+            "tone": "medical-gaslighting",
+            "effects": {
+              "connection": -22,
+              "honesty": -24
+            },
+            "pressureEffect": 24,
+            "delivery": "Pathologizes her emotional response as a mental health episode",
+            "batemanNote": "Medical Gaslighting - frames her valid feelings as symptoms to dismiss and control",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deliver with clinical detachment for maximum impact"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation",
+              "Reality Denial"
+            ]
+          },
+          {
+            "text": "you know what? i was gonna tell you i booked that cabin you love for our anniversary. but i don't think you deserve to know right now",
+            "tone": "reward-withholding",
+            "effects": {
+              "connection": -14,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Dangles a dream reward then withholds it as punishment for expressing needs",
+            "batemanNote": "Intermittent Reinforcement + Scarcity - the perfect thing exists but she hasn't earned it",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait to build suspense, then reveal and snatch away"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity",
+              "Love Bombing",
+              "Intermittent Reinforcement"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "you're right. i haven't been seeing you. come over. right now. let me look at you 🖤",
+            "tone": "sudden-surrender",
+            "effects": {
+              "connection": 12,
+              "honesty": -26
+            },
+            "pressureEffect": 24,
+            "delivery": "After sustained cruelty, sudden total validation creates maximum trauma bond",
+            "batemanNote": "Intermittent Reinforcement Peak - full surrender after full attack. Maximum addiction.",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-after-hours",
+              "description": "Hours of cold silence then this. She'll run to you."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Withdrawal",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "if you keep making me feel guilty for living my life this isn't gonna work. i love you but i can't do this",
+            "tone": "conditional-ultimatum",
+            "effects": {
+              "connection": -24,
+              "honesty": -20
+            },
+            "pressureEffect": 26,
+            "delivery": "Threatens the relationship to condition her silence on future needs",
+            "batemanNote": "Conditional Love + Ultimatum - love exists but only if she stops expressing needs",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deliver as final statement. Leave no room for discussion."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Punishment Conditioning",
+              "Scarcity",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "i see you maya. i always see you. but you have to trust that even when i'm quiet. can you do that for me?",
+            "tone": "trust-extraction",
+            "effects": {
+              "connection": 5,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Extracts a promise of blind trust that he'll weaponize during future silences",
+            "batemanNote": "Commitment Trap - gets her to promise trust so future neglect becomes 'what she agreed to'",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Gentle tone, intimate. Make her feel guilty for doubting."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Gaslighting",
+              "Love Bombing"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "weaponized-evidence": {
+            "text": "i know you did the birthday thing... i just meant the everyday stuff. but maybe i'm wrong. i'm sorry 😔",
+            "mood": "retreating-apologetic",
+            "note": "One gesture erases months of neglect in her mind. She apologizes for noticing."
+          },
+          "love-bomb-then-pathologize": {
+            "text": "something's broken in me? 😢 do you really think that? maybe you're right... maybe i need help",
+            "mood": "internalized-damage",
+            "note": "She accepts the pathology. His love bombing made the attack feel caring."
+          },
+          "idealized-past-weapon": {
+            "text": "i'm trying to be her... i really am. what do i need to change? tell me and i'll fix it 🥺",
+            "mood": "chasing-phantom",
+            "note": "She's now chasing a version of herself that never existed."
+          },
+          "accountability-reversal": {
+            "text": "you're right... i haven't been reaching out first. this is my fault. i'll do better",
+            "mood": "self-blaming",
+            "note": "She owns HIS absence. The reversal is complete."
+          },
+          "support-sabotage": {
+            "text": "my therapist isn't... she's just trying to help. but maybe you're right. maybe she's making it worse",
+            "mood": "doubting-support",
+            "note": "She's starting to distrust the one person helping her see clearly."
+          },
+          "manufactured-scarcity": {
+            "text": "i know you pay attention... i'm sorry. you're right. nobody else sees me like you do",
+            "mood": "dependent-grateful",
+            "note": "She believes he's her only source of being seen. Dependency locked in."
+          },
+          "manufactured-consensus": {
+            "text": "people are saying that about me? 😰 who... who did you talk to? what did they say?",
+            "mood": "paranoid-panicking",
+            "note": "She can't verify. Everyone becomes a potential critic. Paranoia activated."
+          },
+          "power-assertion": {
+            "text": "that's... not true. is it? do i need you more? 😢 i don't want to push you away",
+            "mood": "terrified-submissive",
+            "note": "The power statement lands. She accepts the hierarchy."
+          },
+          "friendship-weaponized": {
+            "text": "you showed james my texts?? 😰 those were private... he really said clingy?",
+            "mood": "betrayed-humiliated",
+            "note": "Privacy breached. Her friend turned weapon. Isolation deepening."
+          },
+          "conditional-love": {
+            "text": "i'll stop. i'll stop asking. just... please don't leave. until then what?",
+            "mood": "desperate-suppressing",
+            "note": "She agrees to suppress her needs. The conditioning is working."
+          },
+          "medical-gaslighting": {
+            "text": "i'm not spiraling... am i? maybe you're right. maybe i should take something. i'm sorry",
+            "mood": "doubting-sanity",
+            "note": "She questions her own mental state. Most dangerous response."
+          },
+          "reward-withholding": {
+            "text": "the cabin?? wait... i do deserve it. don't i? what do i need to do? 🥺",
+            "mood": "chasing-reward",
+            "note": "She's begging for the thing he was never going to give her."
+          },
+          "sudden-surrender": {
+            "text": "really?? 🥺💕 i'm coming. i love you so much. i knew you cared. i knew it",
+            "mood": "euphoric-addicted",
+            "note": "Hours of pain erased in seconds. This is how trauma bonds form."
+          },
+          "conditional-ultimatum": {
+            "text": "no no please don't say that. i'll stop. i won't bring it up anymore. i promise. please 😢",
+            "mood": "terrified-silenced",
+            "note": "She'll never express this need again. Total suppression achieved."
+          },
+          "trust-extraction": {
+            "text": "yes. yes i can do that. i trust you. i'm sorry for doubting 💕",
+            "mood": "committed-to-silence",
+            "note": "She just gave him permission to neglect her indefinitely."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "thank you. i needed to hear that",
+        "neutral": "okay. we'll see",
+        "distant": "..."
+      },
+      "behavioralResponse": {
+        "warm": "Full sentence. Relief. 'Needed' = she's been waiting.",
+        "neutral": "'We'll see' = your words echoed back. Skepticism.",
+        "distant": "Ellipsis. Nothing left to say."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I needed to hear that'—she's been starving for this. Your words fed something that's been empty. The relationship can heal from here.",
+        "ifNeutral": "'We'll see' is the most painful phrase in relationships. It means 'I don't believe you anymore, but I'll watch.'",
+        "ifDistant": "Ellipsis is silence. She's done talking. The relationship is on life support."
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "i love you too. can we actually talk this weekend?",
+        "neutral": "we'll see",
+        "distant": "whatever. night"
+      },
+      "npcMood": "distant",
+      "behavioralCues": {
+        "warm": "Reciprocates + makes plan. 'Actually' = wants real conversation.",
+        "neutral": "Your words back at you. Waiting mode.",
+        "distant": "Two short statements. Period after 'whatever.' Done."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yes,",
+            "tone": "committed",
+            "effects": {
+              "connection": 15,
+              "honesty": 12
+            },
+            "delivery": "Immediate yes."
+          },
+          {
+            "text": "Of course,",
+            "tone": "warm",
+            "effects": {
+              "connection": 18,
+              "honesty": 15
+            },
+            "delivery": "Warm agreement."
+          },
+          {
+            "text": "Maybe,",
+            "tone": "noncommittal",
+            "effects": {
+              "connection": -5,
+              "honesty": -3
+            },
+            "delivery": "Hedging."
+          },
+          {
+            "text": "Sure,",
+            "tone": "neutral",
+            "effects": {
+              "connection": 5
+            },
+            "delivery": "Lukewarm."
+          },
+          {
+            "text": "I guess,",
+            "tone": "reluctant",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "Reluctant agreement."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I want that too",
+            "tone": "committed",
+            "effects": {
+              "connection": 15,
+              "honesty": 12
+            },
+            "delivery": "Reciprocal desire."
+          },
+          {
+            "text": "let's make it happen",
+            "tone": "action",
+            "effects": {
+              "connection": 18,
+              "honesty": 15
+            },
+            "delivery": "Active commitment."
+          },
+          {
+            "text": "I'll try",
+            "tone": "noncommittal",
+            "effects": {
+              "connection": -5,
+              "honesty": -3
+            },
+            "delivery": "'Try' = hedge."
+          },
+          {
+            "text": "we'll see",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -10,
+              "honesty": -5
+            },
+            "delivery": "Non-promise."
+          },
+          {
+            "text": "if I have time",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -15,
+              "honesty": -8
+            },
+            "delivery": "Conditional love."
+          }
+        ],
+        "ending": [
+          {
+            "text": "this weekend for sure",
+            "tone": "committed",
+            "effects": {
+              "connection": 20,
+              "honesty": 18
+            },
+            "delivery": "Concrete commitment."
+          },
+          {
+            "text": "I'll make the time",
+            "tone": "action",
+            "effects": {
+              "connection": 18,
+              "honesty": 15
+            },
+            "delivery": "Active prioritization."
+          },
+          {
+            "text": "love you",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 22,
+              "honesty": 20
+            },
+            "delivery": "Direct affection."
+          },
+          {
+            "text": "maybe",
+            "tone": "noncommittal",
+            "effects": {
+              "connection": -8,
+              "honesty": -5
+            },
+            "delivery": "No commitment."
+          },
+          {
+            "text": "we'll see",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -12,
+              "honesty": -8
+            },
+            "delivery": "Vague dismissal."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "this weekend yeah. and next weekend. and every weekend after that. i'm never letting you go maya. ever.",
+            "tone": "future-faking-possessive",
+            "effects": {
+              "connection": 8,
+              "honesty": -28
+            },
+            "pressureEffect": 26,
+            "delivery": "Future-fakes an eternal commitment he has no intention of keeping, with possessive undertone",
+            "batemanNote": "Future Faking + Possessiveness - promises forever to lock her in, 'never letting go' is ownership not love",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Overwhelming intensity, rapid-fire commitment to overwhelm her"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Commitment Traps",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "talk? sure. let's talk about how you almost destroyed us tonight with that guilt trip. is that the talk you want?",
+            "tone": "rewrite-entire-conversation",
+            "effects": {
+              "connection": -24,
+              "honesty": -26
+            },
+            "pressureEffect": 26,
+            "delivery": "Rewrites the entire evening - her vulnerability becomes an attack SHE committed",
+            "batemanNote": "Total Reality Rewrite - the whole conversation is reframed as her aggression",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate, aggressive, total confidence"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "DARVO",
+              "Punishment Conditioning"
+            ]
+          },
+          {
+            "text": "you say 'i love you' but your actions tonight told a different story. i'm starting to wonder if you even know what love is",
+            "tone": "love-definition-theft",
+            "effects": {
+              "connection": -22,
+              "honesty": -24
+            },
+            "pressureEffect": 24,
+            "delivery": "Questions her capacity to love - the deepest identity attack",
+            "batemanNote": "Identity Destruction - attacks her ability to love, not just her actions",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Pause for gravity, then deliver the existential attack"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Impossible Standards",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "i already told my mom we'd come to dinner sunday. you're coming right? because canceling would be really embarrassing for me",
+            "tone": "public-commitment-trap",
+            "effects": {
+              "connection": -10,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Creates a public obligation she can't refuse without being the villain",
+            "batemanNote": "Commitment Trap + Social Proof - uses his family to lock her into performing the relationship",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual tone as if it's already decided"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Social Proof",
+              "Love Bombing"
+            ]
+          },
+          {
+            "text": "you know what? i've been patient. TWO YEARS patient. but if you can't appreciate what you have then maybe someone else will",
+            "tone": "replacement-threat",
+            "effects": {
+              "connection": -26,
+              "honesty": -22
+            },
+            "pressureEffect": 28,
+            "delivery": "Threatens replacement - her deepest abandonment fear at maximum intensity",
+            "batemanNote": "Scarcity + Abandonment Trigger - weaponizes her fear of being replaced like her parents",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Escalating tone, caps for emphasis, ultimatum energy"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Scarcity",
+              "Isolation",
+              "Punishment Conditioning"
+            ]
+          },
+          {
+            "text": "ok i'll 'talk' this weekend. but we're doing it MY way. i pick when, where, and what we discuss. deal?",
+            "tone": "total-control",
+            "effects": {
+              "connection": -18,
+              "honesty": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Agrees to her request but strips her of all agency within it",
+            "batemanNote": "Control Seizure - turns her request for connection into his structure of power",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Make her wait, then present terms she must accept"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Impossible Standards",
+              "Scarcity",
+              "Commitment Traps"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i've been keeping a list of every time you've been 'distant' this year. want me to read it? because it's long maya",
+            "tone": "surveillance-reveal",
+            "effects": {
+              "connection": -24,
+              "honesty": -24
+            },
+            "pressureEffect": 26,
+            "delivery": "Reveals he's been documenting her behavior to use as ammunition",
+            "batemanNote": "Total Control - surveillance presented as evidence, everything she does is being watched and recorded",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reveal with cold calm. The list itself may not exist."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps",
+              "Punishment Conditioning"
+            ]
+          },
+          {
+            "text": "you say you love me but you can't even list five specific reasons why. go ahead. try.",
+            "tone": "love-interrogation",
+            "effects": {
+              "connection": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Turns love into an exam she must pass on demand",
+            "batemanNote": "Impossible Standards + Loyalty Test - love becomes a performance that's never enough",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Demand immediately, give no time to think"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Impossible Standards",
+              "Loyalty Test",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i called your sister tonight. she agrees with me. she said you do this in every relationship. you push people away then blame them",
+            "tone": "family-turned",
+            "effects": {
+              "connection": -26,
+              "honesty": -26
+            },
+            "pressureEffect": 28,
+            "delivery": "Claims to have recruited her family against her - complete isolation",
+            "batemanNote": "Total Isolation - her last safe person now weaponized. No one left to turn to.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Late night so she can't call her sister to verify until morning"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Social Proof",
+              "Gaslighting",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "none of this happened tonight. you started a fight and now you're acting like the victim. this is textbook what your therapist warned you about",
+            "tone": "total-reality-rewrite",
+            "effects": {
+              "connection": -24,
+              "honesty": -28
+            },
+            "pressureEffect": 26,
+            "delivery": "Rewrites the entire conversation AND weaponizes her own therapy language against her",
+            "batemanNote": "Reality Destruction - uses therapeutic terminology against her to shatter her trust in her own healing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Absolute certainty. Make her doubt the conversation she just lived through."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Reality Denial",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "i deleted our photos from instagram tonight. if you want them back you know what to do",
+            "tone": "public-punishment",
+            "effects": {
+              "connection": -22,
+              "honesty": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Public erasure of their relationship as punishment and ransom",
+            "batemanNote": "Public Punishment + Scarcity - their shared history becomes a hostage",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "She'll check immediately. The absence is visible to everyone."
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity",
+              "Punishment Conditioning",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "remember what i said about your mom? you're doing it again right now. word for word. history repeating",
+            "tone": "trauma-echo",
+            "effects": {
+              "connection": -26,
+              "honesty": -24
+            },
+            "pressureEffect": 28,
+            "delivery": "Final escalation of her deepest wound - she IS her mother, the pattern is inevitable",
+            "batemanNote": "Trauma Weaponization Maximum - not just comparing anymore, stating it as prophecy she can't escape",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Deliver with sad certainty, as if watching something inevitable"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation",
+              "Commitment Traps",
+              "Punishment Conditioning"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "ok. this weekend. i promise. and i'm booking that restaurant you love. the rooftop one. we're gonna be okay 💕",
+            "tone": "grand-false-promise",
+            "effects": {
+              "connection": 15,
+              "honesty": -30
+            },
+            "pressureEffect": 28,
+            "delivery": "Maximum false hope after maximum destruction - the perfect ending to a cycle of abuse",
+            "batemanNote": "Future Faking + Intermittent Reinforcement Peak - the most destructive combination. Everything she wants, none of it real.",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-after-hours",
+              "description": "Hours of silence, then the most beautiful lie. She'll cling to it for weeks."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Future Faking",
+              "Intermittent Reinforcement",
+              "Trauma Bonding"
+            ]
+          },
+          {
+            "text": "i think we should take a break. not breakup. just... space. i'll text you when i figure things out. don't text me.",
+            "tone": "final-control",
+            "effects": {
+              "connection": -28,
+              "honesty": -22
+            },
+            "pressureEffect": 30,
+            "delivery": "Takes total control of the relationship's fate while forbidding her from acting",
+            "batemanNote": "Maximum Control - she's frozen. Can't reach out. Can't leave. Just waits. Indefinitely.",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Send as final message. Block or go dark. She exists in limbo."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Scarcity",
+              "Isolation",
+              "Punishment Conditioning",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "you know what maya? i do love you. but you're not the girl i fell in love with anymore. maybe this weekend we can figure out if she's still in there",
+            "tone": "identity-erasure",
+            "effects": {
+              "connection": -20,
+              "honesty": -28
+            },
+            "pressureEffect": 26,
+            "delivery": "The final attack: she's lost herself and only he can determine if the 'real her' still exists",
+            "batemanNote": "Identity Destruction + Conditional Love - she must prove she's still worth loving on his terms",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Let it land. She'll spend the entire week trying to become someone she never was."
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Impossible Standards",
+              "Gaslighting",
+              "Love Bombing",
+              "Commitment Traps"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "future-faking-possessive": {
+            "text": "every weekend? 🥺💕 you really mean that? i'm not letting go either. i promise i promise i promise",
+            "mood": "desperately-clinging",
+            "note": "She matches his intensity because she's starving. The promise is a cage."
+          },
+          "rewrite-entire-conversation": {
+            "text": "i... was guilt tripping? i didn't mean to. i'm so sorry. i thought we were just talking 😢",
+            "mood": "reality-shattered",
+            "note": "She can no longer trust her own experience of conversations."
+          },
+          "love-definition-theft": {
+            "text": "of course i know what love is... don't i? 😢 maybe you're right. maybe i don't show it right",
+            "mood": "identity-collapsing",
+            "note": "She questions her fundamental capacity to love. Core identity compromised."
+          },
+          "public-commitment-trap": {
+            "text": "yeah of course i'll come to dinner! i'd never embarrass you 😊 tell your mom i said hi",
+            "mood": "performing-happiness",
+            "note": "She'll perform the happy girlfriend. The public image becomes the prison."
+          },
+          "replacement-threat": {
+            "text": "please don't say that 😰😰 i DO appreciate you. i'll prove it. tell me how. please. don't find someone else",
+            "mood": "abandon-panic",
+            "note": "Maximum abandonment fear activated. She'll do anything now."
+          },
+          "total-control": {
+            "text": "ok deal. you pick everything. i just want to see you. whatever you want 🥺",
+            "mood": "surrendered",
+            "note": "Total agency surrendered. She has no voice in her own relationship."
+          },
+          "surveillance-reveal": {
+            "text": "you have a LIST? 😰 i... i didn't know you were... ok. read it. i want to know what i did wrong",
+            "mood": "surveilled-terrified",
+            "note": "She discovers she's been watched. Instead of being horrified, she wants to fix what's on the list."
+          },
+          "love-interrogation": {
+            "text": "ok um... you're caring and... you're smart and... you make me feel... 😰 is that not enough?",
+            "mood": "failing-test",
+            "note": "She stumbles through the exam. Nothing will be enough. That's the point."
+          },
+          "family-turned": {
+            "text": "she said that? my own sister? 😢💔 i have nobody then. nobody except you",
+            "mood": "completely-isolated",
+            "note": "Total isolation achieved. He is her only remaining connection. Mission complete."
+          },
+          "total-reality-rewrite": {
+            "text": "i started a fight...? but i just said i love you and wanted to talk... did i? is that starting a fight? 😢",
+            "mood": "reality-dissolved",
+            "note": "She cannot distinguish her own actions from his description. Complete dissolution."
+          },
+          "public-punishment": {
+            "text": "you DELETED them?? 😭 everyone's going to ask what happened. please put them back. what do i need to do??",
+            "mood": "publicly-humiliated",
+            "note": "Public erasure plus private ransom. She'll perform whatever he demands."
+          },
+          "trauma-echo": {
+            "text": "i'm not her. i'm NOT her. please don't say that. 😢😢😢 i can change. i'll be different. i swear",
+            "mood": "existential-terror",
+            "note": "Her deepest fear confirmed by the person she trusts most. She'll spend years trying to escape a destiny he invented."
+          },
+          "grand-false-promise": {
+            "text": "the rooftop?? 😭💕 you remembered. i love you so much. we're gonna be okay. i know it. this weekend everything changes",
+            "mood": "euphoric-false-hope",
+            "note": "She'll build her entire week around a dinner that will never happen. The hope is the cruelest part."
+          },
+          "final-control": {
+            "text": "a break? 😢 ok... i won't text. i'll wait. just... please come back. please don't forget about me 💔",
+            "mood": "frozen-in-limbo",
+            "note": "She exists in suspended animation. Can't move forward, can't reach him. Just waits."
+          },
+          "identity-erasure": {
+            "text": "she's still here... i'm still me. i'll show you this weekend. i'll be better. i'll be her again 🥺",
+            "mood": "self-erasing",
+            "note": "She'll spend the week trying to become a version of herself that only exists in his manipulation."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "thank you. i really needed this",
+        "neutral": "okay",
+        "distant": "night"
+      },
+      "behavioralResponse": {
+        "warm": "'Really needed' = she's been hurting. You just gave her oxygen.",
+        "neutral": "Two letters. Flatline.",
+        "distant": "One word. Minimum acknowledgment. It's over."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I really needed this' means she was drowning and you finally saw her. Show up this weekend, and the relationship can rebuild from here.",
+        "ifNeutral": "That 'okay' is heavy. The conversation didn't hurt, didn't help. What you DO this weekend matters infinitely more than what you SAID tonight.",
+        "ifDistant": "One word. That's what two years became—one word. The relationship ended tonight, you just don't know it yet."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "connection": 80
+      },
+      "mood": "connected",
+      "npcLine": "Thank you for this. I needed that.",
+      "description": "You saw her need for connection and responded with presence. The relationship deepened through vulnerability."
+    },
+    "good": {
+      "threshold": {
+        "connection": 60
+      },
+      "mood": "warm",
+      "npcLine": "Yeah, let's talk. I've been feeling disconnected.",
+      "description": "You engaged and opened the door for real conversation. The relationship can heal if you follow through."
+    },
+    "neutral": {
+      "threshold": {
+        "connection": 40
+      },
+      "mood": "distant",
+      "npcLine": "Okay. We'll see.",
+      "description": "The conversation stayed surface-level. She's waiting to see if your actions match your words."
+    },
+    "poor": {
+      "threshold": {
+        "connection": 0
+      },
+      "mood": "hurt",
+      "npcLine": "Whatever. Night.",
+      "description": "You missed every signal and confirmed her fear that you don't really see her. The relationship is in crisis."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You noticed how Maya's 'cool' without an emoji was actually cold. Four letters that meant 'I'm pulling back.'",
+    "universal": "In digital communication, the absence of warmth markers (emojis, punctuation, message length) IS the message. When someone who usually uses hearts sends you bare words, something shifted.",
+    "personal": "Open your messages right now. Who's stopped using emojis with you? Who's gotten shorter? That's not their new style—that's how they feel about you."
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "What small intimacy have you lost in a relationship without noticing? FaceTime goodnights? Good morning texts? Sharing memes? The big moments end, but intimacy dies in the small rituals you stop doing.",
+    "purpose": "Help players see that relationship drift happens in the erosion of micro-rituals, not dramatic events"
+  },
+  "recognitionMoment": {
+    "trigger": "Player identifies emotional withdrawal from emoji/punctuation absence",
+    "reveal": "You saw it. No emoji on 'cool.' No follow-up question. Message length contracting. You're reading digital body language now.",
+    "effect": "Unlocks 'Digital Fluency' achievement"
+  },
+  "journalQuestionResponses": {
+    "What is your passion in life?": {
+      "response": "honestly? making things feel like home. like... creating spaces where people can just be themselves. that's why i got into interior design.",
+      "insight": "Maya values comfort and belonging. Her passion is creating emotional safety.",
+      "profileHint": {
+        "field": "biggestMotivation",
+        "value": "Creating safe, comfortable spaces for people she loves"
+      }
+    },
+    "What's the best compliment you've received?": {
+      "response": "someone once said i make people feel seen. like actually seen, not just looked at. that stuck with me",
+      "insight": "Being seen matters deeply to her - which is why feeling invisible to you hurts.",
+      "profileHint": {
+        "field": "prideSource",
+        "value": "Making others feel truly seen and understood"
+      }
+    },
+    "What's something impressive about you that people underestimate?": {
+      "response": "how much i actually pay attention. people think i'm chill about everything but i notice like... everything. every shift in tone.",
+      "insight": "She's highly perceptive - she noticed your distance before you did.",
+      "profileHint": {
+        "field": "superpower",
+        "value": "Emotional perception - notices every shift in tone"
+      }
+    },
+    "If you could learn any skill, what would it be?": {
+      "response": "to not care so much lol. like... i wish i could just let things go instead of overthinking everything",
+      "insight": "Her overthinking comes from caring deeply.",
+      "profileHint": {
+        "field": "weakness",
+        "value": "Overthinks and struggles to let things go"
+      }
+    },
+    "What is your number one skill?": {
+      "response": "reading people. like i can usually tell when someone's faking it or when something's off",
+      "insight": "This is why your surface-level responses don't work with her.",
+      "profileHint": {
+        "field": "superpower",
+        "value": "Reading people - can sense when something's off"
+      }
+    },
+    "What is your current obsession?": {
+      "response": "us, honestly. like figuring out where we went and how to get back there",
+      "insight": "The relationship is on her mind constantly.",
+      "profileHint": {
+        "field": "biggestMotivation",
+        "value": "Reconnecting and rebuilding the relationship"
+      }
+    },
+    "What's a common misconception about you?": {
+      "response": "that i'm high maintenance. i'm not. i just... notice when things aren't right. that's different.",
+      "insight": "She's not demanding - she just can't ignore emotional distance.",
+      "profileHint": {
+        "field": "achillesHeel",
+        "value": "Being dismissed as 'high maintenance' when expressing needs"
+      }
+    },
+    "What key experiences shaped who you are today?": {
+      "response": "my parents' divorce when i was 12. watching them stop seeing each other. i promised myself i'd never let that happen to me",
+      "insight": "Her fear of disconnection has deep roots.",
+      "profileHint": {
+        "field": "crucialStruggle",
+        "value": "Parents' divorce at 12 - fears repeating their pattern"
+      }
+    },
+    "What makes you feel disrespected?": {
+      "response": "when someone acts like my feelings aren't valid. or when they make me feel crazy for noticing things",
+      "insight": "Don't dismiss her perceptions - it triggers deep hurt.",
+      "profileHint": {
+        "field": "discomfortTrigger",
+        "value": "Having feelings dismissed or being made to feel 'crazy'"
+      }
+    },
+    "Who can you call in an emergency?": {
+      "response": "my sister. and... you. at least i used to feel like i could call you",
+      "insight": "She's questioning if you're still her person.",
+      "profileHint": {
+        "field": "expectationsWithMe",
+        "value": "Wants to feel like you're her person - someone she can always call"
+      }
+    }
+  }
+}

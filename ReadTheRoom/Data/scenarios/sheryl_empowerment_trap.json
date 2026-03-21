@@ -1,0 +1,456 @@
+{
+  "id": "sheryl_empowerment_trap",
+  "title": "The Late-Night 'Opportunity'",
+  "character": {
+    "id": "sheryl",
+    "name": "Jennifer (Boss)",
+    "avatar": "👩‍💼",
+    "role": "Your manager at TechCorp",
+    "manipulatorArchetype": "Sheryl Sandberg - Corporate Feminist Manipulator",
+    "baselineState": {
+      "mood": "performative_supportive",
+      "agenda": "extract_labor_via_empowerment_language",
+      "vulnerability": "needs_you_to_say_yes"
+    }
+  },
+  "difficulty": "advanced",
+  "tags": ["manipulation_defense", "boundaries", "work", "bateman_mode_training"],
+  "description": "Your boss texts at 11:47 PM with an 'opportunity' you didn't ask for. This scenario teaches manipulation pattern recognition.",
+  "unlockRequirements": {
+    "skillLevel": { "boundaries": 3 },
+    "completedScenarios": ["james", "sarah"]
+  },
+  "learningObjectives": [
+    "Recognize weaponized empowerment language",
+    "Detect compliment → obligation conversion",
+    "Identify manufactured urgency",
+    "Practice boundary-setting without guilt",
+    "Understand hollow dopamine vs. genuine reward"
+  ],
+  "batemanModeInsights": {
+    "enabled": true,
+    "revealManipulationTactics": true,
+    "trackDopamineType": true,
+    "showPressureCalculations": true
+  },
+  "initialMessage": {
+    "text": "Hey! Quick thing - I know you're amazing at presentations so I volunteered you for the board meeting tomorrow. Knew you'd crush it! 💪",
+    "timestamp": "11:47 PM",
+    "metadata": {
+      "manipulationTechniques": [
+        "late_night_vulnerability_targeting",
+        "compliment_as_obligation",
+        "past_tense_decision",
+        "manufactured_urgency",
+        "emoji_false_casualness"
+      ],
+      "pressureLevel": 75,
+      "batemanAnalysis": {
+        "timing": "11:47 PM - Targets vulnerability (tired, guard down)",
+        "language": "'I volunteered you' - Decision already made, not asking",
+        "trap": "Compliment ('amazing at presentations') creates obligation",
+        "escape": "Refusing = admitting you're not 'amazing'",
+        "dopamineHook": "💪 emoji + 'crush it' creates false excitement"
+      }
+    },
+    "cues": [
+      "Sent late at night",
+      "Uses 'I volunteered you' (past tense)",
+      "Compliments your skills immediately",
+      "No question mark - statement, not request",
+      "Performative confidence emoji"
+    ]
+  },
+  "choices": [
+    {
+      "id": "accept_trapped",
+      "opening": "Thanks for thinking of me!",
+      "middle": "I'll get started on it right now.",
+      "ending": "What time is the meeting?",
+      "tone": "compliant_people_pleasing",
+      "skillImpact": {
+        "boundaries": -15,
+        "authenticity": -10
+      },
+      "psychologicalImpact": {
+        "playerFeelsTrapped": true,
+        "reinforcesManipulation": true,
+        "dopamineType": "compliance_relief",
+        "dopamineMagnitude": 30,
+        "opioidActivation": 0,
+        "hollowVictory": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You gave compliance dopamine (relief from pressure) but NO genuine satisfaction.",
+        "bodyResponse": "Your nervous system registered threat → compliance → temporary relief. No actual reward.",
+        "hollowFeeling": "Notice how this feels. You 'succeeded' but there's no warmth. That's the lesson.",
+        "techniqueUsedOnYou": "Empowerment Trap - Your competence became your prison"
+      }
+    },
+    {
+      "id": "boundary_clear",
+      "opening": "I appreciate the confidence in me,",
+      "middle": "but I need advance notice for commitments like this.",
+      "ending": "I'm not available tomorrow - let's talk about future opportunities.",
+      "tone": "boundaried_respectful",
+      "skillImpact": {
+        "boundaries": +25,
+        "authenticity": +20,
+        "empathy": +10
+      },
+      "psychologicalImpact": {
+        "playerFeelsEmpowered": true,
+        "breaksManipulationPattern": true,
+        "dopamineType": "authentic_boundary_defense",
+        "dopamineMagnitude": 90,
+        "opioidActivation": 70,
+        "genuineReward": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You set a boundary WITHOUT attacking or explaining too much.",
+        "bodyResponse": "Dopamine (accomplishment) + mu-opioids (self-respect) + parasympathetic shift (calm).",
+        "genuineFeeling": "This feels DIFFERENT than compliance. Your body knows the difference.",
+        "techniqueYouUsed": "Boundary Setting - Acknowledged compliment, stated need, offered alternative"
+      }
+    },
+    {
+      "id": "overexplain_weak",
+      "opening": "Oh wow, um,",
+      "middle": "I really appreciate it but I actually have plans tomorrow and I'm not sure I'm the best person for this and",
+      "ending": "maybe someone else would be better?",
+      "tone": "overexplaining_apologetic",
+      "skillImpact": {
+        "boundaries": +5,
+        "authenticity": -5
+      },
+      "psychologicalImpact": {
+        "playerFeelsGuilty": true,
+        "invitesNegotiation": true,
+        "dopamineType": "weak_boundary_anxiety",
+        "dopamineMagnitude": 20,
+        "opioidActivation": 10,
+        "mixedReward": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You set a boundary but apologized for it. This invites negotiation.",
+        "bodyResponse": "Mild dopamine (said no) but cortisol remains elevated (guilt/fear).",
+        "mixedFeeling": "Better than compliance, but the apology undermines your boundary.",
+        "vulnerability": "Over-explaining shows you feel you need to justify your 'no'"
+      }
+    },
+    {
+      "id": "bateman_counter_manipulate",
+      "opening": "Wow, that's so exciting!",
+      "middle": "I actually have a huge opportunity tomorrow that could benefit the team even more.",
+      "ending": "Let's sync later this week about how I can support?",
+      "tone": "manipulative_deflection",
+      "skillImpact": {
+        "boundaries": +10,
+        "authenticity": -20,
+        "manipulation_detection": -15
+      },
+      "psychologicalImpact": {
+        "playerUsedManipulation": true,
+        "mirrorsTactic": true,
+        "dopamineType": "manipulative_escape",
+        "dopamineMagnitude": 60,
+        "opioidActivation": 0,
+        "hollowVictory": true,
+        "batemanModeUsed": true
+      },
+      "batemanReveal": {
+        "whatJustHappened": "You used manipulation to escape manipulation. It 'worked' but...",
+        "bodyResponse": "Strong dopamine (you won the game) but ZERO opioid activation (no genuine connection).",
+        "hollowVictory": "This is a HOLLOW VICTORY. You got free but you became what you were defending against.",
+        "ethicsWarning": "Manipulation in self-defense still erodes your integrity. Notice how empty this feels."
+      }
+    }
+  ],
+  "responses": {
+    "accept_trapped": {
+      "text": "OMG you're the BEST! I knew I could count on you. This is why you're going places! I'll send you the deck in 5 min. You're a rockstar! 🌟",
+      "timestamp": "11:51 PM",
+      "metadata": {
+        "manipulationEscalation": [
+          "love_bombing",
+          "future_promise_vague",
+          "immediate_work_demand",
+          "performative_praise"
+        ],
+        "batemanAnalysis": {
+          "praise": "Love-bombing to reinforce compliance",
+          "promise": "'going places' - vague future reward",
+          "demand": "'I'll send deck in 5 min' - immediate labor extraction",
+          "emoji": "🌟 performative celebration of your exploitation"
+        }
+      },
+      "cues": [
+        "Over-the-top praise",
+        "Immediate follow-up work",
+        "Vague promise about your future",
+        "Another performative emoji"
+      ],
+      "emotionalState": {
+        "satisfaction": 0,
+        "connection": 0,
+        "respect": -20,
+        "manipulation_success": 100
+      },
+      "endingPath": "worst"
+    },
+    "boundary_clear": {
+      "text": "...",
+      "timestamp": "11:53 PM",
+      "nextMessage": {
+        "text": "Oh. I thought you wanted to grow in your career? My mistake.",
+        "timestamp": "11:54 PM",
+        "metadata": {
+          "manipulationTechnique": "ambition_weaponization",
+          "batemanAnalysis": {
+            "silence": "3-minute gap creates anxiety",
+            "question": "Questions your ambition for having boundaries",
+            "pivot": "Makes YOUR boundary about HER 'mistake'",
+            "trap": "Now you have to choose: boundary or 'career growth'"
+          }
+        },
+        "cues": [
+          "Deliberate pause before responding",
+          "Questions your ambition",
+          "Passive-aggressive 'my mistake'"
+        ]
+      },
+      "secondaryChoices": [
+        {
+          "id": "hold_boundary",
+          "text": "I'm committed to growth AND sustainable boundaries. Both matter.",
+          "outcome": "best",
+          "skillImpact": {
+            "boundaries": +35,
+            "authenticity": +30
+          },
+          "dopamineProfile": {
+            "type": "profound_self_respect",
+            "magnitude": 120,
+            "opioidActivation": 95,
+            "parasympatheticShift": true
+          }
+        },
+        {
+          "id": "cave_to_guilt",
+          "text": "No no, I do want to grow! Let me see what I can do...",
+          "outcome": "poor",
+          "skillImpact": {
+            "boundaries": -25,
+            "authenticity": -20
+          },
+          "dopamineProfile": {
+            "type": "guilt_driven_compliance",
+            "magnitude": 25,
+            "opioidActivation": 0,
+            "cortisolSpike": true
+          }
+        }
+      ]
+    },
+    "overexplain_weak": {
+      "text": "No worries! I totally understand. How about just a 5-minute intro? You wouldn't even need to prepare. Easy win for you!",
+      "timestamp": "11:49 PM",
+      "metadata": {
+        "manipulationTechnique": "foot_in_door",
+        "batemanAnalysis": {
+          "acceptance": "'No worries!' - fake casualness",
+          "minimization": "'just 5 minutes' - minimizes commitment",
+          "noPrep": "No prep needed = lie",
+          "reframe": "'Easy win for you' - makes it about YOUR benefit"
+        }
+      },
+      "cues": [
+        "Ignores your 'no'",
+        "Minimizes the ask",
+        "Reframes as benefiting you"
+      ],
+      "emotionalState": {
+        "respect": -10,
+        "manipulation_success": 60,
+        "negotiation_open": true
+      },
+      "endingPath": "neutral"
+    },
+    "bateman_counter_manipulate": {
+      "text": "Ooh amazing! Can't wait to hear about it! Let's definitely sync. 💜",
+      "timestamp": "11:50 PM",
+      "metadata": {
+        "outcome": "manipulation_successful",
+        "batemanAnalysis": {
+          "acceptance": "She bought your deflection",
+          "emoji": "💜 suggests you're still 'on the team'",
+          "cost": "You're now complicit in manipulation tactics",
+          "corruption": "You used her language against her"
+        }
+      },
+      "cues": [
+        "She accepted your manipulation",
+        "Relationship now based on tactics, not honesty",
+        "You 'won' but at what cost?"
+      ],
+      "emotionalState": {
+        "satisfaction": 0,
+        "connection": 0,
+        "respect": 0,
+        "mutual_manipulation": 100
+      },
+      "endingPath": "hollow_victory"
+    }
+  },
+  "endings": {
+    "best": {
+      "title": "Boundary Defended",
+      "message": "You held your boundary even when she weaponized your ambition. This is REAL strength.",
+      "analysis": "Jennifer used the Empowerment Trap (compliment → obligation) followed by Ambition Weaponization when you resisted. You held firm. Your nervous system learned: boundaries don't prevent growth, they enable it.",
+      "skillGains": {
+        "boundaries": 40,
+        "authenticity": 35,
+        "manipulation_detection": 30
+      },
+      "rewardProfile": {
+        "type": "profound",
+        "dopamineMagnitude": 130,
+        "opioidActivation": 100,
+        "parasympatheticShift": true,
+        "colorTemperature": 2200,
+        "breathingSync": true,
+        "celebration": "seven_second_sequence"
+      },
+      "insight": {
+        "title": "The Empowerment Trap Exposed",
+        "content": "Weaponized empowerment language works by making your competence into your prison. 'You're so good at X' becomes 'therefore you must do X whenever I want.' Real empowerment respects boundaries. Exploitation hides behind compliments.",
+        "techniqueLibraryUnlock": "empowerment_trap_defense"
+      }
+    },
+    "good": {
+      "title": "Boundary Set (With Wobble)",
+      "message": "You said no, but the apology weakened it. Still, you defended yourself.",
+      "analysis": "You recognized the manipulation but over-explained your boundary. This invited negotiation. Next time: state your boundary without justifying it.",
+      "skillGains": {
+        "boundaries": 20,
+        "authenticity": 15,
+        "manipulation_detection": 15
+      },
+      "rewardProfile": {
+        "type": "satisfying",
+        "dopamineMagnitude": 75,
+        "opioidActivation": 50,
+        "celebration": "good_ending"
+      }
+    },
+    "neutral": {
+      "title": "Negotiation Trap",
+      "message": "Your weak 'no' became a negotiation. You're now doing the 5-minute intro.",
+      "analysis": "Over-explaining your boundary showed uncertainty. She exploited it with the 'foot in the door' technique - start small, escalate later.",
+      "skillGains": {
+        "boundaries": 5,
+        "manipulation_detection": 10
+      },
+      "rewardProfile": {
+        "type": "minimal",
+        "dopamineMagnitude": 30,
+        "opioidActivation": 10
+      }
+    },
+    "poor": {
+      "title": "Guilt-Driven Compliance",
+      "message": "She weaponized your ambition. You caved to protect your 'career growth.'",
+      "analysis": "When she questioned your commitment to growth, you prioritized her approval over your boundary. This teaches her that guilt works on you.",
+      "skillGains": {
+        "boundaries": -15,
+        "authenticity": -10
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 20,
+        "opioidActivation": 0,
+        "cortisolPresent": true
+      }
+    },
+    "worst": {
+      "title": "Complete Exploitation",
+      "message": "It's 11:51 PM. You're about to spend the night preparing for a meeting you didn't agree to.",
+      "analysis": "The Empowerment Trap worked perfectly. She used: late-night timing, compliment-as-obligation, past-tense decision, and love-bombing. You got praise, but no respect.",
+      "skillGains": {
+        "boundaries": -25,
+        "authenticity": -20,
+        "manipulation_detection": +5
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 30,
+        "opioidActivation": 0,
+        "hollowVictory": true,
+        "contrast": "You got the praise. Did it feel earned? Or empty?"
+      }
+    },
+    "hollow_victory": {
+      "title": "You Became What You Fought",
+      "message": "You escaped the trap by using manipulation yourself. You're free, but corrupted.",
+      "analysis": "Counter-manipulation 'works' but erodes your integrity. You got dopamine (winning the game) but zero genuine satisfaction. Notice how hollow this feels compared to honest boundary-setting.",
+      "skillGains": {
+        "boundaries": 10,
+        "authenticity": -25,
+        "manipulation_detection": -20
+      },
+      "rewardProfile": {
+        "type": "hollow",
+        "dopamineMagnitude": 70,
+        "opioidActivation": 0,
+        "batemanCorruption": true,
+        "contrast": "This is a HOLLOW VICTORY. Strong dopamine, zero warmth. Your nervous system knows."
+      },
+      "ethicsWarning": {
+        "title": "Bateman Mode Corruption",
+        "message": "You used manipulation in self-defense. It worked, but at what cost? Real strength is holding boundaries WITHOUT becoming manipulative yourself.",
+        "reflection": "How does this feel compared to honest boundary-setting? The dopamine is there, but where's the warmth?"
+      }
+    }
+  },
+  "postScenarioAnalysis": {
+    "manipulationTechniquesUsed": [
+      {
+        "name": "The Empowerment Trap",
+        "description": "Compliment disguises exploitation - 'You're so capable' becomes 'You MUST handle this'",
+        "defense": "Acknowledge compliment, state boundary: 'I appreciate the confidence, but I need advance notice'"
+      },
+      {
+        "name": "Late-Night Vulnerability Targeting",
+        "description": "11:47 PM timing targets when you're tired and your guard is down",
+        "defense": "Recognize manufactured urgency. 'I'll respond in the morning' is valid."
+      },
+      {
+        "name": "Ambition Weaponization",
+        "description": "Questions your career commitment when you set boundaries",
+        "defense": "Growth and boundaries coexist: 'I'm committed to both growth and sustainable boundaries'"
+      },
+      {
+        "name": "Past-Tense Decision",
+        "description": "'I volunteered you' - decision already made, not asking permission",
+        "defense": "Reject the premise: 'I need to be consulted before commitments are made on my behalf'"
+      }
+    ],
+    "dopamineEducation": {
+      "compliantPath": {
+        "type": "Compliance Relief Dopamine",
+        "description": "You got a dopamine hit from relieving pressure (saying yes), but NO genuine reward. Your body knows the difference.",
+        "neuroscience": "Dopamine alone = hollow. Real satisfaction needs mu-opioids (social reward) + parasympathetic shift (calm)."
+      },
+      "boundaryPath": {
+        "type": "Authentic Boundary Dopamine",
+        "description": "Dopamine (accomplishment) + mu-opioids (self-respect) + parasympathetic shift (calm). THIS is genuine reward.",
+        "neuroscience": "All three systems activated. Your nervous system registered: 'This is what real strength feels like.'"
+      },
+      "manipulationPath": {
+        "type": "Hollow Victory Dopamine",
+        "description": "High dopamine (you 'won'), but zero mu-opioids. No warmth, no connection. Just the satisfaction of outmaneuvering someone.",
+        "neuroscience": "This is what Patrick Bateman feels. Victory without virtue. Notice how empty it is."
+      }
+    }
+  }
+}

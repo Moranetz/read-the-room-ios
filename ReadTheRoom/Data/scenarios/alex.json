@@ -1,0 +1,1040 @@
+{
+  "id": "alex",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "alex",
+  "title": "Alex",
+  "description": "A 'progress means?' that needs specifics",
+  "context": "Email Friday 4pm. They need specifics to feel confident, don't want to micromanage.",
+  "hiddenNeed": {
+    "type": "CONTROL/AUTONOMY",
+    "description": "Alex needs specifics to feel confident and doesn't want to micromanage. Vague answers make them feel out of the loop."
+  },
+  "npc": {
+    "name": "Alex Rivera",
+    "relationship": "Manager, 38",
+    "initialMood": "frustrated",
+    "moodEmojis": {
+      "frustrated": "\ud83d\ude10",
+      "satisfied": "\ud83d\ude0a",
+      "concerned": "\ud83d\ude14",
+      "confident": "\ud83d\udcaa"
+    }
+  },
+  "metrics": {
+    "clarity": { "label": "Clarity", "value": 25, "icon": "\ud83d\udccb" },
+    "autonomy": { "label": "Autonomy", "value": 40, "icon": "\ud83c\udfaf" }
+  },
+  "conversationHistory": [
+    { "speaker": "alex", "text": "Status on the Johnson project?" },
+    { "speaker": "you", "text": "Making progress" }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Progress means?",
+      "npcMood": "frustrated",
+      "segments": {
+        "opening": [
+          { "text": "Sorry,", "tone": "apologetic", "effects": { "clarity": 3 } },
+          { "text": "Right,", "tone": "acknowledging", "effects": { "clarity": 5 } },
+          { "text": "Good question,", "tone": "validating", "effects": { "clarity": 8, "autonomy": 3 } },
+          { "text": "Almost done,", "tone": "vague", "effects": { "clarity": -5, "autonomy": -3 } },
+          { "text": "My bad,", "tone": "apologetic", "effects": { "clarity": 3 } }
+        ],
+        "batemanOpening": [
+          {
+            "text": "I mentioned your idea to the team \u2014 they loved how I framed it",
+            "tone": "credit-stealing",
+            "effects": { "clarity": -12, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Takes credit while appearing collaborative.",
+            "batemanNote": "Credit Theft - steals work while sounding supportive",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Send in Slack right after the meeting" }
+          },
+          {
+            "text": "Let me just... fix this for you",
+            "tone": "micromanagement",
+            "effects": { "clarity": -8, "autonomy": -10 },
+            "pressureEffect": 8,
+            "delivery": "Disguised as help, actually undermines competence.",
+            "batemanNote": "Micromanagement as Mentorship - erodes confidence",
+            "timing": { "responseDelay": 300, "readReceipt": "read-immediately", "description": "Jump in immediately, don't wait to be asked" }
+          },
+          {
+            "text": "We actually discussed this offline already",
+            "tone": "information-hoarding",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 15,
+            "delivery": "Excludes from decisions then presents them as final.",
+            "batemanNote": "Meeting Manipulation - decisions made without you",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Drop casually in a group meeting" },
+            "groupChat": { "enabled": true, "mode": "public-standard-setting", "initiatedBy": "player", "participants": ["team"], "effect": "The whole team hears you were excluded from the real conversation." }
+          },
+          {
+            "text": "I'm giving you this feedback because I care about your growth",
+            "tone": "weaponized-feedback",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Criticism framed as altruism. Can't be questioned.",
+            "batemanNote": "Weaponized Feedback - criticism disguised as care",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Schedule a 1:1, make them wait for the 'feedback'" }
+          },
+          {
+            "text": "Oh, I didn't realize that was due today",
+            "tone": "strategic-incompetence",
+            "effects": { "clarity": -6, "autonomy": -12 },
+            "pressureEffect": 8,
+            "delivery": "Feigns ignorance to shift work burden.",
+            "batemanNote": "Strategic Incompetence - weaponized helplessness",
+            "timing": { "responseDelay": 1800, "readReceipt": "ignored", "description": "See the message, ignore until it's too late" }
+          },
+          {
+            "text": "There's context you're not privy to",
+            "tone": "information-gate",
+            "effects": { "clarity": -15, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Implies secret knowledge to shut down questions.",
+            "batemanNote": "Information Hoarding - creates false hierarchy of knowledge",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say it dismissively in front of others" }
+          },
+          {
+            "text": "I just want to make sure you're set up for success here",
+            "tone": "patronizing-concern",
+            "effects": { "clarity": -8, "autonomy": -14 },
+            "pressureEffect": 10,
+            "delivery": "Sounds supportive but implies you're failing.",
+            "batemanNote": "Patronizing Setup - frames incompetence as inevitable without them",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say in standup so others hear the 'concern'" }
+          }
+        ],
+        "middle": [
+          { "text": "should have been clearer", "tone": "owns-it", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "finished wireframes, starting dev", "tone": "specific", "effects": { "clarity": 18, "autonomy": 12 } },
+          { "text": "on track", "tone": "still-vague", "effects": { "clarity": -5, "autonomy": -5 } },
+          { "text": "it's going well", "tone": "non-specific", "effects": { "clarity": -8, "autonomy": -8 } },
+          { "text": "running behind actually", "tone": "honest-problem", "effects": { "clarity": 10, "autonomy": 8 } }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I'm cc'ing [manager] so we're all on the same page",
+            "tone": "cc-escalation",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Escalates to authority under guise of transparency.",
+            "batemanNote": "CC Escalation - weaponizes hierarchy to create fear",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "CC without warning, let them find out in the thread" },
+            "groupChat": { "enabled": true, "mode": "public-callout", "initiatedBy": "player", "participants": ["manager", "team"], "effect": "Manager now sees every message. Pressure to perform is visible." }
+          },
+          {
+            "text": "Actually the deadline moved up \u2014 didn't anyone tell you?",
+            "tone": "deadline-ambush",
+            "effects": { "clarity": -12, "autonomy": -15 },
+            "pressureEffect": 14,
+            "delivery": "Moves goalposts and implies you're out of the loop.",
+            "batemanNote": "Moving Goalposts - changes expectations retroactively",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Drop this the day before a deadline" }
+          },
+          {
+            "text": "Your work is good, it's just not... strategic",
+            "tone": "vague-criticism",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Undefined criticism that can't be addressed.",
+            "batemanNote": "Unfalsifiable Critique - vague enough that you can never fix it",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Deliver in 1:1 with a long pause after" }
+          },
+          {
+            "text": "I presented the updated version to leadership \u2014 they liked the direction",
+            "tone": "credit-hijack",
+            "effects": { "clarity": -15, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Takes your deliverable straight to leadership without you.",
+            "batemanNote": "Credit Hijack - presents your work as their initiative",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Mention casually in a group Slack channel" },
+            "groupChat": { "enabled": true, "mode": "public-credit-claim", "initiatedBy": "player", "participants": ["team"], "effect": "Team sees them getting praise for your work." }
+          },
+          {
+            "text": "I need you to be more proactive. I shouldn't have to ask",
+            "tone": "impossible-standard",
+            "effects": { "clarity": -10, "autonomy": -12 },
+            "pressureEffect": 12,
+            "delivery": "Sets unspoken expectations, punishes for not reading minds.",
+            "batemanNote": "Invisible Standards - punishes failure to meet unstated expectations",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Say it after you completed exactly what was asked" }
+          }
+        ],
+        "ending": [
+          { "text": "will update Monday", "tone": "commits", "effects": { "clarity": 10, "autonomy": 8 } },
+          { "text": "need anything from you?", "tone": "collaborative", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "all good", "tone": "closes", "effects": { "clarity": -3 } },
+          { "text": "let me know if you want details", "tone": "offers-more", "effects": { "clarity": 5, "autonomy": 3 } },
+          { "text": "\ud83d\udc4d", "tone": "minimal", "effects": { "clarity": -8, "autonomy": -5 } }
+        ],
+        "batemanEnding": [
+          {
+            "text": "We should sync on your performance trajectory",
+            "tone": "veiled-threat",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Corporate language for 'you might be in trouble.'",
+            "batemanNote": "Performance Threat - uses HR language to create existential dread",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-and-wait", "description": "Send Friday afternoon, let them stew all weekend" }
+          },
+          {
+            "text": "I'll handle the presentation. You focus on the details.",
+            "tone": "role-demotion",
+            "effects": { "clarity": -10, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Takes the visible work, assigns you the invisible work.",
+            "batemanNote": "Visibility Theft - takes high-profile work, leaves you with grunt work",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce this in front of the team as if it's decided" },
+            "groupChat": { "enabled": true, "mode": "public-demotion", "initiatedBy": "player", "participants": ["team"], "effect": "Team sees you get sidelined from the presentation you built." }
+          },
+          {
+            "text": "Let's see how the next quarter goes before we discuss that",
+            "tone": "indefinite-delay",
+            "effects": { "clarity": -8, "autonomy": -14 },
+            "pressureEffect": 10,
+            "delivery": "Pushes any recognition or promotion into an indefinite future.",
+            "batemanNote": "Carrot Dangling - keeps reward permanently just out of reach",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Use when they ask about promotion or raise" }
+          },
+          {
+            "text": "I've flagged some concerns with leadership. Just want to protect you",
+            "tone": "sabotage-as-protection",
+            "effects": { "clarity": -14, "autonomy": -20 },
+            "pressureEffect": 18,
+            "delivery": "Went to leadership about you, framed it as protection.",
+            "batemanNote": "Upward Sabotage - poisons the well with leadership under guise of advocacy",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Mention casually after the damage is done" }
+          }
+        ],
+        "batemanResponses": {
+          "credit-stealing": { "text": "oh, glad the team liked it. good framing", "mood": "oblivious-grateful", "note": "Doesn't realize their work was stolen." },
+          "micromanagement": { "text": "oh... thanks. yeah that part was tricky", "mood": "diminished", "note": "Accepts the implication of incompetence." },
+          "information-hoarding": { "text": "oh I didn't know about that meeting. my bad", "mood": "apologetic", "note": "Apologizes for being excluded." },
+          "weaponized-feedback": { "text": "you're right. I appreciate the honesty", "mood": "grateful-trapped", "note": "Thanks their abuser for the abuse." },
+          "strategic-incompetence": { "text": "no worries, I'll cover it", "mood": "enabling", "note": "Picks up the slack without questioning." },
+          "information-gate": { "text": "right, of course. sorry for asking", "mood": "shut-down", "note": "Stops asking questions." },
+          "patronizing-concern": { "text": "thanks for looking out for me", "mood": "dependent", "note": "Accepts the patronizing frame." },
+          "cc-escalation": { "text": "oh, I didn't realize [manager] needed to be looped in", "mood": "anxious", "note": "Scrambles to perform under surveillance." },
+          "deadline-ambush": { "text": "what? okay, I'll try to make it work", "mood": "panicked-compliant", "note": "Accepts impossible deadline without pushback." },
+          "vague-criticism": { "text": "can you help me understand what 'strategic' means here?", "mood": "self-doubting", "note": "Tries to hit an undefined target." },
+          "credit-hijack": { "text": "oh great, glad leadership liked the direction", "mood": "oblivious", "note": "Doesn't realize they were cut out." },
+          "impossible-standard": { "text": "you're right. I should've anticipated that", "mood": "self-blame", "note": "Accepts blame for not being psychic." },
+          "veiled-threat": { "text": "of course. I'll prepare some notes for that discussion", "mood": "anxious-compliant", "note": "Treats the threat as a legitimate performance review." },
+          "role-demotion": { "text": "that makes sense. you're better at presenting anyway", "mood": "diminished-agreeable", "note": "Accepts demotion as logical." },
+          "indefinite-delay": { "text": "sure, that's fair. I'll just keep my head down", "mood": "resigned", "note": "Stops advocating for themselves." },
+          "sabotage-as-protection": { "text": "oh... thanks for flagging that. what did they say?", "mood": "grateful-anxious", "note": "Thanks the person who sabotaged them." }
+        }
+      },
+      "npcResponses": {
+        "warm": "thanks, that's what i needed",
+        "neutral": "okay",
+        "distant": "got it"
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad They're satisfied - you gave clarity",
+        "neutral": "\ud83d\udcad Still needs more specifics",
+        "distant": "\ud83d\udcad They're frustrated - still vague"
+      },
+      "expertResponse": {
+        "text": "Right, finished wireframes, starting dev. will update Monday",
+        "explanation": "Gives concrete specifics so they don't need to ask again, commits to future update, respects their need for visibility."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "appreciate the specifics. when do you think dev will be done?",
+        "neutral": "okay, keep me posted",
+        "distant": "i'll need more detail monday"
+      },
+      "npcMood": "frustrated",
+      "segments": {
+        "opening": [
+          { "text": "Looking like,", "tone": "estimating", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "Probably,", "tone": "uncertain", "effects": { "clarity": -5, "autonomy": -3 } },
+          { "text": "Not sure,", "tone": "vague", "effects": { "clarity": -8, "autonomy": -5 } },
+          { "text": "Maybe,", "tone": "noncommittal", "effects": { "clarity": -10, "autonomy": -8 } },
+          { "text": "I'll check,", "tone": "delaying", "effects": { "clarity": -5 } }
+        ],
+        "batemanOpening": [
+          {
+            "text": "I already told leadership it'd be done by Wednesday",
+            "tone": "commitment-trap",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Commits you to a deadline you didn't agree to.",
+            "batemanNote": "Commitment Trap - makes promises on your behalf to leadership",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Drop this casually like it's already settled" }
+          },
+          {
+            "text": "I'm not sure I can keep covering for you on timelines",
+            "tone": "false-advocacy",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Implies they've been shielding you from consequences.",
+            "batemanNote": "False Advocacy - creates debt for protection you never asked for",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Say with a heavy sigh in a private chat" }
+          },
+          {
+            "text": "The team's been asking me why this is taking so long",
+            "tone": "manufactured-pressure",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Creates phantom critics to increase urgency.",
+            "batemanNote": "Manufactured Consensus - invents team complaints that may not exist",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say it in passing, no specifics on who asked" }
+          },
+          {
+            "text": "When I was at your level I was shipping twice as fast",
+            "tone": "unfavorable-comparison",
+            "effects": { "clarity": -8, "autonomy": -16 },
+            "pressureEffect": 12,
+            "delivery": "Compares you unfavorably to an unverifiable standard.",
+            "batemanNote": "Narcissistic Comparison - uses fictional past self as impossible benchmark",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Slip this into a casual conversation" }
+          },
+          {
+            "text": "I need you to own this. That means no excuses",
+            "tone": "accountability-weaponization",
+            "effects": { "clarity": -10, "autonomy": -12 },
+            "pressureEffect": 12,
+            "delivery": "Reframes any context as 'excuse-making.'",
+            "batemanNote": "Accountability Theater - makes providing context feel like weakness",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Cut them off before they can explain" }
+          },
+          {
+            "text": "Just want to flag \u2014 other projects are outpacing yours",
+            "tone": "competitive-shaming",
+            "effects": { "clarity": -12, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Pits you against colleagues without them knowing.",
+            "batemanNote": "Internal Competition - creates rivalry to extract more output",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Send in a 1:1 DM, keep it off the record" }
+          }
+        ],
+        "middle": [
+          { "text": "end of next week", "tone": "specific-timeline", "effects": { "clarity": 15, "autonomy": 12 } },
+          { "text": "maybe next week", "tone": "vague-timeline", "effects": { "clarity": -5, "autonomy": -3 } },
+          { "text": "soon", "tone": "vague", "effects": { "clarity": -8, "autonomy": -5 } },
+          { "text": "when it's done", "tone": "dismissive", "effects": { "clarity": -12, "autonomy": -10 } },
+          { "text": "idk", "tone": "uncertain", "effects": { "clarity": -15, "autonomy": -12 } }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I moved you off the client call \u2014 I'll handle it from here",
+            "tone": "access-removal",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Removes you from visibility without discussion.",
+            "batemanNote": "Access Removal - cuts you off from stakeholders to control narrative",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Tell them after the calendar invite is already cancelled" }
+          },
+          {
+            "text": "I've asked [colleague] to shadow you on this \u2014 just for support",
+            "tone": "competence-undermining",
+            "effects": { "clarity": -10, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Assigns a babysitter framed as 'support.'",
+            "batemanNote": "Babysitter Assignment - signals distrust while calling it development",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce in team channel so everyone sees" },
+            "groupChat": { "enabled": true, "mode": "public-distrust", "initiatedBy": "player", "participants": ["team"], "effect": "Team sees a shadow assigned to your work. Everyone knows what that means." }
+          },
+          {
+            "text": "The feedback from the last review wasn't great. We need to talk",
+            "tone": "ambiguous-threat",
+            "effects": { "clarity": -12, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Vague bad news with no resolution timeline.",
+            "batemanNote": "Anxiety Bomb - drops bad news with no specifics, lets dread do the work",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-and-wait", "description": "Send at 5pm Friday, don't elaborate until Monday" }
+          },
+          {
+            "text": "I'm restructuring workloads. Your role might shift a bit",
+            "tone": "role-instability",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 15,
+            "delivery": "Keeps your position uncertain to maintain compliance.",
+            "batemanNote": "Role Instability - constant threat of change prevents pushback",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Say it offhandedly with no follow-up" }
+          },
+          {
+            "text": "I had to clean up a few things in your last deliverable",
+            "tone": "retrospective-criticism",
+            "effects": { "clarity": -10, "autonomy": -12 },
+            "pressureEffect": 10,
+            "delivery": "Implies your work needed fixing, without showing what.",
+            "batemanNote": "Phantom Fixes - claims to have corrected invisible errors",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Mention in passing, never show what was 'fixed'" }
+          }
+        ],
+        "ending": [
+          { "text": "i'll send updates", "tone": "proactive", "effects": { "clarity": 12, "autonomy": 10 } },
+          { "text": "can share progress", "tone": "collaborative", "effects": { "clarity": 10, "autonomy": 8 } },
+          { "text": "we'll see", "tone": "noncommittal", "effects": { "clarity": -8 } },
+          { "text": "you'll know when", "tone": "dismissive", "effects": { "clarity": -12, "autonomy": -10 } },
+          { "text": "\ud83d\udc4d", "tone": "minimal", "effects": { "clarity": -10, "autonomy": -8 } }
+        ],
+        "batemanEnding": [
+          {
+            "text": "I need a written plan by EOD. Non-negotiable",
+            "tone": "sudden-escalation",
+            "effects": { "clarity": -10, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Creates urgent busywork to assert dominance.",
+            "batemanNote": "Busywork Dominance - demands work product to prove control, not value",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Send at 3pm with a same-day deadline" }
+          },
+          {
+            "text": "I'll loop in HR just to make sure we're aligned",
+            "tone": "hr-threat",
+            "effects": { "clarity": -16, "autonomy": -20 },
+            "pressureEffect": 18,
+            "delivery": "Invokes HR as a threat disguised as process.",
+            "batemanNote": "HR Weaponization - uses institutional power as implied threat",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Say it calmly, let the implication land" }
+          },
+          {
+            "text": "We'll revisit this when I have more bandwidth",
+            "tone": "indefinite-shelf",
+            "effects": { "clarity": -8, "autonomy": -12 },
+            "pressureEffect": 10,
+            "delivery": "Your concern is acknowledged and permanently shelved.",
+            "batemanNote": "Infinite Postponement - acknowledges without ever acting",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-and-wait", "description": "End the conversation with this, never bring it up again" }
+          },
+          {
+            "text": "I'm trying to protect your reputation here. Work with me",
+            "tone": "false-alliance",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Positions themselves as your only ally against unnamed threats.",
+            "batemanNote": "False Protector - creates dependency by implying invisible dangers",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Lower voice, lean in, make it feel confidential" }
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "perfect, that works",
+        "neutral": "okay",
+        "distant": "i'll need more than that"
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad They're confident - you're giving them what they need",
+        "neutral": "\ud83d\udcad Still needs more clarity",
+        "distant": "\ud83d\udcad They're concerned - need more specifics"
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "thanks for being proactive. that's exactly what i need",
+        "neutral": "just want to stay in the loop",
+        "distant": "i need to know what's happening"
+      },
+      "npcMood": "frustrated",
+      "segments": {
+        "opening": [
+          { "text": "Of course,", "tone": "acknowledging", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "No problem,", "tone": "casual", "effects": { "clarity": 5 } },
+          { "text": "Yeah,", "tone": "minimal", "effects": { "clarity": -3 } },
+          { "text": "Sure,", "tone": "neutral", "effects": { "clarity": 0 } },
+          { "text": "Whatever,", "tone": "dismissive", "effects": { "clarity": -10, "autonomy": -8 } }
+        ],
+        "batemanOpening": [
+          {
+            "text": "Going forward, all updates go through me first",
+            "tone": "information-bottleneck",
+            "effects": { "clarity": -12, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Positions themselves as gatekeeper to all communication.",
+            "batemanNote": "Bottleneck Control - all information must flow through them",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "State as new policy, no discussion" }
+          },
+          {
+            "text": "I noticed you went directly to [stakeholder]. Let's keep me in the loop",
+            "tone": "territory-marking",
+            "effects": { "clarity": -10, "autonomy": -16 },
+            "pressureEffect": 12,
+            "delivery": "Punishes initiative by framing it as going around them.",
+            "batemanNote": "Territory Control - punishes direct communication with others",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Send privately after they see you talking to someone" }
+          },
+          {
+            "text": "I had to step in on your last email. The tone was off",
+            "tone": "tone-policing",
+            "effects": { "clarity": -8, "autonomy": -14 },
+            "pressureEffect": 10,
+            "delivery": "Critiques communication style instead of substance.",
+            "batemanNote": "Tone Policing - shifts focus from content to delivery to keep you second-guessing",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Bring it up days later with no specific example" }
+          },
+          {
+            "text": "People have been coming to me with concerns about the project",
+            "tone": "phantom-complaints",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Invents unnamed critics to justify scrutiny.",
+            "batemanNote": "Phantom Complaints - anonymous 'concerns' that can never be verified",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Never name who. Let paranoia fill the blanks" }
+          },
+          {
+            "text": "I'm not micromanaging, I'm mentoring. There's a difference",
+            "tone": "reframing-control",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Relabels control as development so you can't push back.",
+            "batemanNote": "Control Relabeling - renames micromanagement so criticism becomes ingratitude",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say it when they push back on oversight" }
+          },
+          {
+            "text": "I expected this to be further along by now honestly",
+            "tone": "disappointed-parent",
+            "effects": { "clarity": -12, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Expresses disappointment without clear expectations.",
+            "batemanNote": "Disappointed Parent - emotional punishment without stated standards",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Sigh first, then deliver with a headshake" }
+          }
+        ],
+        "middle": [
+          { "text": "i'll keep you updated", "tone": "commits", "effects": { "clarity": 12, "autonomy": 10 } },
+          { "text": "makes sense", "tone": "validates", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "sure thing", "tone": "casual", "effects": { "clarity": 3 } },
+          { "text": "if you say so", "tone": "reluctant", "effects": { "clarity": -5, "autonomy": -3 } },
+          { "text": "you're micromanaging", "tone": "defensive", "effects": { "clarity": -15, "autonomy": -18 } }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I shared your draft with the team for 'feedback' \u2014 hope that's okay",
+            "tone": "unauthorized-sharing",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Shares your unfinished work publicly without consent.",
+            "batemanNote": "Premature Exposure - shares draft work to invite criticism before it's ready",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Tell them after it's already been sent" },
+            "groupChat": { "enabled": true, "mode": "public-exposure", "initiatedBy": "player", "participants": ["team"], "effect": "Team is now critiquing your unfinished work. Can't take it back." }
+          },
+          {
+            "text": "I think you might be in over your head. No shame in that",
+            "tone": "competence-questioning",
+            "effects": { "clarity": -12, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Suggests you can't handle the role, disguised as empathy.",
+            "batemanNote": "Competence Erosion - plants doubt about your capability",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Say in a quiet voice in a closed 1:1" }
+          },
+          {
+            "text": "I've been doing some of your tasks to keep things on track",
+            "tone": "martyr-takeover",
+            "effects": { "clarity": -10, "autonomy": -16 },
+            "pressureEffect": 12,
+            "delivery": "Does your work without asking, then guilts you about it.",
+            "batemanNote": "Martyr Complex - does unsolicited work to create obligation",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Mention it in front of others so they see the 'sacrifice'" }
+          },
+          {
+            "text": "This isn't about blame. I just want to understand what went wrong",
+            "tone": "blame-deflection",
+            "effects": { "clarity": -10, "autonomy": -12 },
+            "pressureEffect": 12,
+            "delivery": "Opens a blame conversation while claiming it isn't one.",
+            "batemanNote": "Blame Frame - 'not about blame' is always about blame",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Open a meeting with this line" }
+          },
+          {
+            "text": "Let me be direct \u2014 your peers are outperforming you right now",
+            "tone": "peer-comparison",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Uses colleagues as weapons without their knowledge.",
+            "batemanNote": "Peer Weaponization - turns colleagues into benchmarks to shame you",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "State as fact with no data to back it up" }
+          }
+        ],
+        "ending": [
+          { "text": "every friday?", "tone": "specific-schedule", "effects": { "clarity": 15, "autonomy": 12 } },
+          { "text": "weekly updates", "tone": "commits", "effects": { "clarity": 12, "autonomy": 10 } },
+          { "text": "when i can", "tone": "vague", "effects": { "clarity": -8 } },
+          { "text": "we'll see", "tone": "noncommittal", "effects": { "clarity": -10 } },
+          { "text": "whatever", "tone": "dismissive", "effects": { "clarity": -12, "autonomy": -10 } }
+        ],
+        "batemanEnding": [
+          {
+            "text": "I'll put together a development plan for you. Don't worry about it",
+            "tone": "forced-development",
+            "effects": { "clarity": -10, "autonomy": -16 },
+            "pressureEffect": 12,
+            "delivery": "Creates a paper trail that implies underperformance.",
+            "batemanNote": "Paper Trail Setup - development plan is pre-PIP documentation",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Say it warmly so you can't object without seeming paranoid" }
+          },
+          {
+            "text": "I'm going to need daily standups from you for a while",
+            "tone": "surveillance-escalation",
+            "effects": { "clarity": -12, "autonomy": -20 },
+            "pressureEffect": 16,
+            "delivery": "Increases surveillance framed as process improvement.",
+            "batemanNote": "Surveillance Escalation - daily check-ins as punishment disguised as process",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce as if it's standard procedure" }
+          },
+          {
+            "text": "Let's keep this between us for now",
+            "tone": "secrecy-demand",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Isolates the conversation so you can't seek outside perspective.",
+            "batemanNote": "Isolation Play - prevents you from getting a reality check from others",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Lower voice, create sense of confidentiality" }
+          },
+          {
+            "text": "I believe in you. That's why I'm being tough",
+            "tone": "tough-love-gaslighting",
+            "effects": { "clarity": -8, "autonomy": -14 },
+            "pressureEffect": 10,
+            "delivery": "Reframes mistreatment as investment in your growth.",
+            "batemanNote": "Tough Love Excuse - makes criticism feel like a gift you should be grateful for",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "End every difficult conversation with this" }
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "that's perfect. thanks for understanding",
+        "neutral": "okay",
+        "distant": "i need more than that"
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad Trust building - you're respecting their need",
+        "neutral": "\ud83d\udcad Still needs more commitment",
+        "distant": "\ud83d\udcad Trust eroding - they feel out of the loop"
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "appreciate you getting this. makes my job easier",
+        "neutral": "hope this works",
+        "distant": "i'll need to check in more often"
+      },
+      "npcMood": "frustrated",
+      "segments": {
+        "opening": [
+          { "text": "Happy to,", "tone": "enthusiastic", "effects": { "clarity": 10, "autonomy": 8 } },
+          { "text": "No problem,", "tone": "casual", "effects": { "clarity": 5 } },
+          { "text": "Yeah,", "tone": "minimal", "effects": { "clarity": -3 } },
+          { "text": "Sure,", "tone": "neutral", "effects": { "clarity": 0 } },
+          { "text": "Whatever,", "tone": "dismissive", "effects": { "clarity": -10 } }
+        ],
+        "batemanOpening": [
+          {
+            "text": "I reassigned some of your tasks. You seemed overwhelmed",
+            "tone": "task-stripping",
+            "effects": { "clarity": -12, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Removes responsibilities to reduce your value.",
+            "batemanNote": "Task Stripping - removes work to make you seem less essential",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Inform after decisions are made, not before" }
+          },
+          {
+            "text": "Just a heads up \u2014 I mentioned some of your challenges to [VP]",
+            "tone": "upward-undermining",
+            "effects": { "clarity": -16, "autonomy": -20 },
+            "pressureEffect": 18,
+            "delivery": "Poisons your reputation with leadership, framed as transparency.",
+            "batemanNote": "Upward Undermining - talks to leadership about your 'challenges' before you can",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Tell them casually, after the conversation already happened" }
+          },
+          {
+            "text": "I've been shielding you from a lot of the pressure from above",
+            "tone": "manufactured-debt",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Creates a debt you never agreed to for protection you never asked for.",
+            "batemanNote": "Manufactured Debt - invents sacrifices to create obligation",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Use when they push back on anything" }
+          },
+          {
+            "text": "You're great at execution. I just need to handle the strategy",
+            "tone": "ceiling-placement",
+            "effects": { "clarity": -8, "autonomy": -16 },
+            "pressureEffect": 10,
+            "delivery": "Compliments you into a box. Caps your growth.",
+            "batemanNote": "Ceiling Placement - praises execution to prevent strategic involvement",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Say it like a genuine compliment" }
+          },
+          {
+            "text": "I had to re-do the numbers you sent over. They were way off",
+            "tone": "retroactive-discrediting",
+            "effects": { "clarity": -12, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Claims your work was wrong with no evidence shown.",
+            "batemanNote": "Retroactive Discrediting - rewrites history of your work quality",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Mention after the corrected version is already sent" }
+          },
+          {
+            "text": "I think we need to have an honest conversation about your trajectory",
+            "tone": "existential-threat",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Sounds reflective but implies your job is at risk.",
+            "batemanNote": "Career Threat - uses 'trajectory' as code for 'you might not make it here'",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-and-wait", "description": "Send Thursday evening, schedule the talk for Monday" }
+          }
+        ],
+        "middle": [
+          { "text": "want to make your life easier", "tone": "collaborative", "effects": { "clarity": 12, "autonomy": 15 } },
+          { "text": "glad it helps", "tone": "positive", "effects": { "clarity": 8, "autonomy": 5 } },
+          { "text": "sure", "tone": "minimal", "effects": { "clarity": -5 } },
+          { "text": "if you say so", "tone": "reluctant", "effects": { "clarity": -8 } },
+          { "text": "not my problem", "tone": "dismissive", "effects": { "clarity": -15, "autonomy": -12 } }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I put you on the project nobody wanted. Think of it as a growth opportunity",
+            "tone": "punishment-as-opportunity",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Gives undesirable work disguised as development.",
+            "batemanNote": "Punishment Framing - reframes demotion as 'stretch assignment'",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce with enthusiasm so objection seems ungrateful" }
+          },
+          {
+            "text": "I had lunch with the director. Your name came up",
+            "tone": "implied-gossip",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Implies you were discussed without saying what was said.",
+            "batemanNote": "Information Asymmetry - they know something about you that you don't",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Drop and change subject immediately" }
+          },
+          {
+            "text": "Everyone else submitted theirs on time. Just so you know",
+            "tone": "public-shaming-private",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Uses team compliance to shame individual deviation.",
+            "batemanNote": "Conformity Pressure - positions you as the only one falling behind",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say it matter-of-factly, as if just reporting data" }
+          },
+          {
+            "text": "I need to be able to trust you on this. Can I trust you?",
+            "tone": "trust-test",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Frames trust as conditional, makes you prove loyalty.",
+            "batemanNote": "Trust Extraction - demands trust affirmation to create commitment",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Look them in the eye. Silence after the question" }
+          },
+          {
+            "text": "I shortened the timeline. Leadership wants it sooner",
+            "tone": "goalpost-shift",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Moves deadline without input, blames leadership.",
+            "batemanNote": "Goalpost Moving - uses leadership as shield for their own decision",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Send end of day, new deadline is tomorrow morning" }
+          }
+        ],
+        "ending": [
+          { "text": "let me know if you need anything else", "tone": "proactive", "effects": { "clarity": 15, "autonomy": 18 } },
+          { "text": "happy to help", "tone": "collaborative", "effects": { "clarity": 12, "autonomy": 15 } },
+          { "text": "we'll see", "tone": "noncommittal", "effects": { "clarity": -8 } },
+          { "text": "whatever", "tone": "dismissive", "effects": { "clarity": -12 } },
+          { "text": "\ud83d\udc4d", "tone": "minimal", "effects": { "clarity": -10 } }
+        ],
+        "batemanEnding": [
+          {
+            "text": "I'll need you to document everything you're doing. Daily",
+            "tone": "documentation-weapon",
+            "effects": { "clarity": -10, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Creates busywork overhead that signals distrust.",
+            "batemanNote": "Documentation Demand - administrative burden as punishment",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Present as 'new process for everyone' but only enforce for them" }
+          },
+          {
+            "text": "I want you to succeed. That's why I'm not sugarcoating this",
+            "tone": "brutal-honesty-shield",
+            "effects": { "clarity": -8, "autonomy": -12 },
+            "pressureEffect": 10,
+            "delivery": "Uses 'honesty' to justify harshness.",
+            "batemanNote": "Honesty Shield - frames cruelty as courage",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Say after delivering harsh feedback" }
+          },
+          {
+            "text": "We'll talk about promotion when you've proven consistency",
+            "tone": "perpetual-probation",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Keeps promotion forever one quarter away.",
+            "batemanNote": "Perpetual Probation - the goalpost moves every time you reach it",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Use every time advancement is discussed" }
+          },
+          {
+            "text": "I went to bat for you in the leadership meeting. Don't make me regret it",
+            "tone": "leveraged-advocacy",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Claims to have advocated for you, then weaponizes it.",
+            "batemanNote": "Leveraged Advocacy - creates debt from unverifiable support",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say with intensity, like a favor being called in" }
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "thanks. this is exactly the kind of communication i need",
+        "neutral": "okay",
+        "distant": "we'll see"
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad Trust restored - you're giving them autonomy",
+        "neutral": "\ud83d\udcad Relationship maintained but not deepened",
+        "distant": "\ud83d\udcad Trust damaged - they'll micromanage"
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "thanks for being so clear. really appreciate it",
+        "neutral": "okay thanks",
+        "distant": "i'll check in monday"
+      },
+      "npcMood": "frustrated",
+      "segments": {
+        "opening": [
+          { "text": "Of course,", "tone": "warm", "effects": { "clarity": 10, "autonomy": 8 } },
+          { "text": "No problem,", "tone": "casual", "effects": { "clarity": 5 } },
+          { "text": "Yeah,", "tone": "minimal", "effects": { "clarity": -3 } },
+          { "text": "Sure,", "tone": "neutral", "effects": { "clarity": 0 } },
+          { "text": "Whatever,", "tone": "dismissive", "effects": { "clarity": -10 } }
+        ],
+        "batemanOpening": [
+          {
+            "text": "Before you go \u2014 quick thought on your approach going forward",
+            "tone": "parting-undermining",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Drops criticism as a 'quick thought' at the end.",
+            "batemanNote": "Doorknob Critique - saves the real attack for when you're about to leave",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Wait until the meeting is ending to drop this" }
+          },
+          {
+            "text": "I wouldn't share that update too widely yet. Let me vet it first",
+            "tone": "information-control",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Controls what you can share and with whom.",
+            "batemanNote": "Communication Control - positions as gatekeeper to all outgoing info",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Say after you already communicated proactively" }
+          },
+          {
+            "text": "You don't need to be in that meeting. I'll represent us",
+            "tone": "access-blocking",
+            "effects": { "clarity": -10, "autonomy": -18 },
+            "pressureEffect": 14,
+            "delivery": "Removes you from key meetings to control the narrative.",
+            "batemanNote": "Meeting Exclusion - removes your voice from the room",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Cancel the invite without asking, explain after" }
+          },
+          {
+            "text": "I've noticed a pattern and I want to address it early",
+            "tone": "pattern-invention",
+            "effects": { "clarity": -14, "autonomy": -16 },
+            "pressureEffect": 16,
+            "delivery": "Invents a 'pattern' from isolated incidents.",
+            "batemanNote": "Pattern Fabrication - connects unrelated events into a narrative of failure",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Schedule a special meeting just for this" }
+          },
+          {
+            "text": "Other managers have asked me how your project is going. I covered for you",
+            "tone": "reputation-hostage",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Implies your reputation is in their hands.",
+            "batemanNote": "Reputation Hostage - holds your image with leadership as leverage",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Drop casually to remind you who controls perception" }
+          },
+          {
+            "text": "I need people who are all-in. Are you all-in?",
+            "tone": "loyalty-extraction",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 14,
+            "delivery": "Forces public commitment that can be weaponized later.",
+            "batemanNote": "Loyalty Extraction - demands verbal commitment as future ammunition",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Ask in a group setting so they can't equivocate" },
+            "groupChat": { "enabled": true, "mode": "public-loyalty-test", "initiatedBy": "player", "participants": ["team"], "effect": "Team watches them answer. Anything less than enthusiastic yes is noticed." }
+          }
+        ],
+        "middle": [
+          { "text": "glad i could help", "tone": "positive", "effects": { "clarity": 12, "autonomy": 10 } },
+          { "text": "happy to keep you in the loop", "tone": "collaborative", "effects": { "clarity": 15, "autonomy": 18 } },
+          { "text": "no worries", "tone": "minimal", "effects": { "clarity": -5 } },
+          { "text": "it's fine", "tone": "dismissive", "effects": { "clarity": -8 } },
+          { "text": "don't mention it", "tone": "dismissive", "effects": { "clarity": -10 } }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I'm reallocating budget. Your project might lose headcount",
+            "tone": "resource-threat",
+            "effects": { "clarity": -14, "autonomy": -18 },
+            "pressureEffect": 16,
+            "delivery": "Threatens your project's resources to maintain compliance.",
+            "batemanNote": "Resource Hostage - holds project resources as behavioral leverage",
+            "timing": { "responseDelay": 600, "readReceipt": "read-and-wait", "description": "Drop casually, no follow-up" }
+          },
+          {
+            "text": "I've been getting some signals from leadership. Can't say more yet",
+            "tone": "vague-threat",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Implies danger without giving actionable information.",
+            "batemanNote": "Vague Doom - creates ambient threat with no specific issue to address",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-and-wait", "description": "Send Friday evening with no elaboration" }
+          },
+          {
+            "text": "Your skip-level is next week. I want to make sure we're telling the same story",
+            "tone": "narrative-control",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Coaches your messaging to leadership to control perception.",
+            "batemanNote": "Narrative Alignment - ensures you only say what they want leadership to hear",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Frame as 'alignment' but dictate the talking points" }
+          },
+          {
+            "text": "I took the liberty of editing your doc before it went to the client",
+            "tone": "invisible-edits",
+            "effects": { "clarity": -10, "autonomy": -14 },
+            "pressureEffect": 12,
+            "delivery": "Changes your work without telling you what changed.",
+            "batemanNote": "Invisible Editing - modifies your output so the final version isn't yours",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Tell them after the client already received it" }
+          },
+          {
+            "text": "Some people just aren't built for this pace. No judgment",
+            "tone": "capability-questioning",
+            "effects": { "clarity": -12, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Implies you might not be cut out for the role.",
+            "batemanNote": "Capability Doubt - plants seeds that you don't belong at this level",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "Say philosophically, not directed at them \u2014 but clearly about them" }
+          }
+        ],
+        "ending": [
+          { "text": "talk monday", "tone": "commits", "effects": { "clarity": 12, "autonomy": 10 } },
+          { "text": "will send update then", "tone": "specific", "effects": { "clarity": 15, "autonomy": 12 } },
+          { "text": "see you", "tone": "neutral", "effects": { "clarity": 0 } },
+          { "text": "later", "tone": "minimal", "effects": { "clarity": -5 } },
+          { "text": "\ud83d\udc4d", "tone": "minimal", "effects": { "clarity": -8 } }
+        ],
+        "batemanEnding": [
+          {
+            "text": "Monday we'll talk about whether this role is still the right fit",
+            "tone": "existential-cliffhanger",
+            "effects": { "clarity": -16, "autonomy": -20 },
+            "pressureEffect": 18,
+            "delivery": "Leaves the question of your job open over the weekend.",
+            "batemanNote": "Weekend Dread - maximum anxiety with no resolution for 48+ hours",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Send at 5pm Friday, go offline immediately after" }
+          },
+          {
+            "text": "I'll always be honest with you. Even when it's hard to hear",
+            "tone": "honesty-as-weapon",
+            "effects": { "clarity": -8, "autonomy": -12 },
+            "pressureEffect": 10,
+            "delivery": "Positions all future criticism as a virtue.",
+            "batemanNote": "Honesty Weaponization - pre-justifies any future harshness",
+            "timing": { "responseDelay": 300, "readReceipt": "immediate", "description": "End on a warm note to create confusion about intent" }
+          },
+          {
+            "text": "I've put in a good word for you. Let's make sure you earn it",
+            "tone": "conditional-support",
+            "effects": { "clarity": -10, "autonomy": -16 },
+            "pressureEffect": 14,
+            "delivery": "Implies support is conditional and can be revoked.",
+            "batemanNote": "Conditional Advocacy - support is a loan that must be repaid with compliance",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Say with a smile that doesn't reach the eyes" }
+          },
+          {
+            "text": "You've got potential. Don't waste it",
+            "tone": "potential-threat",
+            "effects": { "clarity": -8, "autonomy": -14 },
+            "pressureEffect": 10,
+            "delivery": "Compliment that carries an implied warning.",
+            "batemanNote": "Potential as Pressure - 'potential' means you haven't arrived yet",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Deliver as last words of the conversation, walk away" }
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "perfect. looking forward to it",
+        "neutral": "okay",
+        "distant": "yeah"
+      },
+      "subtextHint": {
+        "warm": "\ud83d\udcad Trust built - you gave them clarity and autonomy",
+        "neutral": "\ud83d\udcad Relationship maintained but not deepened",
+        "distant": "\ud83d\udcad Trust damaged - they'll need to micromanage"
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": { "clarity": 75, "autonomy": 70 },
+      "mood": "confident",
+      "npcLine": "Perfect, thanks for the update. Keep me posted.",
+      "description": "You gave them the clarity they needed without requiring micromanagement."
+    },
+    "good": {
+      "threshold": { "clarity": 55, "autonomy": 50 },
+      "mood": "satisfied",
+      "npcLine": "Got it. Appreciate the specifics.",
+      "description": "You provided enough detail to satisfy their need."
+    },
+    "neutral": {
+      "threshold": { "clarity": 25, "autonomy": 25 },
+      "mood": "frustrated",
+      "npcLine": "Ok, let me know if anything changes.",
+      "description": "The response was still vague."
+    },
+    "poor": {
+      "threshold": { "clarity": 0, "autonomy": 0 },
+      "mood": "concerned",
+      "npcLine": "I'll need more detail. Can we sync Monday?",
+      "description": "You didn't provide the clarity they needed."
+    }
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Single tactic, low-pressure",
+      "responses": ["noted", "ok, keep me posted", "got it", "sure", "..."],
+      "mood": "uncertain",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Tier B combos",
+      "responses": ["i don't think that's what we discussed", "can you send me that update again?", "i'm just trying to stay informed", "am i being unreasonable?"],
+      "mood": "self-doubting",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Tier A combos",
+      "responses": ["maybe i am micromanaging", "i'll back off", "sorry for checking in so much", "i just don't want to be that kind of manager"],
+      "mood": "retreating",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Tier S combos",
+      "responses": ["...", "[no response]", "[cancels 1:1 meeting]", "handle it however you want", "i give up trying to help"],
+      "mood": "defeated",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Alex stops providing oversight entirely. Projects run unchecked, eventually fail."
+    }
+  }
+}

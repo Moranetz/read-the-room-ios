@@ -1,0 +1,71 @@
+import Foundation
+
+// MARK: - Game State
+
+struct GameState {
+    var currentNodeIndex: Int = 0
+    var step: ResponseStep = .opening       // which segment the player is on
+    var picks: [ResponseOption?] = [nil, nil, nil]  // opening, middle, ending selections
+    var messages: [ChatMessage] = []
+    var totalScores: SkillScores = .zero
+    var dominantTone: String = "neutral"     // warm/neutral/distant
+    var comboCount: Int = 0
+    var isComplete: Bool = false
+
+    // Pressure system (from Charisma)
+    var pressureLevel: Double = 0
+    var pressureActive: Bool = false
+
+    var composedMessage: String {
+        picks.compactMap { $0?.text }.joined(separator: " ")
+    }
+
+    mutating func resetPicks() {
+        picks = [nil, nil, nil]
+        step = .opening
+    }
+}
+
+enum ResponseStep: Int, CaseIterable {
+    case opening = 0
+    case middle = 1
+    case ending = 2
+
+    var label: String {
+        switch self {
+        case .opening: return "OPEN"
+        case .middle: return "BUILD"
+        case .ending: return "CLOSE"
+        }
+    }
+
+    var next: ResponseStep? {
+        switch self {
+        case .opening: return .middle
+        case .middle: return .ending
+        case .ending: return nil
+        }
+    }
+}
+
+// MARK: - Chat Message (for display in iMessage UI)
+
+struct ChatMessage: Identifiable {
+    let id = UUID()
+    let text: String
+    let isPlayer: Bool
+    let vibes: [String]          // vibe tags to display
+    let technique: String?       // technique used
+    let innerReaction: String?   // NPC's inner state after this message
+    let isAction: Bool           // non-verbal action, not a message bubble
+
+    init(text: String, isPlayer: Bool, vibes: [String] = [], technique: String? = nil,
+         innerReaction: String? = nil, isAction: Bool = false) {
+        self.text = text
+        self.isPlayer = isPlayer
+        self.vibes = vibes
+        self.technique = technique
+        self.innerReaction = innerReaction
+        self.isAction = isAction
+    }
+}

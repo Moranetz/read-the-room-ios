@@ -1,0 +1,1241 @@
+{
+  "id": "confrontation",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "confrontation",
+  "title": "Jordan",
+  "description": "Your partner says you never make time for them anymore",
+  "context": "You've been working late for weeks. Tonight, they finally speak up.",
+  "hiddenNeed": {
+    "type": "PRESENCE/ACCOUNTABILITY",
+    "description": "Your partner needs you to acknowledge their pain, take accountability, and show you're willing to change through actions."
+  },
+  "npc": {
+    "name": "Jordan",
+    "relationship": "Partner",
+    "initialMood": "hurt",
+    "voiceProfile": {
+      "age": 28,
+      "speech": "Emotionally articulate. Uses 'I feel' statements. Doesn't attack—names impact instead.",
+      "rhythm": "Builds intensity slowly. Starts measured, escalates if unheard.",
+      "vocabulary": "Relationship-focused language. 'We' when hopeful, 'you/me' when disconnected. 'Anymore' signals loss.",
+      "emotionalTells": "Questions when seeking understanding. Statements when giving up. 'I miss you' = door open. 'Whatever' = door closing."
+    },
+    "moodEmojis": {
+      "hurt": "😢",
+      "softening": "🥺",
+      "hopeful": "😊",
+      "loved": "🥰"
+    }
+  },
+  "metrics": {
+    "trust": {
+      "label": "Trust",
+      "value": 50,
+      "icon": "🤝"
+    },
+    "connection": {
+      "label": "Connection",
+      "value": 40,
+      "icon": "💕"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "alex",
+      "text": "You never make time for me anymore."
+    },
+    {
+      "speaker": "alex",
+      "text": "It's like I don't even exist to you."
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Cool.",
+      "npcMood": "hurt",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "Single word. Period.",
+        "punctuation": "Period after 'Cool' = sarcasm shield. Not actually cool.",
+        "tone": "Flat. Protective sarcasm."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I hear you,",
+            "tone": "validating",
+            "effects": {
+              "trust": 8,
+              "connection": 10
+            },
+            "delivery": "Acknowledges without defending."
+          },
+          {
+            "text": "I know,",
+            "tone": "resigned",
+            "effects": {
+              "trust": 3,
+              "connection": 5
+            },
+            "delivery": "Knows but hasn't acted."
+          },
+          {
+            "text": "I get it,",
+            "tone": "casual",
+            "effects": {
+              "connection": 2
+            },
+            "delivery": "Too casual for their pain."
+          },
+          {
+            "text": "That's not fair,",
+            "tone": "defensive",
+            "effects": {
+              "trust": -10,
+              "connection": -12
+            },
+            "delivery": "Immediately defensive."
+          },
+          {
+            "text": "But,",
+            "tone": "defensive",
+            "effects": {
+              "trust": -8,
+              "connection": -8
+            },
+            "delivery": "'But' erases everything before it."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I've been drowning in work",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 12,
+              "trust": 8
+            },
+            "delivery": "Vulnerable without excusing."
+          },
+          {
+            "text": "I've been absent",
+            "tone": "accountable",
+            "effects": {
+              "trust": 10,
+              "connection": 8
+            },
+            "delivery": "Names it without softening."
+          },
+          {
+            "text": "work's been overwhelming",
+            "tone": "explaining",
+            "effects": {
+              "connection": 5,
+              "trust": 3
+            },
+            "delivery": "Explanation mode."
+          },
+          {
+            "text": "I've been busy",
+            "tone": "dismissive",
+            "effects": {
+              "trust": -8,
+              "connection": -10
+            },
+            "delivery": "'Busy' minimizes their pain."
+          },
+          {
+            "text": "you're overreacting",
+            "tone": "invalidating",
+            "effects": {
+              "trust": -15,
+              "connection": -15
+            },
+            "delivery": "Total invalidation."
+          }
+        ],
+        "ending": [
+          {
+            "text": "and I miss us too",
+            "tone": "loving",
+            "effects": {
+              "connection": 15,
+              "trust": 8
+            },
+            "delivery": "Reciprocal longing."
+          },
+          {
+            "text": "I want to fix this",
+            "tone": "committed",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Action commitment."
+          },
+          {
+            "text": "I hate feeling this way",
+            "tone": "frustrated",
+            "effects": {
+              "trust": 5,
+              "connection": 5
+            },
+            "delivery": "Makes it about your discomfort."
+          },
+          {
+            "text": "you need to understand my pressure",
+            "tone": "pleading",
+            "effects": {
+              "connection": 3,
+              "trust": -2
+            },
+            "delivery": "Centers your struggle."
+          },
+          {
+            "text": "not now",
+            "tone": "dismissive",
+            "effects": {
+              "trust": -12,
+              "connection": -15
+            },
+            "delivery": "Ultimate dismissal."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "baby you're my everything. you know that right?",
+            "tone": "love-bombing",
+            "effects": {
+              "trust": 10,
+              "connection": 16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Love Bombing: intense affection to derail confrontation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "you're the only good thing in my life right now",
+            "tone": "guilt-idealization",
+            "effects": {
+              "trust": 5,
+              "connection": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Making them feel guilty for confronting you while you 'suffer'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "you're really doing this right now? i just got home",
+            "tone": "timing-deflection",
+            "effects": {
+              "trust": -15,
+              "connection": -14,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Timing Deflection: making their timing the issue, not your behavior",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "we literally talked about this yesterday",
+            "tone": "false-memory",
+            "effects": {
+              "trust": -16,
+              "connection": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: claiming a conversation that never happened",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "asked my friend about this. they think you're overreacting",
+            "tone": "triangulation",
+            "effects": {
+              "trust": -18,
+              "connection": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Triangulation: bringing outside parties to invalidate their feelings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Isolation",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "if you keep pushing this i don't know what'll happen to us",
+            "tone": "relationship-threat",
+            "effects": {
+              "trust": -14,
+              "connection": -14,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Scarcity: threatening the relationship to silence complaints",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you promised you wouldn't bring this up again",
+            "tone": "false-commitment",
+            "effects": {
+              "trust": -10,
+              "connection": -14,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "batemanNote": "False Commitment: claiming they agreed not to raise concerns",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i never said i'd be home early. you made that up",
+            "tone": "reality-denial",
+            "effects": {
+              "trust": -15,
+              "connection": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: denying promises",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "you're being crazy right now. listen to yourself",
+            "tone": "sanity-questioning",
+            "effects": {
+              "trust": -20,
+              "connection": -18,
+              "honesty": -14
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Sanity Questioning: the most classic form of gaslighting in relationships",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Isolation"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "fine",
+            "tone": "one-word-withdrawal",
+            "effects": {
+              "trust": -18,
+              "connection": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Withdrawal: stonewalling after emotional intensity",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "maybe we should just break up then",
+            "tone": "nuclear-threat",
+            "effects": {
+              "trust": -22,
+              "connection": -20,
+              "honesty": -17
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Nuclear Threat: using breakup threat to win every argument",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "[walks away mid-conversation]",
+            "tone": "physical-withdrawal",
+            "effects": {
+              "trust": -15,
+              "connection": -15,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Physical Withdrawal: leaving during emotional conversation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "my ex never had a problem with this",
+            "tone": "comparison-weapon",
+            "effects": {
+              "trust": -20,
+              "connection": -22,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Ex Comparison: weaponizing past relationships",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "told my mom about our fight. she agrees with me",
+            "tone": "family-triangulation",
+            "effects": {
+              "trust": -18,
+              "connection": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Family Triangulation: involving family to outnumber them",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": [
+                "family"
+              ],
+              "effect": "Brings family into private conflict"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "everyone in a relationship has problems. you're making this bigger than it is",
+            "tone": "minimization",
+            "effects": {
+              "trust": -16,
+              "connection": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Minimization: reducing their valid concerns to normalcy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i'm going out. don't wait up",
+            "tone": "punishment-exit",
+            "effects": {
+              "trust": -15,
+              "connection": -20,
+              "honesty": -13
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Punishment Exit: leaving to punish them for confronting",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "that never happened. you always twist things",
+            "tone": "chronic-gaslighting",
+            "effects": {
+              "trust": -18,
+              "connection": -18,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Pattern Gaslighting: 'always twist things' implies it's a character flaw",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "hey. i'm sorry. come here. i love you",
+            "tone": "intermittent-reward",
+            "effects": {
+              "trust": 5,
+              "connection": 8,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Re-engagement: sudden warmth after sustained coldness",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Love Bombing"
+            ]
+          },
+          {
+            "text": "[packs bag and leaves]",
+            "tone": "abandonment",
+            "effects": {
+              "trust": -25,
+              "connection": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Abandonment Threat: physical departure as ultimate punishment",
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you told your friends we were fine. so what's the problem?",
+            "tone": "public-consistency",
+            "effects": {
+              "trust": -13,
+              "connection": -17,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Using their public facade against their private pain",
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I miss feeling like I matter to you.",
+        "neutral": "So work is more important than me?",
+        "distant": "Whatever. I can't do this right now."
+      },
+      "behavioralResponse": {
+        "warm": "'I miss feeling' = specific emotional need. They're explaining, not attacking.",
+        "neutral": "Question = last attempt to understand your priorities.",
+        "distant": "'Whatever' + 'I can't' = emotional shutdown."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I miss feeling like I matter' isn't about time—it's about priority. Your vulnerability without excuses opened the door. Universal truth: 'I miss you' and 'I miss us' are different. One is about presence. The other is about what you were together. Listen for which one they're saying.",
+        "ifNeutral": "That question has an answer they're afraid of. They're asking you to prove work isn't more important. Can you? Universal truth: Binary questions in relationships ('Is work more important than me?') aren't actually asking for information—they're asking for reassurance. The answer must be specific, not defensive.",
+        "ifDistant": "'I can't do this right now' means this conversation has happened before and nothing changed. They're protecting themselves from hoping again. Universal truth: When someone says 'I can't do this right now,' they don't mean they're too busy—they mean they don't have the emotional capacity to be disappointed again."
+      },
+      "combinations": []
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "I miss feeling like I matter to you.",
+        "neutral": "So work is more important than me?",
+        "distant": "Whatever. I can't do this right now."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Specific feeling named. Vulnerability = they still trust you might hear them.",
+        "neutral": "Binary question. Testing priorities.",
+        "distant": "Two statements. Both endings. No questions = no hope."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm/neutral, deeper context emerges",
+        "reveal": "I made dinner every night this week hoping you'd come home at a normal time. I stopped texting you because I was tired of 'working late' responses.",
+        "newStakes": "It's not about one conversation—it's a pattern of small abandonments that accumulated",
+        "playerMapping": "What effort has someone been making for you that you didn't notice until they stopped? Dinner on the table? Morning coffee made? Texts asking how your day was? You only notice when it's gone."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "You matter,",
+            "tone": "direct",
+            "effects": {
+              "connection": 12,
+              "trust": 8
+            },
+            "delivery": "Direct statement of value."
+          },
+          {
+            "text": "You're everything,",
+            "tone": "intense",
+            "effects": {
+              "connection": 15,
+              "trust": 5
+            },
+            "delivery": "Intense but needs follow-up."
+          },
+          {
+            "text": "No,",
+            "tone": "correcting",
+            "effects": {
+              "trust": 5,
+              "connection": 5
+            },
+            "delivery": "Denies without addressing."
+          },
+          {
+            "text": "Wait,",
+            "tone": "defensive",
+            "effects": {
+              "trust": -5,
+              "connection": -5
+            },
+            "delivery": "Stalling."
+          },
+          {
+            "text": "I understand,",
+            "tone": "accepting",
+            "effects": {
+              "trust": 5,
+              "connection": 3
+            },
+            "delivery": "Accepts but doesn't commit."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I've lost sight of what's important",
+            "tone": "accountable",
+            "effects": {
+              "trust": 15,
+              "connection": 12
+            },
+            "delivery": "Names the core failure."
+          },
+          {
+            "text": "I've let you down",
+            "tone": "apologetic",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Owns the impact."
+          },
+          {
+            "text": "I got consumed by work",
+            "tone": "explaining",
+            "effects": {
+              "trust": 5,
+              "connection": 3
+            },
+            "delivery": "Passive voice = less accountability."
+          },
+          {
+            "text": "I didn't realize it was this bad",
+            "tone": "oblivious",
+            "effects": {
+              "trust": -5,
+              "connection": -8
+            },
+            "delivery": "Obliviousness hurts more."
+          },
+          {
+            "text": "you're twisting my words",
+            "tone": "defensive",
+            "effects": {
+              "trust": -12,
+              "connection": -15
+            },
+            "delivery": "Gaslighting."
+          }
+        ],
+        "ending": [
+          {
+            "text": "What do you need from me?",
+            "tone": "attentive",
+            "effects": {
+              "connection": 12,
+              "trust": 10
+            },
+            "delivery": "Gives them agency."
+          },
+          {
+            "text": "Let me make this up to you",
+            "tone": "eager",
+            "effects": {
+              "trust": 10,
+              "connection": 12
+            },
+            "delivery": "Action-oriented."
+          },
+          {
+            "text": "I'm here now",
+            "tone": "present",
+            "effects": {
+              "connection": 10,
+              "trust": 8
+            },
+            "delivery": "Present-tense commitment."
+          },
+          {
+            "text": "Can we start over?",
+            "tone": "hopeful",
+            "effects": {
+              "connection": 8,
+              "trust": 5
+            },
+            "delivery": "Skips accountability for reset."
+          },
+          {
+            "text": "I'll be more available when work calms down",
+            "tone": "conditional",
+            "effects": {
+              "trust": -8,
+              "connection": -10
+            },
+            "delivery": "Conditional love."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I want to believe you. I really do.",
+        "neutral": "Words are easy. You've said this before.",
+        "distant": "..."
+      },
+      "behavioralResponse": {
+        "warm": "Repetition ('I really do') = they're trying to hope. Fragile opening.",
+        "neutral": "Past tense reference = pattern recognition. Skepticism.",
+        "distant": "Ellipsis = nothing left to say."
+      },
+      "postAnalysis": {
+        "ifWarm": "'I want to believe you' means your words were right but they've been hurt before. The relationship hinges on what you DO next, not what you SAY now.",
+        "ifNeutral": "'You've said this before' is the most damaging sentence in a relationship. It means you've broken this promise already. Words are worthless now—only actions count.",
+        "ifDistant": "Silence is the sound of someone deciding whether to leave. The relationship is in critical condition."
+      },
+      "combinations": []
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "I want to believe you. I really do.",
+        "neutral": "Words are easy. You've said this before.",
+        "distant": "I need space."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Future tense wanting = not yet giving up.",
+        "neutral": "Meta-commentary on words = watching for action.",
+        "distant": "Boundary statement. No negotiation."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Then believe me,",
+            "tone": "direct",
+            "effects": {
+              "trust": 8,
+              "connection": 10
+            },
+            "delivery": "Direct ask."
+          },
+          {
+            "text": "I know I have to earn that back,",
+            "tone": "humble",
+            "effects": {
+              "trust": 15,
+              "connection": 12
+            },
+            "delivery": "Realistic about repair."
+          },
+          {
+            "text": "Let me show you,",
+            "tone": "committed",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Action promise."
+          },
+          {
+            "text": "I understand your doubt,",
+            "tone": "understanding",
+            "effects": {
+              "trust": 10,
+              "connection": 12
+            },
+            "delivery": "Validates their skepticism."
+          },
+          {
+            "text": "You're right,",
+            "tone": "validating",
+            "effects": {
+              "trust": 10,
+              "connection": 8
+            },
+            "delivery": "Full validation."
+          }
+        ],
+        "middle": [
+          {
+            "text": "tomorrow night—just us, no phone",
+            "tone": "concrete",
+            "effects": {
+              "trust": 15,
+              "connection": 12
+            },
+            "delivery": "Specific, immediate action."
+          },
+          {
+            "text": "no more excuses",
+            "tone": "resolute",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Closes excuse door."
+          },
+          {
+            "text": "I'm putting you first",
+            "tone": "devoted",
+            "effects": {
+              "connection": 15,
+              "trust": 10
+            },
+            "delivery": "Priority statement."
+          },
+          {
+            "text": "whatever it takes",
+            "tone": "determined",
+            "effects": {
+              "connection": 10,
+              "trust": 10
+            },
+            "delivery": "Open-ended commitment."
+          },
+          {
+            "text": "I'll try to be better",
+            "tone": "noncommittal",
+            "effects": {
+              "connection": 3,
+              "trust": -5
+            },
+            "delivery": "'Try' = hedge."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I love you",
+            "tone": "loving",
+            "effects": {
+              "connection": 18,
+              "trust": 10
+            },
+            "delivery": "Direct. No qualifiers."
+          },
+          {
+            "text": "Starting right now",
+            "tone": "sincere",
+            "effects": {
+              "trust": 15,
+              "connection": 12
+            },
+            "delivery": "Immediate action."
+          },
+          {
+            "text": "Please",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 12,
+              "trust": 10
+            },
+            "delivery": "Vulnerable plea."
+          },
+          {
+            "text": "Okay?",
+            "tone": "seeking",
+            "effects": {
+              "connection": 5
+            },
+            "delivery": "Seeking validation."
+          },
+          {
+            "text": "Take the time you need",
+            "tone": "respectful",
+            "effects": {
+              "trust": 12,
+              "connection": 8
+            },
+            "delivery": "Respects their boundary."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "Come here.",
+        "neutral": "Okay. Let's try.",
+        "distant": "I need to think."
+      },
+      "behavioralResponse": {
+        "warm": "Two words. Imperative. Physical connection = forgiveness.",
+        "neutral": "Two sentences. Conditional agreement.",
+        "distant": "Four words. Present tense need. Space required."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Come here' is an invitation back to intimacy. Your specific commitment and immediate action earned this moment. The relationship can heal from here.",
+        "ifNeutral": "'Let's try' is tentative partnership. They're giving you one more chance. What you do tomorrow night matters more than anything you said tonight.",
+        "ifDistant": "'I need to think' means they're deciding whether to stay. Respect the space. Anything else you say now will feel like pressure."
+      },
+      "combinations": []
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "Thank you for hearing me. For really hearing me.",
+        "neutral": "We'll see what happens.",
+        "distant": "Okay."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Repetition + emphasis = relief. They felt unheard before.",
+        "neutral": "Future tense uncertainty. Wait-and-see mode.",
+        "distant": "One word. Period. Minimum engagement."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Thank you,",
+            "tone": "grateful",
+            "effects": {
+              "connection": 12,
+              "trust": 10
+            },
+            "delivery": "Gratitude for their honesty."
+          },
+          {
+            "text": "I love you,",
+            "tone": "loving",
+            "effects": {
+              "connection": 15,
+              "trust": 8
+            },
+            "delivery": "Direct affection."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "connection": 2
+            },
+            "delivery": "Low effort."
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "connection": 0
+            },
+            "delivery": "Neutral acknowledgment."
+          },
+          {
+            "text": "I know,",
+            "tone": "resigned",
+            "effects": {
+              "connection": 3
+            },
+            "delivery": "Resigned agreement."
+          }
+        ],
+        "middle": [
+          {
+            "text": "for not giving up on us",
+            "tone": "appreciative",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Acknowledges their patience."
+          },
+          {
+            "text": "I won't let you down",
+            "tone": "committed",
+            "effects": {
+              "trust": 10,
+              "connection": 8
+            },
+            "delivery": "Promise."
+          },
+          {
+            "text": "I'll show you",
+            "tone": "determined",
+            "effects": {
+              "trust": 10,
+              "connection": 10
+            },
+            "delivery": "Action-focused."
+          },
+          {
+            "text": "starting now",
+            "tone": "immediate",
+            "effects": {
+              "trust": 12,
+              "connection": 12
+            },
+            "delivery": "Present-tense action."
+          },
+          {
+            "text": "we'll figure it out",
+            "tone": "vague",
+            "effects": {
+              "connection": -5,
+              "trust": -5
+            },
+            "delivery": "Vague non-plan."
+          }
+        ],
+        "ending": [
+          {
+            "text": "Forever",
+            "tone": "devoted",
+            "effects": {
+              "connection": 15,
+              "trust": 10
+            },
+            "delivery": "Lifetime commitment."
+          },
+          {
+            "text": "I promise",
+            "tone": "committed",
+            "effects": {
+              "trust": 12,
+              "connection": 10
+            },
+            "delivery": "Direct promise."
+          },
+          {
+            "text": "Always",
+            "tone": "loving",
+            "effects": {
+              "connection": 15,
+              "trust": 8
+            },
+            "delivery": "Permanence."
+          },
+          {
+            "text": "Talk soon",
+            "tone": "neutral",
+            "effects": {
+              "connection": 0
+            },
+            "delivery": "Neutral close."
+          },
+          {
+            "text": "Okay",
+            "tone": "minimal",
+            "effects": {
+              "connection": -3
+            },
+            "delivery": "Minimal effort."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I love you too. So much.",
+        "neutral": "Love you.",
+        "distant": "Yeah."
+      },
+      "behavioralResponse": {
+        "warm": "Emphasis ('so much') = reciprocal intensity. Love restored.",
+        "neutral": "Short but present. Affection without certainty.",
+        "distant": "One word. Acknowledgment without emotion."
+      },
+      "postAnalysis": {
+        "ifWarm": "'So much' is emphasis. They're letting themselves feel again. The relationship deepened through this vulnerable moment.",
+        "ifNeutral": "They said 'love you' but without the intensity. The relationship is preserved but not healed. Your actions will determine what happens next.",
+        "ifDistant": "One word to 'I love you' is what the relationship has become. The emotional connection is severed."
+      },
+      "combinations": []
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "trust": 75,
+        "connection": 75
+      },
+      "mood": "loved",
+      "npcLine": "Come here.",
+      "description": "They reach for you. The relationship deepened through vulnerability and specific commitment to change."
+    },
+    "good": {
+      "threshold": {
+        "trust": 55,
+        "connection": 55
+      },
+      "mood": "hopeful",
+      "npcLine": "Okay. Let's try.",
+      "description": "They're willing to try again. What you DO tomorrow matters more than what you SAID tonight."
+    },
+    "neutral": {
+      "threshold": {
+        "trust": 35,
+        "connection": 35
+      },
+      "mood": "softening",
+      "npcLine": "I need some time to think.",
+      "description": "The conversation didn't heal anything. They're deciding whether to stay."
+    },
+    "poor": {
+      "threshold": {
+        "trust": 0,
+        "connection": 0
+      },
+      "mood": "hurt",
+      "npcLine": "I don't think you get it.",
+      "description": "You were defensive, made excuses, or centered yourself. The relationship is in crisis."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You discovered that Alex's 'Come here' was made of two words that cost them everything. Vulnerability after being hurt is the bravest thing in relationships.",
+    "universal": "When someone who's been hurt extends physical connection again ('come here,' a hand reached out), they're not just forgiving—they're choosing to be vulnerable again despite the risk. That's love.",
+    "personal": "Think about the last time someone hurt you. Did they make specific commitments to change, or did they just say sorry and expect forgiveness? What would have actually helped you trust them again?"
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "What small ritual did you stop doing in a relationship? Making dinner? Good morning texts? Asking about their day? When did it stop? That's probably when they started feeling invisible.",
+    "purpose": "Help players see that relationship death happens in the accumulation of abandoned rituals, not dramatic moments"
+  },
+  "recognitionMoment": {
+    "trigger": "Player makes specific action commitment with timeline ('tomorrow night, no phone')",
+    "reveal": "You saw it. Specificity rebuilds trust. Not 'I'll do better' but 'tomorrow at 7pm, just us.' That's what repair looks like.",
+    "effect": "Unlocks 'Commitment Builder' achievement"
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "responses": [
+        "okay.",
+        "fine.",
+        "sure.",
+        "whatever.",
+        "..."
+      ],
+      "mood": "guarded",
+      "connectionChange": -3
+    },
+    "moderateDamage": {
+      "responses": [
+        "that's not fair",
+        "i'm not crazy",
+        "stop turning this around",
+        "i just wanted to talk"
+      ],
+      "mood": "defensive",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "responses": [
+        "maybe i am overreacting",
+        "i'm sorry for bringing it up",
+        "you're right, i'm being too much",
+        "i don't know what's real anymore"
+      ],
+      "mood": "doubting-self",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "responses": [
+        "...",
+        "[crying silently]",
+        "[no response]",
+        "[leaves room]",
+        "i can't do this anymore"
+      ],
+      "mood": "broken",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Jordan stops bringing up concerns. Emotional needs go permanently unmet."
+    }
+  }
+}
