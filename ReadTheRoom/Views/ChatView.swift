@@ -51,8 +51,7 @@ struct ChatView: View {
                     .foregroundStyle(RTRColors.blue)
             }
 
-            Text(character.avatar)
-                .font(.system(size: 22))
+            AvatarCircle(initial: character.avatarInitial, color: character.avatarColor, size: 30)
 
             VStack(alignment: .leading, spacing: 1) {
                 Text(character.name)
@@ -91,7 +90,7 @@ struct ChatView: View {
             ScrollView(showsIndicators: false) {
                 LazyVStack(spacing: 6) {
                     ForEach(engine.state.messages) { msg in
-                        MessageBubble(message: msg, characterAvatar: msg.isPlayer ? nil : character.avatar)
+                        MessageBubble(message: msg, avatarInitial: msg.isPlayer ? nil : character.avatarInitial, avatarColor: msg.isPlayer ? nil : character.avatarColor)
                             .padding(.horizontal, 12)
                             .id(msg.id)
                     }

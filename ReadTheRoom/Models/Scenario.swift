@@ -27,10 +27,34 @@ struct ConversationNode: Identifiable {
     let thought: String?         // player's internal monologue
     let innerState: String?      // NPC's hidden emotional state
 
+    // Branching NPC messages (Charisma) — keyed by tone (warm/neutral/distant)
+    let branchMessages: [String: String]?
+
     // Three-segment player response (opening / middle / ending)
     let opening: [ResponseOption]
     let middle: [ResponseOption]
     let ending: [ResponseOption]
+
+    init(npcMessage: String?, npcAction: String?, thought: String?, innerState: String?,
+         opening: [ResponseOption], middle: [ResponseOption], ending: [ResponseOption],
+         branchMessages: [String: String]? = nil) {
+        self.npcMessage = npcMessage
+        self.npcAction = npcAction
+        self.thought = thought
+        self.innerState = innerState
+        self.opening = opening
+        self.middle = middle
+        self.ending = ending
+        self.branchMessages = branchMessages
+    }
+
+    /// Resolve the NPC message based on current dominant tone
+    func message(forTone tone: String) -> String? {
+        if let branches = branchMessages, !branches.isEmpty {
+            return branches[tone] ?? branches["warm"] ?? branches.values.first
+        }
+        return npcMessage
+    }
 }
 
 // MARK: - Response Option (a single word-choice in the sentence builder)

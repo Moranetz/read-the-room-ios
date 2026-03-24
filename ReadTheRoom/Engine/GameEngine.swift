@@ -107,7 +107,7 @@ class GameEngine {
             if let action = nextNode.npcAction {
                 state.messages.append(ChatMessage(text: action, isPlayer: false, isAction: true))
             }
-            if let msg = nextNode.npcMessage {
+            if let msg = nextNode.message(forTone: state.dominantTone) ?? nextNode.npcMessage {
                 state.messages.append(ChatMessage(
                     text: msg, isPlayer: false,
                     innerReaction: innerReaction

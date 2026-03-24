@@ -6,7 +6,8 @@ struct Character: Identifiable {
     let id: String
     let name: String
     let subtitle: String
-    let avatar: String           // emoji
+    let avatarInitial: String    // first letter of name
+    let avatarColor: Color       // distinct color per character
     let objective: String        // "FLIP: Make her apologize"
     let briefing: String
     let requireXP: Int
@@ -21,7 +22,7 @@ struct Character: Identifiable {
     let initialMood: String?
     let voiceStyle: String?
     let hiddenNeed: String?
-    let moodEmojis: [String: String]?
+    let moodIcons: [String: String]?  // SF Symbol names keyed by mood
 
     // Computed
     var accentColor: Color {

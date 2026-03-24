@@ -4,7 +4,8 @@ import SwiftUI
 
 struct InboxView: View {
     let xp: Int
-    let onSelect: (String) -> Void
+    let completedScenarios: Set<String>
+    let onSelect: (String, Int) -> Void
 
     var body: some View {
         VStack(spacing: 0) {
@@ -14,6 +15,16 @@ struct InboxView: View {
                     .font(.system(size: 28, weight: .bold))
                     .foregroundStyle(.white)
                 Spacer()
+                Text("\(xp) XP")
+                    .font(.system(size: 12, weight: .bold))
+                    .foregroundStyle(RTRColors.purple)
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 5)
+                    .background(
+                        Capsule()
+                            .fill(RTRColors.purple.opacity(0.12))
+                            .overlay(Capsule().stroke(RTRColors.purple.opacity(0.2), lineWidth: 0.5))
+                    )
             }
             .padding(.horizontal, 20)
             .padding(.top, 56)
@@ -24,10 +35,21 @@ struct InboxView: View {
                 LazyVStack(spacing: 0) {
                     ForEach(CharacterData.all) { character in
                         let locked = character.requireXP > xp
+                        let scenarios = ScenarioData.scenarios(for: character.id)
+                        let completedCount = scenarios.filter { completedScenarios.contains($0.id) }.count
+                        let nextChapter = min(completedCount, scenarios.count - 1)
+                        let allDone = completedCount == scenarios.count
+
                         Button {
-                            if !locked { onSelect(character.id) }
+                            if !locked { onSelect(character.id, nextChapter) }
                         } label: {
-                            conversationRow(character: character, locked: locked)
+                            conversationRow(
+                                character: character,
+                                locked: locked,
+                                chapterCount: scenarios.count,
+                                completedCount: completedCount,
+                                allDone: allDone
+                            )
                         }
                         .disabled(locked)
 
@@ -43,15 +65,11 @@ struct InboxView: View {
 
     // MARK: - Row
 
-    private func conversationRow(character: Character, locked: Bool) -> some View {
+    private func conversationRow(character: Character, locked: Bool, chapterCount: Int, completedCount: Int, allDone: Bool) -> some View {
         HStack(spacing: 12) {
             // Avatar
             ZStack {
-                Circle()
-                    .fill(.white.opacity(0.08))
-                    .frame(width: 50, height: 50)
-                Text(character.avatar)
-                    .font(.system(size: 26))
+                AvatarCircle(initial: character.avatarInitial, color: character.avatarColor, size: 50)
 
                 if locked {
                     Circle()
@@ -60,6 +78,19 @@ struct InboxView: View {
                     Image(systemName: "lock.fill")
                         .font(.system(size: 14))
                         .foregroundStyle(.white.opacity(0.4))
+                }
+
+                // Completion badge
+                if allDone && !locked {
+                    Circle()
+                        .fill(RTRColors.green)
+                        .frame(width: 14, height: 14)
+                        .overlay(
+                            Image(systemName: "checkmark")
+                                .font(.system(size: 7, weight: .bold))
+                                .foregroundStyle(.black)
+                        )
+                        .offset(x: 18, y: -18)
                 }
             }
 
@@ -73,6 +104,15 @@ struct InboxView: View {
                         Text("\(character.requireXP) XP")
                             .font(.system(size: 10, weight: .bold))
                             .foregroundStyle(.white.opacity(0.25))
+                    } else if chapterCount > 1 {
+                        // Chapter progress
+                        HStack(spacing: 3) {
+                            ForEach(0..<chapterCount, id: \.self) { i in
+                                RoundedRectangle(cornerRadius: 2)
+                                    .fill(i < completedCount ? RTRColors.green.opacity(0.7) : .white.opacity(0.15))
+                                    .frame(width: 12, height: 4)
+                            }
+                        }
                     }
                 }
 

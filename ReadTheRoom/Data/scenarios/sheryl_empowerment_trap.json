@@ -94,9 +94,9 @@
       "ending": "I'm not available tomorrow - let's talk about future opportunities.",
       "tone": "boundaried_respectful",
       "skillImpact": {
-        "boundaries": +25,
-        "authenticity": +20,
-        "empathy": +10
+        "boundaries": 25,
+        "authenticity": 20,
+        "empathy": 10
       },
       "psychologicalImpact": {
         "playerFeelsEmpowered": true,
@@ -120,7 +120,7 @@
       "ending": "maybe someone else would be better?",
       "tone": "overexplaining_apologetic",
       "skillImpact": {
-        "boundaries": +5,
+        "boundaries": 5,
         "authenticity": -5
       },
       "psychologicalImpact": {
@@ -145,7 +145,7 @@
       "ending": "Let's sync later this week about how I can support?",
       "tone": "manipulative_deflection",
       "skillImpact": {
-        "boundaries": +10,
+        "boundaries": 10,
         "authenticity": -20,
         "manipulation_detection": -15
       },
@@ -225,8 +225,8 @@
           "text": "I'm committed to growth AND sustainable boundaries. Both matter.",
           "outcome": "best",
           "skillImpact": {
-            "boundaries": +35,
-            "authenticity": +30
+            "boundaries": 35,
+            "authenticity": 30
           },
           "dopamineProfile": {
             "type": "profound_self_respect",
@@ -379,7 +379,7 @@
       "skillGains": {
         "boundaries": -25,
         "authenticity": -20,
-        "manipulation_detection": +5
+        "manipulation_detection": 5
       },
       "rewardProfile": {
         "type": "hollow",

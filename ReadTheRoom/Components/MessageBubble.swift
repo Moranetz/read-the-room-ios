@@ -4,7 +4,8 @@ import SwiftUI
 
 struct MessageBubble: View {
     let message: ChatMessage
-    let characterAvatar: String?
+    let avatarInitial: String?
+    let avatarColor: Color?
 
     var body: some View {
         if message.isAction {
@@ -31,10 +32,8 @@ struct MessageBubble: View {
         HStack(alignment: .bottom, spacing: 6) {
             if !message.isPlayer {
                 // NPC avatar
-                if let avatar = characterAvatar {
-                    Text(avatar)
-                        .font(.system(size: 20))
-                        .frame(width: 28, height: 28)
+                if let initial = avatarInitial, let color = avatarColor {
+                    AvatarCircle(initial: initial, color: color, size: 28)
                 }
             }
 

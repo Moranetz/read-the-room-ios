@@ -97,9 +97,9 @@
       "ending": "What's this about?",
       "tone": "boundaried_curious",
       "skillImpact": {
-        "boundaries": +20,
-        "authenticity": +15,
-        "discernment": +10
+        "boundaries": 20,
+        "authenticity": 15,
+        "discernment": 10
       },
       "psychologicalImpact": {
         "maintainsBoundary": true,
@@ -122,8 +122,8 @@
       "ending": "What did you want to discuss?",
       "tone": "boundary_via_timing",
       "skillImpact": {
-        "boundaries": +25,
-        "authenticity": +20
+        "boundaries": 25,
+        "authenticity": 20
       },
       "psychologicalImpact": {
         "refusesChaos": true,
@@ -235,9 +235,9 @@
           "text": "I'm interested in real collaboration, not vague urgency. Let me know when you want to have an actual conversation.",
           "outcome": "best",
           "skillImpact": {
-            "boundaries": +40,
-            "authenticity": +35,
-            "chaos_resistance": +30
+            "boundaries": 40,
+            "authenticity": 35,
+            "chaos_resistance": 30
           },
           "dopamineProfile": {
             "type": "chaos_resistance_victory",
@@ -295,8 +295,8 @@
           "text": "I responded when I was available. If you need something specific, I'm happy to help during reasonable hours.",
           "outcome": "best",
           "skillImpact": {
-            "boundaries": +45,
-            "chaos_resistance": +40
+            "boundaries": 45,
+            "chaos_resistance": 40
           },
           "dopamineProfile": {
             "type": "ultimate_chaos_defense",
@@ -434,7 +434,7 @@
       "skillGains": {
         "boundaries": -30,
         "authenticity": -20,
-        "manipulation_detection": +10
+        "manipulation_detection": 10
       },
       "rewardProfile": {
         "type": "hollow",
