@@ -1,48 +1,29 @@
 import StoreKit
-import SwiftUI
+import UIKit
 
-// MARK: - App Store Review Manager
+final class ReviewManager {
+    static let shared = ReviewManager()
+    private let defaults = UserDefaults.standard
+    private let lastVersionKey = "ReviewManager_lastVersionPrompted"
+    private let playTimeKey = "ReviewManager_totalPlayTime"
+    private init() {}
 
-enum ReviewManager {
-    private static let completedCountKey = "rtr_completed_scenario_count"
-    private static let lastReviewedVersionKey = "rtr_last_reviewed_version"
-    private static let sessionCountKey = "rtr_session_count"
-
-    /// Call on each app launch to track sessions
-    static func recordSession() {
-        let count = UserDefaults.standard.integer(forKey: sessionCountKey)
-        UserDefaults.standard.set(count + 1, forKey: sessionCountKey)
-    }
-
-    /// Call after completing a scenario with a positive outcome (total score > 0)
-    static func recordCompletionAndRequestReviewIfNeeded(totalScore: Int) {
-        guard totalScore > 0 else { return }
-
-        let count = UserDefaults.standard.integer(forKey: completedCountKey) + 1
-        UserDefaults.standard.set(count, forKey: completedCountKey)
-
-        // Only prompt after 3rd positive completion
-        guard count >= 3 else { return }
-
-        // Only once per app version
+    /// Call periodically (e.g. every few seconds) with elapsed time.
+    /// Prompts for review after 1 hour of total use, once per version.
+    func addPlayTime(_ seconds: Double) {
+        let total = defaults.double(forKey: playTimeKey) + seconds
+        defaults.set(total, forKey: playTimeKey)
+        guard total >= 3600 else { return }
         let currentVersion = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "1.0"
-        let lastReviewedVersion = UserDefaults.standard.string(forKey: lastReviewedVersionKey)
-        guard lastReviewedVersion != currentVersion else { return }
-
-        // Require at least 2 sessions
-        let sessions = UserDefaults.standard.integer(forKey: sessionCountKey)
-        guard sessions >= 2 else { return }
-
-        // Mark this version as reviewed
-        UserDefaults.standard.set(currentVersion, forKey: lastReviewedVersionKey)
-
-        // 2-second delay before showing
+        guard defaults.string(forKey: lastVersionKey) != currentVersion else { return }
+        defaults.set(currentVersion, forKey: lastVersionKey)
         DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
-            if let windowScene = UIApplication.shared.connectedScenes
+            guard let scene = UIApplication.shared.connectedScenes
                 .compactMap({ $0 as? UIWindowScene })
-                .first(where: { $0.activationState == .foregroundActive }) {
-                SKStoreReviewController.requestReview(in: windowScene)
-            }
+                .first(where: { $0.activationState == .foregroundActive })
+            else { return }
+            SKStoreReviewController.requestReview(in: scene)
         }
     }
 }
+

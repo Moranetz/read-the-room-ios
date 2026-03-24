@@ -22,7 +22,7 @@ struct ContentView: View {
                         onComplete: { scores in
                             xp += scores.total
                             completedScenarios.insert(scenarios[chapter].id)
-                            ReviewManager.recordCompletionAndRequestReviewIfNeeded(totalScore: scores.total)
+                            // Review managed by play-time tracker
                             selectedCharacterId = nil
                         }
                     )
