@@ -1,19 +1,22 @@
 # Read the Room
 
-Native iOS 17 SwiftUI conversation simulator for practicing social judgment under pressure.
+[![iOS CI](https://github.com/melmarion/read-the-room-ios/actions/workflows/ios-ci.yml/badge.svg)](https://github.com/melmarion/read-the-room-ios/actions/workflows/ios-ci.yml)
+[![Status](https://img.shields.io/badge/status-native%20prototype-0f172a)](https://github.com/melmarion/read-the-room-ios)
 
-`Read the Room` turns emotionally loaded text-message scenarios into a playable system. The player reads the interpersonal context, assembles a response from structured fragments, and gets scored on five behavioral dimensions: charm, framing, leverage, empathy, and timing.
+Native iOS 17 SwiftUI persuasion simulator for practicing social judgment, tension management, and influence under pressure.
+
+`Read the Room` turns emotionally loaded text-message scenarios into a playable behavioral lab. The player reads the interpersonal context, assembles a response from structured fragments, and gets scored on five influence dimensions: charm, framing, leverage, empathy, and timing.
 
 ## Why This Repo Matters
 
-This is not a chat wrapper with decorative AI on top. The interesting part is the interaction model:
+This is not a chat wrapper with decorative AI on top. The interesting part is the influence model:
 
 - `InboxView` presents the game as an iMessage-style roster of relationships instead of a level picker.
 - `ChatView` uses a three-step sentence builder so persuasion is constructed deliberately, not typed freeform.
-- `GameEngine` scores each move across multiple behavioral axes and tracks combo effects between tactics.
+- `GameEngine` scores each move across multiple behavioral axes and tracks combo effects between influence tactics.
 - Scenario JSON files let the content system scale without hard-coding every conversation path into Swift.
 
-The result is an app-shaped behavioral system: part social simulator, part communication training tool, part scoring engine.
+The result is an app-shaped persuasion system: part social simulator, part communication training tool, part scoring engine.
 
 ## Product Surface
 
@@ -24,6 +27,12 @@ The result is an app-shaped behavioral system: part social simulator, part commu
 - Technique-aware scoring with cumulative XP progression
 - JSON-authored scenario content for rapid expansion
 - Privacy manifest included
+
+## Proof Signals
+
+- native Xcode project checked in at [ReadTheRoom.xcodeproj](/Users/infiniteupside/read-the-room-ios/ReadTheRoom.xcodeproj)
+- GitHub Actions build workflow at [.github/workflows/ios-ci.yml](/Users/infiniteupside/read-the-room-ios/.github/workflows/ios-ci.yml)
+- app icon and native assets checked into [Assets.xcassets](/Users/infiniteupside/read-the-room-ios/ReadTheRoom/Assets.xcassets)
 
 ## Technical Stack
 
@@ -60,4 +69,4 @@ No package install or backend setup is required.
 
 ## Positioning
 
-If you are evaluating this repo for product or hiring signal, the interesting question is not "can this render a chat screen?" It is "can this turn emotional nuance into a system with rules, feedback loops, progression, and extensible content?" That is the core move this project makes.
+If you are evaluating this repo for product or hiring signal, the interesting question is not "can this render a chat screen?" It is "can this mechanize emotional nuance, social leverage, and reply timing into a repeatable influence system?" That is the core move this project makes.
