@@ -34,6 +34,19 @@ The result is an app-shaped persuasion system: part social simulator, part commu
 - GitHub Actions build workflow at [.github/workflows/ios-ci.yml](/Users/infiniteupside/read-the-room-ios/.github/workflows/ios-ci.yml)
 - app icon and native assets checked into [Assets.xcassets](/Users/infiniteupside/read-the-room-ios/ReadTheRoom/Assets.xcassets)
 
+## Architecture Diagram
+
+```mermaid
+flowchart LR
+    A["Scenario JSON"] --> B["Scenario Loader"]
+    B --> C["GameEngine"]
+    C --> D["Behavioral Scoring"]
+    D --> E["XP / Unlock State"]
+    C --> F["Sentence Builder"]
+    F --> G["ChatView"]
+    E --> H["Inbox Progression"]
+```
+
 ## Technical Stack
 
 - Swift 5.9+
