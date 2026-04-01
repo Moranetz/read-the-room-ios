@@ -5,6 +5,13 @@
 
 Native iOS 17 SwiftUI persuasion simulator for practicing social judgment, tension management, and influence under pressure.
 
+## At a Glance
+
+- **Problem modeled:** how people read tension, sequence replies, and gain or lose leverage inside emotionally loaded conversations
+- **Interesting mechanism:** a sentence-builder conversation loop feeds a behavioral scoring engine instead of relying on open text or opaque AI chat
+- **Technically real:** native Xcode project, SwiftUI app surface, CI build workflow, scenario JSON system, and local scoring logic
+- **Look here first:** `ReadTheRoom/Views/ChatView.swift`, `ReadTheRoom/Views/InboxView.swift`, `ReadTheRoom/Engine/GameEngine.swift`, and `ReadTheRoom/Data/scenarios/`
+
 `Read the Room` turns emotionally loaded text-message scenarios into a playable behavioral lab. The player reads the interpersonal context, assembles a response from structured fragments, and gets scored on five influence dimensions: charm, framing, leverage, empathy, and timing.
 
 ## Why This Repo Matters
