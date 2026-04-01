@@ -9,7 +9,6 @@ struct ChatView: View {
     let onComplete: (SkillScores) -> Void
 
     @State private var engine: GameEngine
-    @State private var showThought = false
 
     init(character: Character, scenario: Scenario, onBack: @escaping () -> Void, onComplete: @escaping (SkillScores) -> Void) {
         self.character = character
@@ -133,7 +132,7 @@ struct ChatView: View {
             stepDots
 
             // Composed preview
-            if engine.state.picks.compactMap({ $0 }).count > 0 {
+            if !engine.state.picks.compactMap(\.self).isEmpty {
                 composedPreview
             }
 

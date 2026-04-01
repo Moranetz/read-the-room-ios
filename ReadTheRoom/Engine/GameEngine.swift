@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - Game Engine (conversation flow + scoring)
 
 @Observable
-class GameEngine {
+final class GameEngine {
     let character: Character
     let scenario: Scenario
     var state: GameState
@@ -12,22 +12,7 @@ class GameEngine {
         self.character = character
         self.scenario = scenario
         self.state = GameState()
-
-        // Add conversation history as initial messages
-        if let history = scenario.conversationHistory {
-            for msg in history {
-                let isPlayer = msg.speaker == "you"
-                state.messages.append(ChatMessage(text: msg.text, isPlayer: isPlayer))
-            }
-        }
-
-        // Add first NPC message or action
-        if let firstAction = scenario.firstAction {
-            state.messages.append(ChatMessage(text: firstAction, isPlayer: false, isAction: true))
-        }
-        if let firstMsg = scenario.firstMessage {
-            state.messages.append(ChatMessage(text: firstMsg, isPlayer: false))
-        }
+        seedMessages()
     }
 
     var currentNode: ConversationNode? {
@@ -41,6 +26,21 @@ class GameEngine {
         case .opening: return node.opening
         case .middle: return node.middle
         case .ending: return node.ending
+        }
+    }
+
+    private func seedMessages() {
+        scenario.conversationHistory?.forEach { message in
+            let isPlayer = message.speaker.caseInsensitiveCompare("you") == .orderedSame
+            state.messages.append(ChatMessage(text: message.text, isPlayer: isPlayer))
+        }
+
+        if let firstAction = scenario.firstAction {
+            state.messages.append(ChatMessage(text: firstAction, isPlayer: false, isAction: true))
+        }
+
+        if let firstMessage = scenario.firstMessage {
+            state.messages.append(ChatMessage(text: firstMessage, isPlayer: false))
         }
     }
 
@@ -77,7 +77,7 @@ class GameEngine {
     // MARK: - Send composed message
 
     private func sendMessage() {
-        let picks = state.picks.compactMap { $0 }
+        let picks = state.picks.compactMap(\.self)
         let composed = picks.map(\.text).joined(separator: " ")
         let vibes = picks.map(\.vibe)
         let techniques = picks.compactMap(\.technique)
