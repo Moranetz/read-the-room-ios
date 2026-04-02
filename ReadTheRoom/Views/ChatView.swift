@@ -3,6 +3,7 @@ import SwiftUI
 // MARK: - Chat View (iMessage UI + sentence builder)
 
 struct ChatView: View {
+    @Environment(RTRAudioDirector.self) private var audioDirector
     let character: Character
     let scenario: Scenario
     let onBack: () -> Void
@@ -38,6 +39,18 @@ struct ChatView: View {
                 sentenceBuilder
             }
         }
+        .onAppear {
+            audioDirector.transition(to: .chat, fadeDuration: 0.45)
+        }
+        .onChange(of: engine.state.messages.count) { oldCount, newCount in
+            guard newCount > oldCount else { return }
+            audioDirector.duckMusicForReveal()
+            audioDirector.play(.messageReveal)
+        }
+        .onChange(of: engine.state.isComplete) { _, isComplete in
+            guard isComplete else { return }
+            audioDirector.playResults(scores: engine.state.totalScores)
+        }
     }
 
     // MARK: - Nav Bar
@@ -62,6 +75,36 @@ struct ChatView: View {
             }
 
             Spacer()
+
+            Button {
+                audioDirector.toggleMusic()
+            } label: {
+                Image(systemName: audioDirector.musicEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(audioDirector.musicEnabled ? RTRColors.blue : .white.opacity(0.45))
+                    .frame(width: 30, height: 30)
+                    .background(
+                        Circle()
+                            .fill(.white.opacity(0.05))
+                            .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
+                    )
+            }
+            .buttonStyle(.plain)
+
+            Button {
+                audioDirector.toggleSFX()
+            } label: {
+                Image(systemName: audioDirector.sfxEnabled ? "waveform.circle.fill" : "waveform.circle")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(audioDirector.sfxEnabled ? RTRColors.teal : .white.opacity(0.45))
+                    .frame(width: 30, height: 30)
+                    .background(
+                        Circle()
+                            .fill(.white.opacity(0.05))
+                            .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
+                    )
+            }
+            .buttonStyle(.plain)
 
             // Objective badge
             Text(character.objective.components(separatedBy: ":").first ?? "")
@@ -212,9 +255,19 @@ struct ChatView: View {
 
     private func optionButton(_ option: ResponseOption, index: Int) -> some View {
         Button {
+            let currentStep = engine.state.step
+            let priorComboCount = engine.state.comboCount
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
+            audioDirector.play(.fragmentSelect)
             withAnimation(.spring(duration: 0.3)) {
                 engine.pick(option)
+            }
+            audioDirector.playCommit(for: currentStep)
+            if engine.state.comboCount > priorComboCount {
+                audioDirector.play(.comboGain)
+            }
+            if engine.state.isComplete {
+                audioDirector.play(.scoreTick)
             }
         } label: {
             HStack(spacing: 10) {
@@ -272,6 +325,7 @@ struct ChatView: View {
             }
 
             Button {
+                audioDirector.play(.threadClose)
                 onComplete(engine.state.totalScores)
             } label: {
                 Text("Back to Inbox")

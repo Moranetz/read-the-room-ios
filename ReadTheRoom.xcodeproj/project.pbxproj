@@ -26,6 +26,10 @@
 		A1000017 /* AvatarCircle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000017; };
 		A1000018 /* ReviewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000018; };
 		A1000019 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B1000019; };
+		A1000020 /* RTRAudioDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000020; };
+		A1000021 /* AudioScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000021; };
+		A1000022 /* SoundEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000022; };
+		A1000023 /* AudioSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000023; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +52,10 @@
 		B1000017 /* AvatarCircle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarCircle.swift; sourceTree = "<group>"; };
 		B1000018 /* ReviewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewManager.swift; sourceTree = "<group>"; };
 		B1000019 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		B1000020 /* RTRAudioDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RTRAudioDirector.swift; sourceTree = "<group>"; };
+		B1000021 /* AudioScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioScene.swift; sourceTree = "<group>"; };
+		B1000022 /* SoundEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEffect.swift; sourceTree = "<group>"; };
+		B1000023 /* AudioSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSettings.swift; sourceTree = "<group>"; };
 		C1000001 /* ReadTheRoom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReadTheRoom.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -68,7 +76,7 @@
 		};
 		E1000002 /* ReadTheRoom */ = {
 			isa = PBXGroup;
-			children = (B1000001, B1000018, E1000003, E1000004, E1000005, E1000006, B1000016, B1000019);
+			children = (B1000001, B1000018, E1000007, E1000003, E1000004, E1000005, E1000006, B1000016, B1000019);
 			path = ReadTheRoom;
 			sourceTree = "<group>";
 		};
@@ -94,6 +102,12 @@
 			isa = PBXGroup;
 			children = (B1000012, B1000013, B1000014, B1000015, B1000017);
 			path = Components;
+			sourceTree = "<group>";
+		};
+		E1000007 /* Audio */ = {
+			isa = PBXGroup;
+			children = (B1000020, B1000021, B1000022, B1000023);
+			path = Audio;
 			sourceTree = "<group>";
 		};
 		E1000008 /* Products */ = {
@@ -153,7 +167,7 @@
 		F1000004 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (A1000001, A1000002, A1000003, A1000004, A1000005, A1000006, A1000007, A1000008, A1000009, A1000010, A1000011, A1000012, A1000013, A1000014, A1000015, A1000017, A1000018);
+			files = (A1000001, A1000002, A1000003, A1000004, A1000005, A1000006, A1000007, A1000008, A1000009, A1000010, A1000011, A1000012, A1000013, A1000014, A1000015, A1000017, A1000018, A1000020, A1000021, A1000022, A1000023);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */

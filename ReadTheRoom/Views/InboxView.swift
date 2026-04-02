@@ -3,6 +3,7 @@ import SwiftUI
 // MARK: - Inbox (iMessage-style conversation list)
 
 struct InboxView: View {
+    @Environment(RTRAudioDirector.self) private var audioDirector
     let xp: Int
     let completedScenarios: Set<String>
     let onSelect: (String, Int) -> Void
@@ -16,6 +17,36 @@ struct InboxView: View {
                     .font(.system(size: 28, weight: .bold))
                     .foregroundStyle(.white)
                 Spacer()
+                Button {
+                    audioDirector.toggleMusic()
+                } label: {
+                    Image(systemName: audioDirector.musicEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(audioDirector.musicEnabled ? RTRColors.blue : .white.opacity(0.45))
+                        .frame(width: 34, height: 34)
+                        .background(
+                            Circle()
+                                .fill(.white.opacity(0.06))
+                                .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
+                        )
+                }
+                .buttonStyle(.plain)
+
+                Button {
+                    audioDirector.toggleSFX()
+                } label: {
+                    Image(systemName: audioDirector.sfxEnabled ? "waveform.circle.fill" : "waveform.circle")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(audioDirector.sfxEnabled ? RTRColors.teal : .white.opacity(0.45))
+                        .frame(width: 34, height: 34)
+                        .background(
+                            Circle()
+                                .fill(.white.opacity(0.06))
+                                .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
+                        )
+                }
+                .buttonStyle(.plain)
+
                 Text("\(xp) XP")
                     .font(.system(size: 12, weight: .bold))
                     .foregroundStyle(RTRColors.purple)
@@ -63,6 +94,7 @@ struct InboxView: View {
             }
         }
         .onAppear {
+            audioDirector.transition(to: .inbox, fadeDuration: 0.45, inboxLift: xp > 0 ? 0.25 : 0)
             withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) {
                 auraPulse = true
             }
