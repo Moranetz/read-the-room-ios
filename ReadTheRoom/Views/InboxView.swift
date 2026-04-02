@@ -6,6 +6,7 @@ struct InboxView: View {
     let xp: Int
     let completedScenarios: Set<String>
     let onSelect: (String, Int) -> Void
+    @State private var auraPulse = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -61,6 +62,11 @@ struct InboxView: View {
                 .padding(.bottom, 40)
             }
         }
+        .onAppear {
+            withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) {
+                auraPulse = true
+            }
+        }
     }
 
     // MARK: - Row
@@ -70,6 +76,25 @@ struct InboxView: View {
             // Avatar
             ZStack {
                 AvatarCircle(initial: character.avatarInitial, color: character.avatarColor, size: 50)
+                    .overlay {
+                        if locked {
+                            Circle()
+                                .stroke(
+                                    LinearGradient(
+                                        colors: [
+                                            character.avatarColor.opacity(auraPulse ? 0.65 : 0.25),
+                                            RTRColors.purple.opacity(0.15),
+                                            .clear
+                                        ],
+                                        startPoint: .topLeading,
+                                        endPoint: .bottomTrailing
+                                    ),
+                                    lineWidth: 1.5
+                                )
+                                .frame(width: 62, height: 62)
+                                .blur(radius: auraPulse ? 0.8 : 2.8)
+                        }
+                    }
 
                 if locked {
                     Circle()
@@ -121,14 +146,45 @@ struct InboxView: View {
                     .foregroundStyle(locked ? .white.opacity(0.15) : RTRColors.purple.opacity(0.7))
                     .lineLimit(1)
 
-                Text(character.briefing)
-                    .font(.system(size: 12, weight: .regular))
-                    .foregroundStyle(.white.opacity(locked ? 0.15 : 0.4))
-                    .lineLimit(1)
+                if locked {
+                    HStack(spacing: 6) {
+                        Image(systemName: "waveform.path.ecg")
+                            .font(.system(size: 10, weight: .bold))
+                            .foregroundStyle(character.avatarColor.opacity(auraPulse ? 0.8 : 0.35))
+
+                        Text("Tone signature forming behind the lock")
+                            .font(.system(size: 12, weight: .regular))
+                            .foregroundStyle(.white.opacity(0.28))
+                            .lineLimit(1)
+                    }
+                } else {
+                    Text(character.briefing)
+                        .font(.system(size: 12, weight: .regular))
+                        .foregroundStyle(.white.opacity(0.4))
+                        .lineLimit(1)
+                }
             }
         }
         .padding(.horizontal, 20)
         .padding(.vertical, 10)
+        .background(alignment: .leading) {
+            if locked {
+                RoundedRectangle(cornerRadius: 18)
+                    .fill(
+                        LinearGradient(
+                            colors: [
+                                character.avatarColor.opacity(auraPulse ? 0.12 : 0.04),
+                                RTRColors.purple.opacity(0.05),
+                                .clear
+                            ],
+                            startPoint: .leading,
+                            endPoint: .trailing
+                        )
+                    )
+                    .padding(.horizontal, 10)
+                    .padding(.vertical, 4)
+            }
+        }
         .contentShape(Rectangle())
     }
 }
