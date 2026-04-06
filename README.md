@@ -9,7 +9,7 @@ Native iOS 17 SwiftUI persuasion simulator for practicing social judgment, tensi
 
 - **Problem modeled:** how people read tension, sequence replies, and gain or lose leverage inside emotionally loaded conversations
 - **Interesting mechanism:** a sentence-builder conversation loop feeds a behavioral scoring engine instead of relying on open text or opaque AI chat
-- **Technically real:** native Xcode project, SwiftUI app surface, CI build workflow, scenario JSON system, and local scoring logic
+- **Technically real:** native Xcode project, SwiftUI app surface, CI build workflow, persistent local progression, and local scoring logic
 - **Look here first:** `ReadTheRoom/Views/ChatView.swift`, `ReadTheRoom/Views/InboxView.swift`, `ReadTheRoom/Engine/GameEngine.swift`, and `ReadTheRoom/Data/scenarios/`
 
 `Read the Room` turns emotionally loaded text-message scenarios into a playable behavioral lab. The player reads the interpersonal context, assembles a response from structured fragments, and gets scored on five influence dimensions: charm, framing, leverage, empathy, and timing.
@@ -32,7 +32,8 @@ The result is an app-shaped persuasion system: part social simulator, part commu
 - Multi-chapter scenario chains
 - Structured response composition: open, build, close
 - Technique-aware scoring with cumulative XP progression
-- JSON-authored scenario content for rapid expansion
+- Replay-safe local progression that only rewards improved scenario performance
+- Bundled scenario JSON source files for future ingestion alongside the current curated Swift snapshot
 - Privacy manifest included
 
 ## Proof Signals
@@ -67,9 +68,9 @@ flowchart LR
 | Path | Purpose |
 | --- | --- |
 | `ReadTheRoom/Views/` | Main app surfaces including inbox and conversation flow |
-| `ReadTheRoom/Engine/` | Scenario loading and gameplay logic |
+| `ReadTheRoom/Engine/` | Scenario registry and gameplay logic |
 | `ReadTheRoom/Models/` | Characters, scenarios, techniques, score models |
-| `ReadTheRoom/Data/scenarios/` | JSON-authored narrative content |
+| `ReadTheRoom/Data/scenarios/` | Bundled scenario source files not yet wired into the runtime |
 | `ReadTheRoom/Components/` | Shared visual primitives |
 
 ## Running Locally
@@ -90,3 +91,7 @@ No package install or backend setup is required.
 ## Positioning
 
 If you are evaluating this repo for product or hiring signal, the interesting question is not "can this render a chat screen?" It is "can this mechanize emotional nuance, social leverage, and reply timing into a repeatable influence system?" That is the core move this project makes.
+
+## Current Architecture Note
+
+The checked-in JSON scenario bundle is a source archive for future ingestion. The live iOS runtime currently reads from the curated Swift scenario snapshot in [`ScenarioData.swift`](/Users/infiniteupside/read-the-room-ios/ReadTheRoom/Engine/ScenarioData.swift), while progression and unlock state now persist locally across launches.

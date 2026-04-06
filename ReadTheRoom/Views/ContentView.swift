@@ -4,8 +4,7 @@ struct ContentView: View {
     @Environment(RTRAudioDirector.self) private var audioDirector
     @State private var selectedCharacterId: String?
     @State private var selectedChapter: Int = 0
-    @State private var xp: Int = 0
-    @State private var completedScenarios: Set<String> = []
+    @State private var progressStore = ProgressStore()
 
     var body: some View {
         ZStack {
@@ -21,16 +20,16 @@ struct ContentView: View {
                         scenario: scenarios[chapter],
                         onBack: {
                             audioDirector.play(.threadClose)
-                            audioDirector.transition(to: .inbox, fadeDuration: 0.35, inboxLift: xp > 0 ? 0.35 : 0)
+                            audioDirector.transition(to: .inbox, fadeDuration: 0.35, inboxLift: progressStore.totalXP > 0 ? 0.35 : 0)
                             selectedCharacterId = nil
                         },
                         onComplete: { scores in
-                            let updatedXP = xp + scores.total
-                            xp = updatedXP
-                            completedScenarios.insert(scenarios[chapter].id)
+                            let awardedXP = progressStore.recordCompletion(for: scenarios[chapter].id, scores: scores)
                             // Review managed by play-time tracker
-                            audioDirector.play(.xpGain)
-                            audioDirector.transition(to: .inbox, fadeDuration: 0.5, inboxLift: updatedXP > 0 ? 1 : 0.5)
+                            if awardedXP > 0 {
+                                audioDirector.play(.xpGain)
+                            }
+                            audioDirector.transition(to: .inbox, fadeDuration: 0.5, inboxLift: progressStore.totalXP > 0 ? 1 : 0.5)
                             selectedCharacterId = nil
                         }
                     )
@@ -38,8 +37,8 @@ struct ContentView: View {
                 }
             } else {
                 InboxView(
-                    xp: xp,
-                    completedScenarios: completedScenarios,
+                    xp: progressStore.totalXP,
+                    completedScenarios: progressStore.completedScenarios,
                     onSelect: { id, chapter in
                         selectedChapter = chapter
                         audioDirector.play(.threadOpen)
@@ -54,7 +53,7 @@ struct ContentView: View {
         }
         .onAppear {
             if selectedCharacterId == nil {
-                audioDirector.transition(to: .inbox, fadeDuration: 0.6, inboxLift: xp > 0 ? 0.2 : 0)
+                audioDirector.transition(to: .inbox, fadeDuration: 0.6, inboxLift: progressStore.totalXP > 0 ? 0.2 : 0)
             }
         }
     }

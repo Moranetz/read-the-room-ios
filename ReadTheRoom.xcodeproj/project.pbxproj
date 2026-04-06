@@ -12,6 +12,7 @@
 		A1000003 /* Technique.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000003; };
 		A1000004 /* Scenario.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000004; };
 		A1000005 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000005; };
+		A1000024 /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000024; };
 		A1000006 /* CharacterData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000006; };
 		A1000007 /* ScenarioData.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000007; };
 		A1000008 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1000008; };
@@ -38,6 +39,7 @@
 		B1000003 /* Technique.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Technique.swift; sourceTree = "<group>"; };
 		B1000004 /* Scenario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scenario.swift; sourceTree = "<group>"; };
 		B1000005 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		B1000024 /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
 		B1000006 /* CharacterData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterData.swift; sourceTree = "<group>"; };
 		B1000007 /* ScenarioData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScenarioData.swift; sourceTree = "<group>"; };
 		B1000008 /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
@@ -82,7 +84,7 @@
 		};
 		E1000003 /* Models */ = {
 			isa = PBXGroup;
-			children = (B1000002, B1000003, B1000004, B1000005);
+			children = (B1000002, B1000003, B1000004, B1000005, B1000024);
 			path = Models;
 			sourceTree = "<group>";
 		};
@@ -167,7 +169,7 @@
 		F1000004 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
-			files = (A1000001, A1000002, A1000003, A1000004, A1000005, A1000006, A1000007, A1000008, A1000009, A1000010, A1000011, A1000012, A1000013, A1000014, A1000015, A1000017, A1000018, A1000020, A1000021, A1000022, A1000023);
+			files = (A1000001, A1000002, A1000003, A1000004, A1000005, A1000024, A1000006, A1000007, A1000008, A1000009, A1000010, A1000011, A1000012, A1000013, A1000014, A1000015, A1000017, A1000018, A1000020, A1000021, A1000022, A1000023);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
