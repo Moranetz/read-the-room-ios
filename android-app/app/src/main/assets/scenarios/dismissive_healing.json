@@ -1,0 +1,374 @@
+{
+  "id": "dismissive_healing",
+  "chapter": 1,
+  "variant": "healing",
+  "parentCharacter": "dismissive_healing",
+  "title": "The Cold Shoulder",
+  "description": "Someone dismisses you. You choose how to respond.",
+  "context": "Your old friend Taylor ran into you at a coffee shop. You tried to reconnect, but they're being cold. This is about how YOU respond when someone treats you poorly.",
+  "specialType": "healing_scenario",
+  "hiddenNeed": {
+    "type": "SELF_WORTH",
+    "description": "When someone dismisses us, we face a choice: match their energy, rise above it, or protect ourselves. All responses are valid—this is about discovering yours."
+  },
+  "npc": {
+    "name": "Taylor",
+    "relationship": "Old Friend",
+    "initialMood": "dismissive",
+    "voiceProfile": {
+      "age": 28,
+      "speech": "Curt. Distracted. Looking at their phone. One-word answers.",
+      "rhythm": "Long pauses. Late responses. Minimal engagement.",
+      "vocabulary": "Clipped. Non-committal. 'Yeah' 'Sure' 'Whatever'",
+      "emotionalTells": "Won't make eye contact. Checks phone mid-conversation. Sighs."
+    },
+    "moodEmojis": {
+      "dismissive": "😒",
+      "softening": "😐",
+      "defensive": "😤",
+      "surprised": "😳"
+    }
+  },
+  "metrics": {
+    "selfRespect": { "label": "Self-Respect", "value": 50, "icon": "💪" },
+    "peace": { "label": "Inner Peace", "value": 50, "icon": "☮️" }
+  },
+  "conversationHistory": [
+    { "speaker": "you", "text": "Hey! Taylor? I thought that was you!" },
+    { "speaker": "taylor", "text": "Oh. Hey." },
+    { "speaker": "you", "text": "It's been so long! How have you been?" }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Fine. Busy.",
+      "npcMood": "dismissive",
+      "behavioralCues": {
+        "typing": "Looks at phone while responding",
+        "punctuation": "Clipped. Period. Closed.",
+        "messageStructure": "Two words. Not even a sentence.",
+        "context": "They haven't looked up from their phone"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "That's great!",
+            "tone": "cheerful-ignore",
+            "effects": { "selfRespect": -5, "peace": 0 },
+            "delivery": "Ignoring the coldness. People-pleasing."
+          },
+          {
+            "text": "Okay then.",
+            "tone": "matching-energy",
+            "effects": { "selfRespect": 5, "peace": 0 },
+            "delivery": "Not playing the game."
+          },
+          {
+            "text": "You seem distracted. Bad time?",
+            "tone": "direct-kind",
+            "effects": { "selfRespect": 10, "peace": 8 },
+            "delivery": "Names it without attacking."
+          },
+          {
+            "text": "Did I do something wrong?",
+            "tone": "anxious",
+            "effects": { "selfRespect": -8, "peace": -5 },
+            "delivery": "Assuming fault."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I was hoping we could catch up properly.",
+            "tone": "genuine",
+            "effects": { "selfRespect": 5, "peace": 5 },
+            "delivery": "Honest about what you wanted."
+          },
+          {
+            "text": "Never mind, sorry to bother you.",
+            "tone": "retreating",
+            "effects": { "selfRespect": -10, "peace": -3 },
+            "delivery": "Apologizing for existing."
+          },
+          {
+            "text": "Okay, clearly you're not interested. I'll let you go.",
+            "tone": "boundary",
+            "effects": { "selfRespect": 15, "peace": 10 },
+            "delivery": "Clear boundary without hostility."
+          },
+          {
+            "text": "Wow. Okay.",
+            "tone": "hurt-reactive",
+            "effects": { "selfRespect": 3, "peace": -5 },
+            "delivery": "Showing you're affected."
+          }
+        ],
+        "ending": [
+          {
+            "text": "Take care of yourself.",
+            "tone": "graceful-exit",
+            "effects": { "selfRespect": 12, "peace": 15 },
+            "delivery": "Kindness without groveling."
+          },
+          {
+            "text": "Whatever.",
+            "tone": "matching-dismissive",
+            "effects": { "selfRespect": 5, "peace": -8 },
+            "delivery": "Matching their energy."
+          },
+          {
+            "text": "I hope things get better for you.",
+            "tone": "compassionate",
+            "effects": { "selfRespect": 10, "peace": 18 },
+            "delivery": "Assuming pain behind the coldness."
+          }
+        ]
+      },
+      "npcResponses": {
+        "cheerful-ignore": { "text": "Uh huh.", "mood": "dismissive", "note": "They barely acknowledge you." },
+        "matching-energy": { "text": "What's that supposed to mean?", "mood": "defensive", "note": "Surprised you're not trying harder." },
+        "direct-kind": { "text": "... I just have a lot going on right now.", "mood": "softening", "note": "First crack in the wall." },
+        "anxious": { "text": "I don't know. Did you?", "mood": "dismissive", "note": "They let you squirm." },
+        "genuine": { "text": "Yeah, well. People change.", "mood": "dismissive", "note": "Still not engaging." },
+        "retreating": { "text": "Okay.", "mood": "dismissive", "note": "They let you leave. No attempt to stop you." },
+        "boundary": { "text": "Wait. I'm sorry. I just... yeah. It's been a weird few months.", "mood": "softening", "note": "Your boundary made them notice." },
+        "hurt-reactive": { "text": "What?", "mood": "defensive", "note": "Pretending not to know why you're hurt." },
+        "graceful-exit": { "text": "... You too.", "mood": "surprised", "note": "Didn't expect kindness." },
+        "matching-dismissive": { "text": "Fine.", "mood": "dismissive", "note": "You both lose." },
+        "compassionate": { "text": "...", "mood": "surprised", "note": "Long pause. Something landed." }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "softening": "Look, I'm sorry. I've been going through some stuff and I'm not good company right now.",
+        "dismissive": "Was there something you needed?",
+        "defensive": "I don't know what you want from me.",
+        "surprised": "..."
+      },
+      "npcMood": "transitioning",
+      "segments": {
+        "opening": [
+          {
+            "text": "You don't owe me an explanation.",
+            "tone": "releasing",
+            "effects": { "selfRespect": 12, "peace": 15 },
+            "delivery": "Not needing them to validate you."
+          },
+          {
+            "text": "I just wanted to say hi to an old friend.",
+            "tone": "honest",
+            "effects": { "selfRespect": 8, "peace": 8 },
+            "delivery": "Simple truth."
+          },
+          {
+            "text": "What's going on with you?",
+            "tone": "caring",
+            "effects": { "selfRespect": 5, "peace": 5 },
+            "delivery": "Choosing curiosity over hurt."
+          },
+          {
+            "text": "Nothing. Forget it.",
+            "tone": "protective",
+            "effects": { "selfRespect": 10, "peace": 3 },
+            "delivery": "Protecting yourself."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I get it. Life happens.",
+            "tone": "understanding",
+            "effects": { "selfRespect": 8, "peace": 12 },
+            "delivery": "Grace without doormat energy."
+          },
+          {
+            "text": "That still doesn't make it okay to treat people like this.",
+            "tone": "assertive",
+            "effects": { "selfRespect": 18, "peace": 5 },
+            "delivery": "Holding them accountable."
+          },
+          {
+            "text": "I've been there. It's hard.",
+            "tone": "empathy",
+            "effects": { "selfRespect": 5, "peace": 15 },
+            "delivery": "Connecting through shared struggle."
+          },
+          {
+            "text": "Okay. Well, I tried.",
+            "tone": "resigned",
+            "effects": { "selfRespect": 6, "peace": 8 },
+            "delivery": "Acknowledging your effort."
+          }
+        ],
+        "ending": [
+          {
+            "text": "If you ever want to actually talk, I'm around.",
+            "tone": "open-door",
+            "effects": { "selfRespect": 10, "peace": 12 },
+            "delivery": "Leaving space without chasing."
+          },
+          {
+            "text": "Take care of yourself. Seriously.",
+            "tone": "genuine-care",
+            "effects": { "selfRespect": 12, "peace": 18 },
+            "delivery": "Kindness without attachment to outcome."
+          },
+          {
+            "text": "Bye, Taylor.",
+            "tone": "simple-goodbye",
+            "effects": { "selfRespect": 8, "peace": 10 },
+            "delivery": "Clean exit."
+          },
+          {
+            "text": "I hope whatever you're dealing with gets easier.",
+            "tone": "compassion-despite",
+            "effects": { "selfRespect": 15, "peace": 20 },
+            "delivery": "Choosing kindness when you didn't have to."
+          }
+        ]
+      },
+      "npcResponses": {
+        "releasing": { "text": "... Thanks. Most people would have been pissed.", "mood": "surprised", "note": "Respect earned." },
+        "honest": { "text": "Yeah. Sorry. Hi.", "mood": "softening", "note": "Finally showing up." },
+        "caring": { "text": "It's... it's a lot. I don't really want to get into it here.", "mood": "softening", "note": "They're considering opening up." },
+        "protective": { "text": "Wait—", "mood": "surprised", "note": "They didn't expect you to pull back." },
+        "understanding": { "text": "Thanks for not making this weird.", "mood": "softening", "note": "Relief." },
+        "assertive": { "text": "... You're right. I'm being an asshole. I'm sorry.", "mood": "remorseful", "note": "Your boundary worked." },
+        "empathy": { "text": "Have you?", "mood": "curious", "note": "First real question they've asked." },
+        "resigned": { "text": "I know. I'm sorry. I really am.", "mood": "softening", "note": "They feel the loss." },
+        "open-door": { "text": "... Okay. Maybe. Yeah.", "mood": "softening", "note": "Not a promise, but a maybe." },
+        "genuine-care": { "text": "Hey—wait. Are you free for like, 10 minutes? I could actually use someone to talk to.", "mood": "vulnerable", "note": "Your kindness unlocked something." },
+        "simple-goodbye": { "text": "Bye... and sorry. Really.", "mood": "regretful", "note": "They realize what they almost lost." },
+        "compassion-despite": { "text": "... Why are you being nice to me? I was horrible just now.", "mood": "confused", "note": "Your grace caught them off guard." }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "vulnerable": "I didn't think anyone would actually... I've been pushing everyone away for months. I don't know why.",
+        "remorseful": "I've been doing that to everyone lately. Being cold. I think I'm trying to see who'll stay.",
+        "softening": "I miss how things used to be. Before everything got complicated.",
+        "surprised": "I didn't expect you to be kind about this.",
+        "confused": "I was testing you, I guess. That's messed up. I'm sorry."
+      },
+      "npcMood": "opening",
+      "segments": {
+        "opening": [
+          {
+            "text": "Testing people isn't the same as protecting yourself.",
+            "tone": "truth",
+            "effects": { "selfRespect": 15, "peace": 12 },
+            "delivery": "Offering perspective."
+          },
+          {
+            "text": "You don't have to explain yourself to me.",
+            "tone": "gracious",
+            "effects": { "selfRespect": 10, "peace": 15 },
+            "delivery": "No demands."
+          },
+          {
+            "text": "I get it. I've done that too.",
+            "tone": "shared",
+            "effects": { "selfRespect": 8, "peace": 18 },
+            "delivery": "Connection through recognition."
+          }
+        ],
+        "middle": [
+          {
+            "text": "The people who stay aren't always the ones who should.",
+            "tone": "wisdom",
+            "effects": { "selfRespect": 12, "peace": 10 },
+            "delivery": "A deeper truth."
+          },
+          {
+            "text": "You're allowed to struggle. Just not allowed to punish others for it.",
+            "tone": "firm-caring",
+            "effects": { "selfRespect": 18, "peace": 8 },
+            "delivery": "Accountability with compassion."
+          },
+          {
+            "text": "What do you actually need right now?",
+            "tone": "present",
+            "effects": { "selfRespect": 8, "peace": 12 },
+            "delivery": "Meeting them where they are."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I hope you find what you're looking for.",
+            "tone": "blessing",
+            "effects": { "selfRespect": 12, "peace": 20 },
+            "delivery": "Genuine well-wishing."
+          },
+          {
+            "text": "If you want to get coffee for real sometime, text me.",
+            "tone": "second-chance",
+            "effects": { "selfRespect": 10, "peace": 15 },
+            "delivery": "Offering another opportunity."
+          },
+          {
+            "text": "It was good seeing you. Even like this.",
+            "tone": "acceptance",
+            "effects": { "selfRespect": 12, "peace": 18 },
+            "delivery": "Finding the good in a hard moment."
+          },
+          {
+            "text": "We all go through dark patches. You'll come out the other side.",
+            "tone": "hope",
+            "effects": { "selfRespect": 10, "peace": 20 },
+            "delivery": "Faith in their capacity to change."
+          }
+        ]
+      },
+      "npcResponses": {
+        "truth": { "text": "... You're right. I keep hoping someone will prove I'm worth staying for. That's backwards, isn't it?", "mood": "realizing", "note": "The insight lands." },
+        "gracious": { "text": "Thanks. I think I needed someone to just... not be mad at me for five minutes.", "mood": "relieved", "note": "Your lack of demands was the gift." },
+        "shared": { "text": "Really? You seem so... together.", "mood": "curious", "note": "They see you differently now." },
+        "wisdom": { "text": "What does that mean?", "mood": "curious", "note": "They want to understand." },
+        "firm-caring": { "text": "Ouch. But... yeah. That's fair.", "mood": "accepting", "note": "They can receive the truth when it comes with care." },
+        "present": { "text": "I don't know. Someone to listen, maybe? Without judging?", "mood": "vulnerable", "note": "They're asking for what they need." },
+        "blessing": { "text": "... Thank you. For not writing me off.", "mood": "grateful", "note": "Your grace mattered." },
+        "second-chance": { "text": "I'd like that. I promise I'll actually be present next time.", "mood": "hopeful", "note": "A commitment to do better." },
+        "acceptance": { "text": "Even like this? That's... really generous of you.", "mood": "moved", "note": "Your acceptance was healing." },
+        "hope": { "text": "How do you know that?", "mood": "searching", "note": "Looking for something to hold onto." }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": { "selfRespect": 80, "peace": 80 },
+      "title": "Graceful Strength",
+      "description": "You held your ground without losing your kindness. That's rare.",
+      "summary": "You showed that self-respect and compassion aren't opposites. They became someone again in your eyes, and you became someone in theirs."
+    },
+    "good": {
+      "threshold": { "selfRespect": 60, "peace": 60 },
+      "title": "Balanced Response",
+      "description": "You protected yourself while leaving the door open. Growth and boundaries coexisting.",
+      "summary": "You didn't let them off the hook, but you didn't burn a bridge either. That takes wisdom."
+    },
+    "assertive": {
+      "threshold": { "selfRespect": 75, "peace": 40 },
+      "title": "Clear Boundary",
+      "description": "You stood up for yourself. The peace might come later, but the self-respect is here now.",
+      "summary": "You didn't accept mistreatment. That's not mean—it's necessary."
+    },
+    "compassionate": {
+      "threshold": { "selfRespect": 40, "peace": 75 },
+      "title": "Grace Under Fire",
+      "description": "You chose kindness even when they didn't earn it. That says more about you than them.",
+      "summary": "Some people lead with their wounds. You chose to see past theirs."
+    },
+    "neutral": {
+      "threshold": { "selfRespect": 40, "peace": 40 },
+      "title": "Mixed Results",
+      "description": "The interaction was complicated. Both of you left with something to think about.",
+      "summary": "Not every conversation ends neatly. This one gave you information."
+    },
+    "protected": {
+      "threshold": { "selfRespect": 50, "peace": 30 },
+      "title": "Self-Protection",
+      "description": "You walked away when you needed to. That's valid.",
+      "summary": "Sometimes leaving is the strongest choice. You don't owe anyone your presence."
+    }
+  }
+}

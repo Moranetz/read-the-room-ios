@@ -1,0 +1,1643 @@
+{
+  "id": "dad_ch2",
+  "chapter": 2,
+  "variant": "standard",
+  "parentCharacter": "dad",
+  "title": "Your mother would have been proud",
+  "subtitle": "Navigating Shared Grief",
+  "description": "Dad mentions your late mother for the first time in a text conversation",
+  "skillTested": "NAVIGATING SHARED GRIEF",
+  "unlockConditions": {
+    "requiredCompletions": [
+      { "scenarioId": "dad", "minEnding": "good" }
+    ],
+    "timeGateDays": 3,
+    "crossCharacterReqs": []
+  },
+  "openingVariants": {
+    "best": "That's wonderful news. Your mother would have been so proud of you.",
+    "good": "Good to hear. She would have liked that."
+  },
+  "context": "Tuesday evening. You mentioned a work accomplishment. Dad brings up your late mother for the first time in a text conversation.",
+  "hiddenNeed": {
+    "type": "CONNECTION_THROUGH_GRIEF",
+    "description": "Dad wants to share the grief and memory of your mother with you. He's testing if you can hold space for this conversation."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 20,
+    "buildRate": 4,
+    "thresholds": {
+      "impatient": 35,
+      "typing": 65,
+      "interrupt": 85,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Robert Chen",
+    "relationship": "Father, 67",
+    "initialMood": "tender",
+    "voiceProfile": {
+      "age": 67,
+      "speech": "Formal. Complete sentences. Proper punctuation. Formality INCREASES with emotion—more sentences, more punctuation = feeling more.",
+      "rhythm": "Types, stops, types again. Self-editing in real time. Ellipses mean careful word choice.",
+      "vocabulary": "Indirect when emotional. 'She would have liked that' instead of 'I miss her terribly.'",
+      "emotionalTells": "MORE formality = MORE emotion. Opposite of younger characters. Longer messages when vulnerable."
+    },
+    "moodEmojis": {
+      "tender": "🥹",
+      "warm": "😊",
+      "guarded": "😐",
+      "connected": "💙"
+    }
+  },
+  "metrics": {
+    "connection": {
+      "label": "Connection",
+      "value": 45,
+      "icon": "💕"
+    },
+    "significance": {
+      "label": "Significance",
+      "value": 50,
+      "icon": "⭐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "you",
+      "text": "Got the promotion!"
+    },
+    {
+      "speaker": "dad",
+      "text": "That's wonderful news."
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Your mother would have been so proud of you.",
+      "npcMood": "tender",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "Typed, deleted, typed again. Took 15 seconds to send one sentence.",
+        "punctuation": "Period. Full sentence. This is enormous for him.",
+        "messageLength": "Eight words. For Dad to mention mom in text = he's been thinking about this.",
+        "timing": "Immediate follow-up to congratulations. He planned to say this."
+      },
+      "pressureResponses": {
+        "impatient": "I shouldn't have brought it up.",
+        "interrupt": "Never mind. Congratulations again."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Thanks Dad.",
+            "tone": "safe-redirect",
+            "effects": {
+              "connection": -8,
+              "significance": -10
+            },
+            "pressureEffect": -5,
+            "delivery": "Acknowledges but pivots away from mom. The safe choice. The trap."
+          },
+          {
+            "text": "I wish she could see it.",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 15,
+              "significance": 18
+            },
+            "pressureEffect": -20,
+            "delivery": "Stays with the grief. Opens the door wider."
+          },
+          {
+            "text": "I think about her a lot,",
+            "tone": "sharing",
+            "effects": {
+              "connection": 18,
+              "significance": 20
+            },
+            "pressureEffect": -22,
+            "delivery": "Reciprocates vulnerability. Shows this is shared grief."
+          },
+          {
+            "text": "She'd probably have notes though,",
+            "tone": "deflecting-with-humor",
+            "effects": {
+              "connection": 3,
+              "significance": 2
+            },
+            "pressureEffect": -8,
+            "delivery": "Humor to dodge the emotion. Lighter but less connected."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "connection": -5,
+              "significance": -8
+            },
+            "pressureEffect": -3,
+            "delivery": "Barely engages. Closes the door."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you always say that. every accomplishment. 'mom would be proud.' does it ever feel like you're using her memory to validate me?",
+            "tone": "interrogation-of-grief",
+            "effects": {
+              "connection": -20,
+              "significance": -25
+            },
+            "pressureEffect": 25,
+            "delivery": "Weaponizes his most vulnerable offering—turns grief into manipulation accusation",
+            "batemanNote": "Gaslighting + Cruelty - attacks his way of honoring his late wife by framing it as manipulation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond immediately with accusation before he can process"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "Cruelty", "Grief Weaponization"]
+          },
+          {
+            "text": "she's been gone 8 years dad. at some point you need to let go. this isn't healthy.",
+            "tone": "pathologizing-grief",
+            "effects": {
+              "connection": -22,
+              "significance": -24
+            },
+            "pressureEffect": 24,
+            "delivery": "Positions his ongoing grief as a character flaw or mental health issue",
+            "batemanNote": "Pathologizing Grief - tells him his timeline for missing his deceased wife is wrong",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Clinical tone, as if diagnosing him"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Emotional Cruelty", "Authority Flip"]
+          },
+          {
+            "text": "honestly i don't think she would be proud. she'd want me to have better work-life balance. remember how she always said that?",
+            "tone": "speaking-for-the-dead",
+            "effects": {
+              "connection": -18,
+              "significance": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Claims to know what deceased wife would think—corrects his memory of her",
+            "batemanNote": "Speaking for the Dead - rewrites what she would have thought to undermine his offering",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State with authority what dead parent would think"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Memory Rewriting"]
+          },
+          {
+            "text": "cool. anyway i'm meeting friends for drinks. gotta run",
+            "tone": "dismissal-after-vulnerability",
+            "effects": {
+              "connection": -15,
+              "significance": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Treats his most vulnerable moment as an interruption to your plans",
+            "batemanNote": "Dismissal + Time Scarcity - he opened his heart, you treated it like spam",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Fast response that signals you're busy and uninterested"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Scarcity", "Emotional Neglect"]
+          },
+          {
+            "text": "i know this is hard for you to hear, but sometimes i think you loved her more than you love me. and that's okay. i've made peace with it.",
+            "tone": "false-maturity-cruelty",
+            "effects": {
+              "connection": -20,
+              "significance": -23
+            },
+            "pressureEffect": 22,
+            "delivery": "Positions cruel accusation as emotional growth—forces him to defend loving his late wife",
+            "batemanNote": "False Maturity + Impossible Position - makes him choose between wife and child, frames cruelty as insight",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before sending to seem thoughtful"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Impossible Choice", "Manufactured Maturity"]
+          },
+          {
+            "text": "thanks. she always pushed me harder than you did though. she would've expected more.",
+            "tone": "competitive-grief",
+            "effects": {
+              "connection": -16,
+              "significance": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Turns his tender memory into a comparison where he loses",
+            "batemanNote": "Competitive Grief - pits him against his deceased wife as parents",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Matter-of-fact delivery"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Binary Judgment", "Parent Competition"]
+          },
+          {
+            "text": "you know what she told me before she died? that you were too focused on work. that you missed her last years. should i have told you that?",
+            "tone": "fabricated-deathbed-confession",
+            "effects": {
+              "connection": -24,
+              "significance": -28
+            },
+            "pressureEffect": 28,
+            "delivery": "Invents or weaponizes deathbed moment to destroy his memory of their relationship",
+            "batemanNote": "Fabricated Last Words - uses deceased wife's voice to attack him, impossible to verify",
+            "timing": {
+              "responseDelay": 120,
+              "readReceipt": "read-then-wait",
+              "description": "Pause as if struggling with whether to share"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Speaking for the Dead", "Unverifiable Cruelty"]
+          },
+          {
+            "text": "do you bring her up because you actually miss her or because you know it gets a reaction from me?",
+            "tone": "motive-accusation",
+            "effects": {
+              "connection": -18,
+              "significance": -21
+            },
+            "pressureEffect": 19,
+            "delivery": "Questions the sincerity of his grief—frames vulnerability as manipulation tactic",
+            "batemanNote": "Motive Accusation - makes his grief about you, suggests emotional manipulation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Aggressive question"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Center Self"]
+          },
+          {
+            "text": "i think she'd be disappointed in both of us honestly. we barely talk anymore. that's not what she would have wanted.",
+            "tone": "shared-failure-deflection",
+            "effects": {
+              "connection": -14,
+              "significance": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Uses deceased wife to blame him for distance in your relationship",
+            "batemanNote": "Shared Failure + Blame Reversal - turns his vulnerability into evidence of his failure",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Pseudo-insight tone"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Blame Reversal", "False Insight"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "especially at work",
+            "tone": "safe-redirect",
+            "effects": {
+              "connection": -5,
+              "significance": -8
+            },
+            "delivery": "Pivots back to work. Escapes the grief conversation."
+          },
+          {
+            "text": "what was she like at my age?",
+            "tone": "curious",
+            "effects": {
+              "connection": 12,
+              "significance": 15
+            },
+            "delivery": "Invites him to share memories. Deepens the connection."
+          },
+          {
+            "text": "I remember her saying that to me once",
+            "tone": "reciprocal-memory",
+            "effects": {
+              "connection": 16,
+              "significance": 18
+            },
+            "delivery": "Shares your own memory. Makes this mutual."
+          },
+          {
+            "text": "do you think about her a lot?",
+            "tone": "opens-door",
+            "effects": {
+              "connection": 10,
+              "significance": 12
+            },
+            "delivery": "Invites him deeper into the grief conversation."
+          },
+          {
+            "text": "the job keeps me busy",
+            "tone": "deflecting",
+            "effects": {
+              "connection": -8,
+              "significance": -10
+            },
+            "delivery": "Subject change. Won't go there."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "you're idealizing her. she wasn't perfect. remember how she used to criticize everything?",
+            "tone": "tarnishing-memory",
+            "effects": {
+              "connection": -20,
+              "significance": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Attacks his memory of deceased wife to diminish the grief",
+            "batemanNote": "Memory Tarnishing - introduces negative framing of deceased to undermine his love",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State as fact"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Cruelty"]
+          },
+          {
+            "text": "i barely remember her honestly. feels weird when you bring her up",
+            "tone": "emotional-absence-as-weapon",
+            "effects": {
+              "connection": -18,
+              "significance": -24
+            },
+            "pressureEffect": 18,
+            "delivery": "Claims not to remember your own mother to dismiss his grief",
+            "batemanNote": "Emotional Absence - positions his continued grief as weird because you've 'moved on'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual, matter-of-fact"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Dismissal", "Comparative Grieving"]
+          },
+          {
+            "text": "i've been in therapy for years dealing with the way you both parented. she wasn't innocent dad.",
+            "tone": "weaponized-therapy-speak",
+            "effects": {
+              "connection": -22,
+              "significance": -25
+            },
+            "pressureEffect": 22,
+            "delivery": "Uses therapy language to attack both parents, positions grief as denial",
+            "batemanNote": "Weaponized Therapy - uses psychological framing to blame dead parent",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Clinical authority tone"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Authority Flip", "Both-Sides Blame"]
+          },
+          {
+            "text": "when you talk about her i feel like you're trying to make me feel guilty for living my life",
+            "tone": "victimhood-reversal",
+            "effects": {
+              "connection": -16,
+              "significance": -20
+            },
+            "pressureEffect": 17,
+            "delivery": "Frames his grief as an attack on you",
+            "batemanNote": "Victimhood Reversal - his mention of deceased wife becomes about your suffering",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Position self as victim of his grief"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Center Self", "Guilt Reversal"]
+          },
+          {
+            "text": "k",
+            "tone": "one-word-dismissal",
+            "effects": {
+              "connection": -14,
+              "significance": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Single letter in response to vulnerable grief sharing",
+            "batemanNote": "Minimal Dismissal - treats his deepest vulnerability like spam",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 30 min, send 'k'"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Contempt", "Time Weapon"]
+          },
+          {
+            "text": "she'd want you to move on. have you thought about dating? it's been 8 years",
+            "tone": "unwanted-advice",
+            "effects": {
+              "connection": -15,
+              "significance": -19
+            },
+            "pressureEffect": 16,
+            "delivery": "Prescribes what deceased wife would want, suggests his grief has expiration date",
+            "batemanNote": "Grief Expiration + Speaking for Dead - tells him how to honor his late wife",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Advice-giving tone"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Unwanted Counsel", "Timeline Policing"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "Thank you for telling me that.",
+            "tone": "gratitude",
+            "effects": {
+              "connection": 12,
+              "significance": 15
+            },
+            "delivery": "Receives the gift. Full sentence shows weight."
+          },
+          {
+            "text": "I love you Dad.",
+            "tone": "connection",
+            "effects": {
+              "connection": 15,
+              "significance": 12
+            },
+            "delivery": "Direct. Simple. Powerful."
+          },
+          {
+            "text": "She'd be proud of you too.",
+            "tone": "reciprocal",
+            "effects": {
+              "connection": 18,
+              "significance": 20
+            },
+            "delivery": "Returns the compliment. Sees him."
+          },
+          {
+            "text": "Anyway, gotta run!",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -12,
+              "significance": -15
+            },
+            "delivery": "Exclamation point betrays the dismissal. Escaping."
+          },
+          {
+            "text": "Yeah",
+            "tone": "minimal",
+            "effects": {
+              "connection": -8,
+              "significance": -10
+            },
+            "delivery": "One word. Door closed."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "you really need to talk to someone about this. grief counseling maybe. this isn't normal.",
+            "tone": "pathology-suggestion",
+            "effects": {
+              "connection": -16,
+              "significance": -22
+            },
+            "pressureEffect": 18,
+            "delivery": "Frames his grief as pathological, suggests professional help in condescending way",
+            "batemanNote": "Grief Pathologizing - positions normal grief as mental illness",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Concerned but clinical tone"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Pathologizing", "False Concern"]
+          },
+          {
+            "text": "noted. talk later.",
+            "tone": "business-dismissal",
+            "effects": {
+              "connection": -14,
+              "significance": -18
+            },
+            "pressureEffect": 15,
+            "delivery": "Treats emotional vulnerability like a work email",
+            "batemanNote": "Emotional Dismissal - corporate language for personal grief",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Efficient, cold"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Contempt", "Emotional Unavailability"]
+          },
+          {
+            "text": "[no response]",
+            "tone": "silence",
+            "effects": {
+              "connection": -18,
+              "significance": -24
+            },
+            "pressureEffect": 20,
+            "delivery": "Complete silence after his most vulnerable moment",
+            "batemanNote": "Weaponized Silence - the void after vulnerability is devastating",
+            "timing": {
+              "responseDelay": 86400,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, never respond"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Abandonment", "Cruelty"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I was going through some old photos yesterday. Found one of her holding you on your first day of school. You had the same determined look you have now.",
+        "neutral": "I think about that often. She was always so proud of you.",
+        "distant": "Yes. Well. Congratulations again."
+      },
+      "behavioralResponse": {
+        "warm": "Three sentences. Specific memory. He's opening a door to shared grief.",
+        "neutral": "Two sentences. Formal. The window is still open but smaller.",
+        "distant": "Formal withdrawal. Period after 'Yes' and 'Well' = composing himself. Door closing."
+      },
+      "postAnalysis": {
+        "ifWarm": "He shared a specific memory—first day of school, the determined look. When someone grieving offers a detailed memory, they're inviting you into their internal world. Universal truth: Grief shared is connection. The deepest intimacy isn't happiness—it's being able to hold sadness together.",
+        "ifNeutral": "He acknowledged it but didn't go deeper. You didn't shut it down but didn't invite more. Universal truth: Grief needs invitation. People who are grieving will test the waters with small offerings. If you receive them neutrally, they'll stay surface-level to protect themselves.",
+        "ifDistant": "'Yes. Well.' Two words that mean 'I shouldn't have said that.' Universal truth: When someone offers you their grief and you redirect to safer topics, they learn their pain is too much for you. They'll stop sharing it. Not because they stop feeling it—because they stop trusting you with it."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single deflection or gentle redirect",
+          "responses": [
+            "I understand. We don't have to talk about it.",
+            "Of course. Congratulations on the promotion.",
+            "Yes. I'm very happy for you."
+          ],
+          "mood": "guarded",
+          "connectionChange": -5,
+          "significanceChange": -8
+        },
+        "moderateDamage": {
+          "description": "Direct dismissal or comparative grief",
+          "responses": [
+            "I see. Well, we all process things differently.",
+            "Right. I should let you celebrate.",
+            "Perhaps another time."
+          ],
+          "mood": "hurt",
+          "connectionChange": -12,
+          "significanceChange": -15
+        },
+        "severeDamage": {
+          "description": "Cruelty, pathologizing, or speaking for the dead",
+          "responses": [
+            "I... I didn't realize you felt that way.",
+            "I don't think I can talk about this right now.",
+            "I need to go."
+          ],
+          "mood": "devastated",
+          "connectionChange": -20,
+          "significanceChange": -25
+        },
+        "maximalDamage": {
+          "description": "Fabricated deathbed confessions or extreme cruelty",
+          "responses": [
+            "[typing... stops]",
+            "[no response]",
+            "I shouldn't have brought it up. I'm sorry."
+          ],
+          "mood": "broken",
+          "connectionChange": -28,
+          "significanceChange": -32,
+          "consequence": "May not initiate emotional conversations again"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "I was going through some old photos yesterday. Found one of her holding you on your first day of school. You had the same determined look you have now.",
+        "neutral": "I think about that often. She was always so proud of you.",
+        "distant": "Yes. Well. Congratulations again."
+      },
+      "npcMood": "tender",
+      "behavioralCues": {
+        "warm": "Three sentences. Specific details (first day of school, the look). He's been thinking about this. Wants to share.",
+        "neutral": "Two sentences. General. Safe distance maintained.",
+        "distant": "Formal. Periods create distance. Retreating to congratulations = changing subject."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I'd love to see it.",
+            "tone": "engaging",
+            "effects": {
+              "connection": 15,
+              "significance": 18
+            },
+            "pressureEffect": -20,
+            "delivery": "Shows interest. Invites him to continue sharing."
+          },
+          {
+            "text": "That's really sweet, Dad.",
+            "tone": "warm",
+            "effects": {
+              "connection": 10,
+              "significance": 12
+            },
+            "pressureEffect": -15,
+            "delivery": "Acknowledges without going deeper."
+          },
+          {
+            "text": "Tell me about it,",
+            "tone": "inviting",
+            "effects": {
+              "connection": 18,
+              "significance": 20
+            },
+            "pressureEffect": -22,
+            "delivery": "Direct invitation. Gives him permission to share the memory."
+          },
+          {
+            "text": "Do you still have a lot of her photos?",
+            "tone": "curious",
+            "effects": {
+              "connection": 8,
+              "significance": 10
+            },
+            "pressureEffect": -12,
+            "delivery": "Adjacent question. Interested but not fully engaged with the specific memory."
+          },
+          {
+            "text": "That's nice.",
+            "tone": "polite-distant",
+            "effects": {
+              "connection": -5,
+              "significance": -8
+            },
+            "pressureEffect": -5,
+            "delivery": "Polite but minimal. Doesn't invite more."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "dad you go through old photos every week. this is becoming obsessive. have you talked to anyone about this?",
+            "tone": "pathologizing-ritual",
+            "effects": {
+              "connection": -22,
+              "significance": -26
+            },
+            "pressureEffect": 24,
+            "delivery": "Frames his grief ritual (looking at photos) as mental illness",
+            "batemanNote": "Pathologizing Grief Ritual - turns normal remembrance into symptom",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Concerned but judgmental tone"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Pathologizing", "False Concern"]
+          },
+          {
+            "text": "i don't remember that. are you sure that happened? i was pretty independent even then.",
+            "tone": "memory-denial",
+            "effects": {
+              "connection": -18,
+              "significance": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Denies his specific memory, rewrites your own childhood",
+            "batemanNote": "Memory Denial - questions his treasured memory's accuracy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Confident contradiction"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Gaslighting", "Memory Rewriting"]
+          },
+          {
+            "text": "you always talk about her but never about us. it's like your relationship with her matters more than your relationship with me.",
+            "tone": "jealousy-of-deceased",
+            "effects": {
+              "connection": -20,
+              "significance": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Makes him choose between honoring deceased wife and current relationship with child",
+            "batemanNote": "Jealousy of the Dead - forces impossible competition",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Accusatory tone"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Impossible Choice", "Center Self"]
+          },
+          {
+            "text": "can you send it? i want to see if she actually looked proud or if you're projecting",
+            "tone": "evidence-demand-with-doubt",
+            "effects": {
+              "connection": -16,
+              "significance": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Demands proof while suggesting his interpretation is wrong",
+            "batemanNote": "Evidence Demand + Doubt - questions his reading of his own wife's face",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Skeptical, investigative"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Authority Claim"]
+          },
+          {
+            "text": "cool story. btw did you pay the phone bill? it's due today",
+            "tone": "dismissal-into-demand",
+            "effects": {
+              "connection": -18,
+              "significance": -22
+            },
+            "pressureEffect": 19,
+            "delivery": "Dismisses vulnerable memory sharing, immediately makes financial demand",
+            "batemanNote": "Dismissal + Transactional Flip - treats emotional offering as interruption to logistics",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Business-like pivot"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Contempt", "Transactional Relationship"]
+          },
+          {
+            "text": "first day of school was rough for me actually. i cried. she wasn't as comforting as you remember.",
+            "tone": "memory-corruption",
+            "effects": {
+              "connection": -20,
+              "significance": -24
+            },
+            "pressureEffect": 21,
+            "delivery": "Introduces negative counter-memory to tarnish his cherished moment",
+            "batemanNote": "Memory Corruption - rewrites treasured memory with pain",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Corrective tone"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Memory Tarnishing", "Gaslighting"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "what was she like back then?",
+            "tone": "curious",
+            "effects": {
+              "connection": 12,
+              "significance": 15
+            },
+            "delivery": "Opens space for him to share more memories."
+          },
+          {
+            "text": "I think I get my work ethic from her",
+            "tone": "connecting-traits",
+            "effects": {
+              "connection": 14,
+              "significance": 16
+            },
+            "delivery": "Draws connection between her and your current self."
+          },
+          {
+            "text": "Do you miss her more on days like this?",
+            "tone": "gentle-probing",
+            "effects": {
+              "connection": 16,
+              "significance": 18
+            },
+            "delivery": "Names the grief explicitly. Shows you can hold it."
+          },
+          {
+            "text": "She was always really supportive",
+            "tone": "safe-memory",
+            "effects": {
+              "connection": 8,
+              "significance": 10
+            },
+            "delivery": "Generic memory. Doesn't go deep."
+          },
+          {
+            "text": "Must be hard going through old stuff",
+            "tone": "sympathy-at-distance",
+            "effects": {
+              "connection": 3,
+              "significance": 5
+            },
+            "delivery": "Acknowledges difficulty but doesn't engage with the specific memory."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "you've told me this story before. multiple times. it's always the same photo, same 'determined look' line.",
+            "tone": "repetition-accusation",
+            "effects": {
+              "connection": -18,
+              "significance": -22
+            },
+            "pressureEffect": 19,
+            "delivery": "Frames his treasured memory as boring repetition",
+            "batemanNote": "Repetition Shaming - makes him feel like burden for sharing grief",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Weary, annoyed tone"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Contempt", "Burden Framing"]
+          },
+          {
+            "text": "you should digitize those before they fade. there are services for that. i can send you a link.",
+            "tone": "practical-deflection",
+            "effects": {
+              "connection": -14,
+              "significance": -16
+            },
+            "pressureEffect": 15,
+            "delivery": "Turns emotional sharing into logistical problem-solving",
+            "batemanNote": "Practical Deflection - offers solution instead of presence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Helpful but emotionally absent"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Emotional Avoidance", "Fix-It Mode"]
+          },
+          {
+            "text": "that's kind of sad dad. you're stuck in the past. life is happening now.",
+            "tone": "cruelty-as-wisdom",
+            "effects": {
+              "connection": -22,
+              "significance": -25
+            },
+            "pressureEffect": 22,
+            "delivery": "Frames his grief as life failure, positions cruelty as insight",
+            "batemanNote": "Cruelty as Wisdom - attacks his grieving as missed life opportunity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Blunt, pseudo-philosophical"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Emotional Cruelty", "False Wisdom"]
+          },
+          {
+            "text": "...",
+            "tone": "dismissive-ellipsis",
+            "effects": {
+              "connection": -12,
+              "significance": -16
+            },
+            "pressureEffect": 14,
+            "delivery": "Three dots in response to detailed memory sharing",
+            "batemanNote": "Minimal Response - communicates his memory isn't worth words",
+            "timing": {
+              "responseDelay": 900,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait 15 min, send ellipsis"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Contempt", "Time Weapon"]
+          },
+          {
+            "text": "she probably thought i looked scared, not determined. i was terrified of school.",
+            "tone": "reframe-negative",
+            "effects": {
+              "connection": -16,
+              "significance": -20
+            },
+            "pressureEffect": 17,
+            "delivery": "Rewrites positive memory (determined) as negative (scared)",
+            "batemanNote": "Positive-to-Negative Reframe - corrupts his cherished interpretation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Corrective authority"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Memory Corruption", "Authority Claim"]
+          },
+          {
+            "text": "why are you going through her things? what are you looking for?",
+            "tone": "interrogation",
+            "effects": {
+              "connection": -15,
+              "significance": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Questions motives for normal grief ritual",
+            "batemanNote": "Motive Interrogation - treats remembrance as suspicious behavior",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Investigative, suspicious"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Suspicion", "Motive Attack"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "I'd really love to hear more.",
+            "tone": "invitation",
+            "effects": {
+              "connection": 18,
+              "significance": 20
+            },
+            "delivery": "Explicit invitation to continue. Full sentence shows care."
+          },
+          {
+            "text": "Thank you for sharing that with me.",
+            "tone": "gratitude",
+            "effects": {
+              "connection": 16,
+              "significance": 18
+            },
+            "delivery": "Acknowledges the gift of the memory."
+          },
+          {
+            "text": "She was amazing.",
+            "tone": "affirming",
+            "effects": {
+              "connection": 14,
+              "significance": 16
+            },
+            "delivery": "Simple affirmation. Honors her memory."
+          },
+          {
+            "text": "That's really cool.",
+            "tone": "casual",
+            "effects": {
+              "connection": -8,
+              "significance": -10
+            },
+            "delivery": "Too casual for the weight. Minimizes."
+          },
+          {
+            "text": "Anyway",
+            "tone": "subject-change",
+            "effects": {
+              "connection": -15,
+              "significance": -18
+            },
+            "delivery": "One word subject change. Clear dismissal."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "you really need professional help with this. i'm worried about you.",
+            "tone": "concern-as-pathology",
+            "effects": {
+              "connection": -18,
+              "significance": -24
+            },
+            "pressureEffect": 20,
+            "delivery": "Frames sharing memories as symptom requiring intervention",
+            "batemanNote": "Concern Pathologizing - weaponizes worry to diagnose him",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Serious, clinical concern"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["False Concern", "Pathologizing"]
+          },
+          {
+            "text": "k. let me know when you want to talk about something current.",
+            "tone": "grief-expiration-demand",
+            "effects": {
+              "connection": -20,
+              "significance": -26
+            },
+            "pressureEffect": 21,
+            "delivery": "Dismisses past, demands he only discuss present/future",
+            "batemanNote": "Timeline Policing - declares memories invalid conversation topics",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Read fast, wait 10 min, dismiss"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Contempt", "Timeline Control"]
+          },
+          {
+            "text": "[seen]",
+            "tone": "read-receipt-abandonment",
+            "effects": {
+              "connection": -22,
+              "significance": -28
+            },
+            "pressureEffect": 24,
+            "delivery": "Reads detailed vulnerable memory, never responds",
+            "batemanNote": "Seen Abandonment - the cruelest possible response to vulnerability",
+            "timing": {
+              "responseDelay": 999999,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, never respond"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Abandonment", "Maximum Cruelty"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "You were wearing this little blue backpack that was almost as big as you were. She helped you pick it out the week before. You insisted on the one with the planets on it.",
+        "neutral": "It was a long time ago. But I remember it clearly.",
+        "distant": "I should let you get back to celebrating."
+      },
+      "behavioralResponse": {
+        "warm": "Four sentences. Specific details (blue backpack, planets). He's in the memory fully. The door is wide open.",
+        "neutral": "Two sentences. Acknowledges but doesn't expand. Window narrowing.",
+        "distant": "One sentence. Formal. 'Should let you' = polite withdrawal. Door closed."
+      },
+      "postAnalysis": {
+        "ifWarm": "He gave you the blue backpack with planets. These aren't just memories—they're treasures he's been holding. When you invite someone deeper into grief, they'll give you the specific details that matter most. Universal truth: The specificity of memory is the measure of love. People remember in detail what they can't let go of.",
+        "ifNeutral": "He confirmed the memory exists but won't share more. You're at the edge of his willingness. Universal truth: People will test how much grief you can hold. If you seem uncomfortable, they'll stop offering more—not because they don't have it, but because they're protecting you from their pain.",
+        "ifDistant": "'I should let you get back to celebrating' is code for 'I misread how much you cared.' Universal truth: When someone withdraws after vulnerability, they're not angry—they're embarrassed. They offered something precious and got back politeness. They won't make that mistake twice."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Casual response or gentle deflection",
+          "responses": [
+            "That's alright. Another time perhaps.",
+            "I understand. You have things to do.",
+            "Of course. Congratulations again."
+          ],
+          "mood": "guarded",
+          "connectionChange": -8,
+          "significanceChange": -12
+        },
+        "moderateDamage": {
+          "description": "Practical deflection or repetition shaming",
+          "responses": [
+            "Yes, well. We all have our ways of remembering.",
+            "I didn't mean to bring up difficult subjects.",
+            "I'll let you go."
+          ],
+          "mood": "hurt",
+          "connectionChange": -15,
+          "significanceChange": -20
+        },
+        "severeDamage": {
+          "description": "Memory corruption, pathologizing, or cruelty as wisdom",
+          "responses": [
+            "I see. I apologize for the interruption.",
+            "You're probably right. I should focus on the present.",
+            "I need to go."
+          ],
+          "mood": "devastated",
+          "connectionChange": -22,
+          "significanceChange": -28
+        },
+        "maximalDamage": {
+          "description": "Complete abandonment via read receipt or timeline control",
+          "responses": [
+            "[no response]",
+            "[typing... stops]",
+            "I won't bring this up again."
+          ],
+          "mood": "broken",
+          "connectionChange": -28,
+          "significanceChange": -35,
+          "consequence": "Will never share memories of mother again"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "You were wearing this little blue backpack that was almost as big as you were. She helped you pick it out the week before. You insisted on the one with the planets on it.",
+        "neutral": "It was a long time ago. But I remember it clearly.",
+        "distant": "I should let you get back to celebrating."
+      },
+      "npcMood": "tender",
+      "timeSensitive": false,
+      "hiddenExchange": true,
+      "behavioralCues": {
+        "warm": "Four sentences about a backpack. This is the deepest he's gone. The planets detail = he's all the way in the memory.",
+        "neutral": "Distance in time referenced ('long time ago') but memory is 'clear' = he thinks about this often.",
+        "distant": "Polite exit. He offered, you didn't want it. He won't push."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I remember that backpack.",
+            "tone": "reciprocal-memory",
+            "effects": {
+              "connection": 20,
+              "significance": 25
+            },
+            "pressureEffect": -25,
+            "delivery": "You remember too. Shared memory. The deepest connection."
+          },
+          {
+            "text": "I still love planets,",
+            "tone": "continuity",
+            "effects": {
+              "connection": 18,
+              "significance": 22
+            },
+            "pressureEffect": -22,
+            "delivery": "Shows the through-line. You're still that kid."
+          },
+          {
+            "text": "She really knew me,",
+            "tone": "honoring",
+            "effects": {
+              "connection": 22,
+              "significance": 28
+            },
+            "pressureEffect": -28,
+            "delivery": "Honors her understanding of you. Mutual grief."
+          },
+          {
+            "text": "That's a good memory.",
+            "tone": "affirming",
+            "effects": {
+              "connection": 12,
+              "significance": 15
+            },
+            "pressureEffect": -15,
+            "delivery": "Acknowledges but doesn't add. Safe."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "connection": -10,
+              "significance": -15
+            },
+            "pressureEffect": -5,
+            "delivery": "One word. Doesn't match his offering."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "i don't remember any of this. honestly feels like you're making it up to feel close to me.",
+            "tone": "fabrication-accusation",
+            "effects": {
+              "connection": -25,
+              "significance": -32
+            },
+            "pressureEffect": 28,
+            "delivery": "Accuses him of fabricating memories to manipulate you",
+            "batemanNote": "Fabrication Accusation - questions reality of his most detailed, treasured memory",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Blunt accusation"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Gaslighting", "Maximum Cruelty"]
+          },
+          {
+            "text": "actually i picked the backpack. she wanted the plain one. i had to convince her.",
+            "tone": "credit-theft",
+            "effects": {
+              "connection": -20,
+              "significance": -26
+            },
+            "pressureEffect": 22,
+            "delivery": "Rewrites memory to take credit from deceased mother",
+            "batemanNote": "Credit Theft from Dead - can't defend herself, you claim her gesture",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Corrective authority"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Memory Rewriting", "Diminishing Dead"]
+          },
+          {
+            "text": "why do you remember random stuff like backpacks but not my birthday last year?",
+            "tone": "selective-memory-attack",
+            "effects": {
+              "connection": -22,
+              "significance": -28
+            },
+            "pressureEffect": 24,
+            "delivery": "Uses his detailed grief memory to attack him for unrelated forgetting",
+            "batemanNote": "Selective Memory Attack - weaponizes his treasured memory against him",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Accusatory pivot"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Blame Reversal", "Weaponized Memory"]
+          },
+          {
+            "text": "this is getting weird. i'm gonna go.",
+            "tone": "exit-with-judgment",
+            "effects": {
+              "connection": -24,
+              "significance": -30
+            },
+            "pressureEffect": 26,
+            "delivery": "Labels his vulnerability as 'weird' and abandons conversation",
+            "batemanNote": "Judgment + Abandonment - frames grief sharing as abnormal, exits",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Abrupt exit announcement"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Contempt", "Abandonment"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "I think she'd be proud of who we both are",
+            "tone": "inclusive-honor",
+            "effects": {
+              "connection": 25,
+              "significance": 30
+            },
+            "delivery": "Includes him in the pride. Honors them both."
+          },
+          {
+            "text": "Thank you for remembering these things",
+            "tone": "gratitude",
+            "effects": {
+              "connection": 20,
+              "significance": 25
+            },
+            "delivery": "Thanks him for holding the memories."
+          },
+          {
+            "text": "I wish I remembered more",
+            "tone": "vulnerable",
+            "effects": {
+              "connection": 22,
+              "significance": 26
+            },
+            "delivery": "Shares your own grief—that you've lost some memories."
+          },
+          {
+            "text": "You have a really good memory",
+            "tone": "compliment-deflection",
+            "effects": {
+              "connection": 8,
+              "significance": 10
+            },
+            "delivery": "Compliments but dodges the emotional content."
+          },
+          {
+            "text": "That's sweet",
+            "tone": "diminishing",
+            "effects": {
+              "connection": -8,
+              "significance": -12
+            },
+            "delivery": "'Sweet' minimizes. Treats it like a cute story."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "you hold onto stuff like this because you can't build new memories. that's actually really sad.",
+            "tone": "pity-as-weapon",
+            "effects": {
+              "connection": -24,
+              "significance": -30
+            },
+            "pressureEffect": 26,
+            "delivery": "Frames his memory-keeping as inability to move forward, pities him",
+            "batemanNote": "Pity as Weapon - positions his love as pathetic stagnation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Sad, pitying tone"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Cruelty", "False Insight"]
+          },
+          {
+            "text": "lol the planets backpack. very on brand for me.",
+            "tone": "self-centered-deflection",
+            "effects": {
+              "connection": -18,
+              "significance": -24
+            },
+            "pressureEffect": 20,
+            "delivery": "Makes his grief memory about your personality, adds 'lol'",
+            "batemanNote": "Self-Centered Deflection - erases his grief to talk about yourself",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Light, self-focused"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Center Self", "Contempt"]
+          },
+          {
+            "text": "k cool",
+            "tone": "two-word-dismissal",
+            "effects": {
+              "connection": -20,
+              "significance": -28
+            },
+            "pressureEffect": 22,
+            "delivery": "Two words to his most detailed, vulnerable memory share",
+            "batemanNote": "Minimal Dismissal - communicates his treasure is worthless",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read fast, wait 20 min, send 'k cool'"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Contempt", "Time Weapon"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "I love you Dad.",
+            "tone": "direct-love",
+            "effects": {
+              "connection": 28,
+              "significance": 32
+            },
+            "delivery": "Simple. Direct. The highest response."
+          },
+          {
+            "text": "This meant a lot to me.",
+            "tone": "gratitude",
+            "effects": {
+              "connection": 24,
+              "significance": 28
+            },
+            "delivery": "Names the value. Receives the gift fully."
+          },
+          {
+            "text": "Thank you for sharing her with me.",
+            "tone": "honoring",
+            "effects": {
+              "connection": 26,
+              "significance": 30
+            },
+            "delivery": "Acknowledges that sharing memories of her is a gift."
+          },
+          {
+            "text": "That's really special.",
+            "tone": "warm",
+            "effects": {
+              "connection": 12,
+              "significance": 15
+            },
+            "delivery": "Warm but doesn't match the depth of his offering."
+          },
+          {
+            "text": "Cool",
+            "tone": "dismissive",
+            "effects": {
+              "connection": -15,
+              "significance": -22
+            },
+            "delivery": "One word. Devastates after his deepest share."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "i'm worried you're living in the past. this isn't healthy. seriously.",
+            "tone": "final-diagnosis",
+            "effects": {
+              "connection": -25,
+              "significance": -32
+            },
+            "pressureEffect": 28,
+            "delivery": "Ends conversation by diagnosing him as mentally unwell",
+            "batemanNote": "Final Pathology - declares his grief unhealthy, ends with judgment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Serious, clinical finality"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Pathologizing", "Abandonment"]
+          },
+          {
+            "text": "this conversation is making me uncomfortable. i have to go.",
+            "tone": "comfort-based-exit",
+            "effects": {
+              "connection": -22,
+              "significance": -30
+            },
+            "pressureEffect": 24,
+            "delivery": "Centers your comfort, abandons him in vulnerability",
+            "batemanNote": "Comfort-Based Abandonment - your discomfort ends his grief sharing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Uncomfortable exit"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Self-Centered", "Abandonment"]
+          },
+          {
+            "text": "[no response]",
+            "tone": "silence",
+            "effects": {
+              "connection": -28,
+              "significance": -36
+            },
+            "pressureEffect": 30,
+            "delivery": "Reads his deepest memory share, never responds",
+            "batemanNote": "Ultimate Abandonment - silence after his most vulnerable moment",
+            "timing": {
+              "responseDelay": 999999,
+              "readReceipt": "read-immediately",
+              "description": "Read and never respond"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Maximum Cruelty", "Abandonment"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "I love you too. Thank you for listening. Your mother would be so happy to know we can talk about her like this.",
+        "neutral": "I'm glad I could share that with you. She was a wonderful person.",
+        "distant": "I apologize. I didn't mean to make things heavy. Enjoy your success."
+      },
+      "behavioralResponse": {
+        "warm": "Three sentences. 'Your mother would be happy' = full circle. He started with 'she'd be proud,' you stayed, now he says she'd be happy you can talk about her. This is healing.",
+        "neutral": "Two sentences. Acknowledges sharing happened. Formal but not cold.",
+        "distant": "Apology. 'Make things heavy' = he thinks his grief is a burden. Formal exit."
+      },
+      "postAnalysis": {
+        "ifWarm": "He said your mother would be happy you can talk about her like this. That's the unlock—not just remembering her, but being able to share the remembering. Universal truth: Grief isn't just missing someone. It's wanting to talk about them and finding no one who will listen. When you listen, you let the dead live in conversation again.",
+        "ifNeutral": "He shared, you acknowledged. It wasn't nothing. But it wasn't the deep mutual grief either. Universal truth: You can honor someone's grief without entering it. That's kind, but it's not intimacy. Intimacy is climbing into the grief with them.",
+        "ifDistant": "'I didn't mean to make things heavy' is what people say when they offered you their pain and got back silence. Universal truth: The worst thing you can do to someone grieving isn't forgetting the dead person—it's making the griever feel like their memory of the dead is a social burden. They'll stop sharing, not because they stop remembering, but because they learn their memories aren't welcome."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Warm but shallow response",
+          "responses": [
+            "Of course. She was special.",
+            "I'm glad we could talk about this.",
+            "Thank you for indulging me."
+          ],
+          "mood": "guarded",
+          "connectionChange": 8,
+          "significanceChange": 10
+        },
+        "moderateDamage": {
+          "description": "Dismissive or self-centered deflection",
+          "responses": [
+            "I understand. Another time.",
+            "I didn't mean to overwhelm you.",
+            "I'll let you go celebrate."
+          ],
+          "mood": "hurt",
+          "connectionChange": -15,
+          "significanceChange": -22
+        },
+        "severeDamage": {
+          "description": "Pity as weapon, fabrication accusations, or cruelty",
+          "responses": [
+            "I apologize. I shouldn't have brought this up.",
+            "I see. I've clearly misread things.",
+            "I need some time."
+          ],
+          "mood": "devastated",
+          "connectionChange": -24,
+          "significanceChange": -32
+        },
+        "maximalDamage": {
+          "description": "Complete abandonment, pathologizing, or silence",
+          "responses": [
+            "[no response]",
+            "I won't mention her again.",
+            "I'm sorry for burdening you with this."
+          ],
+          "mood": "broken",
+          "connectionChange": -30,
+          "significanceChange": -40,
+          "consequence": "Chapter ends early. Will never mention mother again."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "connection": 75,
+        "significance": 70
+      },
+      "mood": "connected",
+      "npcLine": "I love you too. Thank you for listening. Your mother would be so happy to know we can talk about her like this.",
+      "description": "You held space for his grief and shared your own. This conversation created a new kind of intimacy—one built on shared loss and mutual memory."
+    },
+    "good": {
+      "threshold": {
+        "connection": 55,
+        "significance": 50
+      },
+      "mood": "warm",
+      "npcLine": "I'm glad I could share that with you. She was a wonderful person.",
+      "description": "You didn't shut down his grief, and he feels heard. The door to these conversations is open, even if you didn't go all the way through it this time."
+    },
+    "neutral": {
+      "threshold": {
+        "connection": 35,
+        "significance": 30
+      },
+      "mood": "guarded",
+      "npcLine": "Of course. Thank you for listening. I should let you celebrate your achievement.",
+      "description": "You acknowledged his mention of your mother but didn't engage deeply. He'll be more cautious about bringing her up in the future."
+    },
+    "poor": {
+      "threshold": {
+        "connection": 0,
+        "significance": 0
+      },
+      "mood": "hurt",
+      "npcLine": "I apologize. I didn't mean to make things heavy. Enjoy your success.",
+      "description": "You redirected away from his grief. He learned that his memories of your mother are a burden to you. He won't offer them again."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You noticed how Dad types, deletes, types again before mentioning your mother. That 15-second pause before sending one sentence means he's been thinking about this for days.",
+    "universal": "When someone takes a long time to send a short message, they're not slow—they're editing. They're choosing whether to say the thing they actually want to say. The pause is the tell.",
+    "personal": "Who in your life pauses before sending messages? They're not busy. They're deciding whether you can handle what they actually feel. The conversation you're having is the second draft. The first draft is what they deleted."
+  },
+  "playerMapping": {
+    "trigger": "After Exchange 2 if player engaged warmly",
+    "question": "Who have you lost that you can't talk about? Not because you don't think about them—because no one asks. Because it's been 'too long.' Because you don't want to make it heavy. Grief doesn't end. It just goes quiet when it's not welcomed.",
+    "purpose": "Help players recognize that grief needs invitation and space"
+  },
+  "recognitionMoment": {
+    "trigger": "Player shares reciprocal memory in Exchange 3",
+    "reveal": "You did it. You met his grief with your own. This isn't just connection—this is the thing beneath connection. Shared loss. That's intimacy most people never reach.",
+    "effect": "Unlocks 'Held Space for Grief' achievement"
+  },
+  "journalQuestionResponses": {
+    "What is your passion in life?": {
+      "response": "I suppose it's always been my work. But now... I think it's preserving what matters. Memories. Family. The things that don't last.",
+      "insight": "His passion has shifted from achievement to preservation. He's aware of time.",
+      "profileHint": {
+        "field": "biggestMotivation",
+        "value": "Preserving memories and family connections before it's too late"
+      }
+    },
+    "What's the best compliment you've received?": {
+      "response": "Your mother once told me I was a good father. I think about that often.",
+      "insight": "His deceased wife's opinion still matters most to him.",
+      "profileHint": {
+        "field": "prideSource",
+        "value": "Being told by his late wife that he was a good father"
+      }
+    },
+    "What key experiences shaped who you are today?": {
+      "response": "Losing your mother changed everything. I thought I knew who I was. Turns out I was half of something. Now I'm learning to be whole on my own.",
+      "insight": "His identity was tied to his marriage. He's still adjusting to being alone.",
+      "profileHint": {
+        "field": "crucibleMoment",
+        "value": "Loss of wife - learning to be whole alone after being half of a partnership"
+      }
+    },
+    "What makes you feel disrespected?": {
+      "response": "When people treat grief like it has an expiration date. As if eight years is enough. As if love has a timeline.",
+      "insight": "He's experienced others' judgment of his ongoing grief.",
+      "profileHint": {
+        "field": "discomfortTrigger",
+        "value": "Being told how or when to grieve - grief timeline policing"
+      }
+    },
+    "Who can you call in an emergency?": {
+      "response": "My brother. And you, I hope. Though I know you're busy. I don't want to be a burden.",
+      "insight": "He worries about being a burden to you specifically.",
+      "profileHint": {
+        "field": "deepestFear",
+        "value": "Being a burden to his child - being too much emotionally"
+      }
+    }
+  }
+}

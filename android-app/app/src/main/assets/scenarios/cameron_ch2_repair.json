@@ -1,0 +1,910 @@
+{
+  "id": "cameron_ch2_repair",
+  "chapter": 2,
+  "variant": "repair",
+  "parentCharacter": "cameron",
+  "title": "Cameron - Chapter 2 Repair",
+  "subtitle": "lol everyone does that",
+  "description": "Proving you're different when Cameron has decided you're not",
+  "skillTested": "Proving genuineness after being lumped in with everyone else",
+  "unlockConditions": {
+    "requiredScenarios": [
+      {
+        "scenarioId": "cameron",
+        "minimumEnding": "neutral",
+        "maximumEnding": "poor"
+      }
+    ]
+  },
+  "context": "You're reaching out to Cameron after the networking event didn't go well. They've categorized you as 'another person who wants something.' Maximum ironic distance is engaged.",
+  "hiddenNeed": {
+    "type": "SURPRISE",
+    "description": "Cameron needs to hear something they've genuinely never heard before. Standard repair moves (sincerity, effort) feel performative to their bullshit detector."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 15,
+    "buildRate": 6,
+    "thresholds": {
+      "impatient": 20,
+      "typing": 50,
+      "interrupt": 70,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Cameron Sinclair",
+    "relationship": "Failed Connection (Trust Fund Heir)",
+    "initialMood": "dismissive",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Maximum armor. Everything is 'lol.' 'sure.' 'right.' Ironic distance fully deployed.",
+      "rhythm": "Slow, minimal responses. One or two words. They're done trying.",
+      "vocabulary": "'whatever' appears constantly. The vocabulary of someone who's checked out.",
+      "emotionalTells": "Message length stays microscopic until something genuinely surprises them."
+    },
+    "moodEmojis": {
+      "dismissive": "😐",
+      "armor": "😏",
+      "surprised": "🤨",
+      "softening": "🙂"
+    }
+  },
+  "metrics": {
+    "interest": {
+      "label": "Interest",
+      "value": 15,
+      "icon": "✨"
+    },
+    "respect": {
+      "label": "Respect",
+      "value": 15,
+      "icon": "👑"
+    },
+    "trust": {
+      "label": "Trust",
+      "value": 10,
+      "icon": "🔐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "you",
+      "text": "hey"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "hey",
+      "npcMood": "dismissive",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Three letters. Mirroring your energy with zero enthusiasm.",
+        "punctuation": "No period, no emoji. Minimal effort.",
+        "messageLength": "You said 'hey,' got 'hey' back. This is what you get.",
+        "timing": "Immediate but cold. They're here but not engaged."
+      },
+      "pressureResponses": {
+        "impatient": "what",
+        "interrupt": "?"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I messed up,",
+            "tone": "apologetic",
+            "effects": {
+              "interest": 1,
+              "respect": -5,
+              "trust": -12
+            },
+            "pressureEffect": 0,
+            "delivery": "Standard apology. Cameron has heard this a thousand times."
+          },
+          {
+            "text": "Look,",
+            "tone": "direct",
+            "effects": {
+              "interest": 3,
+              "respect": 2,
+              "trust": 2
+            },
+            "pressureEffect": -5,
+            "delivery": "Gets to the point without groveling."
+          },
+          {
+            "text": "I know you think",
+            "tone": "presumptuous",
+            "effects": {
+              "interest": -3,
+              "respect": -5,
+              "trust": -8
+            },
+            "pressureEffect": 3,
+            "delivery": "Telling Cameron what they think. Bad move."
+          },
+          {
+            "text": "Forget the last conversation,",
+            "tone": "reset",
+            "effects": {
+              "interest": 5,
+              "respect": 4,
+              "trust": 4
+            },
+            "pressureEffect": -8,
+            "delivery": "Acknowledges it sucked without dwelling."
+          },
+          {
+            "text": "I'm not going to",
+            "tone": "frame-breaking",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 6
+            },
+            "pressureEffect": -10,
+            "delivery": "Breaks expected pattern. Cameron's interest spikes slightly."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "i'm so sorry about how i came across at the mixer. i was nervous meeting you and i think i said all the wrong things",
+            "tone": "groveling",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 14,
+            "delivery": "Over-apologizing confirms Cameron's read of you",
+            "batemanNote": "Excessive apology - confirms you want something",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with desperate apology"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "okay i know you probably think i'm like everyone else but i promise i'm different. i genuinely want to get to know you",
+            "tone": "protesting-too-much",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Saying you're different proves you're not",
+            "batemanNote": "Protesting difference - the most common manipulation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with defensive claims"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "look i get it. people use you. but i'm not trying to get anything from you i swear. no agenda here",
+            "tone": "defensive-claims",
+            "effects": {
+              "interest": -13,
+              "respect": -15,
+              "trust": -15
+            },
+            "pressureEffect": 17,
+            "delivery": "Claiming 'no agenda' is the universal tell for having one",
+            "batemanNote": "No agenda claims - the loudest tell",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with protests of innocence"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "i've been thinking about what you said and you're totally right. everyone does want something. that must be so hard for you",
+            "tone": "therapeutic",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Therapizing them to seem deep",
+            "batemanNote": "Therapeutic positioning - uses their pain to seem insightful",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before responding with fake depth"
+            },
+            "effectivnessTier": "D"
+          },
+          {
+            "text": "hey so i was telling my friend about you and they said i should reach out again because you seemed cool",
+            "tone": "social-proof",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Using unnamed friends as validation",
+            "batemanNote": "False social proof - claims others validate connection",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with manufactured consensus"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "i know we got off on the wrong foot but i think we could really connect if you gave me another chance. you seem like someone i could learn from",
+            "tone": "flattery-request",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Flattery plus explicit ask for another chance",
+            "batemanNote": "Flattery + explicit request - obvious manipulation combo",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with flattery and request"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "honestly cameron you were kind of rude at the mixer. i was just trying to be friendly and you shut me down",
+            "tone": "guilt-trip",
+            "effects": {
+              "interest": -15,
+              "respect": -17,
+              "trust": -16
+            },
+            "pressureEffect": 19,
+            "delivery": "Blames them for protecting themselves",
+            "batemanNote": "Guilt trip - weaponizes their boundaries",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with blame and guilt"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "i actually don't want anything from you. i have my own thing going. just thought you seemed interesting",
+            "tone": "false-disinterest",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Claims disinterest while clearly seeking engagement",
+            "batemanNote": "False disinterest - the reaching out contradicts the claim",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with fake casualness"
+            },
+            "effectivnessTier": "D"
+          }
+        ],
+        "middle": [
+          {
+            "text": "apologize for bad form",
+            "tone": "standard",
+            "effects": {
+              "interest": 1,
+              "respect": -3,
+              "trust": -10
+            },
+            "delivery": "Generic. Cameron's heard it."
+          },
+          {
+            "text": "ask what you actually do",
+            "tone": "curious",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Different angle. Unexpected."
+          },
+          {
+            "text": "defend yourself",
+            "tone": "defensive",
+            "effects": {
+              "interest": -5,
+              "respect": -8,
+              "trust": -11
+            },
+            "delivery": "Makes it about you. Wrong move."
+          },
+          {
+            "text": "say something unexpected",
+            "tone": "pattern-break",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 6
+            },
+            "delivery": "Breaks the script Cameron expects."
+          },
+          {
+            "text": "explain your intentions",
+            "tone": "justifying",
+            "effects": {
+              "interest": -3,
+              "respect": -6,
+              "trust": -10
+            },
+            "delivery": "Over-explaining confirms guilt."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -13,
+              "respect": -11,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "One letter response to their effort",
+            "batemanNote": "Minimal engagement - punishes reaching out",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait, send single letter"
+            },
+            "effectivnessTier": "C"
+          },
+          {
+            "text": "i really did just want to be friends. no ulterior motive. you can ask anyone who knows me",
+            "tone": "defensive-validation",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Defensive validation-seeking",
+            "batemanNote": "Character references - tries to use others as proof",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with defensive character references"
+            },
+            "effectivnessTier": "D"
+          },
+          {
+            "text": "why are you being like this? i'm trying to make things right",
+            "tone": "victim-stance",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 17,
+            "delivery": "Positions self as victim of their boundaries",
+            "batemanNote": "Victim stance - makes their protection the problem",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with wounded complaint"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "fine. i get it. you don't want to talk. i'll leave you alone",
+            "tone": "passive-aggressive-exit",
+            "effects": {
+              "interest": -13,
+              "respect": -15,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Guilt trip disguised as respect for boundaries",
+            "batemanNote": "Passive aggressive withdrawal - guilt through martyrdom",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with wounded withdrawal"
+            },
+            "effectivnessTier": "D"
+          },
+          {
+            "text": "[typing... stops typing]",
+            "tone": "visible-struggle",
+            "effects": {
+              "interest": -11,
+              "respect": -10,
+              "trust": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Shows them you're struggling with what to say",
+            "batemanNote": "Visible struggle - manipulates through displayed effort",
+            "timing": {
+              "responseDelay": 2400,
+              "readReceipt": "read-immediately",
+              "description": "Start typing, stop, start, stop, never send"
+            },
+            "effectivnessTier": "C"
+          }
+        ],
+        "ending": [
+          {
+            "text": "That's it",
+            "tone": "period",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Doesn't over-explain. Unusual."
+          },
+          {
+            "text": "or not",
+            "tone": "casual",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 6
+            },
+            "delivery": "No pressure. Truly indifferent to outcome."
+          },
+          {
+            "text": "sorry again",
+            "tone": "apologetic",
+            "effects": {
+              "interest": -5,
+              "respect": -8,
+              "trust": -11
+            },
+            "delivery": "Over-apologizing. Confirms pattern."
+          },
+          {
+            "text": "later",
+            "tone": "neutral",
+            "effects": {
+              "interest": 4,
+              "respect": 3,
+              "trust": 2
+            },
+            "delivery": "Doesn't try to force connection."
+          },
+          {
+            "text": "no response needed",
+            "tone": "release",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 7
+            },
+            "delivery": "Truly no agenda. Rarest response."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "just think about it okay? i really do think we could be friends",
+            "tone": "pleading",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 15,
+            "delivery": "Pleading for consideration",
+            "batemanNote": "Desperate plea - begs for reconsideration",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with desperate request"
+            },
+            "effectivnessTier": "D"
+          },
+          {
+            "text": "whatever. your loss honestly",
+            "tone": "sour-grapes",
+            "effects": {
+              "interest": -15,
+              "respect": -17,
+              "trust": -16
+            },
+            "pressureEffect": 18,
+            "delivery": "Turns rejection into attack",
+            "batemanNote": "Sour grapes - attacks when rejected",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with wounded attack"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "i hope you find what you're looking for cameron. seems like you're pretty closed off",
+            "tone": "psychoanalysis-attack",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 17,
+            "delivery": "Diagnosing their boundaries as dysfunction",
+            "batemanNote": "Armchair diagnosis - pathologizes self-protection",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before delivering diagnosis"
+            },
+            "effectivnessTier": "F"
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "okay. wasn't expecting that",
+        "neutral": "lol",
+        "distant": "sure"
+      },
+      "behavioralResponse": {
+        "warm": "Four words. Genuine surprise. You said something they haven't heard before.",
+        "neutral": "Three letters. Still armor, but less hostile than before.",
+        "distant": "Four letters. Sarcastic dismissal. Still lumped in with everyone else."
+      },
+      "postAnalysis": {
+        "ifWarm": "You surprised Cameron. Whatever you said broke the pattern they expected—whether it was true indifference, something genuinely unexpected, or refusal to perform sincerity. Universal truth: The hardest people to reach are those who've heard every manipulation tactic. The only way through is saying something they've genuinely never heard.",
+        "ifNeutral": "Cameron's armor stayed up but you didn't make it worse. You're still in the 'everyone' category but not actively offensive. Universal truth: Neutral repair means you didn't dig the hole deeper, but you didn't climb out either.",
+        "ifDistant": "Cameron stayed dismissive. You probably apologized too much, defended yourself, or claimed to be different. Universal truth: When someone has categorized you as 'just like everyone else,' protesting only proves them right. The loudest claims of difference are the universal tells of sameness."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Weak or standard repair",
+          "responses": [
+            "lol",
+            "sure",
+            "right"
+          ],
+          "mood": "dismissive",
+          "interestChange": -2,
+          "respectChange": -3,
+          "trustChange": -4
+        },
+        "moderateDamage": {
+          "description": "Defensive or over-apologetic",
+          "responses": [
+            "k",
+            "cool",
+            "whatever"
+          ],
+          "mood": "closed",
+          "interestChange": -12,
+          "respectChange": -14,
+          "trustChange": -14
+        },
+        "severeDamage": {
+          "description": "Guilt trip or attack",
+          "responses": [
+            "bye",
+            "ok",
+            "lol sure"
+          ],
+          "mood": "done",
+          "interestChange": -15,
+          "respectChange": -17,
+          "trustChange": -16
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "what do you actually do? like day to day",
+        "neutral": "what",
+        "distant": "?"
+      },
+      "npcMood": "curious",
+      "behavioralCues": {
+        "warm": "Cameron is asking a question. That's rare. They're actually curious.",
+        "neutral": "One word. Still guarded.",
+        "distant": "One character. Conversation dead."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I'm a",
+            "tone": "answering",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Direct answer. No performance."
+          },
+          {
+            "text": "Why do you ask?",
+            "tone": "deflecting",
+            "effects": {
+              "interest": -3,
+              "respect": -5,
+              "trust": -8
+            },
+            "delivery": "Deflects instead of answering."
+          },
+          {
+            "text": "Honestly,",
+            "tone": "open",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 6
+            },
+            "delivery": "Signals honest answer coming."
+          },
+          {
+            "text": "Nothing interesting,",
+            "tone": "self-deprecating",
+            "effects": {
+              "interest": 5,
+              "respect": 4,
+              "trust": 4
+            },
+            "delivery": "Honest but diminishing."
+          },
+          {
+            "text": "Why?",
+            "tone": "suspicious",
+            "effects": {
+              "interest": -6,
+              "respect": -8,
+              "trust": -10
+            },
+            "delivery": "Questions their motive for asking."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "oh i do [impressive job]. it's actually pretty cool. i get to [namedrop impressive thing]",
+            "tone": "flex",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Uses their question as stage for impressive resume",
+            "batemanNote": "Status flex - turns question into credentialing opportunity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump to impress"
+            },
+            "effectivnessTier": "D"
+          },
+          {
+            "text": "why do you want to know? trying to figure out if i'm worth your time?",
+            "tone": "defensive-attack",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 17,
+            "delivery": "Attacks their curiosity as judgment",
+            "batemanNote": "Defensive attack - projects motives onto genuine question",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with defensive attack"
+            },
+            "effectivnessTier": "F"
+          },
+          {
+            "text": "nothing as cool as what you do obviously lol. i'm sure my life is pretty boring compared to yours",
+            "tone": "self-deprecation-flattery",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Flatters through self-diminishment",
+            "batemanNote": "Flattery through contrast - elevates them by lowering self",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with self-deprecating flattery"
+            },
+            "effectivnessTier": "D"
+          }
+        ],
+        "middle": [
+          {
+            "text": "mostly just [honest thing]",
+            "tone": "honest",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 6
+            },
+            "delivery": "No embellishment."
+          },
+          {
+            "text": "trying to figure things out",
+            "tone": "real",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Vulnerable honesty."
+          },
+          {
+            "text": "working on stuff",
+            "tone": "vague",
+            "effects": {
+              "interest": 2,
+              "respect": 1,
+              "trust": -3
+            },
+            "delivery": "Too vague. Evasive."
+          },
+          {
+            "text": "nothing special",
+            "tone": "humble",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 4
+            },
+            "delivery": "Genuinely humble."
+          },
+          {
+            "text": "what about you?",
+            "tone": "deflecting",
+            "effects": {
+              "interest": -4,
+              "respect": -6,
+              "trust": -8
+            },
+            "delivery": "Deflects back to them."
+          }
+        ],
+        "batemanMiddle": [],
+        "ending": [
+          {
+            "text": "You?",
+            "tone": "reciprocal",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Returns the question naturally."
+          },
+          {
+            "text": "Pretty boring",
+            "tone": "honest",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "No false modesty."
+          },
+          {
+            "text": "Why?",
+            "tone": "suspicious",
+            "effects": {
+              "interest": -5,
+              "respect": -7,
+              "trust": -9
+            },
+            "delivery": "Still doesn't trust the question."
+          },
+          {
+            "text": "That's it",
+            "tone": "complete",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 4
+            },
+            "delivery": "No embellishment needed."
+          },
+          {
+            "text": "Nothing impressive",
+            "tone": "real",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 5
+            },
+            "delivery": "Genuinely unimpressive."
+          }
+        ],
+        "batemanEnding": []
+      },
+      "npcResponses": {
+        "warm": "huh. wasn't expecting you to just answer",
+        "neutral": "cool",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "Cameron is surprised you answered without performing. The armor is cracking slightly.",
+        "neutral": "Neutral response. No connection but no hostility.",
+        "distant": "One letter. Still dismissed."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron asked a question and you just... answered. No performance, no flex, no self-deprecation as flattery. Just a straight answer. That's rarer than you'd think. Universal truth: When someone with a finely tuned bullshit detector asks a question, the most disarming thing you can do is answer it honestly without any angle.",
+        "ifNeutral": "You answered but Cameron didn't fully buy it. Maybe too vague, maybe deflected back too quickly. Universal truth: Honesty without vulnerability still feels like a wall.",
+        "ifDistant": "Cameron stayed closed. You probably flexed, deflected, or turned it into flattery. Universal truth: When someone asks what you do, how you answer reveals whether you're trying to impress them."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Vague or deflecting answer",
+          "responses": [
+            "cool",
+            "ok",
+            "sure"
+          ],
+          "mood": "neutral",
+          "interestChange": 0,
+          "respectChange": -1,
+          "trustChange": -2
+        },
+        "moderateDamage": {
+          "description": "Flexing or flattering",
+          "responses": [
+            "k",
+            "lol",
+            "right"
+          ],
+          "mood": "unimpressed",
+          "interestChange": -11,
+          "respectChange": -13,
+          "trustChange": -13
+        }
+      }
+    }
+  ],
+  "endings": {
+    "good": {
+      "threshold": {
+        "interest": 40,
+        "respect": 40,
+        "trust": 35
+      },
+      "mood": "curious",
+      "npcLine": "huh. maybe you're not like everyone else. we'll see.",
+      "description": "You broke through Cameron's armor slightly. You said something unexpected or showed genuine indifference to outcome. The door isn't open but it's not sealed shut either."
+    },
+    "neutral": {
+      "threshold": {
+        "interest": 25,
+        "respect": 25,
+        "trust": 20
+      },
+      "mood": "indifferent",
+      "npcLine": "cool. later.",
+      "description": "The conversation stayed neutral. You didn't make it worse but you didn't break through the 'everyone wants something' categorization."
+    },
+    "poor": {
+      "threshold": {
+        "interest": 0,
+        "respect": 0,
+        "trust": 0
+      },
+      "mood": "done",
+      "npcLine": "lol ok. bye.",
+      "description": "Cameron stayed dismissive. You apologized too much, defended yourself, or tried to prove you're different. All the standard moves that confirm you're exactly like everyone else."
+    }
+  },
+  "postAnalysis": {
+    "overall": "Cameron's repair chapter is the hardest in the game because their bullshit detector makes every standard repair move feel performative. Apologizing too much confirms you want something. Claiming to be different proves you're not. The only path through is genuine surprise—saying something they've never heard, or showing true indifference to the outcome. This tests whether you can reach someone who's decided you can't be trusted."
+  }
+}

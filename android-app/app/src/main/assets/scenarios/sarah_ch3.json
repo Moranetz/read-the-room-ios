@@ -1,0 +1,1185 @@
+{
+  "id": "sarah_ch3",
+  "parentCharacter": "sarah",
+  "chapter": 3,
+  "variant": "standard",
+  "title": "Sarah - Chapter 3",
+  "subtitle": "they want me to present to the execs",
+  "description": "Sarah has an executive presentation opportunity. Guide her through fear, feedback, and confidence.",
+  "skillTested": "STRATEGIC ENCOURAGEMENT",
+  "unlockConditions": {
+    "requiredScenarios": [
+      {"id": "sarah_ch2", "minEnding": "good"}
+    ],
+    "anyOfScenarios": [
+      {"id": "interview"}
+    ],
+    "timeLock": {
+      "hours": 48,
+      "description": "Available 2 days after Sarah Ch2"
+    }
+  },
+  "openingVariants": {
+    "best": {
+      "condition": "sarah_ch2_best",
+      "npcMessage": "ok so. they want me to present to the exec team. like the EXEC team.",
+      "mood": "nervous-excited"
+    },
+    "good": {
+      "condition": "sarah_ch2_good",
+      "npcMessage": "they want me to present to execs. idk.",
+      "mood": "uncertain"
+    }
+  },
+  "context": "A week before executive presentation. Career-defining moment. She's terrified and excited.",
+  "hiddenNeed": {
+    "type": "PHASED_VALIDATION",
+    "description": "Sarah needs different things in different phases: match panic, give honest feedback, then boost confidence. Timing matters as much as content."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 10,
+    "buildRate": 7,
+    "thresholds": {
+      "impatient": 25,
+      "typing": 55,
+      "interrupt": 75,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Sarah Kim",
+    "relationship": "Coworker, Product team",
+    "initialMood": "nervous-excited",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Anxiety visible in text. Repetition ('like the EXEC team') shows fear. Lowercase when scared.",
+      "rhythm": "Fast typing when panicked. Asks questions when insecure. Declarative when confident builds.",
+      "vocabulary": "Professional terror: 'execs' not 'executives' = trying to seem cool about something terrifying.",
+      "emotionalTells": "Capitalization = emphasis on fear. 'idk' = hiding excitement in uncertainty."
+    },
+    "moodEmojis": {
+      "panicked": "😰",
+      "validated": "😌",
+      "confident": "💪",
+      "prepared": "😊"
+    }
+  },
+  "metrics": {
+    "validation": {
+      "label": "Validation",
+      "value": 45,
+      "icon": "✓"
+    },
+    "competence": {
+      "label": "Competence",
+      "value": 50,
+      "icon": "💡"
+    },
+    "confidence": {
+      "label": "Confidence",
+      "value": 35,
+      "icon": "⭐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "sarah",
+      "text": "hey you around?"
+    },
+    {
+      "speaker": "you",
+      "text": "yeah what's up?"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "phase": "PANIC",
+      "npcMessage": "ok so. they want me to present to the exec team. like the EXEC team.",
+      "npcMood": "panicked",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Immediate, stream-of-consciousness. 'ok so' = gathering courage to say it.",
+        "punctuation": "Lowercase except EXEC. That's where the fear lives.",
+        "messageLength": "Repetition ('exec team'... 'EXEC team') = processing shock.",
+        "timing": "She needs you to MATCH the panic. 'You'll be fine' right now = dismissal."
+      },
+      "pressureResponses": {
+        "impatient": "never mind lol",
+        "interrupt": "sorry i'm spiraling"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Oh wow,",
+            "tone": "matches-energy",
+            "effects": {
+              "validation": 15,
+              "confidence": 5
+            },
+            "pressureEffect": -15,
+            "delivery": "Matches her energy. That IS big."
+          },
+          {
+            "text": "Wait the EXEC team?",
+            "tone": "matches-panic",
+            "effects": {
+              "validation": 18,
+              "confidence": 3
+            },
+            "pressureEffect": -18,
+            "delivery": "Mirrors her emphasis. Validates this IS scary."
+          },
+          {
+            "text": "You'll be great!",
+            "tone": "premature-confidence",
+            "effects": {
+              "validation": -10,
+              "confidence": -8
+            },
+            "pressureEffect": 5,
+            "delivery": "TOO SOON. Dismisses her fear."
+          },
+          {
+            "text": "That's huge,",
+            "tone": "validates-scale",
+            "effects": {
+              "validation": 12,
+              "competence": 5
+            },
+            "pressureEffect": -12,
+            "delivery": "Acknowledges the significance."
+          },
+          {
+            "text": "Congrats!",
+            "tone": "wrong-emotion",
+            "effects": {
+              "validation": -8,
+              "confidence": -5
+            },
+            "pressureEffect": 8,
+            "delivery": "She's terrified, not celebrating yet."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "omg FINALLY they're recognizing your talent. i've been waiting for this. you're going to crush it and they'll probably promote you on the spot",
+            "tone": "love-bombing-professional",
+            "effects": {
+              "validation": 18,
+              "competence": 12,
+              "confidence": -15
+            },
+            "pressureEffect": 22,
+            "delivery": "Excessive hype creates pressure to perform perfectly",
+            "batemanNote": "Workplace: Love Bombing - creates expectation of perfection, sets her up for shame if anything goes wrong",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate excessive enthusiasm"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Moving Goalposts", "Impossible Standards"]
+          },
+          {
+            "text": "this is it sarah. if you nail this you're on the leadership track. if you don't... well let's make sure you do",
+            "tone": "high-stakes-pressure",
+            "effects": {
+              "validation": -12,
+              "competence": -15,
+              "confidence": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Creates binary outcome: perfection or failure",
+            "batemanNote": "Workplace: Binary Pressure - makes presentation feel like career life-or-death moment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate stakes-raising"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Impossible Standards", "Weaponized Feedback"]
+          },
+          {
+            "text": "you'll be fine. it's just talking for 20 minutes. people do it every day. don't overthink it",
+            "tone": "dismissive-minimizing",
+            "effects": {
+              "validation": -18,
+              "confidence": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Minimizes her fear, makes her feel silly for being nervous",
+            "batemanNote": "Workplace: Dismissive Minimizing - invalidates legitimate fear as overthinking",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick dismissal"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Condescending Mentorship"]
+          },
+          {
+            "text": "i can help you prep. i've presented to execs six times now. there's a formula and i know it",
+            "tone": "expertise-positioning",
+            "effects": {
+              "validation": 5,
+              "competence": -12,
+              "confidence": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Makes it about your superior experience",
+            "batemanNote": "Workplace: Expertise Gatekeeping - positions yourself as the only path to success",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate expertise assertion"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Dependency", "Information Hoarding"]
+          },
+          {
+            "text": "remember when you were nervous about sprint planning? you always panic but you always do fine. this is the same thing",
+            "tone": "pattern-gaslighting",
+            "effects": {
+              "validation": -15,
+              "competence": -10,
+              "confidence": -16
+            },
+            "pressureEffect": 20,
+            "delivery": "Compares exec presentation to routine meeting, invalidates scale",
+            "batemanNote": "Workplace: Gaslighting via False Equivalence - treats her fear as irrational pattern",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-and-wait",
+              "description": "Pause before 'reassurance'"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Dismissive Minimizing", "Condescending Mentorship"]
+          },
+          {
+            "text": "the execs are going to eat this up. just be yourself! unless... actually let me send you some pointers on executive presence first",
+            "tone": "undermining-reassurance",
+            "effects": {
+              "validation": 3,
+              "competence": -14,
+              "confidence": -18
+            },
+            "pressureEffect": 19,
+            "delivery": "Offers support then immediately undermines her adequacy",
+            "batemanNote": "Workplace: Bait and Switch - 'be yourself' then 'actually you need to change'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Build up then tear down immediately"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Dependency", "Moving Goalposts"]
+          },
+          {
+            "text": "wow they're really scraping the bottom of the barrel for presenters lately haha jk jk you'll do great",
+            "tone": "negging-workplace",
+            "effects": {
+              "validation": -20,
+              "competence": -18,
+              "confidence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Insult disguised as joke, 'jk' doesn't undo the damage",
+            "batemanNote": "Workplace: Negging - plants seed of inadequacy disguised as humor",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick insult-joke combo"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Gaslighting", "Undermining"]
+          },
+          {
+            "text": "interesting they asked you and not maya. she has more exec face time. but i'm sure you'll figure it out",
+            "tone": "comparison-undermining",
+            "effects": {
+              "validation": -22,
+              "competence": -20,
+              "confidence": -24
+            },
+            "pressureEffect": 25,
+            "delivery": "Creates comparison to undermine while seeming observational",
+            "batemanNote": "Workplace: Comparative Undermining - introduces doubt via peer comparison",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-and-wait",
+              "description": "Pause for maximum impact"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Social Proof Betrayal", "Status Games"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "that's terrifying",
+            "tone": "validates-fear",
+            "effects": {
+              "validation": 20,
+              "confidence": 8
+            },
+            "delivery": "Names what she's feeling. Permission to be scared."
+          },
+          {
+            "text": "holy shit",
+            "tone": "appropriate-reaction",
+            "effects": {
+              "validation": 18,
+              "confidence": 5
+            },
+            "delivery": "Your reaction matches the scale."
+          },
+          {
+            "text": "they chose you",
+            "tone": "subtle-confidence",
+            "effects": {
+              "validation": 10,
+              "competence": 12
+            },
+            "delivery": "Gentle reminder of selection."
+          },
+          {
+            "text": "big opportunity",
+            "tone": "neutral-acknowledgment",
+            "effects": {
+              "validation": 5
+            },
+            "delivery": "Acknowledges without matching energy."
+          },
+          {
+            "text": "you got this",
+            "tone": "premature-again",
+            "effects": {
+              "validation": -8,
+              "confidence": -10
+            },
+            "delivery": "Still too early for confidence boosting."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "honestly i'm surprised they didn't ask me. i presented the roadmap last quarter. but you'll learn a lot watching how i would have done it",
+            "tone": "centering-comparison",
+            "effects": {
+              "validation": -18,
+              "competence": -20,
+              "confidence": -22
+            },
+            "pressureEffect": 24,
+            "delivery": "Makes her opportunity about your superiority",
+            "batemanNote": "Workplace: Narcissistic Centering - makes her moment about you",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Redirect focus to yourself"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Status Games", "Undermining"]
+          },
+          {
+            "text": "k so here's what you need to know. execs have a 3-minute attention span. your current style won't work. i can rewrite your deck if you want",
+            "tone": "pre-emptive-takeover",
+            "effects": {
+              "validation": -12,
+              "competence": -22,
+              "confidence": -25
+            },
+            "pressureEffect": 26,
+            "delivery": "Declares her current approach inadequate, offers to do it for her",
+            "batemanNote": "Workplace: Complete Takeover - creates panic then offers to remove her agency entirely",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate critique + rescue offer"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Manufactured Dependency", "Competence Undermining"]
+          },
+          {
+            "text": "just remember they're looking for reasons to say no. one mistake and you're done. no pressure though haha",
+            "tone": "anxiety-inducing-joke",
+            "effects": {
+              "validation": -16,
+              "confidence": -24
+            },
+            "pressureEffect": 25,
+            "delivery": "Plants fear of single mistake, 'haha' doesn't soften it",
+            "batemanNote": "Workplace: Fear Planting - creates performance anxiety disguised as advice",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-and-wait",
+              "description": "Let the fear sink in"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Binary Pressure", "Gaslighting"]
+          },
+          {
+            "text": "have you presented to VPs before? no? oh. well execs are way harder. maybe we should get you some coaching",
+            "tone": "manufactured-inadequacy",
+            "effects": {
+              "validation": -14,
+              "competence": -20,
+              "confidence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Creates hierarchy of difficulty, positions her as unprepared",
+            "batemanNote": "Workplace: Manufactured Inadequacy - invents requirements she doesn't meet",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Rapid-fire inadequacy creation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Manufactured Dependency", "Information Hoarding"]
+          },
+          {
+            "text": "you're going to need to tone down the 'lol' and 'haha' thing. execs want gravitas. can you do that?",
+            "tone": "personality-attack",
+            "effects": {
+              "validation": -22,
+              "competence": -18,
+              "confidence": -26
+            },
+            "pressureEffect": 26,
+            "delivery": "Attacks her communication style as fundamentally wrong",
+            "batemanNote": "Workplace: Personality Undermining - attacks who she is, not just what she does",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-and-wait",
+              "description": "Deliver as diagnosis"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Moving Goalposts", "Impossible Standards"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "and that's scary",
+            "tone": "completes-validation",
+            "effects": {
+              "validation": 22,
+              "confidence": 10
+            },
+            "delivery": "Full validation. Fear is legitimate."
+          },
+          {
+            "text": "makes sense to be nervous",
+            "tone": "normalizes",
+            "effects": {
+              "validation": 18,
+              "confidence": 8
+            },
+            "delivery": "Normalizes the fear response."
+          },
+          {
+            "text": "anyone would be",
+            "tone": "universalizes",
+            "effects": {
+              "validation": 15,
+              "confidence": 5
+            },
+            "delivery": "Shows it's not just her."
+          },
+          {
+            "text": "what's the timeline?",
+            "tone": "practical",
+            "effects": {
+              "validation": 8
+            },
+            "delivery": "Shifts to logistics too quickly."
+          },
+          {
+            "text": "you'll be fine though",
+            "tone": "still-premature",
+            "effects": {
+              "validation": -12,
+              "confidence": -8
+            },
+            "delivery": "Invalidates fear she just expressed."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "look i'll be honest - you're not ready. but if you do exactly what i say for the next week you might pull it off",
+            "tone": "manufactured-crisis-rescue",
+            "effects": {
+              "validation": -20,
+              "competence": -28,
+              "confidence": -30
+            },
+            "pressureEffect": 30,
+            "delivery": "Creates total dependence by declaring her inadequate then offering intensive help",
+            "batemanNote": "Workplace: Crisis Manufacturing + Rescue - creates panic then positions yourself as only solution",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-and-wait",
+              "description": "Let her panic before offering rescue"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Manufactured Dependency", "Complete Takeover"]
+          },
+          {
+            "text": "i'm forwarding you my exec presentation template. don't deviate from it. also we should do daily practice runs starting tomorrow",
+            "tone": "complete-control",
+            "effects": {
+              "validation": -15,
+              "competence": -25,
+              "confidence": -28
+            },
+            "pressureEffect": 28,
+            "delivery": "Removes all her agency, installs yourself as director",
+            "batemanNote": "Workplace: Total Control - turns her presentation into your script with you as coach",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate control assertion"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Manufactured Dependency", "Micromanagement"]
+          },
+          {
+            "text": "honestly? if you bomb this it's going to follow you. people remember exec presentation failures. just being real with you",
+            "tone": "fear-maximization",
+            "effects": {
+              "validation": -24,
+              "confidence": -32
+            },
+            "pressureEffect": 32,
+            "delivery": "Maximizes stakes to create paralyzing fear",
+            "batemanNote": "Workplace: Fear Maximization - turns presentation into career-defining trauma",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-and-wait",
+              "description": "Let fear fully land"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Binary Pressure", "Gaslighting"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "yeah. YEAH. it's terrifying lol. presentation is next week",
+        "neutral": "i'm kind of freaking out tbh",
+        "distant": "yeah i don't know if i can do this"
+      },
+      "behavioralResponse": {
+        "warm": "Repetition ('yeah. YEAH') = you got it. She feels permission to be scared. 'lol' is returning = settling.",
+        "neutral": "'tbh' = honesty emerging. But 'kind of' = still minimizing her fear.",
+        "distant": "'i don't know if i can do this' = you skipped validating panic, went straight to hype. She shut down."
+      },
+      "postAnalysis": {
+        "ifWarm": "You matched her panic instead of dismissing it. 'That IS terrifying' gave her permission to feel what she was feeling. Now she can move to the next phase. Universal truth: Fear needs acknowledgment before it can transform into readiness.",
+        "ifNeutral": "You acknowledged it was big but didn't fully validate the terror. She's still half-hiding her fear. Universal truth: Partial validation creates partial safety.",
+        "ifDistant": "You jumped to 'you'll be fine' before validating the fear. She heard 'your fear is wrong.' Now she's doubting herself AND her emotions. Universal truth: Premature confidence = dismissal."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single tactic",
+          "responses": [
+            "oh... okay",
+            "i guess that's true",
+            "thanks",
+            "yeah maybe"
+          ],
+          "mood": "uncertain",
+          "validationChange": -8,
+          "confidenceChange": -10
+        },
+        "moderateDamage": {
+          "description": "Tier B combo (dismissive + pattern gaslighting)",
+          "responses": [
+            "you're right i always panic for no reason",
+            "i am probably overthinking it",
+            "i just need to calm down lol",
+            "sorry for being dramatic"
+          ],
+          "mood": "self-doubting",
+          "validationChange": -16,
+          "confidenceChange": -18
+        },
+        "severeDamage": {
+          "description": "Tier A combo (love bombing + high stakes + expertise gatekeeping)",
+          "responses": [
+            "oh god i didn't realize how big this was",
+            "what if i mess this up and everyone remembers",
+            "maybe i should ask them to find someone else",
+            "i don't think i can do this without your help"
+          ],
+          "mood": "panicked",
+          "validationChange": -24,
+          "confidenceChange": -28
+        },
+        "maximalDamage": {
+          "description": "Tier S combo (manufactured crisis + complete control + fear maximization)",
+          "responses": [
+            "you're right i'm not ready. please help me",
+            "i'll do whatever you say. daily practice runs. whatever.",
+            "i can't do this. i need to cancel.",
+            "why did they even choose me. this is going to be a disaster"
+          ],
+          "mood": "paralyzed",
+          "validationChange": -30,
+          "confidenceChange": -35,
+          "consequence": "Paralyzing fear - she may withdraw from opportunity entirely"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "phase": "FEEDBACK",
+      "npcMessage": {
+        "warm": "ok i have a draft. can you look at it? be honest",
+        "neutral": "i started working on slides. not sure if they're good",
+        "distant": "i guess i should start prepping. idk where to start"
+      },
+      "npcMood": "seeking-feedback",
+      "behavioralCues": {
+        "warm": "'be honest' = she trusts you AND wants real feedback. This is the honest feedback phase.",
+        "neutral": "'not sure if they're good' = fishing for reassurance, not feedback.",
+        "distant": "'idk where to start' = paralyzed. Fear won."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Let me see,",
+            "tone": "engaged",
+            "effects": {
+              "validation": 10,
+              "competence": 5
+            },
+            "delivery": "Shows willingness to engage."
+          },
+          {
+            "text": "Yeah send it,",
+            "tone": "ready",
+            "effects": {
+              "validation": 8
+            },
+            "delivery": "Ready to look."
+          },
+          {
+            "text": "Of course,",
+            "tone": "supportive",
+            "effects": {
+              "validation": 12,
+              "competence": 3
+            },
+            "delivery": "Affirms your support."
+          },
+          {
+            "text": "I'm sure it's great,",
+            "tone": "empty-hype",
+            "effects": {
+              "validation": 3,
+              "competence": -8,
+              "confidence": -5
+            },
+            "delivery": "Premature praise without seeing it."
+          },
+          {
+            "text": "Sure,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -3
+            },
+            "delivery": "Low engagement."
+          }
+        ],
+        "middle": [
+          {
+            "text": "your opening is strong. the middle section needs tightening",
+            "tone": "specific-honest",
+            "effects": {
+              "competence": 22,
+              "confidence": 15,
+              "validation": 12
+            },
+            "delivery": "Honest + specific. This is what she needs now."
+          },
+          {
+            "text": "the data section is solid. maybe simplify slide 4?",
+            "tone": "constructive",
+            "effects": {
+              "competence": 18,
+              "confidence": 12,
+              "validation": 10
+            },
+            "delivery": "Balances praise and improvement."
+          },
+          {
+            "text": "it's good! maybe add more visuals?",
+            "tone": "soft-feedback",
+            "effects": {
+              "competence": 10,
+              "confidence": 5,
+              "validation": 8
+            },
+            "delivery": "Gentle but vague."
+          },
+          {
+            "text": "this is amazing!",
+            "tone": "empty-hype-again",
+            "effects": {
+              "validation": 5,
+              "competence": -10,
+              "confidence": -8
+            },
+            "delivery": "No specifics. Not helpful."
+          },
+          {
+            "text": "looks fine",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8,
+              "competence": -12
+            },
+            "delivery": "Not engaged enough."
+          }
+        ],
+        "ending": [
+          {
+            "text": "this is going to land well",
+            "tone": "earned-confidence",
+            "effects": {
+              "confidence": 20,
+              "validation": 15,
+              "competence": 12
+            },
+            "delivery": "NOW confidence works. After honest feedback."
+          },
+          {
+            "text": "you're on the right track",
+            "tone": "encouraging",
+            "effects": {
+              "confidence": 15,
+              "competence": 10,
+              "validation": 8
+            },
+            "delivery": "Progress acknowledgment."
+          },
+          {
+            "text": "make those tweaks and you're set",
+            "tone": "actionable",
+            "effects": {
+              "competence": 12,
+              "confidence": 10
+            },
+            "delivery": "Clear next steps."
+          },
+          {
+            "text": "looks good to me",
+            "tone": "vague-approval",
+            "effects": {
+              "validation": 5,
+              "competence": -3
+            },
+            "delivery": "Not specific enough."
+          },
+          {
+            "text": "up to you",
+            "tone": "disengaged",
+            "effects": {
+              "validation": -10,
+              "competence": -8
+            },
+            "delivery": "Withdrawn support."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "YES okay that's super helpful. going to rework slide 4 tonight",
+        "neutral": "okay. i'll try to fix it",
+        "distant": "yeah. thanks for looking"
+      },
+      "postAnalysis": {
+        "ifWarm": "Honest feedback AFTER validating fear = she feels supported AND challenged. 'YES' = energized by real feedback. Universal truth: People don't want empty hype. They want honest belief paired with honest feedback.",
+        "ifNeutral": "'try to fix it' = she heard criticism but not the belief. Feedback without earned confidence = deflation. Universal truth: Criticism without context feels like doubt.",
+        "ifDistant": "You either gave empty hype (useless) or were too harsh (crushing). She's going through motions. Universal truth: Wrong-phase feedback—hype too early, harshness without validation—creates withdrawal."
+      }
+    },
+    {
+      "id": 3,
+      "phase": "CONFIDENCE",
+      "npcMessage": {
+        "warm": "slides are done. presentation is tomorrow. i'm ready. i think.",
+        "neutral": "it's tomorrow. i'm nervous but i think i'm prepared",
+        "distant": "tomorrow. wish me luck i guess"
+      },
+      "npcMood": "pre-performance",
+      "behavioralCues": {
+        "warm": "'i'm ready. i think.' = 95% there. That last 5% is where you come in. NOW hype works.",
+        "neutral": "'i think i'm prepared' = still uncertain. Needs final confidence boost.",
+        "distant": "'wish me luck i guess' = detached. She's just trying to survive it."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "You've got this,",
+            "tone": "now-appropriate-confidence",
+            "effects": {
+              "confidence": 25,
+              "validation": 15
+            },
+            "delivery": "NOW this phrase works. After validation + feedback."
+          },
+          {
+            "text": "You're so ready,",
+            "tone": "strong-belief",
+            "effects": {
+              "confidence": 22,
+              "competence": 12
+            },
+            "delivery": "Expresses complete belief."
+          },
+          {
+            "text": "Tomorrow's your day,",
+            "tone": "confident-framing",
+            "effects": {
+              "confidence": 20,
+              "validation": 10
+            },
+            "delivery": "Frames it as opportunity, not threat."
+          },
+          {
+            "text": "Just remember,",
+            "tone": "last-minute-advice",
+            "effects": {
+              "confidence": -5,
+              "validation": 3
+            },
+            "delivery": "Last-minute tips = creates doubt."
+          },
+          {
+            "text": "Good luck,",
+            "tone": "generic",
+            "effects": {
+              "validation": 5,
+              "confidence": -3
+            },
+            "delivery": "Generic well-wishing."
+          }
+        ],
+        "middle": [
+          {
+            "text": "they picked you for a reason",
+            "tone": "affirms-selection",
+            "effects": {
+              "confidence": 28,
+              "competence": 20,
+              "validation": 15
+            },
+            "delivery": "Reminds her why she's there."
+          },
+          {
+            "text": "you know this material inside out",
+            "tone": "affirms-preparation",
+            "effects": {
+              "confidence": 25,
+              "competence": 18
+            },
+            "delivery": "Grounds confidence in reality."
+          },
+          {
+            "text": "you're going to kill it",
+            "tone": "hype-earned",
+            "effects": {
+              "confidence": 22,
+              "validation": 12
+            },
+            "delivery": "Earned hype after journey."
+          },
+          {
+            "text": "you'll do great",
+            "tone": "standard-encouragement",
+            "effects": {
+              "confidence": 10,
+              "validation": 5
+            },
+            "delivery": "Standard but sincere."
+          },
+          {
+            "text": "don't overthink it",
+            "tone": "dismissive-again",
+            "effects": {
+              "confidence": -10,
+              "validation": -8
+            },
+            "delivery": "Creates doubt by naming it."
+          }
+        ],
+        "ending": [
+          {
+            "text": "and then tell me how it went",
+            "tone": "anticipates-success",
+            "effects": {
+              "confidence": 30,
+              "validation": 18
+            },
+            "delivery": "Assumes success. Powerful."
+          },
+          {
+            "text": "you earned this moment",
+            "tone": "honors-work",
+            "effects": {
+              "confidence": 28,
+              "competence": 20,
+              "validation": 15
+            },
+            "delivery": "Acknowledges the journey."
+          },
+          {
+            "text": "trust yourself",
+            "tone": "final-empowerment",
+            "effects": {
+              "confidence": 25,
+              "competence": 15
+            },
+            "delivery": "Centers her internal strength."
+          },
+          {
+            "text": "you'll be fine",
+            "tone": "adequate",
+            "effects": {
+              "confidence": 12,
+              "validation": 5
+            },
+            "delivery": "Adequate but not powerful."
+          },
+          {
+            "text": "let me know",
+            "tone": "minimal-investment",
+            "effects": {
+              "validation": -5,
+              "confidence": -3
+            },
+            "delivery": "Low emotional investment."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "okay. OKAY. i can do this. thank you. for all of it.",
+        "neutral": "thanks. i hope it goes okay",
+        "distant": "yeah. see you after"
+      },
+      "postAnalysis": {
+        "ifWarm": "'OKAY' in caps. She's pumped. The three-phase journey worked: validate fear, honest feedback, then confidence boost. 'thank you. for all of it.' = she felt the entire arc. Universal truth: The right words at the wrong time = wrong. Timing is everything.",
+        "ifNeutral": "'hope it goes okay' = she's going in uncertain. You gave encouragement but it didn't land fully. Universal truth: Confidence without the foundation of validation and honest feedback feels hollow.",
+        "ifDistant": "'see you after' = she's emotionally detached. She'll do it, but she's alone. Universal truth: When support comes at the wrong times or in the wrong forms, people stop feeling supported."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "I DID IT. they loved it. like genuinely loved it. i can't believe it",
+        "neutral": "it went okay. they seemed to like it",
+        "distant": "it's over. didn't bomb at least"
+      },
+      "npcMood": "post-presentation",
+      "behavioralCues": {
+        "warm": "All caps. Belief shock. 'can't believe it' = she didn't fully believe she could, but she did. Full confidence unlocked.",
+        "neutral": "'seemed to like it' = still minimizing her success. Confidence partially unlocked.",
+        "distant": "'didn't bomb' = lowest bar. She survived but didn't thrive."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "SARAH!!!",
+            "tone": "celebration",
+            "effects": {
+              "validation": 25,
+              "confidence": 20
+            },
+            "delivery": "Matches her energy fully."
+          },
+          {
+            "text": "I KNEW IT,",
+            "tone": "confident-celebration",
+            "effects": {
+              "validation": 22,
+              "confidence": 18
+            },
+            "delivery": "Affirms your belief was right."
+          },
+          {
+            "text": "That's amazing!",
+            "tone": "excited",
+            "effects": {
+              "validation": 18,
+              "confidence": 12
+            },
+            "delivery": "Strong positive response."
+          },
+          {
+            "text": "Nice!",
+            "tone": "understated",
+            "effects": {
+              "validation": 8,
+              "confidence": 5
+            },
+            "delivery": "Doesn't match her energy."
+          },
+          {
+            "text": "Cool,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5,
+              "confidence": -3
+            },
+            "delivery": "Underreacts to her success."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you earned every second of that",
+            "tone": "honors-work",
+            "effects": {
+              "validation": 28,
+              "competence": 25,
+              "confidence": 22
+            },
+            "delivery": "Attributes success to her work."
+          },
+          {
+            "text": "you did that all yourself",
+            "tone": "ultimate-empowerment",
+            "effects": {
+              "confidence": 30,
+              "competence": 28
+            },
+            "delivery": "Centers her agency completely."
+          },
+          {
+            "text": "told you you'd crush it",
+            "tone": "i-told-you-so-positive",
+            "effects": {
+              "validation": 15,
+              "confidence": 10
+            },
+            "delivery": "Slightly centers you but warm."
+          },
+          {
+            "text": "what'd they say?",
+            "tone": "curious",
+            "effects": {
+              "validation": 12,
+              "confidence": 5
+            },
+            "delivery": "Shows interest."
+          },
+          {
+            "text": "that's good",
+            "tone": "muted",
+            "effects": {
+              "validation": 3,
+              "confidence": -3
+            },
+            "delivery": "Muted response to big success."
+          }
+        ],
+        "ending": [
+          {
+            "text": "this is who you are now",
+            "tone": "identity-affirmation",
+            "effects": {
+              "confidence": 35,
+              "competence": 30,
+              "validation": 25
+            },
+            "delivery": "Affirms this is her new baseline."
+          },
+          {
+            "text": "executive presenter Sarah",
+            "tone": "new-identity",
+            "effects": {
+              "confidence": 32,
+              "competence": 28
+            },
+            "delivery": "Names her new status."
+          },
+          {
+            "text": "so proud of you",
+            "tone": "warmth",
+            "effects": {
+              "validation": 25,
+              "confidence": 18
+            },
+            "delivery": "Genuine pride."
+          },
+          {
+            "text": "congrats",
+            "tone": "standard",
+            "effects": {
+              "validation": 10,
+              "confidence": 5
+            },
+            "delivery": "Standard congratulations."
+          },
+          {
+            "text": "nice work",
+            "tone": "perfunctory",
+            "effects": {
+              "validation": 5,
+              "confidence": -3
+            },
+            "delivery": "Perfunctory acknowledgment."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "i actually feel like... i can do this? like for real? thank you for believing in me when i didn't",
+        "neutral": "thanks for the support",
+        "distant": "appreciate it"
+      },
+      "postAnalysis": {
+        "ifWarm": "Question marks = she's discovering a new version of herself. 'thank you for believing in me when i didn't' = the three phases worked. You validated fear, gave honest feedback, then boosted confidence AT THE RIGHT TIMES. Universal truth: Strategic encouragement isn't about what you say—it's about when.",
+        "ifNeutral": "'thanks for the support' = generic gratitude. She succeeded but the journey didn't transform her. Universal truth: Success without the right support along the way feels hollow.",
+        "ifDistant": "'appreciate it' = distant. She did it, but she did it alone. Your support came at wrong times or in wrong forms. Universal truth: Mistimed encouragement is noise, not signal."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "condition": "validation >= 75 && competence >= 75 && confidence >= 70",
+      "title": "Transformation",
+      "description": "Sarah discovered she's capable of more than she knew. Your strategic encouragement helped her through fear to confidence.",
+      "analysis": "You understood the phases: validate panic first, give honest feedback second, boost confidence third. The SAME words ('you'll be fine') fail in phase 1 but work in phase 3. You taught a universal truth about timing.",
+      "impact": "Sarah now trusts her capability. She'll approach future challenges differently.",
+      "nextSteps": "Sarah Ch4 unlocked"
+    },
+    "good": {
+      "condition": "validation >= 55 && competence >= 55 && confidence >= 50",
+      "title": "Prepared",
+      "description": "Sarah succeeded but without full transformation. She performed well but hasn't internalized her capability.",
+      "analysis": "You gave good support but timing was slightly off. Maybe hype too early, or feedback too harsh, or didn't fully validate fear. Close, but the phases weren't perfectly sequenced.",
+      "impact": "Sarah succeeded but growth is partial. Next challenge will still bring doubt.",
+      "nextSteps": "Sarah Ch4 unlocked"
+    },
+    "neutral": {
+      "condition": "validation >= 35 && competence >= 35 && confidence >= 30",
+      "title": "Survived",
+      "description": "Sarah got through it but didn't grow. She survived rather than thrived.",
+      "analysis": "Wrong-phase support. You gave confidence when she needed validation, or validation when she needed feedback. The words weren't wrong—the timing was.",
+      "impact": "Sarah will keep doubting herself despite external success.",
+      "nextSteps": "Limited progression"
+    },
+    "poor": {
+      "condition": "validation < 35 || competence < 35 || confidence < 30",
+      "title": "Diminished",
+      "description": "Sarah's confidence decreased despite the opportunity.",
+      "analysis": "Severely mistimed support—premature hype, harsh feedback without validation, or complete disengagement. You taught her either that her fear was wrong, or that she couldn't trust her work, or that she was alone.",
+      "impact": "Future opportunities will create more fear, not excitement.",
+      "nextSteps": "Repair path may be needed"
+    }
+  },
+  "postAnalysis": {
+    "skillLesson": "STRATEGIC ENCOURAGEMENT - Timing Matters As Much As Content",
+    "insight": "The three-phase mechanic: VALIDATE fear first (match panic), CHALLENGE second (honest feedback), ENCOURAGE third (confidence boost). The same words at different phases create opposite effects. 'You'll be fine' in phase 1 = dismissal. In phase 3 = empowerment.",
+    "universalTruth": "People need different things at different stages of fear. Your job isn't to have the right words—it's to have the right words at the right time. Timing transforms meaning.",
+    "application": "Next time someone's scared: don't skip to confidence. Match the fear FIRST. Only after they feel heard can they hear feedback. Only after feedback lands can confidence boost work."
+  }
+}

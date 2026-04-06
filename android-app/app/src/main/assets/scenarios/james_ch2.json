@@ -1,0 +1,224 @@
+{
+  "id": "james_ch2",
+  "chapter": 2,
+  "variant": "standard",
+  "parentCharacter": "james",
+  "title": "James - Chapter 2",
+  "subtitle": "hey man, you free friday?",
+  "description": "James reaches out again. Show up this time.",
+  "skillTested": "Being Dependable",
+  "context": "Thursday evening. James is testing if you'll actually follow through.",
+  "unlockConditions": {
+    "requiredCompletions": [{"scenarioId": "james", "minEnding": "good"}],
+    "timeGateDays": 2
+  },
+  "hiddenNeed": {
+    "type": "RELIABILITY",
+    "description": "James needs to know he can count on you. Actions over words."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 15,
+    "buildRate": 5,
+    "thresholds": {"impatient": 35, "typing": 65, "interrupt": 85, "disconnect": 100}
+  },
+  "npc": {
+    "name": "James Park",
+    "relationship": "Best friend since college",
+    "initialMood": "cautious",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Brief. Testing waters. Doesn't want to be let down again.",
+      "rhythm": "Short messages. Waiting to see.",
+      "vocabulary": "Guy talk. Minimal. Watching for commitment.",
+      "emotionalTells": "Question marks = genuine asking, not assuming."
+    },
+    "moodEmojis": {"cautious": "😐", "trusting": "😊", "disappointed": "😔", "valued": "💙"}
+  },
+  "metrics": {
+    "significance": {"label": "Significance", "value": 50, "icon": "⭐"},
+    "honesty": {"label": "Honesty", "value": 55, "icon": "💎"}
+  },
+  "conversationHistory": [
+    {"speaker": "james", "text": "hey man"},
+    {"speaker": "james", "text": "you free friday?"}
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "you free friday?",
+      "npcMood": "cautious",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Direct ask. No elaboration yet.",
+        "punctuation": "Question mark. Genuine asking.",
+        "timing": "Testing if last time was a fluke."
+      },
+      "pressureResponses": {"impatient": "nvm", "interrupt": "forget it"},
+      "segments": {
+        "opening": [
+          {"text": "Yeah,", "tone": "definite", "effects": {"significance": 12, "honesty": 10}, "pressureEffect": -15, "delivery": "Clear yes."},
+          {"text": "For you, yeah,", "tone": "prioritizing", "effects": {"significance": 15, "honesty": 12}, "pressureEffect": -18, "delivery": "Makes him priority."},
+          {"text": "What's up?", "tone": "open", "effects": {"significance": 8, "honesty": 7}, "pressureEffect": -10, "delivery": "Invites sharing."},
+          {"text": "Think so,", "tone": "uncertain", "effects": {"significance": 2, "honesty": 3}, "pressureEffect": 5, "delivery": "Hedges again."},
+          {"text": "Probably,", "tone": "repeat-mistake", "effects": {"significance": -12, "honesty": -10}, "pressureEffect": 15, "delivery": "Same word that hurt before."}
+        ],
+        "middle": [
+          {"text": "What did you have in mind?", "tone": "engaged", "effects": {"significance": 10, "honesty": 8}, "delivery": "Shows interest."},
+          {"text": "I'm in.", "tone": "committed", "effects": {"significance": 13, "honesty": 11}, "delivery": "No hesitation."},
+          {"text": "Let's do it.", "tone": "enthusiastic", "effects": {"significance": 11, "honesty": 9}, "delivery": "Active agreement."},
+          {"text": "Depends what for.", "tone": "conditional", "effects": {"significance": -5, "honesty": -6}, "delivery": "Makes it conditional."},
+          {"text": "Might be busy,", "tone": "deflecting", "effects": {"significance": -10, "honesty": -12}, "delivery": "Already backing out."}
+        ],
+        "ending": [
+          {"text": "I'm there.", "tone": "certain", "effects": {"significance": 14, "honesty": 12}, "delivery": "Simple commitment."},
+          {"text": "Count me in.", "tone": "affirming", "effects": {"significance": 12, "honesty": 10}, "delivery": "Clear inclusion."},
+          {"text": "What time?", "tone": "planning", "effects": {"significance": 10, "honesty": 9}, "delivery": "Gets specific."},
+          {"text": "Maybe.", "tone": "noncommittal", "effects": {"significance": -8, "honesty": -10}, "delivery": "Won't commit."},
+          {"text": "I'll let you know.", "tone": "avoiding", "effects": {"significance": -14, "honesty": -15}, "delivery": "Delays commitment."}
+        ],
+        "batemanOpening": [
+          {"text": "why? you never want to hang when i ask", "tone": "accusatory", "effects": {"significance": -15, "honesty": -18}, "pressureEffect": 16, "delivery": "Attacks instead of answering.", "batemanNote": "Accusation - reverses who's unreliable"},
+          {"text": "i have better plans but i guess i can cancel", "tone": "martyr", "effects": {"significance": -12, "honesty": -16}, "pressureEffect": 14, "delivery": "Creates false sacrifice.", "batemanNote": "Martyrdom - makes him feel bad for asking"}
+        ]
+      },
+      "npcResponses": {
+        "high": {
+          "significance_honesty": {"message": "cool. wanted to check out that new arcade bar", "mood": "warming", "effects": {"significance": 5}}
+        },
+        "medium": {
+          "significance": {"message": "maybe grab food or something", "mood": "cautious", "effects": {"significance": 2}}
+        },
+        "low": {
+          "default": {"message": "nvm don't worry about it", "mood": "disappointed", "effects": {"significance": -6}}
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": "cool. wanted to check out that new arcade bar",
+      "npcMood": "warming",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Shares the plan. Opening up.",
+        "punctuation": "Period. More comfortable.",
+        "timing": "Trusting you enough to say what he wants."
+      },
+      "pressureResponses": {"impatient": "or not", "interrupt": "whatever"},
+      "segments": {
+        "opening": [
+          {"text": "Hell yeah,", "tone": "enthusiastic", "effects": {"significance": 15, "honesty": 12}, "pressureEffect": -18, "delivery": "Matches energy."},
+          {"text": "That sounds awesome,", "tone": "excited", "effects": {"significance": 13, "honesty": 11}, "pressureEffect": -16, "delivery": "Shows genuine interest."},
+          {"text": "I'm down,", "tone": "agreeable", "effects": {"significance": 10, "honesty": 9}, "pressureEffect": -12, "delivery": "Simple agreement."},
+          {"text": "Sure,", "tone": "lukewarm", "effects": {"significance": 4, "honesty": 3}, "pressureEffect": -4, "delivery": "Minimal enthusiasm."},
+          {"text": "Eh, not really my thing,", "tone": "rejecting", "effects": {"significance": -12, "honesty": -10}, "pressureEffect": 12, "delivery": "Dismisses his interest."}
+        ],
+        "middle": [
+          {"text": "I've been wanting to try that place.", "tone": "shared-interest", "effects": {"significance": 14, "honesty": 12}, "delivery": "Shows you pay attention."},
+          {"text": "Let's make it happen.", "tone": "committed", "effects": {"significance": 12, "honesty": 10}, "delivery": "Takes ownership."},
+          {"text": "Sounds fun.", "tone": "positive", "effects": {"significance": 9, "honesty": 8}, "delivery": "Positive response."},
+          {"text": "If you want,", "tone": "passive", "effects": {"significance": -5, "honesty": -6}, "delivery": "Makes it his thing only."},
+          {"text": "Can we do something else instead?", "tone": "redirecting", "effects": {"significance": -10, "honesty": -12}, "delivery": "Centers your preference."}
+        ],
+        "ending": [
+          {"text": "Friday night?", "tone": "confirming", "effects": {"significance": 13, "honesty": 11}, "delivery": "Gets specific."},
+          {"text": "What time works?", "tone": "planning", "effects": {"significance": 11, "honesty": 10}, "delivery": "Makes it real."},
+          {"text": "I'm in.", "tone": "certain", "effects": {"significance": 10, "honesty": 9}, "delivery": "Clear commitment."},
+          {"text": "We'll see.", "tone": "hedging", "effects": {"significance": -8, "honesty": -10}, "delivery": "Won't fully commit."},
+          {"text": "Let's play it by ear.", "tone": "noncommittal", "effects": {"significance": -14, "honesty": -15}, "delivery": "Leaves it vague."}
+        ],
+        "batemanOpening": [
+          {"text": "why do you always pick places that cost money", "tone": "cheap", "effects": {"significance": -16, "honesty": -14}, "pressureEffect": 14, "delivery": "Makes him feel bad for wanting to hang.", "batemanNote": "Cheap - makes generosity uncomfortable"},
+          {"text": "okay but if sarah wants to hang that night i'm gonna bail", "tone": "deprioritizing", "effects": {"significance": -18, "honesty": -16}, "pressureEffect": 16, "delivery": "Pre-emptively puts him second.", "batemanNote": "Deprioritizing - makes him backup plan"}
+        ]
+      },
+      "npcResponses": {
+        "high": {
+          "significance_honesty": {"message": "sick. 8pm? i'll text you the address", "mood": "trusting", "effects": {"significance": 8, "honesty": 7}}
+        },
+        "medium": {
+          "significance": {"message": "cool. friday then", "mood": "cautiously-optimistic", "effects": {"significance": 4}}
+        },
+        "low": {
+          "default": {"message": "yeah nvm", "mood": "disappointed", "effects": {"significance": -7}}
+        }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": "sick. 8pm? i'll text you the address",
+      "npcMood": "trusting",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Planning happening. He believes you.",
+        "punctuation": "Question then statement. Making it real.",
+        "timing": "Taking initiative = trusts you'll show."
+      },
+      "pressureResponses": {"impatient": "k", "interrupt": "👍"},
+      "segments": {
+        "opening": [
+          {"text": "Perfect,", "tone": "confirming", "effects": {"significance": 14, "honesty": 12}, "pressureEffect": -16, "delivery": "Locks it in."},
+          {"text": "See you then,", "tone": "certain", "effects": {"significance": 12, "honesty": 11}, "pressureEffect": -14, "delivery": "Future commitment."},
+          {"text": "Sounds good,", "tone": "agreeable", "effects": {"significance": 10, "honesty": 9}, "pressureEffect": -12, "delivery": "Positive confirmation."},
+          {"text": "Yeah,", "tone": "minimal", "effects": {"significance": 5, "honesty": 4}, "pressureEffect": -5, "delivery": "Low effort."},
+          {"text": "Actually, can we do 9?", "tone": "changing-terms", "effects": {"significance": -8, "honesty": -10}, "pressureEffect": 10, "delivery": "Already adjusting his plan."}
+        ],
+        "middle": [
+          {"text": "Looking forward to it.", "tone": "enthusiastic", "effects": {"significance": 13, "honesty": 11}, "delivery": "Shows excitement."},
+          {"text": "It's been too long.", "tone": "acknowledging", "effects": {"significance": 11, "honesty": 10}, "delivery": "Acknowledges distance."},
+          {"text": "This'll be fun.", "tone": "positive", "effects": {"significance": 9, "honesty": 8}, "delivery": "Anticipates good time."},
+          {"text": "Cool.", "tone": "flat", "effects": {"significance": 3, "honesty": 2}, "delivery": "Minimal engagement."},
+          {"text": "Hope I don't have to work late,", "tone": "pre-excuse", "effects": {"significance": -12, "honesty": -14}, "delivery": "Already seeding excuse."}
+        ],
+        "ending": [
+          {"text": "I'll be there.", "tone": "committed", "effects": {"significance": 15, "honesty": 13}, "delivery": "Solid promise."},
+          {"text": "Can't wait man.", "tone": "warm", "effects": {"significance": 14, "honesty": 12}, "delivery": "Genuine warmth."},
+          {"text": "See you Friday 👊", "tone": "friendly", "effects": {"significance": 12, "honesty": 11}, "delivery": "Friendly close."},
+          {"text": "K.", "tone": "detached", "effects": {"significance": 2, "honesty": 2}, "delivery": "Disconnected."},
+          {"text": "If nothing else comes up.", "tone": "conditional", "effects": {"significance": -16, "honesty": -18}, "delivery": "Makes him backup plan."}
+        ],
+        "batemanOpening": [
+          {"text": "actually can we invite the guys? just us sounds boring", "tone": "invalidating", "effects": {"significance": -18, "honesty": -16}, "pressureEffect": 16, "delivery": "Invalidates one-on-one time.", "batemanNote": "Invalidating - makes his company insufficient"},
+          {"text": "bet you'll cancel last minute anyway lol", "tone": "pre-emptive-attack", "effects": {"significance": -16, "honesty": -20}, "pressureEffect": 18, "delivery": "Projects own unreliability.", "batemanNote": "Projection - accuses him of own behavior"}
+        ]
+      },
+      "npcResponses": {
+        "high": {
+          "significance_honesty": {"message": "appreciate you man. gonna be a good time 💙", "mood": "valued", "effects": {"significance": 10}}
+        },
+        "medium": {
+          "significance": {"message": "cool see you then", "mood": "trusting", "effects": {"significance": 5}}
+        },
+        "low": {
+          "default": {"message": "whatever", "mood": "over-it", "effects": {"significance": -6}}
+        }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {"significance": 85, "honesty": 80},
+      "title": "Dependable Friend",
+      "message": "James feels like he can count on you again. You showed up when it mattered.",
+      "unlocks": ["james_ch3"]
+    },
+    "good": {
+      "threshold": {"significance": 70, "honesty": 65},
+      "title": "Rebuilding Trust",
+      "message": "James is cautiously optimistic. You committed clearly.",
+      "unlocks": ["james_ch3"]
+    },
+    "poor": {
+      "threshold": {"significance": 50},
+      "title": "Still Uncertain",
+      "message": "James got a yes but not your full commitment. He's still testing.",
+      "unlocks": ["james_ch2_repair"]
+    },
+    "failed": {
+      "threshold": {},
+      "title": "Same Pattern",
+      "message": "You hedged again. James feels like an afterthought still.",
+      "unlocks": ["james_ch2_repair"]
+    }
+  }
+}

@@ -1,0 +1,1511 @@
+{
+  "id": "cameron_ch2",
+  "chapter": 2,
+  "variant": "standard",
+  "parentCharacter": "cameron",
+  "title": "Cameron - Chapter 2",
+  "subtitle": "ever feel like everyone wants something from you",
+  "description": "Late night vulnerability from someone who never lets their guard down",
+  "skillTested": "Normalizing someone's pain when their circumstances make it easy to dismiss",
+  "unlockConditions": {
+    "requiredScenarios": [
+      {
+        "scenarioId": "cameron",
+        "minimumEnding": "good"
+      },
+      {
+        "scenarioId": "james",
+        "minimumEnding": "any"
+      }
+    ],
+    "daysToWait": 3
+  },
+  "openingVariants": {
+    "best": [
+      {
+        "speaker": "cameron",
+        "text": "hey can i ask you something weird",
+        "mood": "vulnerable"
+      },
+      {
+        "speaker": "cameron",
+        "text": "ever feel like everyone wants something from you",
+        "mood": "guarded"
+      }
+    ],
+    "good": [
+      {
+        "speaker": "cameron",
+        "text": "ever feel like everyone wants something from you",
+        "mood": "guarded"
+      }
+    ]
+  },
+  "context": "2:47am on a Thursday. Cameron just texted you out of nowhere. The message has that raw, slightly drunk honesty of late-night thoughts that wouldn't come out in daylight. This is the most vulnerable you've ever seen them.",
+  "hiddenNeed": {
+    "type": "VALIDATION",
+    "description": "Cameron needs someone to take their loneliness seriously without making it about wealth or privilege. The pain is real even when the circumstances look enviable from the outside."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 25,
+    "buildRate": 4,
+    "thresholds": {
+      "impatient": 30,
+      "typing": 60,
+      "interrupt": 80,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Cameron Sinclair",
+    "relationship": "New Friend (Trust Fund Heir)",
+    "initialMood": "vulnerable",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Still lowercase but sentences are longer. The ironic distance is slipping. Drunk honesty breaking through.",
+      "rhythm": "Faster than usual. The words are tumbling out before second-guessing kicks in.",
+      "vocabulary": "Less polished. 'idk' and 'like' appear more. Guard is down.",
+      "emotionalTells": "Message length = vulnerability level. If they retreat, messages shrink to 'lol' and 'whatever.' If trust holds, they keep sharing."
+    },
+    "moodEmojis": {
+      "vulnerable": "😔",
+      "retreating": "😐",
+      "opening": "🙂",
+      "trusting": "😌"
+    }
+  },
+  "metrics": {
+    "interest": {
+      "label": "Interest",
+      "value": 45,
+      "icon": "✨"
+    },
+    "respect": {
+      "label": "Respect",
+      "value": 42,
+      "icon": "👑"
+    },
+    "trust": {
+      "label": "Trust",
+      "value": 32,
+      "icon": "🔐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "cameron",
+      "text": "hey can i ask you something weird"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "ever feel like everyone wants something from you",
+      "npcMood": "vulnerable",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "No capitalization. No punctuation. Raw.",
+        "punctuation": "Missing the question mark makes it feel more like a confession than a question.",
+        "messageLength": "Eight words. For Cameron, this is already opening up.",
+        "timing": "2:47am. They've been thinking about this for hours."
+      },
+      "pressureResponses": {
+        "impatient": "nvm",
+        "interrupt": "forget it"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah,",
+            "tone": "relating",
+            "effects": {
+              "interest": 3,
+              "respect": 2,
+              "trust": -12
+            },
+            "pressureEffect": -5,
+            "delivery": "False equivalence. Cameron's bullshit detector goes off instantly."
+          },
+          {
+            "text": "Sometimes,",
+            "tone": "normalizing",
+            "effects": {
+              "interest": 5,
+              "respect": 6,
+              "trust": 7
+            },
+            "pressureEffect": -12,
+            "delivery": "Takes the feeling seriously without claiming to fully relate."
+          },
+          {
+            "text": "What's going on?",
+            "tone": "concerned",
+            "effects": {
+              "interest": 6,
+              "respect": 5,
+              "trust": 6
+            },
+            "pressureEffect": -10,
+            "delivery": "Asks without assuming. Opens space."
+          },
+          {
+            "text": "That sounds lonely,",
+            "tone": "validating",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 8
+            },
+            "pressureEffect": -15,
+            "delivery": "Names the feeling underneath without mentioning privilege."
+          },
+          {
+            "text": "Poor little rich kid?",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "The exact thing Cameron fears hearing. Conversation over."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you're cameron sinclair. you have everything. how can you feel that way when people would kill for your life",
+            "tone": "privilege-dismissal",
+            "effects": {
+              "interest": -15,
+              "respect": -18,
+              "trust": -15
+            },
+            "pressureEffect": 20,
+            "delivery": "Weaponizes their privilege against their pain",
+            "batemanNote": "Invalidation through comparison - your problems don't count because of your circumstances",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond immediately with judgment"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Gaslighting", "Social Proof"]
+          },
+          {
+            "text": "honestly yeah. everyone's always trying to get something from me too. it's exhausting being someone people want to know",
+            "tone": "false-equivalence",
+            "effects": {
+              "interest": -12,
+              "respect": -10,
+              "trust": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Makes their unique pain about you",
+            "batemanNote": "Narcissistic hijacking - turns their vulnerable moment into your story",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond too quickly, making it about yourself"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Love Bombing", "One-Upping"]
+          },
+          {
+            "text": "lol is this about your trust fund? come on cameron you can't complain about people wanting things when you have literally everything",
+            "tone": "mockery",
+            "effects": {
+              "interest": -18,
+              "respect": -20,
+              "trust": -15
+            },
+            "pressureEffect": 22,
+            "delivery": "Mocks the vulnerability and references money directly",
+            "batemanNote": "Dismissive cruelty - laughs at pain while weaponizing privilege",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with mocking laughter"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Public Shaming", "Gaslighting"]
+          },
+          {
+            "text": "i mean yeah but that's what you signed up for right? the money comes with people wanting access. can't have it both ways",
+            "tone": "victim-blaming",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 19,
+            "delivery": "Blames them for a situation they were born into",
+            "batemanNote": "Victim blaming - suggests they chose this pain",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause to seem thoughtful, then blame"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Gaslighting", "False Binary"]
+          },
+          {
+            "text": "wait are you drunk texting me at 3am? this is kind of a lot cameron",
+            "tone": "deflection",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Deflects vulnerability by focusing on timing and state",
+            "batemanNote": "Deflection - makes the conversation about propriety instead of pain",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Wait before responding with judgment"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Tone Policing", "Dismissal"]
+          },
+          {
+            "text": "everyone feels that way sometimes cameron. it's not special to you. we all deal with people wanting things",
+            "tone": "minimizing",
+            "effects": {
+              "interest": -13,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 17,
+            "delivery": "Minimizes unique experience through false universalism",
+            "batemanNote": "Minimization - suggests everyone's pain is the same",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond quickly with platitude"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Gaslighting", "False Consensus"]
+          },
+          {
+            "text": "have you tried just not telling people who your family is? like maybe go by a different name or something",
+            "tone": "advice-giving",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Offers unsolicited solutions instead of listening",
+            "batemanNote": "Unwanted advice - solves instead of validates",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump to solutions immediately"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Mansplaining", "Dismissal"]
+          },
+          {
+            "text": "you literally have a safety net most people would die for and you're complaining about friendship? read the room",
+            "tone": "perspective-enforcement",
+            "effects": {
+              "interest": -16,
+              "respect": -18,
+              "trust": -15
+            },
+            "pressureEffect": 20,
+            "delivery": "Enforces perspective correction through shame",
+            "batemanNote": "Forced perspective - weaponizes privilege to invalidate feelings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with righteous indignation"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Social Proof", "Public Shaming"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "what makes you feel that way?",
+            "tone": "curious",
+            "effects": {
+              "interest": 6,
+              "respect": 5,
+              "trust": 7
+            },
+            "delivery": "Genuine curiosity. Wants to understand."
+          },
+          {
+            "text": "that must be exhausting",
+            "tone": "empathetic",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 8
+            },
+            "delivery": "Names the emotional toll."
+          },
+          {
+            "text": "I can imagine",
+            "tone": "relating",
+            "effects": {
+              "interest": 3,
+              "respect": 2,
+              "trust": -10
+            },
+            "delivery": "Sounds hollow. You can't actually imagine."
+          },
+          {
+            "text": "tell me more",
+            "tone": "inviting",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Opens space without assuming."
+          },
+          {
+            "text": "you have a lot though",
+            "tone": "privilege-reference",
+            "effects": {
+              "interest": -8,
+              "respect": -10,
+              "trust": -14
+            },
+            "delivery": "References wealth. The one thing you're not supposed to do."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "dismissive-coldness",
+            "effects": {
+              "interest": -15,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 18,
+            "delivery": "One letter after they opened up",
+            "batemanNote": "Devaluation after vulnerability - punish emotional risk",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait 30min, respond with single letter"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Intermittent Reinforcement", "Withdrawal"]
+          },
+          {
+            "text": "idk this seems like a you problem cameron. maybe work on being okay with who you are",
+            "tone": "therapeutic-gaslighting",
+            "effects": {
+              "interest": -14,
+              "respect": -15,
+              "trust": -14
+            },
+            "pressureEffect": 17,
+            "delivery": "Therapizes their pain into a personal failing",
+            "batemanNote": "Pseudo-therapy - reframes structural issue as personal flaw",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with faux wisdom"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Gaslighting", "Superiority"]
+          },
+          {
+            "text": "honestly? yeah everyone wants something. that's how relationships work. you give and take",
+            "tone": "cynical-reframing",
+            "effects": {
+              "interest": -12,
+              "respect": -13,
+              "trust": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Reframes transactional relationships as normal",
+            "batemanNote": "Cynical normalization - makes exploitation seem universal",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with worldly cynicism"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["False Consensus", "Gaslighting"]
+          },
+          {
+            "text": "maybe if you weren't so guarded people wouldn't feel like they have to want something. you kind of bring this on yourself",
+            "tone": "blame-shifting",
+            "effects": {
+              "interest": -16,
+              "respect": -17,
+              "trust": -15
+            },
+            "pressureEffect": 19,
+            "delivery": "Blames their self-protection for others' behavior",
+            "batemanNote": "Victim blaming - makes their armor the cause of attack",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with confident blame"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Gaslighting", "Dismissal"]
+          },
+          {
+            "text": "[reads but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "interest": -13,
+              "respect": -11,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Silence after vulnerability is abandonment",
+            "batemanNote": "Strategic abandonment - read and ignore their vulnerability",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, never respond"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Intermittent Reinforcement", "Withdrawal"]
+          },
+          {
+            "text": "this is pretty deep for 3am lol. maybe get some sleep and we can talk when you're sober",
+            "tone": "condescension",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Infantilizes their vulnerability as drunk rambling",
+            "batemanNote": "Condescension - treats serious emotion as impaired judgment",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before dismissing as drunk talk"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Tone Policing"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "I'm here to listen",
+            "tone": "supportive",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "No agenda. Just presence."
+          },
+          {
+            "text": "you're not alone in that",
+            "tone": "normalizing",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 7
+            },
+            "delivery": "Normalizes without false equivalence."
+          },
+          {
+            "text": "want to talk about it?",
+            "tone": "inviting",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 7
+            },
+            "delivery": "Opens the door. Their choice."
+          },
+          {
+            "text": "get some sleep",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -8,
+              "respect": -10,
+              "trust": -12
+            },
+            "delivery": "Shuts down the conversation."
+          },
+          {
+            "text": "that's real",
+            "tone": "validating",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Two words that say 'I believe you.'"
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "anyway i should sleep. big day tomorrow",
+            "tone": "subject-change",
+            "effects": {
+              "interest": -10,
+              "respect": -11,
+              "trust": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Abruptly changes subject after they opened up",
+            "batemanNote": "Topic abandonment - makes it about your schedule",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quickly pivot to your needs"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Narcissistic Pivot"]
+          },
+          {
+            "text": "you should talk to a therapist about this cameron. this is above my pay grade lol",
+            "tone": "deflection-humor",
+            "effects": {
+              "interest": -13,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Deflects with humor and professionalization",
+            "batemanNote": "Deflection via humor - makes their pain a clinical issue",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Brief pause before deflecting with joke"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Mockery"]
+          },
+          {
+            "text": "lol welcome to being human cameron. we all feel used sometimes. you're not special",
+            "tone": "minimizing-mockery",
+            "effects": {
+              "interest": -15,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Mocks while minimizing through false universalism",
+            "batemanNote": "Mockery + minimization - laughs while invalidating uniqueness",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with mocking laughter"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Dismissal", "False Consensus"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "yeah. like no one actually wants to know me. just what i can do for them",
+        "neutral": "idk maybe i'm just drunk",
+        "distant": "lol nvm. it's late"
+      },
+      "behavioralResponse": {
+        "warm": "Full sentence. Lowercase but longer. They're staying with the vulnerability.",
+        "neutral": "Retreating slightly. Offering an out. Testing if you'll let them.",
+        "distant": "Three words. Conversation over. The wall just went back up."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron shared something real: the loneliness of being seen as a resource. You didn't make it about privilege or offer false equivalence. You just took the pain seriously. Universal truth: Pain doesn't scale with bank accounts. Loneliness is loneliness. Taking someone's suffering seriously—regardless of their circumstances—is one of the rarest forms of respect.",
+        "ifNeutral": "Cameron gave you an out with 'maybe I'm drunk.' You neither pushed nor pulled. The moment stayed in limbo. Universal truth: When someone offers you an exit from vulnerability, whether you take it or stay with them determines if they'll risk opening up again. Neutral is safe, but safety isn't always connection.",
+        "ifDistant": "'lol nvm' is Cameron's armor snapping back into place. You said something that triggered the bullshit detector—maybe referenced their privilege, maybe made it about you, maybe dismissed the pain. Universal truth: People with resources face a unique invalidation—their pain gets dismissed because their circumstances look enviable. The fastest way to lose someone like Cameron is to make their feelings about their wealth."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single dismissive tactic",
+          "responses": [
+            "yeah idk",
+            "lol whatever",
+            "forget it",
+            "nvm"
+          ],
+          "mood": "retreating",
+          "interestChange": -3,
+          "respectChange": -2,
+          "trustChange": -4
+        },
+        "moderateDamage": {
+          "description": "Privilege reference or false equivalence",
+          "responses": [
+            "lol ok",
+            "sure",
+            "yeah you totally get it",
+            "right"
+          ],
+          "mood": "suspicious",
+          "interestChange": -8,
+          "respectChange": -10,
+          "trustChange": -12
+        },
+        "severeDamage": {
+          "description": "Direct mockery or wealth dismissal",
+          "responses": [
+            "lol",
+            "k",
+            "...",
+            "cool"
+          ],
+          "mood": "closed",
+          "interestChange": -15,
+          "respectChange": -18,
+          "trustChange": -15
+        },
+        "maximalDamage": {
+          "description": "Complete invalidation of pain",
+          "responses": [
+            "lol nvm. it's late.",
+            "[no response]",
+            "[typing... stops]"
+          ],
+          "mood": "done",
+          "interestChange": -20,
+          "respectChange": -22,
+          "trustChange": -18,
+          "consequence": "Conversation ends. Trust below 20 threshold."
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "sometimes i think about what it would be like if my last name was literally anything else. like would people actually care about me",
+        "neutral": "whatever. it's stupid",
+        "distant": "forget it"
+      },
+      "npcMood": "vulnerable",
+      "behavioralCues": {
+        "warm": "This is Cameron at their most open. Long message. Real question. They're trusting you with something deep.",
+        "neutral": "Shutting down. 'It's stupid' means they're embarrassed they brought it up.",
+        "distant": "Two words. Done. Trust hit the floor."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Of course they would,",
+            "tone": "reassuring",
+            "effects": {
+              "interest": 2,
+              "respect": 1,
+              "trust": -11
+            },
+            "delivery": "Empty reassurance. Cameron's bullshit detector fires."
+          },
+          {
+            "text": "That question tells me everything,",
+            "tone": "validating",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Takes the question seriously as a window into pain."
+          },
+          {
+            "text": "I care about you,",
+            "tone": "direct",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Simple statement. No qualifiers."
+          },
+          {
+            "text": "You're not your last name,",
+            "tone": "identity-affirming",
+            "effects": {
+              "interest": 7,
+              "respect": 6,
+              "trust": 7
+            },
+            "delivery": "Separates them from the family identity."
+          },
+          {
+            "text": "That's not stupid,",
+            "tone": "normalizing",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Counters their self-dismissal."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "cameron come on. you're smart, you're interesting, of course people would care. your family name doesn't define you",
+            "tone": "platitude-reassurance",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Generic reassurance that sounds like it's from a greeting card",
+            "batemanNote": "Empty reassurance - platitudes instead of real engagement",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond too quickly with prepared answers"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Love Bombing", "False Intimacy"]
+          },
+          {
+            "text": "honestly i never think about your last name. you're just cameron to me. the money stuff doesn't matter",
+            "tone": "false-colorblind",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 17,
+            "delivery": "Claims to not see the privilege (everyone sees it)",
+            "batemanNote": "Privilege colorblindness - claiming not to see what's obvious",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with virtue signaling"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Virtue Signaling", "False Intimacy"]
+          },
+          {
+            "text": "okay but like. you DO have the last name. and that comes with advantages you can't just pretend don't exist",
+            "tone": "privilege-lecture",
+            "effects": {
+              "interest": -16,
+              "respect": -18,
+              "trust": -15
+            },
+            "pressureEffect": 20,
+            "delivery": "Lectures them about privilege in a vulnerable moment",
+            "batemanNote": "Privilege lecture - weaponizes woke language to invalidate",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with political correctness"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Virtue Signaling", "Dismissal"]
+          },
+          {
+            "text": "this feels like a lot of self-pity cameron. like you're a victim of your own success",
+            "tone": "victim-shaming",
+            "effects": {
+              "interest": -17,
+              "respect": -19,
+              "trust": -15
+            },
+            "pressureEffect": 21,
+            "delivery": "Frames their pain as self-indulgent victimhood",
+            "batemanNote": "Victim shaming - reframes suffering as character flaw",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before delivering harsh judgment"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Gaslighting", "Dismissal"]
+          },
+          {
+            "text": "i mean probably not honestly. your money opens doors. that's just reality",
+            "tone": "brutal-honesty",
+            "effects": {
+              "interest": -14,
+              "respect": -15,
+              "trust": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Confirms their worst fear as 'honesty'",
+            "batemanNote": "Weaponized honesty - uses truth to hurt",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with harsh 'realism'"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Cruelty", "False Honesty"]
+          },
+          {
+            "text": "lol this is such a rich person problem. i can't believe you're actually asking this",
+            "tone": "mocking-dismissal",
+            "effects": {
+              "interest": -18,
+              "respect": -20,
+              "trust": -15
+            },
+            "pressureEffect": 22,
+            "delivery": "Mocks the question as absurd privilege",
+            "batemanNote": "Mockery - laughs at pain while invoking class",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with mocking laughter"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Public Shaming", "Dismissal"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "not knowing the answer to that",
+            "tone": "empathetic",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Names what makes the question painful."
+          },
+          {
+            "text": "must be hard",
+            "tone": "validating",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 7
+            },
+            "delivery": "Simple acknowledgment."
+          },
+          {
+            "text": "is probably terrifying",
+            "tone": "naming-emotion",
+            "effects": {
+              "interest": 8,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Names the fear underneath."
+          },
+          {
+            "text": "you'll never know for sure",
+            "tone": "harsh-truth",
+            "effects": {
+              "interest": -6,
+              "respect": -8,
+              "trust": -12
+            },
+            "delivery": "True but cruel. Not what they need."
+          },
+          {
+            "text": "doesn't define who you are",
+            "tone": "affirming",
+            "effects": {
+              "interest": 5,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Separates identity from circumstances."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "stop",
+            "tone": "one-word-shutdown",
+            "effects": {
+              "interest": -14,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 17,
+            "delivery": "One word after deep vulnerability",
+            "batemanNote": "Abrupt shutdown - command instead of engagement",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait, respond with command"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Dismissal", "Power Play"]
+          },
+          {
+            "text": "honestly cameron this is getting kind of heavy. i thought we were just friends",
+            "tone": "boundary-retreat",
+            "effects": {
+              "interest": -13,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 17,
+            "delivery": "Frames vulnerability as relationship violation",
+            "batemanNote": "False boundaries - uses 'friendship' to avoid depth",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before establishing false boundary"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Deflection"]
+          },
+          {
+            "text": "okay so change your name then? like legally? problem solved",
+            "tone": "reductive-solution",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Reduces complex pain to simple logistics",
+            "batemanNote": "Reductive solutions - treats identity crisis as admin task",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump to unhelpful solution"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Mansplaining", "Dismissal"]
+          },
+          {
+            "text": "[typing... stops typing]",
+            "tone": "visible-abandonment",
+            "effects": {
+              "interest": -15,
+              "respect": -13,
+              "trust": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Shows you started responding then gave up",
+            "batemanNote": "Visible abandonment - shows effort then withdraws",
+            "timing": {
+              "responseDelay": 2400,
+              "readReceipt": "read-immediately",
+              "description": "Start typing, stop, never send anything"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Intermittent Reinforcement", "Cruelty"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "I see you",
+            "tone": "affirming",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Three words. Exactly what they needed to hear."
+          },
+          {
+            "text": "for who you are",
+            "tone": "validating",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Separates them from the name."
+          },
+          {
+            "text": "that matters",
+            "tone": "affirming",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Validates the question's importance."
+          },
+          {
+            "text": "you should sleep",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -9,
+              "respect": -11,
+              "trust": -13
+            },
+            "delivery": "Shuts down after they opened up."
+          },
+          {
+            "text": "and I do",
+            "tone": "direct",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Simple. True. No qualification."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "anyway it's late. we should both get sleep",
+            "tone": "topic-abandonment",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Abandons conversation after depth",
+            "batemanNote": "Topic abandonment - uses time as excuse to flee",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quickly pivot away"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Deflection"]
+          },
+          {
+            "text": "you're overthinking this cameron. just be yourself lol",
+            "tone": "platitude-dismissal",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Dismisses with meaningless advice",
+            "batemanNote": "Empty platitude - treats existential question as simple",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with generic wisdom"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Condescension"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "thanks. i needed to hear that",
+        "neutral": "yeah. maybe",
+        "distant": "lol whatever"
+      },
+      "behavioralResponse": {
+        "warm": "Four words but they mean everything. They're softening. Trust is building.",
+        "neutral": "Noncommittal. Still testing if you meant it.",
+        "distant": "Three words. Wall back up. Conversation over."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron asked the question they're most afraid to know the answer to: would anyone care if I wasn't a Sinclair? You didn't give false reassurance. You saw them—not the name, not the money, the person underneath. Universal truth: The deepest validation isn't being told you're lovable. It's being seen as separate from the things that make you valuable to others.",
+        "ifNeutral": "Cameron tested whether you really meant what you said. Your response was okay but not convincing. They're still not sure. Universal truth: When someone asks 'would you care about me if X were different,' they're really asking 'do you see me beyond X?' Lukewarm answers confirm their fear that the answer is no.",
+        "ifDistant": "Cameron retreated behind 'lol whatever'—the armor snapping back into place. You either gave hollow reassurance, made it about privilege, or dismissed the question's importance. Universal truth: When someone asks a question that reveals their deepest fear, the worst thing you can do is treat it lightly. 'Lol whatever' means 'I shouldn't have trusted you with this.'"
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Weak platitudes",
+          "responses": [
+            "yeah maybe",
+            "idk",
+            "sure"
+          ],
+          "mood": "unconvinced",
+          "interestChange": -2,
+          "respectChange": -3,
+          "trustChange": -4
+        },
+        "moderateDamage": {
+          "description": "False reassurance or privilege reference",
+          "responses": [
+            "lol ok",
+            "if you say so",
+            "right"
+          ],
+          "mood": "retreating",
+          "interestChange": -10,
+          "respectChange": -12,
+          "trustChange": -13
+        },
+        "severeDamage": {
+          "description": "Dismissal or mockery",
+          "responses": [
+            "lol whatever",
+            "sure cameron",
+            "k"
+          ],
+          "mood": "closed",
+          "interestChange": -16,
+          "respectChange": -18,
+          "trustChange": -15
+        }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "anyway. thanks for not making this weird",
+        "neutral": "i should probably sleep",
+        "distant": "night"
+      },
+      "npcMood": "grateful",
+      "behavioralCues": {
+        "warm": "Cameron is thanking you for something specific: not making their vulnerability weird. That's high praise.",
+        "neutral": "Polite exit. No damage but no depth either.",
+        "distant": "One word. Trust is below 20. Conversation ending early."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Anytime,",
+            "tone": "casual-support",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Keeps it light. Doesn't make a big deal."
+          },
+          {
+            "text": "I mean it,",
+            "tone": "sincere",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 8
+            },
+            "delivery": "Doubles down on what you said."
+          },
+          {
+            "text": "Of course,",
+            "tone": "natural",
+            "effects": {
+              "interest": 5,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Like it's obvious. No big deal."
+          },
+          {
+            "text": "Glad I could help,",
+            "tone": "helper-mode",
+            "effects": {
+              "interest": 2,
+              "respect": 1,
+              "trust": -10
+            },
+            "delivery": "Makes it about your helpfulness. Slight savior complex."
+          },
+          {
+            "text": "You too,",
+            "tone": "matching",
+            "effects": {
+              "interest": 4,
+              "respect": 5,
+              "trust": 5
+            },
+            "delivery": "Mirrors their energy."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "no problem! that's what friends are for right? i'm always here if you need to talk about stuff like this",
+            "tone": "savior-positioning",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Positions yourself as their emotional support person",
+            "batemanNote": "Savior complex - makes yourself indispensable",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond eagerly, overpromising"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Love Bombing", "Manufactured Dependency"]
+          },
+          {
+            "text": "yeah it was getting pretty deep lol. glad you're feeling better",
+            "tone": "deflection-humor",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Deflects the depth with humor, assumes resolution",
+            "batemanNote": "Deflection - uses humor to minimize what happened",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with nervous laughter"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Assumption"]
+          },
+          {
+            "text": "honestly i was worried you were gonna say something crazy lol. i'm glad you trust me with this stuff",
+            "tone": "fishing-for-validation",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Makes their vulnerability about your trustworthiness",
+            "batemanNote": "Narcissistic pivot - centers your feelings about their trust",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond making it about you"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Narcissistic Supply", "Fishing"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "sleep well",
+            "tone": "caring",
+            "effects": {
+              "interest": 5,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Simple care."
+          },
+          {
+            "text": "you're good people",
+            "tone": "affirming",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Casual affirmation of character."
+          },
+          {
+            "text": "get some rest",
+            "tone": "gentle",
+            "effects": {
+              "interest": 4,
+              "respect": 5,
+              "trust": 5
+            },
+            "delivery": "Gentle close."
+          },
+          {
+            "text": "we should talk more",
+            "tone": "agenda",
+            "effects": {
+              "interest": -5,
+              "respect": -7,
+              "trust": -10
+            },
+            "delivery": "Sounds like you're trying to leverage the moment."
+          },
+          {
+            "text": "same",
+            "tone": "casual",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Keeps it light and mutual."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "seriously though you should talk to someone professional about this. i'm not qualified lol",
+            "tone": "responsibility-deflection",
+            "effects": {
+              "interest": -13,
+              "respect": -15,
+              "trust": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "After the moment, deflects responsibility",
+            "batemanNote": "Delayed deflection - retroactively distances from intimacy",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Wait then deflect responsibility"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Deflection", "Professionalization"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "night",
+            "tone": "casual",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 5
+            },
+            "delivery": "Simple. No weight."
+          },
+          {
+            "text": "💙",
+            "tone": "warmth",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Warmth without words."
+          },
+          {
+            "text": "talk soon",
+            "tone": "connection",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Implies continuity."
+          },
+          {
+            "text": "yeah",
+            "tone": "minimal",
+            "effects": {
+              "interest": 3,
+              "respect": 3,
+              "trust": 3
+            },
+            "delivery": "Bare minimum."
+          },
+          {
+            "text": "🙂",
+            "tone": "gentle",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 5
+            },
+            "delivery": "Gentle warmth."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "we should hang out soon! maybe coffee or something? would be good to talk more irl",
+            "tone": "agenda-advancement",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 14,
+            "delivery": "Uses vulnerable moment to push for meetup",
+            "batemanNote": "Opportunistic advancement - leverages intimacy for access",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump to advancing relationship"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Social Climbing", "Agenda"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "night. glad we talked",
+        "neutral": "night",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "Five words. They're grateful. This mattered to them.",
+        "neutral": "One word but not hostile. Neutral landing.",
+        "distant": "One letter. Trust is below threshold. Conversation dead."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron closed the conversation with gratitude: 'glad we talked.' For someone who never lets anyone in, that's huge. You saw their loneliness, took it seriously, and didn't make it about their privilege. Universal truth: The people who seem the most invulnerable often carry the deepest uncertainty about whether they're loved for who they are. Seeing that—and not using it—is rare.",
+        "ifNeutral": "The conversation ended neutrally. No damage, but no depth created either. Cameron is still calibrating whether you're different. Universal truth: Neutral conversations with guarded people maintain the status quo. They're not testing you anymore, but they're not trusting you either. The door isn't closed, but it's not open.",
+        "ifDistant": "Trust dropped below 20. Cameron ended the conversation early with a single letter. Something you said triggered the bullshit detector—whether it was privilege talk, false equivalence, or making their vulnerability about you. Universal truth: People like Cameron have finely tuned manipulation detectors because everyone wants something from them. One false note and the armor goes back up. You don't get a second chance in the same conversation."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Neutral close",
+          "responses": [
+            "night",
+            "yeah",
+            "later"
+          ],
+          "mood": "neutral",
+          "interestChange": 0,
+          "respectChange": 0,
+          "trustChange": 0
+        },
+        "moderateDamage": {
+          "description": "Slight agenda or deflection",
+          "responses": [
+            "sure",
+            "ok",
+            "maybe"
+          ],
+          "mood": "cautious",
+          "interestChange": -8,
+          "respectChange": -10,
+          "trustChange": -11
+        },
+        "severeDamage": {
+          "description": "Obvious agenda or deflection",
+          "responses": [
+            "k",
+            "lol",
+            "whatever"
+          ],
+          "mood": "retreating",
+          "interestChange": -14,
+          "respectChange": -16,
+          "trustChange": -15
+        }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "interest": 70,
+        "respect": 65,
+        "trust": 60
+      },
+      "mood": "trusting",
+      "npcLine": "thanks. i really needed someone to just... get it. without making it weird. you're different.",
+      "description": "Cameron trusted you with real vulnerability and you handled it perfectly. You saw their loneliness without dismissing it, weaponizing it, or making it about privilege. The friendship just got real."
+    },
+    "good": {
+      "threshold": {
+        "interest": 50,
+        "respect": 45,
+        "trust": 40
+      },
+      "mood": "grateful",
+      "npcLine": "night. glad we talked.",
+      "description": "You took Cameron's pain seriously. The conversation mattered. Trust is building, even if slowly."
+    },
+    "neutral": {
+      "threshold": {
+        "interest": 30,
+        "respect": 25,
+        "trust": 20
+      },
+      "mood": "guarded",
+      "npcLine": "yeah. night.",
+      "description": "The conversation stayed surface-level. Cameron is still calibrating whether you're genuine or just another person with an agenda."
+    },
+    "poor": {
+      "threshold": {
+        "interest": 0,
+        "respect": 0,
+        "trust": 0
+      },
+      "mood": "closed",
+      "npcLine": "lol nvm. it's late.",
+      "description": "Trust dropped below the threshold. Cameron retreated behind ironic distance. You referenced privilege, offered false equivalence, or dismissed the pain. The armor is back up."
+    }
+  },
+  "postAnalysis": {
+    "overall": "Cameron's chapter tested whether you could normalize pain that looks absurd from the outside. Rich people can be lonely. Privileged people can feel used. Pain doesn't scale with bank accounts. The hardest skill in empathy is taking someone's suffering seriously when their circumstances make it easy to dismiss. You either saw Cameron as a person or you saw them as a trust fund. That choice determined everything."
+  }
+}

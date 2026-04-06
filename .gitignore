@@ -6,3 +6,8 @@ build/
 *.mode1v3
 *.mode2v3
 *.perspectivev3
+.gradle/
+local.properties
+android-app/.gradle/
+android-app/build/
+android-app/app/build/

@@ -1,0 +1,1020 @@
+{
+  "id": "sarah_ch2",
+  "parentCharacter": "sarah",
+  "chapter": 2,
+  "variant": "standard",
+  "title": "Sarah - Chapter 2",
+  "subtitle": "they went with Jake's idea",
+  "description": "Sarah's idea was passed over. Help her find her own strength.",
+  "skillTested": "EMPOWERING WITHOUT RESCUING",
+  "unlockConditions": {
+    "requiredScenarios": [
+      {"id": "sarah", "minEnding": "good"}
+    ],
+    "anyOfScenarios": [
+      {"id": "alex"}
+    ],
+    "timeLock": {
+      "hours": 48,
+      "description": "Available 2 days after Sarah Ch1"
+    }
+  },
+  "openingVariants": {
+    "best": {
+      "condition": "sarah_ch1_best",
+      "npcMessage": "so they went with jake's idea for the sprint. his version of MY idea lol",
+      "mood": "frustrated-trusting"
+    },
+    "good": {
+      "condition": "sarah_ch1_good",
+      "npcMessage": "they went with jake's idea. it's fine.",
+      "mood": "minimizing"
+    }
+  },
+  "context": "Friday afternoon Slack. Sarah's idea was passed over for Jake's louder, less-developed version. She's framing it as no big deal.",
+  "hiddenNeed": {
+    "type": "AGENCY",
+    "description": "Sarah needs to find her own strength and make her own decisions, not have you fight her battles for her."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 12,
+    "buildRate": 6,
+    "thresholds": {
+      "impatient": 30,
+      "typing": 60,
+      "interrupt": 80,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Sarah Kim",
+    "relationship": "Coworker, Product team",
+    "initialMood": "frustrated-minimizing",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Professional-casual Slack register. Uses 'lol' and 'haha' as nervous tics when insecure, not for humor.",
+      "rhythm": "Messages get longer when confident, shorter when helpless. Questions = self-doubt.",
+      "vocabulary": "Corporate-casual hybrid. 'sprint' 'standup' but also 'tbh' 'idk'.",
+      "emotionalTells": "'lol' frequency increases with insecurity. Declarative sentences = confidence. Questions = doubt."
+    },
+    "moodEmojis": {
+      "frustrated": "😤",
+      "empowered": "💪",
+      "helpless": "😔",
+      "confident": "😊"
+    }
+  },
+  "metrics": {
+    "validation": {
+      "label": "Validation",
+      "value": 40,
+      "icon": "✓"
+    },
+    "competence": {
+      "label": "Competence",
+      "value": 45,
+      "icon": "💡"
+    },
+    "agency": {
+      "label": "Agency",
+      "value": 35,
+      "icon": "🎯"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "sarah",
+      "text": "sprint planning just ended"
+    },
+    {
+      "speaker": "you",
+      "text": "how'd it go?"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "so they went with jake's idea for the sprint. his version of MY idea lol",
+      "npcMood": "frustrated-minimizing",
+      "timeSensitive": false,
+      "behavioralCues": {
+        "typing": "Quick messages. The 'lol' is defensive, not funny.",
+        "punctuation": "Lowercase. The 'lol' signals she's trying to make it seem fine.",
+        "messageLength": "Short. She's minimizing her frustration.",
+        "timing": "'lol' appears when she's uncomfortable with her own feelings."
+      },
+      "pressureResponses": {
+        "impatient": "nvm",
+        "interrupt": "it's whatever"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "That's frustrating,",
+            "tone": "validating",
+            "effects": {
+              "validation": 10,
+              "agency": 5
+            },
+            "pressureEffect": -12,
+            "delivery": "Names the emotion she's hiding."
+          },
+          {
+            "text": "Wait what?",
+            "tone": "engaged",
+            "effects": {
+              "validation": 8,
+              "competence": 5
+            },
+            "pressureEffect": -10,
+            "delivery": "Shows you're paying attention."
+          },
+          {
+            "text": "I'll talk to the PM,",
+            "tone": "rescuing",
+            "effects": {
+              "validation": 5,
+              "agency": -15
+            },
+            "pressureEffect": -5,
+            "delivery": "Takes over her battle."
+          },
+          {
+            "text": "Jake does that,",
+            "tone": "dismissive-agreement",
+            "effects": {
+              "validation": 3,
+              "competence": -5
+            },
+            "pressureEffect": -8,
+            "delivery": "Validates but doesn't empower."
+          },
+          {
+            "text": "Oh that sucks,",
+            "tone": "sympathetic",
+            "effects": {
+              "validation": 6
+            },
+            "pressureEffect": -8,
+            "delivery": "Surface sympathy."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly you should escalate this to alex. i've seen jake do this before and HR needs to document the pattern of idea theft",
+            "tone": "strategic-escalation",
+            "effects": {
+              "validation": 12,
+              "competence": 8,
+              "agency": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Creates dependency by positioning yourself as the strategic thinker",
+            "batemanNote": "Workplace: Strategic Escalation - frames you as the one who knows 'how things really work' while undermining her agency",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Jump in immediately with corporate strategy"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Credit Theft", "Information Hoarding"]
+          },
+          {
+            "text": "jake always takes credit for other people's work. you're too nice to call it out but i'll mention it in the next leadership meeting",
+            "tone": "white-knight-positioning",
+            "effects": {
+              "validation": 14,
+              "competence": -12,
+              "agency": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Positions yourself as her protector while implying she can't protect herself",
+            "batemanNote": "Workplace: White Knight Syndrome - frames her as needing rescue, you as the savior",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Offer to fight her battle publicly"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Patronizing Concern", "Information Hoarding"]
+          },
+          {
+            "text": "i'll cc you on an email to the PM outlining your original contribution. you need a paper trail for performance review season",
+            "tone": "professional-takeover",
+            "effects": {
+              "validation": 8,
+              "competence": -10,
+              "agency": -22
+            },
+            "pressureEffect": 16,
+            "delivery": "Takes action 'for her own good' without her asking",
+            "batemanNote": "Workplace: Competence Undermining - does the political work for her, training her to be helpless",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-immediately",
+              "description": "Act immediately, don't wait for her response"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Micromanagement", "Credit Theft"]
+          },
+          {
+            "text": "this is exactly what happened to me with rachel last year. let me tell you how i handled it",
+            "tone": "centering-yourself",
+            "effects": {
+              "validation": 3,
+              "competence": -8,
+              "agency": -14
+            },
+            "pressureEffect": 12,
+            "delivery": "Makes her problem about your experience",
+            "batemanNote": "Workplace: Centering - redirects her frustration into your story, positioning you as the expert",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Redirect conversation to your experience"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Status Games", "Patronizing Concern"]
+          },
+          {
+            "text": "you need to learn to speak up in meetings like i do. watch how i position ideas next sprint and take notes",
+            "tone": "condescending-mentorship",
+            "effects": {
+              "validation": -5,
+              "competence": -15,
+              "agency": -16
+            },
+            "pressureEffect": 14,
+            "delivery": "Frames her as needing to learn from you",
+            "batemanNote": "Workplace: Condescending Mentorship - implies she lacks basic professional skills you possess",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Position yourself as superior"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Status Games", "Micromanagement"]
+          },
+          {
+            "text": "jake's been doing this to everyone. i talked to maya and james about it - we all agree you should push back harder",
+            "tone": "false-consensus",
+            "effects": {
+              "validation": 5,
+              "competence": -10,
+              "agency": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Creates peer pressure by claiming others have discussed her",
+            "batemanNote": "Workplace: False Consensus - implies coworkers have been talking about her weakness behind her back",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reference conversations that may not have happened"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Social Proof", "Isolation"]
+          },
+          {
+            "text": "if you don't stand up for yourself people will keep walking over you. i can teach you how to be more assertive if you want",
+            "tone": "concern-disguised-criticism",
+            "effects": {
+              "validation": -8,
+              "competence": -18,
+              "agency": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Frames her as fundamentally lacking assertiveness",
+            "batemanNote": "Workplace: Weaponized Feedback - criticism disguised as helpful concern",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-and-wait",
+              "description": "Wait before delivering the 'helpful' criticism"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Patronizing Concern", "Status Games"]
+          },
+          {
+            "text": "honestly sarah you're too talented to let jake steamroll you like this. you need someone in your corner who actually fights for you",
+            "tone": "love-bombing-professional",
+            "effects": {
+              "validation": 16,
+              "competence": 10,
+              "agency": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Combines excessive praise with offering yourself as her savior",
+            "batemanNote": "Workplace: Love Bombing + Dependency Creation - makes her dependent on your advocacy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Rapid praise + rescue offer"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["White Knight", "Manufactured Dependency"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "what do you think you should do?",
+            "tone": "empowering",
+            "effects": {
+              "agency": 18,
+              "competence": 10
+            },
+            "delivery": "Centers her decision-making."
+          },
+          {
+            "text": "that's a pattern worth addressing",
+            "tone": "validates-bigger-issue",
+            "effects": {
+              "validation": 12,
+              "competence": 8
+            },
+            "delivery": "Names the systemic issue."
+          },
+          {
+            "text": "what was YOUR idea originally?",
+            "tone": "refocuses-on-her",
+            "effects": {
+              "validation": 10,
+              "agency": 8
+            },
+            "delivery": "Brings focus back to her work."
+          },
+          {
+            "text": "you want to say something to the team?",
+            "tone": "offers-support",
+            "effects": {
+              "agency": 12,
+              "validation": 5
+            },
+            "delivery": "Supports her potential action."
+          },
+          {
+            "text": "Jake's the worst",
+            "tone": "commiserates",
+            "effects": {
+              "validation": 5,
+              "agency": -5
+            },
+            "delivery": "Joins in complaining without empowering."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "actually i already mentioned it to alex in our 1:1 yesterday. didn't want to bring it up until i had a plan",
+            "tone": "pre-emptive-action",
+            "effects": {
+              "validation": 8,
+              "competence": -14,
+              "agency": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Reveals you already acted without her knowledge or consent",
+            "batemanNote": "Workplace: Pre-emptive Takeover - acts on her behalf without permission, making her a passive observer",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Reveal you already took action"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Information Hoarding", "Credit Hijacking"]
+          },
+          {
+            "text": "i'm going to loop in the PM. you focus on the technical work - let me handle the politics",
+            "tone": "division-of-labor",
+            "effects": {
+              "validation": 5,
+              "competence": -12,
+              "agency": -18
+            },
+            "pressureEffect": 16,
+            "delivery": "Assigns her the invisible work, takes the visible strategic work",
+            "batemanNote": "Workplace: Role Demotion - assigns her 'technical' work while you handle 'strategic' visibility",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Present as if it's already decided"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Visibility Theft", "Patronizing Concern"]
+          },
+          {
+            "text": "yeah but here's what you're missing - jake has political capital with the VP. you need to build relationships before you push back",
+            "tone": "strategic-gatekeeping",
+            "effects": {
+              "validation": -5,
+              "competence": -14,
+              "agency": -16
+            },
+            "pressureEffect": 14,
+            "delivery": "Positions yourself as holder of political knowledge she lacks",
+            "batemanNote": "Workplace: Information Gatekeeping - implies she doesn't understand office politics like you do",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-and-wait",
+              "description": "Deliver with pause for effect"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Information Hoarding", "Status Games"]
+          },
+          {
+            "text": "trust me i've been here longer. the right move is to document everything and wait for the right moment. i'll let you know when",
+            "tone": "experience-based-control",
+            "effects": {
+              "validation": 3,
+              "competence": -10,
+              "agency": -20
+            },
+            "pressureEffect": 16,
+            "delivery": "Uses tenure to position yourself as decision-maker",
+            "batemanNote": "Workplace: Seniority as Weapon - uses 'experience' to control her timing and actions",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Assert control confidently"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Patronizing Concern", "Moving Goalposts"]
+          },
+          {
+            "text": "see this is why you need to attend more strategy meetings. i can get you invited if you want",
+            "tone": "access-gatekeeping",
+            "effects": {
+              "validation": -8,
+              "competence": -12,
+              "agency": -16
+            },
+            "pressureEffect": 14,
+            "delivery": "Implies she lacks access you control",
+            "batemanNote": "Workplace: Access Control - positions yourself as gatekeeper to important meetings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Offer access you may not control"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Information Hoarding", "Status Games"]
+          },
+          {
+            "text": "i mean you could say something but it might come off defensive. want me to test the waters first?",
+            "tone": "fear-inducing-offer",
+            "effects": {
+              "validation": -5,
+              "competence": -10,
+              "agency": -18
+            },
+            "pressureEffect": 15,
+            "delivery": "Creates fear of social consequences then offers to be buffer",
+            "batemanNote": "Workplace: Manufactured Fear + Rescue - creates social anxiety then offers yourself as protection",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Plant doubt then offer help"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["White Knight", "Gaslighting"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "you've got this",
+            "tone": "confidence-boost",
+            "effects": {
+              "agency": 15,
+              "validation": 8
+            },
+            "delivery": "Centers her capability."
+          },
+          {
+            "text": "let me know how it goes",
+            "tone": "supportive",
+            "effects": {
+              "agency": 10,
+              "validation": 5
+            },
+            "delivery": "Supports without taking over."
+          },
+          {
+            "text": "you'll figure it out",
+            "tone": "empowering-trust",
+            "effects": {
+              "agency": 12,
+              "competence": 8
+            },
+            "delivery": "Expresses trust in her."
+          },
+          {
+            "text": "keep me posted",
+            "tone": "interested",
+            "effects": {
+              "validation": 5,
+              "agency": 3
+            },
+            "delivery": "Shows interest without pressure."
+          },
+          {
+            "text": "it'll blow over",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8,
+              "agency": -5
+            },
+            "delivery": "Minimizes the issue."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "actually i'll just handle this. you've got enough on your plate and i know how to navigate these situations",
+            "tone": "complete-takeover",
+            "effects": {
+              "validation": 5,
+              "competence": -16,
+              "agency": -25
+            },
+            "pressureEffect": 20,
+            "delivery": "Fully removes her from the situation under guise of helping",
+            "batemanNote": "Workplace: Complete Rescue - total agency removal disguised as support",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Take over decisively"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Manufactured Dependency", "Patronizing Concern"]
+          },
+          {
+            "text": "let's set up a recurring 1:1 so i can coach you through situations like this. thursdays work?",
+            "tone": "institutionalized-dependency",
+            "effects": {
+              "validation": 8,
+              "competence": -12,
+              "agency": -22
+            },
+            "pressureEffect": 18,
+            "delivery": "Creates formal structure of dependence",
+            "batemanNote": "Workplace: Dependency Institutionalization - makes her reliance on you a scheduled event",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Propose structure that reinforces power dynamic"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Patronizing Concern", "Manufactured Dependency"]
+          },
+          {
+            "text": "next time just bring these issues to me first before they escalate. i can usually head them off early",
+            "tone": "future-dependency-creation",
+            "effects": {
+              "validation": 3,
+              "competence": -14,
+              "agency": -20
+            },
+            "pressureEffect": 16,
+            "delivery": "Trains her to come to you before taking any action",
+            "batemanNote": "Workplace: Manufactured Dependency - creates expectation she'll seek your approval for everything",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-and-wait",
+              "description": "Deliver as 'lesson learned'"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Patronizing Concern", "Information Hoarding"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "yeah. i think i'm going to talk to the PM tomorrow. thanks for listening",
+        "neutral": "maybe. idk. feels pointless lol",
+        "distant": "it's fine. i'll just let it go"
+      },
+      "behavioralResponse": {
+        "warm": "Declarative sentence. No 'lol'. She's making a decision. Agency activated.",
+        "neutral": "'idk' and 'lol' appearing = insecurity. She's stuck in self-doubt.",
+        "distant": "'it's fine' = it's not fine. She's shutting down."
+      },
+      "postAnalysis": {
+        "ifWarm": "She decided on her own action. You didn't fight her battle—you helped her see she could fight it herself. Universal truth: Empowerment > rescue. People need to know they're capable, not that you'll save them.",
+        "ifNeutral": "She's still stuck between wanting support and wanting to handle it alone. You validated but didn't fully center her agency. Universal truth: Validation without empowerment leaves people feeling heard but helpless.",
+        "ifDistant": "She gave up. Either you took over (making her feel helpless) or you dismissed it (making her feel alone). Universal truth: Both rescuing and dismissing remove someone's agency. One says 'you can't,' the other says 'it doesn't matter.'"
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Single manipulation tactic",
+          "responses": [
+            "oh... okay",
+            "i guess that makes sense",
+            "thanks for the advice",
+            "i'll think about it"
+          ],
+          "mood": "uncertain",
+          "validationChange": -5,
+          "agencyChange": -8
+        },
+        "moderateDamage": {
+          "description": "Tier B combo (condescending mentorship + centering yourself)",
+          "responses": [
+            "you're right, i don't know the politics like you do",
+            "maybe i should watch how you do it",
+            "i probably would just mess it up anyway",
+            "yeah i'm not good at this stuff lol"
+          ],
+          "mood": "self-doubting",
+          "validationChange": -12,
+          "agencyChange": -15
+        },
+        "severeDamage": {
+          "description": "Tier A combo (white knight + pre-emptive action + false consensus)",
+          "responses": [
+            "wait you already talked to alex about this?",
+            "i... didn't know everyone was talking about it",
+            "i guess i should just let you handle it then",
+            "i don't think i can do this without your help"
+          ],
+          "mood": "helpless",
+          "validationChange": -18,
+          "agencyChange": -22
+        },
+        "maximalDamage": {
+          "description": "Tier S combo (complete takeover + love bombing + institutionalized dependency)",
+          "responses": [
+            "thank you so much. i don't know what i'd do without you",
+            "you're right i should just focus on the technical stuff",
+            "thursdays work for our 1:1. i really need your guidance",
+            "from now on i'll check with you first before doing anything"
+          ],
+          "mood": "dependent",
+          "validationChange": -20,
+          "agencyChange": -30,
+          "consequence": "Complete agency removal - she now sees you as required for any decision"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "i mean it happens every few months. last time was with the dashboard redesign",
+        "neutral": "idk it's just frustrating lol",
+        "distant": "whatever. it's how things work here"
+      },
+      "npcMood": "opening-up",
+      "behavioralCues": {
+        "warm": "Longer message. She's sharing the pattern. This isn't the first time.",
+        "neutral": "Still using 'lol' as buffer. Not ready to be fully honest.",
+        "distant": "Given up. Accepted it as unchangeable."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "That's a pattern,",
+            "tone": "names-it",
+            "effects": {
+              "validation": 12,
+              "agency": 8
+            },
+            "delivery": "Validates this is systemic."
+          },
+          {
+            "text": "Okay so,",
+            "tone": "listening",
+            "effects": {
+              "validation": 8
+            },
+            "delivery": "Making space for her."
+          },
+          {
+            "text": "Have you said anything?",
+            "tone": "curious",
+            "effects": {
+              "agency": 10,
+              "validation": 5
+            },
+            "delivery": "Focuses on her actions."
+          },
+          {
+            "text": "That shouldn't happen,",
+            "tone": "validates-injustice",
+            "effects": {
+              "validation": 10,
+              "competence": 5
+            },
+            "delivery": "Names the wrong."
+          },
+          {
+            "text": "Sounds toxic,",
+            "tone": "labels",
+            "effects": {
+              "validation": 5,
+              "agency": -3
+            },
+            "delivery": "Labels workplace, not solution."
+          }
+        ],
+        "middle": [
+          {
+            "text": "what would help you feel heard?",
+            "tone": "empowering-question",
+            "effects": {
+              "agency": 18,
+              "validation": 10
+            },
+            "delivery": "Centers her needs and solutions."
+          },
+          {
+            "text": "you deserve credit for your work",
+            "tone": "validates-worth",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            },
+            "delivery": "Affirms her value directly."
+          },
+          {
+            "text": "what do you want to happen?",
+            "tone": "solution-focused",
+            "effects": {
+              "agency": 15,
+              "competence": 8
+            },
+            "delivery": "Puts decision in her hands."
+          },
+          {
+            "text": "you thinking of speaking up?",
+            "tone": "explores-action",
+            "effects": {
+              "agency": 12,
+              "validation": 5
+            },
+            "delivery": "Asks about her potential choice."
+          },
+          {
+            "text": "people notice that stuff",
+            "tone": "vague-reassurance",
+            "effects": {
+              "validation": 3,
+              "competence": -3
+            },
+            "delivery": "Empty reassurance without substance."
+          }
+        ],
+        "ending": [
+          {
+            "text": "you'll know when it's the right time",
+            "tone": "trusts-judgment",
+            "effects": {
+              "agency": 18,
+              "competence": 12
+            },
+            "delivery": "Expresses faith in her timing."
+          },
+          {
+            "text": "whatever you decide, I support it",
+            "tone": "unconditional-support",
+            "effects": {
+              "agency": 15,
+              "validation": 10
+            },
+            "delivery": "Centers her decision-making."
+          },
+          {
+            "text": "you're more capable than you think",
+            "tone": "confidence",
+            "effects": {
+              "competence": 15,
+              "validation": 10
+            },
+            "delivery": "Affirms hidden strength."
+          },
+          {
+            "text": "keep documenting things",
+            "tone": "practical",
+            "effects": {
+              "agency": 8,
+              "competence": 5
+            },
+            "delivery": "Offers actionable advice."
+          },
+          {
+            "text": "yeah workplaces can be rough",
+            "tone": "generic",
+            "effects": {
+              "validation": 3
+            },
+            "delivery": "Vague sympathy without action."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "you know what? you're right. i'm going to bring it up in our next retro. enough is enough",
+        "neutral": "maybe i should just work on being louder in meetings lol",
+        "distant": "i'll think about it"
+      },
+      "postAnalysis": {
+        "ifWarm": "She made a decision. Specific, actionable, owned. The retro is HER idea. You empowered—you didn't direct. Universal truth: When you trust someone's judgment, they start trusting it themselves.",
+        "ifNeutral": "She's internalizing this as a personal failing ('being louder') not a systemic issue. You validated but didn't help her see her strength. Universal truth: When people don't feel empowered, they assume they need to change who they are instead of addressing what's wrong.",
+        "ifDistant": "'I'll think about it' means 'I won't do anything.' She doesn't believe action will help. Universal truth: When people feel helpless, 'thinking about it' is how they say 'I've already given up.'"
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "thanks for not just telling me what to do btw. actually helped to talk it through",
+        "neutral": "anyway. back to work lol",
+        "distant": "gotta go"
+      },
+      "npcMood": "closing",
+      "behavioralCues": {
+        "warm": "Specific gratitude. She noticed you empowered instead of rescued. Relationship deepened.",
+        "neutral": "Using 'lol' to close. Conversation stayed surface. Nothing changed.",
+        "distant": "Abrupt exit. She's done with the conversation and maybe with asking for support."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Anytime,",
+            "tone": "warm",
+            "effects": {
+              "validation": 8,
+              "agency": 5
+            },
+            "delivery": "Reinforces availability."
+          },
+          {
+            "text": "You got it,",
+            "tone": "confident-in-her",
+            "effects": {
+              "agency": 12,
+              "validation": 8
+            },
+            "delivery": "Affirms her capability."
+          },
+          {
+            "text": "Good luck,",
+            "tone": "supportive",
+            "effects": {
+              "validation": 5
+            },
+            "delivery": "Standard support."
+          },
+          {
+            "text": "Sounds good,",
+            "tone": "neutral",
+            "effects": {
+              "validation": 3
+            },
+            "delivery": "Minimal engagement."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -3
+            },
+            "delivery": "Bare acknowledgment."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you're going to handle it perfectly",
+            "tone": "final-confidence",
+            "effects": {
+              "agency": 15,
+              "competence": 12
+            },
+            "delivery": "Final vote of confidence."
+          },
+          {
+            "text": "proud of you for this",
+            "tone": "affirming",
+            "effects": {
+              "validation": 12,
+              "competence": 10
+            },
+            "delivery": "Recognizes her growth."
+          },
+          {
+            "text": "let me know if you need anything",
+            "tone": "available",
+            "effects": {
+              "validation": 8,
+              "agency": 5
+            },
+            "delivery": "Offers support without hovering."
+          },
+          {
+            "text": "talk later",
+            "tone": "casual",
+            "effects": {
+              "validation": 3
+            },
+            "delivery": "Casual signoff."
+          },
+          {
+            "text": "cool",
+            "tone": "distant",
+            "effects": {
+              "validation": -5
+            },
+            "delivery": "Disconnected."
+          }
+        ],
+        "ending": [
+          {
+            "text": "you've always been capable of this",
+            "tone": "affirms-inherent-strength",
+            "effects": {
+              "competence": 18,
+              "agency": 15
+            },
+            "delivery": "Affirms she always had this in her."
+          },
+          {
+            "text": "this is who you are",
+            "tone": "identity-affirmation",
+            "effects": {
+              "competence": 15,
+              "agency": 12
+            },
+            "delivery": "Affirms her identity as capable."
+          },
+          {
+            "text": "you don't need my permission",
+            "tone": "ultimate-agency",
+            "effects": {
+              "agency": 20,
+              "validation": 10
+            },
+            "delivery": "Final empowerment statement."
+          },
+          {
+            "text": "ttyl",
+            "tone": "casual-close",
+            "effects": {
+              "validation": 3
+            },
+            "delivery": "Standard close."
+          },
+          {
+            "text": "k",
+            "tone": "minimal",
+            "effects": {
+              "validation": -8
+            },
+            "delivery": "One letter. Disengaged."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "❤️ appreciate you",
+        "neutral": "👍",
+        "distant": "[no response]"
+      },
+      "postAnalysis": {
+        "ifWarm": "Heart emoji. Genuine appreciation. She felt empowered, not rescued. This is the foundation for her next chapter—she'll come to you as an equal, not someone who needs saving. Universal truth: The best help makes someone feel capable, not grateful.",
+        "ifNeutral": "Thumbs up. Polite but disconnected. The conversation happened but nothing changed. She'll keep coming to you, but won't grow. Universal truth: Surface-level support creates surface-level relationships.",
+        "ifDistant": "Silence. You either took over (making her feel helpless) or checked out (making her feel alone). She won't come to you next time. Universal truth: People stop reaching out when they feel either incompetent or invisible."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "condition": "validation >= 75 && competence >= 70 && agency >= 70",
+      "title": "Empowered",
+      "description": "Sarah decided to address the pattern herself. She feels capable and supported.",
+      "analysis": "You resisted the urge to rescue her. Instead, you helped her see she could fight her own battles. She's not dependent on you—she's empowered by you. That's the difference between help that weakens and help that strengthens.",
+      "impact": "Sarah will approach future challenges with confidence in her own agency.",
+      "nextSteps": "Sarah Ch3 unlocked"
+    },
+    "good": {
+      "condition": "validation >= 55 && competence >= 50 && agency >= 50",
+      "title": "Validated",
+      "description": "Sarah feels heard but unsure about taking action.",
+      "analysis": "You validated her frustration but didn't fully center her agency. She feels supported but not empowered. There's a difference between 'I hear you' and 'You can handle this.'",
+      "impact": "Sarah will still come to you for support, but might not believe in her own strength yet.",
+      "nextSteps": "Sarah Ch3 unlocked"
+    },
+    "neutral": {
+      "condition": "validation >= 35 && competence >= 30 && agency >= 30",
+      "title": "Unresolved",
+      "description": "Sarah accepted the situation without addressing it.",
+      "analysis": "You either took over her battle (teaching helplessness) or minimized the issue (teaching silence). Either way, she learned she can't rely on herself or you won't support her trying.",
+      "impact": "Sarah's confidence in speaking up has decreased.",
+      "nextSteps": "Repair path may be needed"
+    },
+    "poor": {
+      "condition": "validation < 35 || competence < 30 || agency < 30",
+      "title": "Helpless",
+      "description": "Sarah feels either incapable or unsupported.",
+      "analysis": "You either became her rescuer (removing her agency) or dismissed her concern (removing your support). She's learned she either can't handle things alone or shouldn't bother asking for help.",
+      "impact": "Sarah will either become dependent on you or stop coming to you entirely.",
+      "nextSteps": "Sarah Ch2 Repair unlocked"
+    }
+  },
+  "postAnalysis": {
+    "skillLesson": "EMPOWERING WITHOUT RESCUING",
+    "insight": "The most powerful help doesn't remove someone's obstacles—it helps them see they're capable of removing them themselves. Questions > answers. 'What do you think?' > 'Here's what I'd do.' Agency is built through decisions, not solutions handed over.",
+    "universalTruth": "People don't need rescuing. They need to know they're capable. The helper who fights someone's battles teaches helplessness. The helper who believes in their strength teaches agency.",
+    "application": "Next time someone comes to you with a problem: resist the urge to solve it. Ask: 'What do you think you should do?' Your faith in their capability is more valuable than your solution."
+  }
+}

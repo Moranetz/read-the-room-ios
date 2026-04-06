@@ -1,0 +1,2034 @@
+{
+  "id": "interview",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "interview",
+  "title": "Ms. Chen",
+  "description": "Final round interview for your dream job",
+  "context": "You're interviewing for a senior role. The hiring manager is assessing culture fit and authenticity.",
+  "hiddenNeed": {
+    "type": "AUTHENTICITY/CONFIDENCE",
+    "description": "The interviewer wants to see authentic confidence, self-awareness, and genuine curiosity—not rehearsed perfection."
+  },
+  "npc": {
+    "name": "Ms. Chen",
+    "relationship": "Hiring Manager",
+    "initialMood": "neutral",
+    "voiceProfile": {
+      "age": 42,
+      "speech": "Professional but warm. Direct questions. Listens for what you DON'T say.",
+      "rhythm": "Pauses deliberately. Silence is data collection, not awkwardness.",
+      "vocabulary": "Corporate but human. 'Walk me through' not 'explain.' 'Tell me about a time' seeks stories, not bullet points.",
+      "emotionalTells": "Leans back when skeptical. Leans forward when engaged. Follows up on vague answers. Smiles at authenticity, not polish."
+    },
+    "moodEmojis": {
+      "neutral": "😐",
+      "skeptical": "🤨",
+      "engaged": "😊",
+      "impressed": "👍"
+    }
+  },
+  "metrics": {
+    "authenticity": {
+      "label": "Authenticity",
+      "value": 50,
+      "icon": "💎"
+    },
+    "confidence": {
+      "label": "Confidence",
+      "value": 50,
+      "icon": "⭐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "interviewer",
+      "text": "Thanks for coming in today. Tell me about yourself."
+    },
+    {
+      "speaker": "you",
+      "text": "I've been in the industry for 5 years, mostly focused on product development..."
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Walk me through why you left your last role.",
+      "npcMood": "neutral",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "physicalCues": "Leans back slightly. Pen poised. Watching.",
+        "eyeContact": "Steady. Assessing honesty.",
+        "tone": "Neutral. The question is a test—how you handle the 'why you left' reveals character."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly,",
+            "tone": "authentic",
+            "effects": {
+              "authenticity": 12,
+              "confidence": 8
+            },
+            "delivery": "Signals truth is coming."
+          },
+          {
+            "text": "The role wasn't aligned with my growth,",
+            "tone": "diplomatic",
+            "effects": {
+              "authenticity": 8,
+              "confidence": 10
+            },
+            "delivery": "Professional framing."
+          },
+          {
+            "text": "I wanted new challenges,",
+            "tone": "generic",
+            "effects": {
+              "authenticity": 3,
+              "confidence": 5
+            },
+            "delivery": "Rehearsed answer."
+          },
+          {
+            "text": "It was a difficult decision,",
+            "tone": "vague",
+            "effects": {
+              "authenticity": -5,
+              "confidence": 3
+            },
+            "delivery": "Dodging the question."
+          },
+          {
+            "text": "There were... organizational changes,",
+            "tone": "evasive",
+            "effects": {
+              "authenticity": -10,
+              "confidence": -5
+            },
+            "delivery": "Corporate speak = hiding something."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I realized I was playing it safe",
+            "tone": "self-aware",
+            "effects": {
+              "authenticity": 15,
+              "confidence": 12
+            },
+            "delivery": "Real vulnerability."
+          },
+          {
+            "text": "I'd plateaued",
+            "tone": "direct",
+            "effects": {
+              "authenticity": 10,
+              "confidence": 8
+            },
+            "delivery": "Honest self-assessment."
+          },
+          {
+            "text": "they couldn't offer the opportunities I needed",
+            "tone": "explaining",
+            "effects": {
+              "authenticity": 5,
+              "confidence": 5
+            },
+            "delivery": "Safe answer."
+          },
+          {
+            "text": "management didn't value innovation",
+            "tone": "blaming",
+            "effects": {
+              "authenticity": -8,
+              "confidence": -10
+            },
+            "delivery": "Blaming others = red flag."
+          },
+          {
+            "text": "it wasn't the right cultural fit",
+            "tone": "diplomatic-vague",
+            "effects": {
+              "authenticity": 3,
+              "confidence": 3
+            },
+            "delivery": "Meaningless corporate speak."
+          }
+        ],
+        "ending": [
+          {
+            "text": "That's when I found this role",
+            "tone": "forward-looking",
+            "effects": {
+              "confidence": 12,
+              "authenticity": 10
+            },
+            "delivery": "Connects past to future."
+          },
+          {
+            "text": "and knew I needed to bet on myself",
+            "tone": "confident",
+            "effects": {
+              "confidence": 15,
+              "authenticity": 12
+            },
+            "delivery": "Ownership of decision."
+          },
+          {
+            "text": "so I started looking",
+            "tone": "straightforward",
+            "effects": {
+              "authenticity": 5,
+              "confidence": 5
+            },
+            "delivery": "Factual."
+          },
+          {
+            "text": "and here I am",
+            "tone": "weak-close",
+            "effects": {
+              "confidence": -5
+            },
+            "delivery": "Trails off without conviction."
+          },
+          {
+            "text": "Does that answer your question?",
+            "tone": "seeking-validation",
+            "effects": {
+              "confidence": -8,
+              "authenticity": -5
+            },
+            "delivery": "Seeking approval = insecurity."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "i've studied your company obsessively. i'm basically already on the team mentally",
+            "tone": "over-identification",
+            "effects": {
+              "authenticity": -15,
+              "confidence": 16,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Over-Identification: boundary-crossing eagerness signals desperation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "False Confidence"
+            ]
+          },
+          {
+            "text": "my current company is basically falling apart without me",
+            "tone": "grandiosity",
+            "effects": {
+              "authenticity": -20,
+              "confidence": 14,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Grandiosity: inflating self-importance to impress",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "to be honest my last boss was terrible. that's why i left",
+            "tone": "blame-shifting",
+            "effects": {
+              "authenticity": -15,
+              "confidence": -10,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Blame Shifting: attacking former employer signals future behavior",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i already know everything about this role honestly",
+            "tone": "overconfidence",
+            "effects": {
+              "authenticity": -18,
+              "confidence": 10,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "batemanNote": "False Expertise: claiming mastery before understanding",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Arrogance"
+            ]
+          },
+          {
+            "text": "i've heard from people inside that you need someone like me",
+            "tone": "insider-claim",
+            "effects": {
+              "authenticity": -18,
+              "confidence": -5,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Insider Claims: name-dropping to create false authority",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "honestly you won't find anyone more qualified. i'd move fast",
+            "tone": "scarcity-self",
+            "effects": {
+              "authenticity": -14,
+              "confidence": 12,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Self-Scarcity: creating urgency around hiring you",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "in my last role i basically ran the entire department",
+            "tone": "credit-inflation",
+            "effects": {
+              "authenticity": -15,
+              "confidence": 8,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "batemanNote": "Credit Inflation: claiming others' work as your own",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "i don't really have weaknesses honestly. i've worked on them all",
+            "tone": "vulnerability-avoidance",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -8,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Vulnerability Avoidance: the classic interview lie that interviewers see through",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "False Confidence"
+            ]
+          },
+          {
+            "text": "what's the salary? i need to know that before we go further",
+            "tone": "premature-demands",
+            "effects": {
+              "authenticity": -16,
+              "confidence": -12,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Premature Demands: prioritizing compensation over fit signals wrong values",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Entitlement"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "yeah obviously",
+            "tone": "dismissive-confidence",
+            "effects": {
+              "authenticity": -18,
+              "confidence": -10,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Arrogant dismissal of interviewer's question",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Grandiosity"
+            ]
+          },
+          {
+            "text": "honestly this role seems a bit below my level",
+            "tone": "condescension",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -15,
+              "honesty": -17
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Condescension: insulting the role while interviewing for it",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Arrogance"
+            ]
+          },
+          {
+            "text": "[checks phone during interview]",
+            "tone": "disrespect",
+            "effects": {
+              "authenticity": -15,
+              "confidence": -12,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Physical disrespect signals they're not important enough for full attention",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Entitlement"
+            ]
+          },
+          {
+            "text": "my last company couldn't function without me. that's not arrogance, that's fact",
+            "tone": "humble-brag",
+            "effects": {
+              "authenticity": -17,
+              "confidence": -8,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Failed humble-brag that reveals narcissism",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Grandiosity"
+            ]
+          },
+          {
+            "text": "i've already spoken to your VP. she seemed very interested",
+            "tone": "authority-leveraging",
+            "effects": {
+              "authenticity": -18,
+              "confidence": -5,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Authority Leveraging: going above interviewer's head",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "every company that's passed on me regretted it",
+            "tone": "threat-framing",
+            "effects": {
+              "authenticity": -16,
+              "confidence": -10,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Implicit Threat: suggesting they'll regret not hiring you",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "i'm also talking to [competitor]. just being transparent",
+            "tone": "BATNA-weaponizing",
+            "effects": {
+              "authenticity": -15,
+              "confidence": 5,
+              "honesty": -13
+            },
+            "pressureEffect": 16,
+            "batemanNote": "BATNA Weapon: using competing offers as leverage prematurely",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "that's not what the job description said. are you changing the role?",
+            "tone": "challenge",
+            "effects": {
+              "authenticity": -16,
+              "confidence": -10,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Challenging interviewer's authority on their own role",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Entitlement"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "look, i think we got off on the wrong foot. let me try again",
+            "tone": "reset-attempt",
+            "effects": {
+              "authenticity": 5,
+              "confidence": 5,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Reset: attempting to recover after revealing red flags",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "[stands up and leaves mid-interview]",
+            "tone": "walk-out",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Walk-Out: the ultimate power play that always fails",
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Entitlement"
+            ]
+          },
+          {
+            "text": "you told the recruiter you wanted someone bold. was that not true?",
+            "tone": "challenge-consistency",
+            "effects": {
+              "authenticity": -13,
+              "confidence": -10,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Challenging their stated preferences",
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "over-identification": { "text": "That's... enthusiastic. Tell me more about your actual experience.", "mood": "guarded-skeptical", "note": "Boundary-crossing eagerness raises red flags. She pulls back to assess." },
+          "grandiosity": { "text": "Interesting. What specifically was your role on those projects?", "mood": "probing", "note": "Claims of indispensability get tested immediately." },
+          "blame-shifting": { "text": "I see. And what would your former manager say about you?", "mood": "noting-red-flag", "note": "Blaming former employer = she's now imagining you blaming her." },
+          "overconfidence": { "text": "Really? Walk me through the day-to-day then.", "mood": "testing", "note": "Claims of total knowledge get stress-tested." },
+          "insider-claim": { "text": "Who exactly did you speak with?", "mood": "suspicious", "note": "Name-dropping without names = immediately suspect." },
+          "scarcity-self": { "text": "We're talking to several strong candidates. But tell me more.", "mood": "correcting-power-dynamic", "note": "She reasserts that she has options too." },
+          "credit-inflation": { "text": "You ran the entire department? What was your title?", "mood": "fact-checking", "note": "Inflated claims get cross-referenced." },
+          "vulnerability-avoidance": { "text": "Everyone has areas for growth. What's yours?", "mood": "pressing", "note": "The non-answer IS the answer. She sees through it." },
+          "premature-demands": { "text": "We can discuss compensation later. Let's focus on fit first.", "mood": "professionally-annoyed", "note": "Wrong priorities signal wrong values." },
+          "dismissive-confidence": { "text": "...", "mood": "writing-notes-negative", "note": "Silence. She's documenting the red flag." },
+          "condescension": { "text": "This role reports to the VP. It's a senior position.", "mood": "offended-professional", "note": "Insulting the role you're interviewing for = instant disqualification." },
+          "disrespect": { "text": "I'll give you a moment to put that away.", "mood": "cold-professional", "note": "Phone during interview = interview is over mentally." },
+          "humble-brag": { "text": "That's quite a claim. Can you give me a specific example?", "mood": "skeptical", "note": "Failed humility detected. She wants receipts." },
+          "authority-leveraging": { "text": "I'm the hiring manager. The decision goes through me.", "mood": "territorial", "note": "Going over her head = you just made an enemy of your interviewer." },
+          "threat-framing": { "text": "We're confident in our process. Thanks for sharing that.", "mood": "shutting-down", "note": "Implied threats end interviews. She's decided no." },
+          "BATNA-weaponizing": { "text": "That's great. We encourage candidates to explore all their options.", "mood": "calling-bluff", "note": "She calls the bluff. Leverage attempt failed." },
+          "challenge": { "text": "The role evolves. That's the nature of startup work.", "mood": "testing-adaptability", "note": "Rigidity about job descriptions = bad culture fit." },
+          "reset-attempt": { "text": "Sure. Go ahead.", "mood": "giving-one-more-chance", "note": "She noticed the reset. The damage is partially done but she's fair." },
+          "walk-out": { "text": "[makes note, closes folder]", "mood": "interview-over", "note": "Resume flagged. No callback. Ever." },
+          "challenge-consistency": { "text": "We value bold AND professional. Those aren't mutually exclusive.", "mood": "correcting", "note": "She redefines the terms on her turf." }
+        }
+      },
+      "npcResponses": {
+        "warm": "I appreciate the honesty. That takes self-awareness.",
+        "neutral": "I see. And what are you looking for here?",
+        "distant": "Mm-hmm."
+      },
+      "behavioralResponse": {
+        "warm": "Leans forward. Nods. 'Appreciate' = values authenticity over polish.",
+        "neutral": "Neutral tone. Follow-up question = testing if you prepared or are genuine.",
+        "distant": "Non-committal acknowledgment. Pen down. Red flag detected."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Appreciation for honesty' means you didn't give a rehearsed answer. Self-awareness is more valuable than a perfect narrative in senior roles. Universal truth: Interviewers hire for two things at senior levels—competence and self-awareness. They assume competence from your resume. The interview tests self-awareness.",
+        "ifNeutral": "The follow-up question is testing whether you've thought about this role specifically or are just running from the last one. Be specific. Universal truth: 'Why did you leave?' and 'Why here?' must connect. If you left because of X, this role should solve for X. Disconnected answers suggest you haven't thought it through.",
+        "ifDistant": "That 'mm-hmm' is what interviewers give when they've already decided. You either blamed others, were vague, or sounded rehearsed. The interview is on life support. Universal truth: Blaming your last employer in an interview tells the interviewer how you'll talk about them when you leave. They're listening to future you."
+      },
+      "combinations": []
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "I appreciate the honesty. That takes self-awareness.",
+        "neutral": "I see. And what are you looking for here?",
+        "distant": "Tell me about a time you failed."
+      },
+      "npcMood": "neutral",
+      "behavioralCues": {
+        "warm": "First genuine smile. Pen moving—writing something positive.",
+        "neutral": "Still assessing. 'What are you looking for' = prove you researched us.",
+        "distant": "Tone shift. Harder question. Testing if you can handle adversity."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm/neutral path, reveals company context",
+        "reveal": "We've had people who looked great on paper but couldn't handle ambiguity. This role doesn't have a playbook—you'll be writing it.",
+        "newStakes": "They're not hiring a task executor—they're hiring someone who can build something from scratch",
+        "playerMapping": "Think about the last time you tried to impress someone with polish instead of truth. Did it work? Or did they see through it? Real confidence comes from knowing yourself, including your gaps."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly,",
+            "tone": "authentic",
+            "effects": {
+              "authenticity": 10,
+              "confidence": 8
+            },
+            "delivery": "Signals genuine answer."
+          },
+          {
+            "text": "I'm looking for,",
+            "tone": "thoughtful",
+            "effects": {
+              "authenticity": 8,
+              "confidence": 10
+            },
+            "delivery": "Considered response."
+          },
+          {
+            "text": "Well,",
+            "tone": "stalling",
+            "effects": {
+              "confidence": -5
+            },
+            "delivery": "Buying time = unprepared."
+          },
+          {
+            "text": "This role is perfect because,",
+            "tone": "eager",
+            "effects": {
+              "confidence": 5,
+              "authenticity": 3
+            },
+            "delivery": "Over-eager = desperate."
+          },
+          {
+            "text": "I've always wanted to,",
+            "tone": "generic",
+            "effects": {
+              "authenticity": 2
+            },
+            "delivery": "Generic career goals."
+          }
+        ],
+        "middle": [
+          {
+            "text": "a place where I can build, not just execute",
+            "tone": "specific",
+            "effects": {
+              "authenticity": 15,
+              "confidence": 12
+            },
+            "delivery": "Specific desire, shows research."
+          },
+          {
+            "text": "autonomy with impact",
+            "tone": "clear",
+            "effects": {
+              "confidence": 12,
+              "authenticity": 10
+            },
+            "delivery": "Clear values."
+          },
+          {
+            "text": "to work with smart people solving hard problems",
+            "tone": "authentic",
+            "effects": {
+              "authenticity": 12,
+              "confidence": 8
+            },
+            "delivery": "Values-driven."
+          },
+          {
+            "text": "career growth and learning opportunities",
+            "tone": "generic",
+            "effects": {
+              "authenticity": 3,
+              "confidence": 3
+            },
+            "delivery": "Could apply anywhere."
+          },
+          {
+            "text": "everything I saw in the job description",
+            "tone": "safe",
+            "effects": {
+              "authenticity": -5,
+              "confidence": 5
+            },
+            "delivery": "Parroting back = no original thought."
+          }
+        ],
+        "ending": [
+          {
+            "text": "That's what drew me to you specifically",
+            "tone": "direct",
+            "effects": {
+              "confidence": 12,
+              "authenticity": 10
+            },
+            "delivery": "Shows intentionality."
+          },
+          {
+            "text": "I researched your product roadmap—that's the work I want to do",
+            "tone": "prepared-authentic",
+            "effects": {
+              "authenticity": 15,
+              "confidence": 15
+            },
+            "delivery": "Research + genuine interest."
+          },
+          {
+            "text": "and I think I'd be a great fit",
+            "tone": "confident",
+            "effects": {
+              "confidence": 10,
+              "authenticity": 5
+            },
+            "delivery": "Confident but generic."
+          },
+          {
+            "text": "if that makes sense?",
+            "tone": "uncertain",
+            "effects": {
+              "confidence": -8
+            },
+            "delivery": "Undermines everything said."
+          },
+          {
+            "text": "What else would you like to know?",
+            "tone": "deflecting",
+            "effects": {
+              "confidence": -5,
+              "authenticity": -3
+            },
+            "delivery": "Deflects instead of landing the answer."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly i've done this exact role before. twice actually",
+            "tone": "overselling",
+            "effects": {
+              "authenticity": -15,
+              "confidence": 10
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Overselling: inflating experience to shortcut the evaluation process",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "i was actually referred by someone on your leadership team",
+            "tone": "name-dropping",
+            "effects": {
+              "authenticity": -18,
+              "confidence": 8
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Name-Dropping: leveraging unverified connections to create false credibility",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Social Proof"]
+          },
+          {
+            "text": "just so you know i have two other offers expiring this week",
+            "tone": "false-urgency",
+            "effects": {
+              "authenticity": -20,
+              "confidence": 12
+            },
+            "pressureEffect": 22,
+            "batemanNote": "False Urgency: manufacturing time pressure to rush the interviewer's evaluation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["FOMO", "Scarcity"]
+          },
+          {
+            "text": "what i'm really looking for is a team that can keep up with me",
+            "tone": "subtle-condescension",
+            "effects": {
+              "authenticity": -16,
+              "confidence": 6
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Subtle Condescension: implying you're above the team before you've even joined",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Arrogance"]
+          },
+          {
+            "text": "i led the project that saved my last company. literally saved it",
+            "tone": "credit-stealing",
+            "effects": {
+              "authenticity": -18,
+              "confidence": 10
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Credit Stealing: claiming sole ownership of team accomplishments",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "i know your industry inside and out. probably better than most people here",
+            "tone": "insider-superiority",
+            "effects": {
+              "authenticity": -17,
+              "confidence": 8
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Insider Superiority: claiming to know the company better than its own employees",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["False Expertise"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "my last company offered me a counteroffer to stay. six figures",
+            "tone": "value-inflation",
+            "effects": {
+              "authenticity": -18,
+              "confidence": 10
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Value Inflation: using fabricated counteroffers to inflate perceived worth",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Scarcity"]
+          },
+          {
+            "text": "i already mapped out what's wrong with your current approach",
+            "tone": "presumptuous-critique",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -5
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Presumptuous Critique: criticizing the company before understanding it",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Arrogance"]
+          },
+          {
+            "text": "your CEO mentioned the company needs a shakeup. i can be that",
+            "tone": "authority-name-drop",
+            "effects": {
+              "authenticity": -22,
+              "confidence": 5
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Authority Name-Drop: invoking the CEO to bypass the interviewer's authority",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Social Proof"]
+          },
+          {
+            "text": "i'm not really interested in entry-level questions. can we talk strategy?",
+            "tone": "dismissive-redirect",
+            "effects": {
+              "authenticity": -16,
+              "confidence": -8
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Dismissive Redirect: insulting the interview process to assert dominance",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Entitlement"]
+          },
+          {
+            "text": "at my level you don't really interview. you have conversations",
+            "tone": "entitlement",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -10
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Entitlement: reframing the interview to avoid being evaluated",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Arrogance", "Condescension"]
+          },
+          {
+            "text": "i'll be honest, i'm mostly here because a friend said the equity package is incredible",
+            "tone": "mercenary-honesty",
+            "effects": {
+              "authenticity": -15,
+              "confidence": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Mercenary Honesty: revealing purely financial motivation disguised as transparency",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Premature Demands"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "so when can i expect an offer? i'd like to wrap this up quickly",
+            "tone": "presumptuous-close",
+            "effects": {
+              "authenticity": -18,
+              "confidence": 8
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Presumptuous Close: assuming the job is already yours",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["False Urgency", "Entitlement"]
+          },
+          {
+            "text": "i don't mean to be forward but i've been told i'm the top candidate",
+            "tone": "insider-leak",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -5
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Insider Leak: claiming privileged knowledge about the hiring process",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Social Proof"]
+          },
+          {
+            "text": "anyway. what's the comp structure? let's talk real numbers",
+            "tone": "premature-negotiation",
+            "effects": {
+              "authenticity": -16,
+              "confidence": -8
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Premature Negotiation: jumping to compensation before earning the offer",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Premature Demands"]
+          }
+        ],
+        "batemanResponses": {
+          "overselling": { "text": "Twice? Walk me through the scope of those roles. Specifically.", "mood": "fact-checking", "note": "She's pulling the thread. Inflated claims unravel under specifics." },
+          "name-dropping": { "text": "Who on the leadership team? I'll follow up with them.", "mood": "verifying", "note": "She will actually check. The bluff is about to be called." },
+          "false-urgency": { "text": "We have our own timeline. If that doesn't work for you, I understand.", "mood": "calling-bluff", "note": "She refuses to be rushed. The power dynamic just flipped." },
+          "subtle-condescension": { "text": "This team has shipped three products this year. They keep up fine.", "mood": "defensive-of-team", "note": "Insulting her team is insulting her. She's now protecting them from you." },
+          "credit-stealing": { "text": "Saved the company. That's a big claim. Who else was on that project?", "mood": "probing", "note": "She knows no one saves a company alone. She's looking for the real story." },
+          "insider-superiority": { "text": "Better than most people here? That's interesting. Go on.", "mood": "giving-rope", "note": "She's letting you hang yourself. The more you talk, the worse it gets." },
+          "value-inflation": { "text": "We don't match counteroffers. We hire people who want to be here.", "mood": "principled-rejection", "note": "Counteroffer talk signals you're a flight risk. She just filed that away." },
+          "presumptuous-critique": { "text": "You've mapped out our problems from the outside. That's... confident.", "mood": "skeptical-amused", "note": "Critiquing a company you don't work at signals poor judgment, not insight." },
+          "authority-name-drop": { "text": "I'll check with her. The hiring decision is mine, though.", "mood": "territorial", "note": "Going over her head again. She's now actively looking for reasons to say no." },
+          "dismissive-redirect": { "text": "These questions are how we assess fit. They're not optional.", "mood": "firm-correction", "note": "Dismissing her process is dismissing her. The interview just got colder." },
+          "entitlement": { "text": "This is an interview. We evaluate all candidates equally.", "mood": "cold-professional", "note": "Entitlement detected. She's mentally adding 'difficult to manage' to her notes." },
+          "mercenary-honesty": { "text": "I see. And beyond compensation, what interests you about the work?", "mood": "testing-recovery", "note": "She gave you one chance to recover. The equity comment is in her notes already." },
+          "presumptuous-close": { "text": "We'll follow our process. There are more steps.", "mood": "shutting-down-presumption", "note": "Assuming the offer is yours tells her you don't respect the process." },
+          "insider-leak": { "text": "No one on our team would share that. Who told you?", "mood": "suspicious-sharp", "note": "She knows it's a lie. Now she's questioning your integrity entirely." },
+          "premature-negotiation": { "text": "Compensation discussions happen after we've made a decision. Let's continue.", "mood": "professionally-annoyed", "note": "Wrong phase. Wrong priorities. She's documenting 'transactional mindset.'" }
+        }
+      },
+      "npcResponses": {
+        "warm": "That aligns well. This role is very much about building from scratch.",
+        "neutral": "Interesting. Why here versus other companies?",
+        "distant": "Okay."
+      },
+      "behavioralResponse": {
+        "warm": "'Aligns well' = you said something that resonated. Now testing depth.",
+        "neutral": "Still probing. Wants to know if you're serious or shopping.",
+        "distant": "One word. Lost interest."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Building from scratch' is the key phrase. They just told you what the role actually is. Listen carefully—they're giving you the real job description now.",
+        "ifNeutral": "The 'why here' question is testing if you did research or are mass-applying. Be specific about THIS company, not generic career goals.",
+        "ifDistant": "'Okay' is the sound of an interviewer who's mentally moved on. The rest is courtesy. You were too generic, too eager, or too rehearsed."
+      },
+      "combinations": []
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "That aligns well. Walk me through how you'd approach the first 90 days.",
+        "neutral": "Tell me about a time you had to make a decision without enough information.",
+        "distant": "Do you have any questions for me?"
+      },
+      "npcMood": "neutral",
+      "behavioralCues": {
+        "warm": "Leaning forward now. Testing strategic thinking.",
+        "neutral": "Standard behavioral question. Answer reveals adaptability.",
+        "distant": "Early 'your questions' = ending early. Bad sign."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "First, I'd listen,",
+            "tone": "humble",
+            "effects": {
+              "authenticity": 12,
+              "confidence": 10
+            },
+            "delivery": "Leads with learning."
+          },
+          {
+            "text": "I'd want to understand,",
+            "tone": "curious",
+            "effects": {
+              "authenticity": 10,
+              "confidence": 8
+            },
+            "delivery": "Curiosity first."
+          },
+          {
+            "text": "I'd hit the ground running,",
+            "tone": "eager",
+            "effects": {
+              "confidence": 5,
+              "authenticity": -5
+            },
+            "delivery": "Overconfident = red flag."
+          },
+          {
+            "text": "It depends on what you need,",
+            "tone": "vague",
+            "effects": {
+              "confidence": -5,
+              "authenticity": 3
+            },
+            "delivery": "Avoiding commitment."
+          },
+          {
+            "text": "I'd need more context to answer that,",
+            "tone": "deflecting",
+            "effects": {
+              "confidence": -8,
+              "authenticity": -5
+            },
+            "delivery": "Deflecting = unprepared."
+          }
+        ],
+        "middle": [
+          {
+            "text": "spend 30 days learning the system and the people",
+            "tone": "strategic",
+            "effects": {
+              "confidence": 15,
+              "authenticity": 12
+            },
+            "delivery": "Specific timeline, shows thought."
+          },
+          {
+            "text": "identify quick wins while building trust",
+            "tone": "balanced",
+            "effects": {
+              "confidence": 12,
+              "authenticity": 10
+            },
+            "delivery": "Balance of action and relationship."
+          },
+          {
+            "text": "ask questions and observe patterns",
+            "tone": "thoughtful",
+            "effects": {
+              "authenticity": 10,
+              "confidence": 8
+            },
+            "delivery": "Learning orientation."
+          },
+          {
+            "text": "I'd implement best practices from my last role",
+            "tone": "overconfident",
+            "effects": {
+              "confidence": -8,
+              "authenticity": -10
+            },
+            "delivery": "Arrogance = doesn't listen."
+          },
+          {
+            "text": "whatever the team needs",
+            "tone": "passive",
+            "effects": {
+              "confidence": -10,
+              "authenticity": -5
+            },
+            "delivery": "No vision = weak."
+          }
+        ],
+        "ending": [
+          {
+            "text": "Then by day 60, start proposing changes with data",
+            "tone": "strategic",
+            "effects": {
+              "confidence": 15,
+              "authenticity": 12
+            },
+            "delivery": "Earns credibility before changing things."
+          },
+          {
+            "text": "because I don't know what I don't know yet",
+            "tone": "self-aware",
+            "effects": {
+              "authenticity": 15,
+              "confidence": 10
+            },
+            "delivery": "Intellectual humility."
+          },
+          {
+            "text": "and deliver results",
+            "tone": "generic",
+            "effects": {
+              "confidence": 5
+            },
+            "delivery": "Vague ending."
+          },
+          {
+            "text": "Does that make sense?",
+            "tone": "uncertain",
+            "effects": {
+              "confidence": -8
+            },
+            "delivery": "Seeking validation."
+          },
+          {
+            "text": "What would you want to see?",
+            "tone": "deflecting",
+            "effects": {
+              "confidence": -10,
+              "authenticity": -5
+            },
+            "delivery": "Puts question back on them."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly i already know how i'd restructure this team",
+            "tone": "presumptuous-authority",
+            "effects": {
+              "authenticity": -22,
+              "confidence": 8
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Presumptuous Authority: claiming to know the answer before understanding the question",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Arrogance", "False Expertise"]
+          },
+          {
+            "text": "i've seen companies like yours before. i know exactly what you need",
+            "tone": "patronizing-expertise",
+            "effects": {
+              "authenticity": -20,
+              "confidence": 6
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Patronizing Expertise: reducing their unique challenges to something you've 'already solved'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Condescension"]
+          },
+          {
+            "text": "no offense but this is a pretty standard question. the answer is obvious",
+            "tone": "question-dismissal",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -10
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Question Dismissal: insulting the interviewer's question to assert intellectual dominance",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Arrogance", "Condescension"]
+          },
+          {
+            "text": "i actually consulted for a competitor on this exact problem",
+            "tone": "competitor-leverage",
+            "effects": {
+              "authenticity": -20,
+              "confidence": 5
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Competitor Leverage: dropping competitor names to create anxiety and FOMO",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["FOMO", "Social Proof"]
+          },
+          {
+            "text": "can i be real with you? your current strategy has some serious gaps",
+            "tone": "unsolicited-critique",
+            "effects": {
+              "authenticity": -18,
+              "confidence": -5
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Unsolicited Critique: attacking their strategy to position yourself as the savior",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "i wouldn't normally share this but i have insider knowledge about your market",
+            "tone": "false-insider",
+            "effects": {
+              "authenticity": -22,
+              "confidence": 3
+            },
+            "pressureEffect": 20,
+            "batemanNote": "False Insider: claiming privileged market knowledge to seem indispensable",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Social Proof", "Scarcity"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "look, i'd basically skip the learning phase. i don't need 90 days",
+            "tone": "arrogant-shortcut",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -8
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Arrogant Shortcut: claiming to not need onboarding signals inability to listen",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Arrogance"]
+          },
+          {
+            "text": "i'd fire the underperformers in week one. that's how you fix culture",
+            "tone": "aggressive-leadership",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -15
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Aggressive Leadership: threatening to fire people you haven't met signals toxic management",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Entitlement", "Condescension"]
+          },
+          {
+            "text": "is this really the level of question you ask senior candidates?",
+            "tone": "interviewer-challenge",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -12
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Interviewer Challenge: directly questioning Ms. Chen's competence as an interviewer",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Condescension", "Entitlement"]
+          },
+          {
+            "text": "your team's Glassdoor reviews suggest some issues. i could fix that",
+            "tone": "leverage-dirt",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -8
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Leveraging Dirt: using external reviews as ammunition to create insecurity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "i'd need direct access to your CEO. i don't do middle management",
+            "tone": "hierarchy-bypass",
+            "effects": {
+              "authenticity": -24,
+              "confidence": -10
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Hierarchy Bypass: demanding access above the interviewer's level—insulting Ms. Chen directly",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Entitlement", "Authority Leveraging"]
+          },
+          {
+            "text": "the real question is whether this company is ready for someone like me",
+            "tone": "reverse-interview",
+            "effects": {
+              "authenticity": -20,
+              "confidence": 5
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Reverse Interview: flipping the dynamic to put the company on trial",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Arrogance", "Grandiosity"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "but honestly? this role might be too small for what i bring to the table",
+            "tone": "role-beneath-me",
+            "effects": {
+              "authenticity": -24,
+              "confidence": -15
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Role Beneath Me: insulting the position you're interviewing for—the ultimate self-sabotage",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Condescension", "Arrogance"]
+          },
+          {
+            "text": "i have a call with your competitor at 3. should we speed this up?",
+            "tone": "competitor-pressure",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -10
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Competitor Pressure: weaponizing a competing interview to rush the process",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["FOMO", "False Urgency"]
+          },
+          {
+            "text": "anyway i think we both know i'm overqualified. let's talk title and comp",
+            "tone": "entitled-pivot",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -12
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Entitled Pivot: declaring yourself overqualified and skipping to demands",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Entitlement", "Premature Demands"]
+          }
+        ],
+        "batemanResponses": {
+          "presumptuous-authority": { "text": "You'd restructure a team you haven't met. Tell me more about that.", "mood": "cold-curiosity", "note": "She's giving you enough rope. Every word you say is being evaluated as a red flag." },
+          "patronizing-expertise": { "text": "Every company is different. What specifically do you know about ours?", "mood": "testing-depth", "note": "She's calling the bluff. Vague pattern-matching won't survive her follow-ups." },
+          "question-dismissal": { "text": "The question stands. Please answer it.", "mood": "ice-cold", "note": "You insulted her process. She's now documenting 'not coachable' in her notes." },
+          "competitor-leverage": { "text": "Consulting for a competitor raises confidentiality concerns. Did you sign an NDA?", "mood": "legal-concern", "note": "She just turned your leverage into a liability. Now you're a confidentiality risk." },
+          "unsolicited-critique": { "text": "Our strategy is performing well. But I'm curious what gaps you see from the outside.", "mood": "controlled-challenge", "note": "She's confident in her company. Your critique landed as arrogance, not insight." },
+          "false-insider": { "text": "What kind of insider knowledge? And how did you come by it?", "mood": "suspicious-professional", "note": "She's now questioning your ethics, not admiring your connections." },
+          "arrogant-shortcut": { "text": "Everyone needs onboarding. Even the CEO did 90 days.", "mood": "firm-reality-check", "note": "Refusing to learn signals you'll make expensive mistakes. She just mentally disqualified you." },
+          "aggressive-leadership": { "text": "We don't fire people in week one. We develop them.", "mood": "values-clash-detected", "note": "Toxic leadership detected. She's now protecting her team from you specifically." },
+          "interviewer-challenge": { "text": "Yes. This is exactly the level. The best candidates give the best answers.", "mood": "steel-professional", "note": "You challenged the wrong person. She interviews executives. She's seen this before." },
+          "leverage-dirt": { "text": "We're aware of our reviews. We're also aware of candidates who weaponize them.", "mood": "sharp-warning", "note": "Using Glassdoor as leverage backfired completely. She's now questioning your judgment." },
+          "hierarchy-bypass": { "text": "This role reports to me. I'm the hiring manager.", "mood": "territorial-final", "note": "You just told your potential boss she's not important enough. Interview is effectively over." },
+          "reverse-interview": { "text": "We're evaluating you today. Let's stay focused on that.", "mood": "power-reassertion", "note": "She saw the flip attempt. Competent interviewers don't lose control of their process." },
+          "role-beneath-me": { "text": "If the role is too small, I don't want to waste your time. Or ours.", "mood": "offering-the-door", "note": "She just called your bluff. The door is right there. She won't stop you." },
+          "competitor-pressure": { "text": "I hope that call goes well. We'll continue at our pace.", "mood": "unbothered", "note": "She refuses to compete on your timeline. The pressure tactic bounced off completely." },
+          "entitled-pivot": { "text": "We haven't made a decision yet. Let's finish the interview first.", "mood": "professional-wall", "note": "Premature entitlement. She's writing 'presumes offer before earning it' in her notes." }
+        }
+      },
+      "npcResponses": {
+        "warm": "That's exactly the kind of thinking we need. One more question...",
+        "neutral": "Good. Now tell me—",
+        "distant": "Okay, we're almost out of time."
+      },
+      "behavioralResponse": {
+        "warm": "'Exactly' = you nailed it. They're invested now.",
+        "neutral": "Moving forward but still evaluating.",
+        "distant": "Time reference = ending early. Not good."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Exactly the kind of thinking we need' means you demonstrated strategic thinking AND self-awareness. You're a serious candidate now.",
+        "ifNeutral": "You're still in it, but haven't stood out. The next answer needs to be your best one.",
+        "ifDistant": "'Almost out of time' 20 minutes early means they've decided no. The rest is politeness. You were either too rehearsed, too arrogant, or too passive."
+      },
+      "combinations": []
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "Last question: Why should we hire you?",
+        "neutral": "What questions do you have for me?",
+        "distant": "We'll be in touch."
+      },
+      "npcMood": "neutral",
+      "behavioralCues": {
+        "warm": "Genuine interest. Giving you the closing spotlight.",
+        "neutral": "Your turn. Quality of questions reveals research depth.",
+        "distant": "Standing up. Handshake incoming. Interview over."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly,",
+            "tone": "authentic",
+            "effects": {
+              "authenticity": 12,
+              "confidence": 10
+            },
+            "delivery": "Real answer coming."
+          },
+          {
+            "text": "Because",
+            "tone": "direct",
+            "effects": {
+              "confidence": 10,
+              "authenticity": 8
+            },
+            "delivery": "Confident opening."
+          },
+          {
+            "text": "Well,",
+            "tone": "hesitant",
+            "effects": {
+              "confidence": -5
+            },
+            "delivery": "Uncertain start."
+          },
+          {
+            "text": "I think,",
+            "tone": "uncertain",
+            "effects": {
+              "confidence": -8,
+              "authenticity": -3
+            },
+            "delivery": "'Think' = not convinced yourself."
+          },
+          {
+            "text": "That's a great question,",
+            "tone": "stalling",
+            "effects": {
+              "confidence": -10,
+              "authenticity": -8
+            },
+            "delivery": "Obvious stall tactic."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I don't just execute—I think like an owner",
+            "tone": "differentiated",
+            "effects": {
+              "confidence": 15,
+              "authenticity": 12
+            },
+            "delivery": "Clear differentiation."
+          },
+          {
+            "text": "you need someone who can build in ambiguity",
+            "tone": "perceptive",
+            "effects": {
+              "authenticity": 15,
+              "confidence": 12
+            },
+            "delivery": "Listened to their earlier cue."
+          },
+          {
+            "text": "I'm passionate about this space",
+            "tone": "enthusiastic",
+            "effects": {
+              "authenticity": 8,
+              "confidence": 5
+            },
+            "delivery": "Emotional but vague."
+          },
+          {
+            "text": "I have all the required skills",
+            "tone": "factual",
+            "effects": {
+              "confidence": 3,
+              "authenticity": -5
+            },
+            "delivery": "States minimum, not differentiation."
+          },
+          {
+            "text": "I'm a hard worker and quick learner",
+            "tone": "generic",
+            "effects": {
+              "confidence": 2,
+              "authenticity": -8
+            },
+            "delivery": "Everyone says this. Meaningless."
+          }
+        ],
+        "ending": [
+          {
+            "text": "And I actually want to be here—not just need a job",
+            "tone": "genuine",
+            "effects": {
+              "authenticity": 18,
+              "confidence": 15
+            },
+            "delivery": "Authentic differentiation."
+          },
+          {
+            "text": "That's what you're looking for, right?",
+            "tone": "collaborative",
+            "effects": {
+              "confidence": 12,
+              "authenticity": 10
+            },
+            "delivery": "Invites dialogue."
+          },
+          {
+            "text": "I'd be grateful for the opportunity",
+            "tone": "humble",
+            "effects": {
+              "authenticity": 8,
+              "confidence": 5
+            },
+            "delivery": "Humble but weak."
+          },
+          {
+            "text": "I won't let you down",
+            "tone": "promising",
+            "effects": {
+              "confidence": 5,
+              "authenticity": 3
+            },
+            "delivery": "Empty promise."
+          },
+          {
+            "text": "What do you think?",
+            "tone": "needy",
+            "effects": {
+              "confidence": -12,
+              "authenticity": -10
+            },
+            "delivery": "Desperate for approval."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "i'll be direct. you should hire me or you'll regret it",
+            "tone": "ultimatum",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -15
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Ultimatum: threatening consequences for not hiring you—the final manipulation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Entitlement", "Threat Framing"]
+          },
+          {
+            "text": "look, your competitor already offered me the same role at 30% more",
+            "tone": "competitor-threat",
+            "effects": {
+              "authenticity": -24,
+              "confidence": 5
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Competitor Threat: weaponizing a (likely fabricated) competing offer as final leverage",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["FOMO", "Scarcity"]
+          },
+          {
+            "text": "before i answer that, i need to know if this is a real offer situation",
+            "tone": "conditional-participation",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -8
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Conditional Participation: refusing to engage unless guaranteed an outcome",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Entitlement"]
+          },
+          {
+            "text": "honestly? i'm starting to wonder if this role is even right for me",
+            "tone": "withdrawal-bait",
+            "effects": {
+              "authenticity": -18,
+              "confidence": -10
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Withdrawal Bait: feigning disinterest to trigger the interviewer's fear of losing you",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Withdrawal"]
+          },
+          {
+            "text": "wait. before we continue, i want to restart. i feel like this hasn't gone well",
+            "tone": "desperate-reset",
+            "effects": {
+              "authenticity": 3,
+              "confidence": -20
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Desperate Reset: attempting to undo accumulated damage by admitting failure—too late",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Withdrawal"]
+          },
+          {
+            "text": "you should know that i've been headhunted for VP roles. this is a step down for me",
+            "tone": "status-assertion",
+            "effects": {
+              "authenticity": -24,
+              "confidence": -5
+            },
+            "pressureEffect": 24,
+            "batemanNote": "Status Assertion: claiming the role is beneath you while still interviewing for it",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Grandiosity", "Condescension"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "because no one else will tell you the truth about your company like i will",
+            "tone": "savior-complex",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -10
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Savior Complex: positioning yourself as the only honest voice—classic narcissism",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "and if you don't hire me, that's your loss. genuinely",
+            "tone": "bridge-burning",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -18
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Bridge Burning: declaring their loss preemptively signals you expect rejection",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Threat Framing"]
+          },
+          {
+            "text": "[leans back, checks watch] i have somewhere to be in 20 minutes",
+            "tone": "time-power-play",
+            "effects": {
+              "authenticity": -20,
+              "confidence": -15
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Time Power Play: signaling the interview isn't important enough for your full schedule",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": ["Disrespect", "Entitlement"]
+          },
+          {
+            "text": "i built my last team from scratch. they fell apart when i left. that says everything",
+            "tone": "indispensability-myth",
+            "effects": {
+              "authenticity": -22,
+              "confidence": -8
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Indispensability Myth: claiming a team can't function without you reveals poor leadership",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": ["Grandiosity"]
+          },
+          {
+            "text": "honestly this interview format feels beneath someone at my level",
+            "tone": "process-contempt",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Process Contempt: openly disdaining the hiring process in the final round",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Arrogance", "Condescension"]
+          },
+          {
+            "text": "actually, can i speak to someone more senior? no offense",
+            "tone": "rank-dismissal",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Rank Dismissal: asking to bypass the hiring manager to their face—career suicide",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Hierarchy Bypass", "Condescension"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "[stands up] i think we're done here. you have my number",
+            "tone": "power-walkout",
+            "effects": {
+              "authenticity": -25,
+              "confidence": -25
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Power Walkout: leaving the interview as a dominance display—guaranteed rejection",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Entitlement"]
+          },
+          {
+            "text": "i'm sorry. i know i've been... a lot. can we start over?",
+            "tone": "final-desperate-reset",
+            "effects": {
+              "authenticity": 5,
+              "confidence": -18
+            },
+            "pressureEffect": -10,
+            "batemanNote": "Final Desperate Reset: the moment of self-awareness arrives too late to save anything",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Withdrawal"]
+          },
+          {
+            "text": "just tell me yes or no right now. i don't like wasting time",
+            "tone": "demand-verdict",
+            "effects": {
+              "authenticity": -24,
+              "confidence": -15
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Demand Verdict: forcing an on-the-spot decision—guarantees the answer is no",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": ["Entitlement", "False Urgency"]
+          }
+        ],
+        "batemanResponses": {
+          "ultimatum": { "text": "I don't respond to ultimatums. Thank you for coming in.", "mood": "interview-terminated", "note": "She closes her folder. The interview is over. Your resume is flagged permanently." },
+          "competitor-threat": { "text": "That sounds like a great opportunity. I'd encourage you to take it.", "mood": "calling-bluff-final", "note": "She called the bluff and meant it. She'd rather lose a candidate than hire a manipulator." },
+          "conditional-participation": { "text": "Every candidate goes through the same process. No exceptions.", "mood": "immovable", "note": "She will not bend her process for anyone. You just confirmed you're not the right fit." },
+          "withdrawal-bait": { "text": "That's worth exploring. Maybe it isn't the right fit.", "mood": "agreeing-strategically", "note": "She agreed with you. That wasn't supposed to happen. The withdrawal bait just became real." },
+          "desperate-reset": { "text": "I appreciate the honesty. But I have what I need.", "mood": "kind-but-decided", "note": "She's being gracious. The decision was made two exchanges ago. This is courtesy." },
+          "status-assertion": { "text": "If it's a step down, why are you here?", "mood": "direct-challenge", "note": "The simplest question. No good answer exists. She just ended you with five words." },
+          "savior-complex": { "text": "We have a leadership team that gives honest feedback. But thank you.", "mood": "dismissive-polite", "note": "She doesn't need a savior. She needs a team player. You're neither." },
+          "bridge-burning": { "text": "I appreciate your confidence. We'll follow our process.", "mood": "decided-no-final", "note": "The bridge is burned. She's already drafting the rejection email in her head." },
+          "time-power-play": { "text": "We can wrap up now if you need to go.", "mood": "offering-exit", "note": "She took your bluff and raised it. Now you either leave or admit the power play failed." },
+          "indispensability-myth": { "text": "A good leader builds teams that thrive without them. Interesting.", "mood": "quiet-devastation", "note": "She just reframed your brag as a leadership failure. In one sentence. Devastating." },
+          "process-contempt": { "text": "I appreciate you coming in. I think we have everything we need.", "mood": "interview-ending", "note": "That's the professional version of 'get out.' The interview is over." },
+          "rank-dismissal": { "text": "I am the decision maker. This interview is concluded.", "mood": "final-authority", "note": "You asked to go over her head. To her face. In an interview she controls. Career over." },
+          "power-walkout": { "text": "[makes note, does not stand] Thank you for your time.", "mood": "interview-over-documented", "note": "She doesn't chase. She documents. Your name goes on the 'do not hire' list." },
+          "final-desperate-reset": { "text": "I can see that. Unfortunately, first impressions matter in this role.", "mood": "compassionate-rejection", "note": "She sees you clearly now. The real you and the performance. It's too late, but she's kind about it." },
+          "demand-verdict": { "text": "We'll be in touch through the standard process. Thank you.", "mood": "stone-wall-professional", "note": "She will not be rushed, pressured, or manipulated. The answer is no. She'll email it tomorrow." }
+        }
+      },
+      "npcResponses": {
+        "warm": "I think we'd be lucky to have you. Talk to HR about next steps.",
+        "neutral": "Thanks for coming in. We'll be in touch.",
+        "distant": "Thanks for your time."
+      },
+      "behavioralResponse": {
+        "warm": "'Lucky to have you' = strong endorsement. Offer likely coming.",
+        "neutral": "Standard close. You're in the maybe pile.",
+        "distant": "'Thanks for your time' (not 'thanks for coming in') = soft rejection."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Lucky to have you' is rare interviewer language. You were authentic, confident, and showed genuine interest. Strong offer likely.",
+        "ifNeutral": "Standard professional close. You didn't bomb, didn't excel. You're in the pool with other candidates. Outcome uncertain.",
+        "ifDistant": "The handshake was polite. The decision was no. You were either too rehearsed, showed red flags, or didn't differentiate yourself."
+      },
+      "combinations": []
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "authenticity": 75,
+        "confidence": 75
+      },
+      "mood": "impressed",
+      "npcLine": "I think we'd be lucky to have you.",
+      "description": "You were authentic, confident, and strategic. Strong offer likely coming."
+    },
+    "good": {
+      "threshold": {
+        "authenticity": 55,
+        "confidence": 55
+      },
+      "mood": "engaged",
+      "npcLine": "Thanks for coming in. We'll be in touch soon.",
+      "description": "Solid performance. You're in consideration with other candidates."
+    },
+    "neutral": {
+      "threshold": {
+        "authenticity": 35,
+        "confidence": 35
+      },
+      "mood": "neutral",
+      "npcLine": "We'll let you know.",
+      "description": "Average interview. Didn't stand out. Outcome uncertain."
+    },
+    "poor": {
+      "threshold": {
+        "authenticity": 0,
+        "confidence": 0
+      },
+      "mood": "skeptical",
+      "npcLine": "Thanks for your time.",
+      "description": "Red flags detected. Too rehearsed, too vague, or showed poor self-awareness. Likely a pass."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You learned that Ms. Chen's lean-back wasn't disinterest—it was observation. She was watching whether you'd be yourself or perform a character.",
+    "universal": "In high-stakes conversations, people read what you DON'T say more than what you do. Pauses, body language, the confidence to sit in silence—these reveal truth. Polish can hide authentic confidence, but it can't fake it.",
+    "personal": "Think about your last job interview or important conversation. Were you trying to give the 'right' answer, or were you being real? Which version of you would YOU want to hire or connect with?"
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "When was the last time you gave the 'correct' answer instead of the honest one? In an interview, on a date, with a friend? How did that feel? Did it work?",
+    "purpose": "Help players see that authenticity isn't just morally better—it's strategically effective in the long run"
+  },
+  "recognitionMoment": {
+    "trigger": "Player shows self-awareness and intellectual humility ('I don't know what I don't know yet')",
+    "reveal": "You saw it. Self-awareness beats false confidence at senior levels. 'I don't know yet' from someone competent is more impressive than 'I have all the answers' from someone insecure.",
+    "effect": "Unlocks 'Authentic Leader' achievement"
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "responses": [
+        "interesting",
+        "i see",
+        "okay",
+        "noted",
+        "..."
+      ],
+      "mood": "skeptical",
+      "connectionChange": -3
+    },
+    "moderateDamage": {
+      "responses": [
+        "that's... an interesting approach",
+        "i see. well.",
+        "let's move on",
+        "anything else?"
+      ],
+      "mood": "concerned",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "responses": [
+        "i think we have what we need",
+        "we'll be in touch",
+        "thanks for your time",
+        "i appreciate you coming in"
+      ],
+      "mood": "decided-no",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "responses": [
+        "...",
+        "[stands up]",
+        "i don't think this is the right fit",
+        "security will see you out",
+        "this interview is over"
+      ],
+      "mood": "hostile",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Ms. Chen ends the interview early. Your resume gets flagged in their system."
+    }
+  }
+}

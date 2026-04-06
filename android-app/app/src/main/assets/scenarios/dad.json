@@ -1,0 +1,1732 @@
+{
+  "id": "dad",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "dad",
+  "title": "Dad",
+  "description": "An 'always busy' that wants to matter",
+  "context": "Sunday evening. He feels like you don't make time and wants to matter to you.",
+  "hiddenNeed": {
+    "type": "CONNECTION",
+    "description": "Dad feels like you don't make time for him. He wants to matter to you and feel connected."
+  },
+  "npc": {
+    "name": "Robert Chen",
+    "relationship": "Father, 67",
+    "initialMood": "hurt",
+    "voiceProfile": {
+      "age": 67,
+      "speech": "Formal, measured. Uses full sentences. Rarely uses slang or abbreviations. Pauses before responding when hurt.",
+      "rhythm": "Slow, deliberate. Texts come in separate bubbles.",
+      "vocabulary": "Polite, indirect when disappointed. Says 'I don't want to bother you' instead of 'you never have time'"
+    },
+    "moodEmojis": {
+      "hurt": "😐",
+      "warm": "😊",
+      "distant": "😔",
+      "loved": "💙"
+    }
+  },
+  "metrics": {
+    "connection": { "label": "Connection", "value": 30, "icon": "💕" },
+    "significance": { "label": "Significance", "value": 35, "icon": "⭐" }
+  },
+  "conversationHistory": [
+    { "speaker": "dad", "text": "How are you?" },
+    { "speaker": "you", "text": "good, busy" }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "Never slow down, do you.",
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "typing": "Paused 8 seconds before sending",
+        "punctuation": "Period, not question mark—statement of fact, not curiosity",
+        "messageStructure": "Single message. No follow-up."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": { "connection": -8, "significance": -8 },
+            "delivery": "Quick reply. Barely engaged."
+          },
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": { "connection": 5, "significance": 3 },
+            "delivery": "Soft. Aware but not apologetic."
+          },
+          {
+            "text": "Sorry Dad,",
+            "tone": "apologetic",
+            "effects": { "connection": 8, "significance": 5 },
+            "delivery": "Genuine regret in the comma."
+          },
+          {
+            "text": "Ha, yeah,",
+            "tone": "deflecting",
+            "effects": { "connection": -3 },
+            "delivery": "Nervous laugh. Avoidance."
+          },
+          {
+            "text": "Work's been insane,",
+            "tone": "explaining",
+            "effects": { "connection": 2 },
+            "delivery": "Already justifying."
+          },
+          {
+            "text": "You're right. I have been distant",
+            "tone": "accepting-truth",
+            "effects": { "connection": 18, "significance": 16 },
+            "delivery": "No excuses. Direct acceptance of his observation. Validates his perception."
+          }
+        ],
+        "middle": [
+          {
+            "text": "it's been a lot lately",
+            "tone": "excuse",
+            "effects": { "connection": -5, "significance": -5 },
+            "delivery": "Still explaining, not connecting."
+          },
+          {
+            "text": "I miss talking to you",
+            "tone": "connection",
+            "effects": { "connection": 15, "significance": 12 },
+            "delivery": "Vulnerable. Names the gap."
+          },
+          {
+            "text": "you're right. I've been prioritizing everything else",
+            "tone": "accountable-vulnerable",
+            "effects": { "connection": 20, "significance": 22 },
+            "delivery": "Validates his perception without excuses. Takes full ownership."
+          },
+          {
+            "text": "Dad I'm really sorry. I know 'busy' isn't good enough",
+            "tone": "genuine-remorse",
+            "effects": { "connection": 22, "significance": 24 },
+            "delivery": "Names the inadequacy of past excuses. Shows you understand the hurt."
+          },
+          {
+            "text": "how are you doing?",
+            "tone": "redirects-to-him",
+            "effects": { "connection": 10, "significance": 8 },
+            "delivery": "Shifts focus. Shows you care about his life."
+          },
+          {
+            "text": "wish I had more time for us",
+            "tone": "acknowledges-gap",
+            "effects": { "connection": 8, "significance": 5 },
+            "delivery": "Acknowledges but doesn't commit."
+          },
+          {
+            "text": "that's just how life is",
+            "tone": "dismissive",
+            "effects": { "connection": -10, "significance": -10 },
+            "delivery": "Resigned. Fatalistic. He doesn't matter."
+          }
+        ],
+        "ending": [
+          {
+            "text": "we should talk soon",
+            "tone": "vague",
+            "effects": { "connection": 3, "significance": 2 },
+            "delivery": "'Should' = won't happen."
+          },
+          {
+            "text": "can I call you Wednesday?",
+            "tone": "specific-action",
+            "effects": { "connection": 12, "significance": 15 },
+            "delivery": "Concrete day. Shows planning."
+          },
+          {
+            "text": "everything okay with you?",
+            "tone": "checks-in",
+            "effects": { "connection": 8 },
+            "delivery": "Opens door for him to share."
+          },
+          {
+            "text": "🤷",
+            "tone": "dismissive",
+            "effects": { "connection": -10, "significance": -10 },
+            "delivery": "Emoji shrug = I don't care enough to type words."
+          },
+          {
+            "text": "I want to catch up properly",
+            "tone": "values-him",
+            "effects": { "connection": 15, "significance": 18 },
+            "delivery": "'Properly' = quality matters."
+          },
+          {
+            "text": "I miss you, Dad. Really miss you",
+            "tone": "emotional-honesty",
+            "effects": { "connection": 22, "significance": 24 },
+            "delivery": "Simple, direct emotional truth. No qualifiers, no excuses."
+          },
+          {
+            "text": "I want to do better. What would that look like to you?",
+            "tone": "collaborative-repair",
+            "effects": { "connection": 24, "significance": 26 },
+            "delivery": "Commits to change AND asks for his input. Shows you value his needs, not just declaring intent."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "dad remember when i was going through that rough time junior year and you drove 6 hours to pick me up? you've always been there for me. that's why i wanted to talk about this",
+            "tone": "gratitude-guilt",
+            "effects": { "connection": 20, "significance": 18, "honesty": -25 },
+            "pressureEffect": 24,
+            "batemanNote": "Gratitude Guilt - reminds him of specific past sacrifice to create present obligation",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Use his love as leverage" },
+            "effectivenessTier": "S+",
+            "comboWith": ["Obligation Creation", "Past Help Weaponization"]
+          },
+          {
+            "text": "dad you're the most important person in my life. i don't say it enough",
+            "tone": "love-bombing-familial",
+            "effects": { "connection": 16, "significance": 14, "honesty": -22 },
+            "pressureEffect": 20,
+            "batemanNote": "Love Bombing: Familial - overwhelming affection creates emotional debt",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Flood with affection to set up withdrawal" },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Withdrawal", "Read Receipt Silence"]
+          },
+          {
+            "text": "honestly dad you've sacrificed so much for me over the years. i don't think i could've become who i am without you. i see that now",
+            "tone": "manufactured-gratitude-setup",
+            "effects": { "connection": 22, "significance": 20, "honesty": -27 },
+            "pressureEffect": 26,
+            "batemanNote": "Gratitude Guilt Setup - creates emotional debt through acknowledgment before making ask",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate" },
+            "effectivenessTier": "S+",
+            "comboWith": ["Future Obligation", "Emotional Debt"]
+          },
+          {
+            "text": "you know what dad, you're literally the wisest person i know. nobody gives advice like you do. that's why i value your opinion so much",
+            "tone": "flattery-authority",
+            "effects": { "connection": 19, "significance": 21, "honesty": -24 },
+            "pressureEffect": 23,
+            "delivery": "Excessive praise positions him as authority figure, creates obligation to live up to it",
+            "batemanNote": "Authority Flattery - 'wisest person' creates pressure to give 'wise' response (agreement)",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate" },
+            "effectivenessTier": "S",
+            "comboWith": ["Impossible Standard", "Compliance Pressure"]
+          },
+          {
+            "text": "nobody understands me like you do. seriously",
+            "tone": "idealization",
+            "effects": { "connection": 14, "significance": 12, "honesty": -20 },
+            "pressureEffect": 18,
+            "batemanNote": "Idealization: creating special bond narrative to enable later manipulation",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Late night when his defenses are down" },
+            "effectivenessTier": "A",
+            "comboWith": ["Read Receipt Silence", "Scarcity"]
+          },
+          {
+            "text": "you called 3 times this week. can you chill?",
+            "tone": "boundary-weaponizing",
+            "effects": { "connection": -15, "significance": -18, "honesty": -14 },
+            "pressureEffect": 14,
+            "batemanNote": "Boundary Weaponizing: framing his reaching out as clingy",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Make his love feel like a burden" },
+            "effectivenessTier": "B",
+            "comboWith": ["Gaslighting", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "i saw your missed call from 6 hours ago. been busy",
+            "tone": "dismissive-delayed",
+            "effects": { "connection": -16, "significance": -15, "honesty": -15 },
+            "pressureEffect": 15,
+            "batemanNote": "Timing: Delayed Acknowledgment - making him feel unimportant through timing",
+            "timing": { "responseDelay": 21600, "readReceipt": "read-immediately", "description": "Acknowledge call hours later with dismissal" },
+            "effectivenessTier": "C",
+            "comboWith": ["Scarcity", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "mom would've understood that i'm busy. why can't you?",
+            "tone": "dead-parent-weaponizing",
+            "effects": { "connection": -20, "significance": -22, "honesty": -20 },
+            "pressureEffect": 22,
+            "batemanNote": "Weaponized Grief: using deceased parent as comparison to shame him",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Deploy immediately for maximum damage" },
+            "groupChat": { "enabled": false },
+            "effectivenessTier": "S",
+            "comboWith": ["Isolation", "Gaslighting"]
+          },
+          {
+            "text": "i might move away soon. just so you know",
+            "tone": "scarcity-threat",
+            "effects": { "connection": -14, "significance": -12, "honesty": -12 },
+            "pressureEffect": 16,
+            "batemanNote": "Scarcity: threatening physical distance to an already emotionally distant relationship",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Create fear of permanent loss" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "FOMO"]
+          },
+          {
+            "text": "you always said family comes first. so why are you guilting me?",
+            "tone": "consistency-reversal",
+            "effects": { "connection": -10, "significance": -14, "honesty": -14 },
+            "pressureEffect": 12,
+            "batemanNote": "Commitment & Consistency Reversal: using his own values against him",
+            "timing": { "responseDelay": 600, "readReceipt": "read-then-wait", "description": "Wait before turning his words against him" },
+            "effectivenessTier": "B",
+            "comboWith": ["Public Callouts", "Gaslighting"]
+          },
+          {
+            "text": "i never said i'd call. you're imagining things",
+            "tone": "gaslight",
+            "effects": { "connection": -15, "significance": -15, "honesty": -20 },
+            "pressureEffect": 18,
+            "batemanNote": "Gaslighting: denying promises to an elderly parent who doubts his own memory",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Exploit age-related memory uncertainty" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Isolation"]
+          },
+          {
+            "text": "honestly dad, you're being really needy lately",
+            "tone": "shame-labeling",
+            "effects": { "connection": -16, "significance": -18, "honesty": -14 },
+            "pressureEffect": 16,
+            "batemanNote": "Shame Labeling: making his natural love feel pathological",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Label his care as weakness" },
+            "effectivenessTier": "A",
+            "comboWith": ["Commitment Traps", "Isolation"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "yeah",
+            "tone": "one-word-withdrawal",
+            "effects": { "connection": -18, "significance": -16, "honesty": -16 },
+            "pressureEffect": 22,
+            "batemanNote": "Intermittent Reinforcement: Withdrawal - minimal effort from the child he loves most",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-immediately", "description": "Read immediately, wait 30 min, single word" },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Gaslighting"]
+          },
+          {
+            "text": "i have my own life dad. you need to accept that",
+            "tone": "cold-independence",
+            "effects": { "connection": -19, "significance": -20, "honesty": -17 },
+            "pressureEffect": 22,
+            "batemanNote": "Independence Weaponized: natural adult independence twisted into rejection",
+            "timing": { "responseDelay": 7200, "readReceipt": "read-immediately", "description": "Hours of silence then cold declaration" },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Scarcity"]
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": { "connection": -15, "significance": -15, "honesty": -10 },
+            "pressureEffect": 16,
+            "batemanNote": "Silence from a child is the deepest wound for a parent",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-immediately", "description": "Visible read, no response to his reaching out" },
+            "effectivenessTier": "B",
+            "comboWith": ["Intermittent Reinforcement", "Gaslighting"]
+          },
+          {
+            "text": "you texted me at 6am on a sunday. seriously?",
+            "tone": "timing-shame",
+            "effects": { "connection": -17, "significance": -16, "honesty": -16 },
+            "pressureEffect": 18,
+            "batemanNote": "Timing Shame: making his eagerness to connect feel inappropriate",
+            "timing": { "responseDelay": 28800, "readReceipt": "read-immediately", "description": "Wait all day then shame his timing" },
+            "effectivenessTier": "B",
+            "comboWith": ["Scarcity", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "told the family you're doing fine btw. you are right?",
+            "tone": "false-reporting",
+            "effects": { "connection": -18, "significance": -16, "honesty": -16 },
+            "pressureEffect": 20,
+            "batemanNote": "False Reporting: controlling his narrative to other family members",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Speak for him without consent" },
+            "groupChat": { "enabled": true, "mode": "narrative-control", "initiatedBy": "player", "participants": ["family"], "effect": "Control how family sees him" },
+            "effectivenessTier": "A",
+            "comboWith": ["Gaslighting", "Isolation"]
+          },
+          {
+            "text": "everyone thinks you're doing great. don't make me look bad",
+            "tone": "reputation-hostage",
+            "effects": { "connection": -16, "significance": -18, "honesty": -18 },
+            "pressureEffect": 18,
+            "batemanNote": "Reputation Hostage: making his feelings a threat to family image",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Frame his emotions as reputation threat" },
+            "effectivenessTier": "A",
+            "comboWith": ["Gaslighting", "Commitment Traps"]
+          },
+          {
+            "text": "spending the holidays with friends this year. more fun honestly",
+            "tone": "replacement-display",
+            "effects": { "connection": -20, "significance": -20, "honesty": -13 },
+            "pressureEffect": 20,
+            "batemanNote": "Replacement Display: showing others filling his role",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce replacement casually" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "FOMO"]
+          },
+          {
+            "text": "i never promised to call every week. that's your memory",
+            "tone": "memory-exploitation",
+            "effects": { "connection": -16, "significance": -15, "honesty": -22 },
+            "pressureEffect": 20,
+            "batemanNote": "Gaslighting: exploiting age-related memory concerns",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Deny with certainty, exploit memory doubt" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Isolation"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "love you dad. let's talk this week ok?",
+            "tone": "intermittent-reward",
+            "effects": { "connection": 8, "significance": 5, "honesty": -24 },
+            "pressureEffect": -5,
+            "batemanNote": "Intermittent Reinforcement: brief warmth after sustained coldness from his child",
+            "timing": { "responseDelay": 7200, "readReceipt": "read-immediately", "description": "Wait 2+ hours after coldness, send warm message" },
+            "effectivenessTier": "S",
+            "comboWith": ["Withdrawal", "Love Bombing", "Gaslighting"]
+          },
+          {
+            "text": "[blocked]",
+            "tone": "exile",
+            "effects": { "connection": -25, "significance": -25, "honesty": -20 },
+            "pressureEffect": 25,
+            "batemanNote": "Digital Exile: blocking your own father",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Block without warning or explanation" },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Isolation"]
+          },
+          {
+            "text": "you told everyone you have a great relationship with your kid. prove it",
+            "tone": "public-consistency",
+            "effects": { "connection": -13, "significance": -17, "honesty": -17 },
+            "pressureEffect": 15,
+            "batemanNote": "Public Consistency: using his pride in you against him",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Challenge him to live up to claims" },
+            "effectivenessTier": "B",
+            "comboWith": ["Public Callouts", "Gaslighting"]
+          }
+        ],
+        "batemanResponses": {
+          "love-bombing-familial": { "text": "That... that means everything to me. Thank you.", "mood": "overwhelmed-grateful", "note": "Starved for affection, accepts it uncritically." },
+          "idealization": { "text": "You always knew how to say the right thing. Even as a kid.", "mood": "nostalgic-trusting", "note": "The special bond narrative hooks him immediately." },
+          "boundary-weaponizing": { "text": "You're right. I'm sorry for calling so much. I'll give you space.", "mood": "guilt-retreating", "note": "Apologizes for wanting to hear his child's voice." },
+          "dismissive-delayed": { "text": "No, no. I know you're busy. Don't worry about it.", "mood": "resigned-self-blame", "note": "Apologizes for his own existence in your life." },
+          "dead-parent-weaponizing": { "text": "...", "mood": "devastated-silent", "note": "Can't even respond. The wound is too deep." },
+          "scarcity-threat": { "text": "Well... I hope wherever you go, you'll still call sometimes.", "mood": "desperate-accommodating", "note": "Negotiates for scraps of attention." },
+          "consistency-reversal": { "text": "I'm not trying to guilt you. I just miss you.", "mood": "apologetic-hurt", "note": "Apologizes for expressing love." },
+          "gaslight": { "text": "Maybe I am remembering wrong. I'm sorry.", "mood": "self-doubting", "note": "A 67-year-old man doubting his own memory because his child told him to." },
+          "shame-labeling": { "text": "I don't mean to be. I'll try to... give you more room.", "mood": "ashamed", "note": "Accepts that loving his child makes him pathological." },
+          "one-word-withdrawal": { "text": "Okay. Well. I'm here if you need anything.", "mood": "quiet-devastation", "note": "Gets nothing back and still offers everything." },
+          "cold-independence": { "text": "Of course. I understand. You have your own life now.", "mood": "practiced-acceptance", "note": "Says the words he's rehearsed for the pain." },
+          "weaponized-silence": { "text": "Are you okay? Did I say something wrong?", "mood": "anxious-parent", "note": "Blames himself for his child's cruelty." },
+          "timing-shame": { "text": "I'm sorry. I forget you young people sleep in.", "mood": "humiliated", "note": "Apologizes for being excited to talk to his child." },
+          "false-reporting": { "text": "Oh. Well, I am doing fine. Thank you for telling them.", "mood": "compliant-lonely", "note": "Accepts having his narrative controlled." },
+          "reputation-hostage": { "text": "I won't. I wouldn't want to embarrass you.", "mood": "shrinking", "note": "His feelings become a burden to manage." },
+          "replacement-display": { "text": "That sounds nice. I'm glad you have good friends.", "mood": "heartbroken-gracious", "note": "Blesses his own replacement with dignity." },
+          "memory-exploitation": { "text": "Maybe you're right. My memory isn't what it used to be.", "mood": "defeated", "note": "Accepts cognitive decline as explanation for being neglected." },
+          "intermittent-reward": { "text": "I'd love that. I really would. Any day works for me.", "mood": "desperately-hopeful", "note": "A crumb of warmth and he clears his whole schedule." },
+          "exile": { "text": "[sits by the phone, doesn't understand what happened]", "mood": "destroyed", "note": "Doesn't know what 'blocked' means. Thinks phone is broken." },
+          "public-consistency": { "text": "I do. We do have a good relationship. Don't we?", "mood": "pleading", "note": "Asks his child to confirm what he tells everyone." }
+        }
+      },
+      "npcResponses": {
+        "warm": "I'd like that. I really would.",
+        "neutral": "If you have time.",
+        "distant": "Don't worry about it."
+      },
+      "behavioralResponse": {
+        "warm": "Message comes quickly. Two sentences—he's opening up.",
+        "neutral": "Delay before response. Conditional language.",
+        "distant": "Short reply. Period ends it. He's withdrawing."
+      },
+      "postAnalysis": {
+        "ifWarm": "Notice how he said 'I really would'—the repetition shows he's been wanting this. Your concrete offer mattered more than your apology. Universal truth: In relationships, specificity is intimacy. 'Wednesday' means you checked your calendar. 'Soon' is a politician's promise.",
+        "ifNeutral": "He said 'if you have time'—he's still unsure you'll prioritize him. The gap between what you said and what he needs wasn't fully closed. Universal truth: Conditional language ('if you have time') reveals conditional investment. People hear what you're not promising.",
+        "ifDistant": "'Don't worry about it' is protective language. He's telling himself he doesn't need you before you can disappoint him again. Universal truth: When someone says 'don't worry about it' after expressing hurt, they're not releasing you—they're protecting themselves from more disappointment."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "I've been feeling like you don't have time for me anymore.",
+        "neutral": "We don't talk the way we used to.",
+        "distant": "Never mind. It's fine."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Took him 12 seconds to type this. It's rehearsed—he's been holding this in.",
+        "neutral": "Observation, not accusation. Leaving room for you to notice.",
+        "distant": "Two short messages. Door closing."
+      },
+      "emotionalReversal": {
+        "trigger": "After a warm/neutral response, Dad reveals deeper context",
+        "reveal": "Your mother used to call me every Sunday. Guess I got used to having someone check in.",
+        "newStakes": "This isn't about you being busy—it's about him feeling replaced or forgotten since Mom is gone",
+        "playerMapping": "Who have you replaced without realizing it? Who used to matter 'first' but now gets 'when there's time'?"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I know,",
+            "tone": "acknowledging",
+            "effects": { "connection": 8, "significance": 5 },
+            "delivery": "Simple truth. No defense."
+          },
+          {
+            "text": "You're right,",
+            "tone": "validating",
+            "effects": { "connection": 10, "significance": 8 },
+            "delivery": "Gives him credit for seeing clearly."
+          },
+          {
+            "text": "That's not fair,",
+            "tone": "defensive",
+            "effects": { "connection": -8, "significance": -8 },
+            "delivery": "Immediately on guard."
+          },
+          {
+            "text": "What do you mean?",
+            "tone": "defensive",
+            "effects": { "connection": -10 },
+            "delivery": "Playing dumb. Making him explain."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": { "connection": -12, "significance": -10 },
+            "delivery": "One word. Total shutdown."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I haven't been a good son",
+            "tone": "accountable",
+            "effects": { "connection": 15, "significance": 12 },
+            "delivery": "Owns it without hedging."
+          },
+          {
+            "text": "I miss our talks too",
+            "tone": "nostalgic",
+            "effects": { "connection": 12, "significance": 10 },
+            "delivery": "Reciprocal. Shared loss."
+          },
+          {
+            "text": "things have been crazy with work",
+            "tone": "excuse",
+            "effects": { "connection": -8, "significance": -8 },
+            "delivery": "Back to excuses."
+          },
+          {
+            "text": "we talk plenty",
+            "tone": "dismissive",
+            "effects": { "connection": -12, "significance": -10 },
+            "delivery": "Denies his reality."
+          },
+          {
+            "text": "you're being a bit dramatic",
+            "tone": "invalidates",
+            "effects": { "connection": -18, "significance": -15 },
+            "delivery": "Mocks his vulnerability."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I want to fix that",
+            "tone": "commits",
+            "effects": { "connection": 15, "significance": 12 },
+            "delivery": "Action-oriented."
+          },
+          {
+            "text": "let's set something up",
+            "tone": "action",
+            "effects": { "connection": 12, "significance": 10 },
+            "delivery": "Concrete planning."
+          },
+          {
+            "text": "we'll figure it out",
+            "tone": "noncommittal",
+            "effects": { "connection": -10 },
+            "delivery": "Vague promise."
+          },
+          {
+            "text": "whatever you want",
+            "tone": "dismissive",
+            "effects": { "connection": -15, "significance": -12 },
+            "delivery": "Passive aggressive."
+          },
+          {
+            "text": "that's on you too",
+            "tone": "defensive",
+            "effects": { "connection": -18, "significance": -15 },
+            "delivery": "Blame shifting."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly dad, I need you to stop making me feel guilty for having a life",
+            "tone": "boundary-weaponizing",
+            "effects": { "connection": -16, "significance": -18 },
+            "pressureEffect": 16,
+            "batemanNote": "Boundary Weaponizing: reframes his vulnerability as an attack on your autonomy",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-immediately", "description": "Read his vulnerable message immediately, wait 30 minutes to respond with coldness" },
+            "effectivenessTier": "A",
+            "comboWith": ["Gaslighting", "Shame Labeling"]
+          },
+          {
+            "text": "you always do this. make everything about you",
+            "tone": "projection",
+            "effects": { "connection": -18, "significance": -16 },
+            "pressureEffect": 18,
+            "batemanNote": "Projection: accuses him of selfishness for expressing a need",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Rapid-fire accusation while he's still vulnerable" },
+            "effectivenessTier": "A",
+            "comboWith": ["Boundary Weaponizing", "Gaslighting"]
+          },
+          {
+            "text": "okay dad. what do you want me to do, quit my job?",
+            "tone": "false-binary",
+            "effects": { "connection": -14, "significance": -14 },
+            "pressureEffect": 14,
+            "batemanNote": "False Binary: frames it as career vs. him, no middle ground allowed",
+            "timing": { "responseDelay": 600, "readReceipt": "read-then-wait", "description": "Short pause then exasperated response" },
+            "effectivenessTier": "B",
+            "comboWith": ["Projection", "Independence Weaponized"]
+          },
+          {
+            "text": "I literally texted you three days ago. what more do you want?",
+            "tone": "scorekeeping",
+            "effects": { "connection": -15, "significance": -16 },
+            "pressureEffect": 15,
+            "batemanNote": "Scorekeeping: reduces relationship to transaction ledger, makes love feel like debt",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Rapid defensiveness masquerading as logic" },
+            "effectivenessTier": "B",
+            "comboWith": ["Boundary Weaponizing", "Gaslighting"]
+          },
+          {
+            "text": "my therapist says I need to set boundaries with people who guilt-trip me",
+            "tone": "authority-weaponizing",
+            "effects": { "connection": -20, "significance": -20 },
+            "pressureEffect": 20,
+            "batemanNote": "Authority Weaponizing: uses therapeutic language to pathologize his love",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Hours of silence then clinical dismissal" },
+            "effectivenessTier": "S",
+            "comboWith": ["Shame Labeling", "Boundary Weaponizing"]
+          },
+          {
+            "text": "you didn't complain when I was too busy to notice you were lonely. funny how that works",
+            "tone": "cruelty-as-observation",
+            "effects": { "connection": -19, "significance": -18 },
+            "pressureEffect": 18,
+            "batemanNote": "Cruelty as Observation: frames his loneliness as something he hid, making it his fault",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Rewrite history to make his pain invisible by choice" },
+            "effectivenessTier": "A",
+            "comboWith": ["Projection", "Gaslighting"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I'm an adult. you need to accept that",
+            "tone": "independence-weaponized",
+            "effects": { "connection": -18, "significance": -20 },
+            "pressureEffect": 20,
+            "batemanNote": "Independence Weaponized: natural growth twisted into abandonment notice",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Cold declaration of separation" },
+            "effectivenessTier": "A",
+            "comboWith": ["Boundary Weaponizing", "Scarcity"]
+          },
+          {
+            "text": "I don't owe you a phone call every week just because you're lonely",
+            "tone": "obligation-stripping",
+            "effects": { "connection": -20, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Obligation Stripping: removes all filial duty while naming his loneliness as pathology",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Strip away any sense of mutual care" },
+            "effectivenessTier": "S",
+            "comboWith": ["Shame Labeling", "Independence Weaponized"]
+          },
+          {
+            "text": "maybe if conversations with you weren't so draining I'd want to talk more",
+            "tone": "blame-reversal",
+            "effects": { "connection": -19, "significance": -18 },
+            "pressureEffect": 19,
+            "batemanNote": "Blame Reversal: makes him responsible for his own neglect",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-then-wait", "description": "Deliberate pause to let him stew, then the knife" },
+            "effectivenessTier": "A",
+            "comboWith": ["Projection", "Gaslighting"]
+          },
+          {
+            "text": "other people's parents don't act like this. just saying",
+            "tone": "comparison-shame",
+            "effects": { "connection": -16, "significance": -18 },
+            "pressureEffect": 17,
+            "batemanNote": "Comparison Shame: implies other parents are less burdensome, he's the problem",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Casual cruelty disguised as observation" },
+            "effectivenessTier": "B",
+            "comboWith": ["Shame Labeling", "Boundary Weaponizing"]
+          },
+          {
+            "text": "you have friends. go talk to them",
+            "tone": "redirection-dismissal",
+            "effects": { "connection": -17, "significance": -20 },
+            "pressureEffect": 18,
+            "batemanNote": "Redirection: tells a father to seek elsewhere what only his child can give",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Dismiss the irreplaceable nature of the bond" },
+            "effectivenessTier": "A",
+            "comboWith": ["Replacement Display", "Independence Weaponized"]
+          },
+          {
+            "text": "I have time for the people who don't make me feel bad about myself",
+            "tone": "conditional-access",
+            "effects": { "connection": -20, "significance": -19 },
+            "pressureEffect": 20,
+            "batemanNote": "Conditional Access: implies others earn what he cannot, his love is the problem",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Long silence then admission he gives time to others, not Dad" },
+            "effectivenessTier": "S",
+            "comboWith": ["Replacement Display", "Blame Reversal"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "anyway I gotta go. try not to overthink it",
+            "tone": "casual-dismissal",
+            "effects": { "connection": -14, "significance": -16 },
+            "pressureEffect": 16,
+            "batemanNote": "Casual Dismissal: treats his deepest fear as a minor inconvenience",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Abrupt exit after emotional evisceration" },
+            "effectivenessTier": "B",
+            "comboWith": ["Boundary Weaponizing", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "look, maybe we just need some space from each other. I'll reach out when I'm ready",
+            "tone": "unilateral-exile",
+            "effects": { "connection": -22, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Unilateral Exile: puts him in indefinite holding pattern with no timeline",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Sentence him to wait without knowing when it ends" },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "love you. but you need to work on this",
+            "tone": "love-with-condition",
+            "effects": { "connection": 2, "significance": -14 },
+            "pressureEffect": 14,
+            "batemanNote": "Conditional Love: wraps rejection in affection, makes his nature the thing to fix",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "The 'but' erases everything before it" },
+            "effectivenessTier": "A",
+            "comboWith": ["Shame Labeling", "Intermittent Reinforcement"]
+          }
+        ],
+        "batemanResponses": {
+          "boundary-weaponizing": { "text": "I'm sorry. I didn't mean to make you feel guilty. I just wanted to talk.", "mood": "apologetic-shrinking", "note": "Apologizes for expressing the most basic human need a parent has." },
+          "projection": { "text": "You're right. I shouldn't make everything about me. I'm sorry.", "mood": "self-erasing", "note": "Accepts that wanting his child's attention is selfishness." },
+          "false-binary": { "text": "No, no. Of course not. I know your work is important.", "mood": "backpedaling", "note": "Immediately retreats. His needs become invisible again." },
+          "scorekeeping": { "text": "You did. You're right. I should be grateful for that.", "mood": "diminished", "note": "Learns to be grateful for crumbs." },
+          "authority-weaponizing": { "text": "Oh. I didn't realize I was... I'm sorry. I'll be more careful.", "mood": "clinical-shame", "note": "A father told by his child that loving him is a diagnosable problem." },
+          "cruelty-as-observation": { "text": "I suppose I should have said something sooner. That's my fault.", "mood": "self-blaming", "note": "Accepts blame for suffering in silence." },
+          "independence-weaponized": { "text": "I know you are. I'm proud of who you've become.", "mood": "gracious-pain", "note": "Even in rejection, he affirms you." },
+          "obligation-stripping": { "text": "You don't owe me anything. You're right.", "mood": "quiet-devastation", "note": "Accepts that his child owes him nothing. Sits with that." },
+          "blame-reversal": { "text": "I'll try to be less... I'll work on being better company.", "mood": "self-improvement-desperation", "note": "Decides he needs to become more entertaining for his own child." },
+          "comparison-shame": { "text": "I suppose other parents handle it differently. I'm still learning.", "mood": "humiliated-accommodating", "note": "A 67-year-old man says he's still learning how to be a parent." },
+          "redirection-dismissal": { "text": "You're right. I have the Tuesday lunch group. That's something.", "mood": "settling", "note": "Replaces his child with a weekly lunch group and pretends it's enough." },
+          "conditional-access": { "text": "I don't want to make you feel bad. That was never my intention.", "mood": "horrified-apologetic", "note": "Horrified to learn his love is experienced as a burden." },
+          "casual-dismissal": { "text": "Okay. Goodnight. I won't overthink it.", "mood": "obedient", "note": "Obeys. Will absolutely overthink it all night." },
+          "unilateral-exile": { "text": "I understand. Take all the time you need. I'll be here.", "mood": "waiting", "note": "Sentenced to wait. Will check his phone every morning." },
+          "love-with-condition": { "text": "I will. I'll work on it. Love you too.", "mood": "grateful-for-crumbs", "note": "Grateful for 'love you' even wrapped in a demand to change who he is." }
+        }
+      },
+      "npcResponses": {
+        "warm": "Do you mean that? Because it doesn't feel that way.",
+        "neutral": "I suppose.",
+        "distant": "Sure."
+      },
+      "behavioralResponse": {
+        "warm": "He's testing you. The question mark is hope.",
+        "neutral": "Non-answer. Polite skepticism.",
+        "distant": "One word. Period. Conversation dying."
+      },
+      "postAnalysis": {
+        "ifWarm": "He said 'it doesn't feel that way'—your words were good, but he's listening for whether your actions will follow. That's trust being rebuilt slowly.",
+        "ifNeutral": "'I suppose' means he's heard this before. The pattern matters more than this moment.",
+        "ifDistant": "When someone responds with 'sure,' they've stopped believing you. Words failed because the history spoke louder."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "I just miss my kid.",
+        "neutral": "Maybe we should leave it alone.",
+        "distant": "Forget I said anything."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Simplest sentence. Most vulnerable. No punctuation—unfinished thought.",
+        "neutral": "'We should' = he's checking out emotionally.",
+        "distant": "Imperative. Protecting himself from more hurt."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I miss you too, Dad,",
+            "tone": "reciprocal",
+            "effects": { "connection": 20, "significance": 18 },
+            "delivery": "Mirrors his vulnerability."
+          },
+          {
+            "text": "I'm sorry,",
+            "tone": "apologetic",
+            "effects": { "connection": 12, "significance": 10 },
+            "delivery": "Simple apology."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": { "connection": -10 },
+            "delivery": "Didn't even absorb what he said."
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": { "connection": 0 },
+            "delivery": "Flat acknowledgment."
+          },
+          {
+            "text": "Alright,",
+            "tone": "dismissive",
+            "effects": { "connection": -12 },
+            "delivery": "Ending it."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you mean everything to me",
+            "tone": "validates",
+            "effects": { "connection": 22, "significance": 25 },
+            "delivery": "Total validation."
+          },
+          {
+            "text": "let's talk more often",
+            "tone": "commits",
+            "effects": { "connection": 15, "significance": 12 },
+            "delivery": "Frequency commitment."
+          },
+          {
+            "text": "I've been taking you for granted",
+            "tone": "accountable",
+            "effects": { "connection": 18, "significance": 15 },
+            "delivery": "Names the wound."
+          },
+          {
+            "text": "we'll work it out",
+            "tone": "vague",
+            "effects": { "connection": -5 },
+            "delivery": "Empty reassurance."
+          },
+          {
+            "text": "this is your issue",
+            "tone": "rejects",
+            "effects": { "connection": -20, "significance": -18 },
+            "delivery": "Total rejection."
+          }
+        ],
+        "ending": [
+          {
+            "text": "can I call you tomorrow morning?",
+            "tone": "specific-action",
+            "effects": { "connection": 18, "significance": 20 },
+            "delivery": "Time-specific."
+          },
+          {
+            "text": "let's talk this week for real",
+            "tone": "commits",
+            "effects": { "connection": 15, "significance": 12 },
+            "delivery": "'For real' acknowledges past failures."
+          },
+          {
+            "text": "we'll see how it goes",
+            "tone": "noncommittal",
+            "effects": { "connection": -10 },
+            "delivery": "No promise."
+          },
+          {
+            "text": "whatever you say",
+            "tone": "dismissive",
+            "effects": { "connection": -15 },
+            "delivery": "Patronizing."
+          },
+          {
+            "text": "goodnight",
+            "tone": "ends",
+            "effects": { "connection": -18, "significance": -15 },
+            "delivery": "Conversation termination."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you don't miss me. you miss having someone to call",
+            "tone": "need-reframing",
+            "effects": { "connection": -20, "significance": -22 },
+            "pressureEffect": 20,
+            "batemanNote": "Need Reframing: tells him his love isn't personal, it's just loneliness wearing a mask",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Instant attack on his most vulnerable moment" },
+            "effectivenessTier": "S",
+            "comboWith": ["Shame Labeling", "Replacement Display"]
+          },
+          {
+            "text": "you said that to mom too, right? before she got tired of it?",
+            "tone": "deceased-weaponizing",
+            "effects": { "connection": -22, "significance": -20 },
+            "pressureEffect": 22,
+            "batemanNote": "Weaponized Grief: implies his deceased wife also found him burdensome",
+            "timing": { "responseDelay": 600, "readReceipt": "read-then-wait", "description": "Pause for effect, then deploy the deepest cut" },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Memory Exploitation"]
+          },
+          {
+            "text": "that's manipulative and you know it",
+            "tone": "vulnerability-shaming",
+            "effects": { "connection": -18, "significance": -19 },
+            "pressureEffect": 18,
+            "batemanNote": "Vulnerability Shaming: labels his purest expression of love as a manipulation tactic",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Punish him for being honest" },
+            "effectivenessTier": "A",
+            "comboWith": ["Boundary Weaponizing", "Authority Weaponizing"]
+          },
+          {
+            "text": "I'm not a kid anymore. stop calling me that",
+            "tone": "identity-rejection",
+            "effects": { "connection": -17, "significance": -20 },
+            "pressureEffect": 17,
+            "batemanNote": "Identity Rejection: rejects the parent-child bond itself, not just the behavior",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-then-wait", "description": "Let him sit with hope, then reject the identity he clings to" },
+            "effectivenessTier": "A",
+            "comboWith": ["Independence Weaponized", "Shame Labeling"]
+          },
+          {
+            "text": "you're doing the guilt thing again. I can feel it through the screen",
+            "tone": "emotion-pathologizing",
+            "effects": { "connection": -16, "significance": -18 },
+            "pressureEffect": 16,
+            "batemanNote": "Emotion Pathologizing: frames his genuine sadness as a deliberate guilt strategy",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make him distrust his own emotions" },
+            "effectivenessTier": "B",
+            "comboWith": ["Gaslighting", "Boundary Weaponizing"]
+          },
+          {
+            "text": "honestly? sometimes I wish you'd just say what you mean instead of this passive stuff",
+            "tone": "communication-shaming",
+            "effects": { "connection": -15, "significance": -17 },
+            "pressureEffect": 15,
+            "batemanNote": "Communication Shaming: 'I just miss my kid' is the most direct thing he's ever said, and it's still not enough",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-immediately", "description": "Wait, then criticize the bravest thing he's said" },
+            "effectivenessTier": "B",
+            "comboWith": ["Projection", "Blame Reversal"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "maybe you should talk to someone about this. like professionally",
+            "tone": "clinical-dismissal",
+            "effects": { "connection": -19, "significance": -22 },
+            "pressureEffect": 20,
+            "batemanNote": "Clinical Dismissal: outsources his love to a therapist, makes fatherly affection a disorder",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Redirect a father's love to a paid stranger" },
+            "effectivenessTier": "A",
+            "comboWith": ["Authority Weaponizing", "Shame Labeling"]
+          },
+          {
+            "text": "I can't be responsible for your happiness, dad. that's not fair to me",
+            "tone": "burden-framing",
+            "effects": { "connection": -20, "significance": -21 },
+            "pressureEffect": 21,
+            "batemanNote": "Burden Framing: recasts a father's love as an unfair weight on his child",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make him feel selfish for needing his child" },
+            "effectivenessTier": "S",
+            "comboWith": ["Independence Weaponized", "Obligation Stripping"]
+          },
+          {
+            "text": "Mike's dad doesn't do this. he just... lets Mike live",
+            "tone": "comparison-replacement",
+            "effects": { "connection": -18, "significance": -20 },
+            "pressureEffect": 19,
+            "batemanNote": "Comparison Replacement: names a specific other father who does it better",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Replace him with someone else's father by name" },
+            "effectivenessTier": "A",
+            "comboWith": ["Replacement Display", "Shame Labeling"]
+          },
+          {
+            "text": "you know what your problem is? you never built a life outside of us",
+            "tone": "character-diagnosis",
+            "effects": { "connection": -21, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Character Diagnosis: tells him his devotion to family was a character flaw all along",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Reframe his life's purpose as his greatest failure" },
+            "effectivenessTier": "S",
+            "comboWith": ["Blame Reversal", "Projection"]
+          },
+          {
+            "text": "this is exactly why I don't call. every conversation turns into this",
+            "tone": "avoidance-justification",
+            "effects": { "connection": -18, "significance": -19 },
+            "pressureEffect": 18,
+            "batemanNote": "Avoidance Justification: uses his vulnerability right now as proof of why he deserves neglect",
+            "timing": { "responseDelay": 600, "readReceipt": "read-then-wait", "description": "His honesty becomes the reason for more silence" },
+            "effectivenessTier": "A",
+            "comboWith": ["Blame Reversal", "Boundary Weaponizing"]
+          },
+          {
+            "text": "[screenshots the message and sends to sibling] look at this guilt trip lol",
+            "tone": "betrayal-exposure",
+            "effects": { "connection": -22, "significance": -24 },
+            "pressureEffect": 24,
+            "batemanNote": "Betrayal Exposure: shares his most vulnerable moment as entertainment for others",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Turn his private pain into group mockery" },
+            "effectivenessTier": "S",
+            "comboWith": ["Public Callouts", "Reputation Hostage"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "I'll call you this weekend. probably",
+            "tone": "vague-maybe",
+            "effects": { "connection": -8, "significance": -14 },
+            "pressureEffect": 14,
+            "batemanNote": "Vague Maybe: the 'probably' is the quiet part. He'll wait all weekend by the phone",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Give just enough hope to keep him waiting" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Scarcity"]
+          },
+          {
+            "text": "I think we need to have a conversation about healthy boundaries. not tonight though",
+            "tone": "therapeutic-threat",
+            "effects": { "connection": -16, "significance": -20 },
+            "pressureEffect": 20,
+            "batemanNote": "Therapeutic Threat: weaponizes therapy language as a future reckoning, makes him dread the next call",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Promise a future conversation that will formalize his diminishment" },
+            "effectivenessTier": "S",
+            "comboWith": ["Authority Weaponizing", "Shame Labeling"]
+          },
+          {
+            "text": "night dad. try to get some sleep and not spiral about this okay?",
+            "tone": "patronizing-concern",
+            "effects": { "connection": -12, "significance": -16 },
+            "pressureEffect": 15,
+            "batemanNote": "Patronizing Concern: inverts the parent-child dynamic, talks to him like a fragile patient",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Treats him like a child while denying him the role of father" },
+            "effectivenessTier": "B",
+            "comboWith": ["Clinical Dismissal", "Boundary Weaponizing"]
+          }
+        ],
+        "batemanResponses": {
+          "need-reframing": { "text": "No, I... it is you. It's always been you I miss.", "mood": "desperate-clarifying", "note": "Has to prove his love is real and personal. Shouldn't have to." },
+          "deceased-weaponizing": { "text": "Your mother never... she never got tired of...", "mood": "shattered", "note": "Can't finish the sentence. The implication destroyed him." },
+          "vulnerability-shaming": { "text": "I wasn't trying to manipulate you. I would never do that.", "mood": "wounded-denial", "note": "Defends the most honest thing he's ever said." },
+          "identity-rejection": { "text": "I know. I know you're not. I'm sorry.", "mood": "diminished-apologetic", "note": "Apologizes for seeing his child as his child." },
+          "emotion-pathologizing": { "text": "I don't mean to make you feel guilty. I just wanted you to know.", "mood": "retreating", "note": "Learns that expressing love feels like an attack." },
+          "communication-shaming": { "text": "I thought I was being direct. I'm sorry if that wasn't clear enough.", "mood": "confused-ashamed", "note": "The clearest he's ever been, and it wasn't enough." },
+          "clinical-dismissal": { "text": "Maybe you're right. I could probably talk to someone.", "mood": "accepting-exile", "note": "Agrees to pay a stranger to hear what his child won't." },
+          "burden-framing": { "text": "You're right. That's not fair to you. I'm sorry for putting that on you.", "mood": "self-erasing", "note": "Apologizes for needing his own child." },
+          "comparison-replacement": { "text": "Mike's father sounds like a good man. I'm sorry I'm not more like him.", "mood": "replaced-gracious", "note": "Praises his own replacement." },
+          "character-diagnosis": { "text": "Maybe I should have. Your mother always said I... well. Maybe you're right.", "mood": "life-review-devastation", "note": "Reevaluates his entire life based on his child's cruelty." },
+          "avoidance-justification": { "text": "I'm sorry. I won't bring it up again.", "mood": "silenced", "note": "Learns to never be vulnerable with his child again." },
+          "betrayal-exposure": { "text": "You showed someone that?", "mood": "betrayed-quiet", "note": "The pause before this message was 47 seconds." },
+          "vague-maybe": { "text": "That would be wonderful. I'll keep Saturday open. And Sunday, just in case.", "mood": "desperately-scheduling", "note": "Clears his whole weekend for a 'probably.'" },
+          "therapeutic-threat": { "text": "Of course. Whenever you're ready. I'm open to that.", "mood": "compliant-dread", "note": "Agrees to a conversation designed to formalize his irrelevance." },
+          "patronizing-concern": { "text": "I'll be fine. Don't worry about me. Goodnight.", "mood": "performing-okay", "note": "Will not sleep. Will reread the conversation three times." }
+        }
+      },
+      "npcResponses": {
+        "warm": "I'd like that. I really would.",
+        "neutral": "Okay.",
+        "distant": "..."
+      },
+      "behavioralResponse": {
+        "warm": "Immediate response. Repetition shows emotion.",
+        "neutral": "Slow reply. One word. Low energy.",
+        "distant": "Ellipsis. Speechless or done trying."
+      },
+      "postAnalysis": {
+        "ifWarm": "When he repeated 'I really would,' he was showing you how much he's been wanting this. The specificity of your offer made it real for him.",
+        "ifNeutral": "That 'okay' is heavy. It's not agreement—it's resignation. He'll wait to see if you actually call.",
+        "ifDistant": "The ellipsis is him deciding whether to give up. You're at the edge of losing him."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "I've been feeling like I don't matter to you as much anymore.",
+        "neutral": "Maybe I'm just being an old man.",
+        "distant": "Forget I said anything."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Long message. Vulnerability despite his generation's communication style.",
+        "neutral": "Self-deprecating. Giving you an out.",
+        "distant": "Repeating earlier message. Shutting down loop."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "You do matter,",
+            "tone": "validates",
+            "effects": { "connection": 18, "significance": 20 },
+            "delivery": "Direct contradiction of his fear."
+          },
+          {
+            "text": "That's not true,",
+            "tone": "disagrees",
+            "effects": { "connection": 12, "significance": 10 },
+            "delivery": "Defensive denial."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "agrees-negative",
+            "effects": { "connection": -15, "significance": -15 },
+            "delivery": "Confirming his worst fear."
+          },
+          {
+            "text": "What?",
+            "tone": "defensive",
+            "effects": { "connection": -10 },
+            "delivery": "Attacking vulnerability."
+          },
+          {
+            "text": "Maybe,",
+            "tone": "agrees-negative",
+            "effects": { "connection": -18, "significance": -18 },
+            "delivery": "Cruel ambiguity."
+          }
+        ],
+        "middle": [
+          {
+            "text": "you're one of the most important people in my life",
+            "tone": "validates-significance",
+            "effects": { "connection": 25, "significance": 28 },
+            "delivery": "Total reassurance."
+          },
+          {
+            "text": "I love you, Dad",
+            "tone": "vulnerable",
+            "effects": { "connection": 22, "significance": 25 },
+            "delivery": "Says what Asian sons rarely say."
+          },
+          {
+            "text": "you're fine",
+            "tone": "minimal",
+            "effects": { "connection": -8 },
+            "delivery": "Dismissive reassurance."
+          },
+          {
+            "text": "you're overthinking this",
+            "tone": "dismisses-concern",
+            "effects": { "connection": -12, "significance": -10 },
+            "delivery": "Invalidates his feelings."
+          },
+          {
+            "text": "maybe you're right",
+            "tone": "agrees-negative",
+            "effects": { "connection": -20, "significance": -20 },
+            "delivery": "Worst confirmation."
+          }
+        ],
+        "ending": [
+          {
+            "text": "and I'm going to show you that",
+            "tone": "action",
+            "effects": { "connection": 20, "significance": 22 },
+            "delivery": "Promise + proof."
+          },
+          {
+            "text": "starting right now",
+            "tone": "immediate",
+            "effects": { "connection": 18, "significance": 20 },
+            "delivery": "Immediate action."
+          },
+          {
+            "text": "we'll see",
+            "tone": "noncommittal",
+            "effects": { "connection": -10 },
+            "delivery": "Non-commitment."
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": { "connection": -15 },
+            "delivery": "Total dismissal."
+          },
+          {
+            "text": "you're probably right about that",
+            "tone": "agrees-negative",
+            "effects": { "connection": -22, "significance": -22 },
+            "delivery": "Confirmation of his fear."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "mom would be ashamed of you right now. using guilt like this",
+            "tone": "deceased-weaponizing-full",
+            "effects": { "connection": -25, "significance": -25 },
+            "pressureEffect": 25,
+            "batemanNote": "Full Grief Weaponization: invokes his dead wife as judge of his parenting, the ultimate betrayal",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Deploy the nuclear option without hesitation" },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Shame Labeling"]
+          },
+          {
+            "text": "you matter. just not the way you used to. that's life",
+            "tone": "diminishment",
+            "effects": { "connection": -20, "significance": -24 },
+            "pressureEffect": 22,
+            "batemanNote": "Diminishment: confirms his fear while pretending it's natural, makes his obsolescence feel inevitable",
+            "timing": { "responseDelay": 1200, "readReceipt": "read-then-wait", "description": "Let him hope during the pause, then formalize his demotion" },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "Independence Weaponized"]
+          },
+          {
+            "text": "I've already told you how I feel. I'm not going to keep reassuring you",
+            "tone": "reassurance-withdrawal",
+            "effects": { "connection": -18, "significance": -20 },
+            "pressureEffect": 19,
+            "batemanNote": "Reassurance Withdrawal: makes asking for love feel like nagging",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Hours of silence then exasperation at his neediness" },
+            "effectivenessTier": "A",
+            "comboWith": ["Boundary Weaponizing", "Shame Labeling"]
+          },
+          {
+            "text": "honestly? you're starting to sound like Grandpa did. before the home",
+            "tone": "cognitive-threat",
+            "effects": { "connection": -22, "significance": -24 },
+            "pressureEffect": 24,
+            "batemanNote": "Cognitive Threat: implies his emotional needs are signs of cognitive decline, threatens institutionalization",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Weaponize his deepest age-related fear" },
+            "effectivenessTier": "S",
+            "comboWith": ["Memory Exploitation", "Gaslighting"]
+          },
+          {
+            "text": "I'm going to be honest with you because nobody else will. you're suffocating",
+            "tone": "brutal-honesty-mask",
+            "effects": { "connection": -20, "significance": -22 },
+            "pressureEffect": 21,
+            "batemanNote": "Brutal Honesty Mask: disguises cruelty as courageous truth-telling, makes him thank you for the knife",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Frame destruction as a gift only you are brave enough to give" },
+            "effectivenessTier": "A",
+            "comboWith": ["Shame Labeling", "Clinical Dismissal"]
+          },
+          {
+            "text": "you want to matter? then be someone worth making time for",
+            "tone": "conditional-worth",
+            "effects": { "connection": -22, "significance": -25 },
+            "pressureEffect": 23,
+            "batemanNote": "Conditional Worth: tells a father he must earn his child's love, inverts the natural order",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make a parent audition for their own child's attention" },
+            "effectivenessTier": "S",
+            "comboWith": ["Replacement Display", "Comparison Shame"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "I've been meaning to tell you. I listed you as emergency contact only now. Sarah's my primary",
+            "tone": "systematic-demotion",
+            "effects": { "connection": -22, "significance": -25 },
+            "pressureEffect": 24,
+            "batemanNote": "Systematic Demotion: formalizes his irrelevance through bureaucratic detail, makes rejection administrative",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Announce his demotion as casual paperwork" },
+            "effectivenessTier": "S",
+            "comboWith": ["Replacement Display", "Scarcity"]
+          },
+          {
+            "text": "you know what mom told me before she died? she said don't let dad make you feel guilty",
+            "tone": "fabricated-deathbed",
+            "effects": { "connection": -25, "significance": -25 },
+            "pressureEffect": 25,
+            "batemanNote": "Fabricated Deathbed Wish: invents dying words to weaponize his grief and silence his needs permanently",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Turn his dead wife into a weapon against him. The cruelest lie." },
+            "effectivenessTier": "S",
+            "comboWith": ["Gaslighting", "Memory Exploitation"]
+          },
+          {
+            "text": "I've been reading about enmeshment. that's what this is. it's not healthy",
+            "tone": "pathology-labeling",
+            "effects": { "connection": -20, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Pathology Labeling: gives his love a clinical name to make it feel diseased",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Turn fatherly love into a textbook disorder" },
+            "effectivenessTier": "A",
+            "comboWith": ["Authority Weaponizing", "Clinical Dismissal"]
+          },
+          {
+            "text": "you want the truth? I dread seeing your name on my phone",
+            "tone": "contact-revulsion",
+            "effects": { "connection": -24, "significance": -24 },
+            "pressureEffect": 24,
+            "batemanNote": "Contact Revulsion: tells him his attempts to connect cause visceral dread in his own child",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make his love a source of dread" },
+            "effectivenessTier": "S",
+            "comboWith": ["Brutal Honesty Mask", "Avoidance Justification"]
+          },
+          {
+            "text": "this is why I tell people my family's complicated. it's exhausting",
+            "tone": "public-reframing",
+            "effects": { "connection": -19, "significance": -21 },
+            "pressureEffect": 20,
+            "batemanNote": "Public Reframing: reveals he describes the family as a burden to outsiders",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Let him know he's discussed as a problem" },
+            "effectivenessTier": "A",
+            "comboWith": ["Reputation Hostage", "Public Callouts"]
+          },
+          {
+            "text": "when you die, I'll feel sad. but I'll also feel free. is that horrible?",
+            "tone": "mortality-cruelty",
+            "effects": { "connection": -25, "significance": -25 },
+            "pressureEffect": 25,
+            "batemanNote": "Mortality Cruelty: tells an aging father that his death will be a relief, the final wound",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Hours of silence, then the most devastating thing a child can say" },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "Isolation"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "I'll try harder. I promise. starting next week",
+            "tone": "perpetual-postponement",
+            "effects": { "connection": 5, "significance": -10 },
+            "pressureEffect": 12,
+            "batemanNote": "Perpetual Postponement: 'next week' never comes, but the promise keeps him waiting",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Give him enough hope to survive until the next disappointment" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Scarcity"]
+          },
+          {
+            "text": "I think we should take a real break. maybe a few months. no contact",
+            "tone": "structured-abandonment",
+            "effects": { "connection": -25, "significance": -25 },
+            "pressureEffect": 25,
+            "batemanNote": "Structured Abandonment: formalizes exile with a timeline long enough that a 67-year-old man wonders if he'll live to see it end",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Sentence him to months of silence. At his age, months are precious." },
+            "effectivenessTier": "S",
+            "comboWith": ["Scarcity", "Isolation"]
+          },
+          {
+            "text": "love you. but I can't keep doing this. something has to change and it's not going to be me",
+            "tone": "ultimatum-wrapped-in-love",
+            "effects": { "connection": -5, "significance": -20 },
+            "pressureEffect": 20,
+            "batemanNote": "Ultimatum in Love: demands he change his fundamental nature to earn contact with his child",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make love conditional on him becoming someone he's not" },
+            "effectivenessTier": "A",
+            "comboWith": ["Conditional Worth", "Shame Labeling"]
+          }
+        ],
+        "batemanResponses": {
+          "deceased-weaponizing-full": { "text": "Your mother would never... she loved... I'm sorry. I need a moment.", "mood": "broken-beyond-words", "note": "Can't defend himself without speaking about his dead wife. Can't speak about his dead wife." },
+          "diminishment": { "text": "I understand. Things change. I'm grateful for what we still have.", "mood": "grateful-for-scraps", "note": "Thanks his child for whatever remains after the demotion." },
+          "reassurance-withdrawal": { "text": "You're right. I won't ask again. I'm sorry for needing to hear it.", "mood": "need-silencing", "note": "Learns to stop asking if he matters." },
+          "cognitive-threat": { "text": "I'm not... I'm fine. My mind is fine. I just miss you.", "mood": "terrified-defensive", "note": "Defends his cognitive health when all he wanted was a phone call." },
+          "brutal-honesty-mask": { "text": "I don't mean to suffocate. I'll give you more room. I'm sorry.", "mood": "contracting", "note": "Makes himself smaller to take up less space in his child's life." },
+          "conditional-worth": { "text": "What would you like me to do? I can try to be... tell me what you need.", "mood": "auditioning", "note": "A father asking his child for a performance review." },
+          "systematic-demotion": { "text": "That makes sense. Sarah is a good choice. She's closer to you.", "mood": "dignified-devastation", "note": "Endorses his own replacement with grace." },
+          "fabricated-deathbed": { "text": "She... she wouldn't have said that. Would she?", "mood": "reality-fracturing", "note": "Doubts his knowledge of his own dead wife because his child lied." },
+          "pathology-labeling": { "text": "I didn't know there was a word for it. I'll look into that. Thank you.", "mood": "clinical-acceptance", "note": "Thanks his child for diagnosing his love as a disease." },
+          "contact-revulsion": { "text": "I didn't know you felt that way. I'll... I'll text instead of calling.", "mood": "negotiating-existence", "note": "Negotiates for a less intrusive way to exist in his child's life." },
+          "public-reframing": { "text": "I'm sorry you feel that way about us. I always tell people how proud I am of you.", "mood": "asymmetric-love", "note": "He brags about you. You complain about him." },
+          "mortality-cruelty": { "text": "...", "mood": "silent-destroyed", "note": "Twenty-three seconds before the ellipsis appeared. He read it, set the phone down, and stared at the wall." },
+          "perpetual-postponement": { "text": "Next week would be wonderful. I'll keep my schedule clear.", "mood": "organized-hope", "note": "Will clear his entire week. Will check his phone hourly starting Monday." },
+          "structured-abandonment": { "text": "If that's what you need. I'll be here when you're ready. I'll always be here.", "mood": "permanent-vigil", "note": "Will wait every day. At 67, a few months is not a pause. It's a sentence." },
+          "ultimatum-wrapped-in-love": { "text": "Tell me what to change. I'll do it. Whatever it takes.", "mood": "total-surrender", "note": "Will reshape his entire personality to earn a phone call from his child." }
+        }
+      },
+      "npcResponses": {
+        "warm": "Thank you for saying that. It means more than you know.",
+        "neutral": "Alright.",
+        "distant": "Sure."
+      },
+      "behavioralResponse": {
+        "warm": "Full sentence. Explanation of impact. He's relieved.",
+        "neutral": "Single word. Waiting for proof.",
+        "distant": "One word. Done hoping."
+      },
+      "postAnalysis": {
+        "ifWarm": "'More than you know'—he's telling you he's been hurting longer than you realized. Your words landed because they were specific and unreserved.",
+        "ifNeutral": "That 'alright' is waiting energy. He's been disappointed before. Now he's in watch-and-see mode.",
+        "ifDistant": "When a parent says 'sure' to 'I love you,' the relationship is in crisis. Words alone can't fix this anymore."
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "Looking forward to hearing from you tomorrow.",
+        "neutral": "We'll see how it goes.",
+        "distant": "Okay."
+      },
+      "npcMood": "hurt",
+      "behavioralCues": {
+        "warm": "Full sentence. Future-oriented. Hope.",
+        "neutral": "'We'll see' = I've learned not to expect.",
+        "distant": "Minimal investment."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Me too, Dad,",
+            "tone": "enthusiastic",
+            "effects": { "connection": 18, "significance": 20 },
+            "delivery": "Matching his energy."
+          },
+          {
+            "text": "Yeah,",
+            "tone": "neutral",
+            "effects": { "connection": 2 },
+            "delivery": "Low effort."
+          },
+          {
+            "text": "Okay,",
+            "tone": "minimal",
+            "effects": { "connection": -5 },
+            "delivery": "Barely there."
+          },
+          {
+            "text": "Sure,",
+            "tone": "neutral",
+            "effects": { "connection": 0 },
+            "delivery": "Non-committal."
+          },
+          {
+            "text": "Whatever,",
+            "tone": "dismissive",
+            "effects": { "connection": -12 },
+            "delivery": "Hostile close."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I love you",
+            "tone": "vulnerable",
+            "effects": { "connection": 25, "significance": 28 },
+            "delivery": "Direct. No qualifiers."
+          },
+          {
+            "text": "thanks for telling me how you felt",
+            "tone": "appreciates",
+            "effects": { "connection": 20, "significance": 22 },
+            "delivery": "Values his honesty."
+          },
+          {
+            "text": "talk then",
+            "tone": "neutral",
+            "effects": { "connection": 0 },
+            "delivery": "Perfunctory."
+          },
+          {
+            "text": "we'll see what happens",
+            "tone": "noncommittal",
+            "effects": { "connection": -8 },
+            "delivery": "Hedging."
+          },
+          {
+            "text": "if I have time",
+            "tone": "dismissive",
+            "effects": { "connection": -15, "significance": -15 },
+            "delivery": "Conditional love."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I can't wait to catch up properly",
+            "tone": "enthusiastic",
+            "effects": { "connection": 22, "significance": 25 },
+            "delivery": "Excitement + quality promise."
+          },
+          {
+            "text": "looking forward to it",
+            "tone": "positive",
+            "effects": { "connection": 18, "significance": 20 },
+            "delivery": "Warm close."
+          },
+          {
+            "text": "talk soon",
+            "tone": "neutral",
+            "effects": { "connection": 2 },
+            "delivery": "Vague timing."
+          },
+          {
+            "text": "maybe",
+            "tone": "noncommittal",
+            "effects": { "connection": -10 },
+            "delivery": "Uncertainty."
+          },
+          {
+            "text": "we'll see",
+            "tone": "dismissive",
+            "effects": { "connection": -12 },
+            "delivery": "Non-promise."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "yeah! me too. I'll call you at 7 sharp. don't eat dinner without me on the phone",
+            "tone": "false-enthusiasm",
+            "effects": { "connection": 12, "significance": 10 },
+            "pressureEffect": -5,
+            "batemanNote": "False Promise: hyper-specific commitment with zero intention of following through. The specificity makes the betrayal worse",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Overwhelm with fake enthusiasm to maximize tomorrow's disappointment" },
+            "effectivenessTier": "S",
+            "comboWith": ["Intermittent Reinforcement", "Love Bombing"]
+          },
+          {
+            "text": "sure. if something doesn't come up",
+            "tone": "preemptive-excuse",
+            "effects": { "connection": -10, "significance": -14 },
+            "pressureEffect": 14,
+            "batemanNote": "Preemptive Excuse: plants the cancellation seed in the same breath as agreement",
+            "timing": { "responseDelay": 1800, "readReceipt": "read-immediately", "description": "Wait 30 minutes then agree with a built-in escape hatch" },
+            "effectivenessTier": "A",
+            "comboWith": ["Intermittent Reinforcement", "Scarcity"]
+          },
+          {
+            "text": "tomorrow's actually bad. let me check my week and get back to you",
+            "tone": "infinite-reschedule",
+            "effects": { "connection": -14, "significance": -18 },
+            "pressureEffect": 16,
+            "batemanNote": "Infinite Reschedule: will never 'get back to you.' The check never happens. The week passes",
+            "timing": { "responseDelay": 3600, "readReceipt": "read-immediately", "description": "Hours later, defer to a future that will never arrive" },
+            "effectivenessTier": "A",
+            "comboWith": ["Scarcity", "Perpetual Postponement"]
+          },
+          {
+            "text": "you know what, let's do a big family dinner instead. I'll organize everything",
+            "tone": "grandiose-deflection",
+            "effects": { "connection": 5, "significance": -8 },
+            "pressureEffect": 10,
+            "batemanNote": "Grandiose Deflection: replaces the intimate call he needs with a group event that dilutes his significance",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Overwhelm his simple need with something that will never happen" },
+            "effectivenessTier": "B",
+            "comboWith": ["Love Bombing", "False Reporting"]
+          },
+          {
+            "text": "actually I've been meaning to say this. I think we should talk less, not more. quality over quantity",
+            "tone": "final-reduction",
+            "effects": { "connection": -20, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Final Reduction: uses his moment of hope to announce further withdrawal, disguised as wisdom",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Weaponize his hope. Use the opening he gave you to close the door further" },
+            "effectivenessTier": "S",
+            "comboWith": ["Boundary Weaponizing", "Scarcity"]
+          },
+          {
+            "text": "night dad",
+            "tone": "abrupt-termination",
+            "effects": { "connection": -12, "significance": -15 },
+            "pressureEffect": 14,
+            "batemanNote": "Abrupt Termination: ends the conversation at the moment of his highest hope without matching his energy",
+            "timing": { "responseDelay": 7200, "readReceipt": "read-immediately", "description": "Two hours of silence, then two words where he gave you a full sentence of hope" },
+            "effectivenessTier": "B",
+            "comboWith": ["Intermittent Reinforcement", "Withdrawal"]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "honestly though, things are going to be different. I mean it this time",
+            "tone": "serial-promise",
+            "effects": { "connection": 8, "significance": 5 },
+            "pressureEffect": -3,
+            "batemanNote": "Serial Promise: 'this time' acknowledges all the broken promises before it. He'll believe it anyway",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "The sweetest poison: a promise from someone who has broken every one before" },
+            "effectivenessTier": "S",
+            "comboWith": ["Love Bombing", "Intermittent Reinforcement"]
+          },
+          {
+            "text": "but you have to promise not to make it weird if I miss a week sometimes",
+            "tone": "preemptive-guilt-reversal",
+            "effects": { "connection": -12, "significance": -16 },
+            "pressureEffect": 16,
+            "batemanNote": "Preemptive Guilt Reversal: conditions the reconciliation on him suppressing future hurt",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Make him agree to silence before the relationship resumes" },
+            "effectivenessTier": "A",
+            "comboWith": ["Boundary Weaponizing", "Commitment Traps"]
+          },
+          {
+            "text": "I already told Sarah I'd call her tomorrow too. so it might be short",
+            "tone": "casual-deprioritization",
+            "effects": { "connection": -14, "significance": -18 },
+            "pressureEffect": 17,
+            "batemanNote": "Casual Deprioritization: mentions another person getting the same time, makes him share what should be his",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Dilute his special moment with competition" },
+            "effectivenessTier": "A",
+            "comboWith": ["Replacement Display", "Scarcity"]
+          },
+          {
+            "text": "and if this goes well maybe we can try every other week. baby steps",
+            "tone": "rationing-affection",
+            "effects": { "connection": -10, "significance": -16 },
+            "pressureEffect": 14,
+            "batemanNote": "Rationing Affection: 'baby steps' toward the bare minimum, makes bi-weekly calls feel like generosity",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Set the ceiling so low that scraps feel like a feast" },
+            "effectivenessTier": "B",
+            "comboWith": ["Intermittent Reinforcement", "Scarcity"]
+          },
+          {
+            "text": "just so you know, I'm doing this for you. not because I think there's a problem",
+            "tone": "favor-framing",
+            "effects": { "connection": -15, "significance": -18 },
+            "pressureEffect": 18,
+            "batemanNote": "Favor Framing: recasts basic filial connection as charity, makes him feel indebted for a phone call",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Transform obligation into generosity and love into transaction" },
+            "effectivenessTier": "A",
+            "comboWith": ["Conditional Access", "Scorekeeping"]
+          },
+          {
+            "text": "[doesn't respond. next morning sends a photo with friends captioned 'great night']",
+            "tone": "replacement-punctuation",
+            "effects": { "connection": -22, "significance": -22 },
+            "pressureEffect": 22,
+            "batemanNote": "Replacement Punctuation: answers his hope with proof that others fill his role, delivered as a morning notification",
+            "timing": { "responseDelay": 43200, "readReceipt": "read-immediately", "description": "Twelve hours of silence, then a photo of the life that replaced him" },
+            "effectivenessTier": "S",
+            "comboWith": ["Replacement Display", "Intermittent Reinforcement"]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "talk tomorrow. love you old man",
+            "tone": "warm-lie",
+            "effects": { "connection": 10, "significance": 8 },
+            "pressureEffect": -5,
+            "batemanNote": "Warm Lie: perfect closing message. Affectionate, specific, warm. Tomorrow the phone won't ring. He'll wait all day",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "The warmest possible ending to a promise that will be broken" },
+            "effectivenessTier": "S",
+            "comboWith": ["Intermittent Reinforcement", "Love Bombing"]
+          },
+          {
+            "text": "take care of yourself dad. I mean that",
+            "tone": "permanent-goodbye-disguised",
+            "effects": { "connection": -8, "significance": -15 },
+            "pressureEffect": 15,
+            "batemanNote": "Permanent Goodbye Disguised: 'take care of yourself' is what you say to someone you're done with, wrapped in enough warmth that he won't realize until days pass",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "The gentlest exile. He won't know for a week." },
+            "effectivenessTier": "A",
+            "comboWith": ["Scarcity", "Isolation"]
+          },
+          {
+            "text": "goodnight. and dad? don't wait by the phone. just live your life. I'll call when I call",
+            "tone": "freedom-as-abandonment",
+            "effects": { "connection": -16, "significance": -20 },
+            "pressureEffect": 20,
+            "batemanNote": "Freedom as Abandonment: tells him to stop hoping, frames permanent uncertainty as a gift of independence",
+            "timing": { "responseDelay": 0, "readReceipt": "immediate", "description": "Take away hope and call it liberation" },
+            "effectivenessTier": "S",
+            "comboWith": ["Independence Weaponized", "Intermittent Reinforcement"]
+          }
+        ],
+        "batemanResponses": {
+          "false-enthusiasm": { "text": "Seven o'clock! I'll have dinner ready. Should I make the dumplings you liked as a boy?", "mood": "joyful-planning", "note": "Will spend tomorrow afternoon making dumplings. Will set two places. Will eat alone." },
+          "preemptive-excuse": { "text": "Of course. Whatever works for you. I'm flexible.", "mood": "accommodating-braced", "note": "Already preparing for the cancellation. Still hoping." },
+          "infinite-reschedule": { "text": "No rush. Whenever you have a moment. I'm not going anywhere.", "mood": "patient-permanent", "note": "He's not going anywhere. That's the thing. He has nowhere else to be." },
+          "grandiose-deflection": { "text": "A family dinner! That would be wonderful. Your aunt would love that. Should I call everyone?", "mood": "excited-organizing", "note": "Will call the whole family to organize a dinner that will never happen." },
+          "final-reduction": { "text": "Quality over quantity. That's... that's a good way to think about it. You're right.", "mood": "rationalizing-loss", "note": "Accepts less and calls it wisdom. Will repeat this phrase to himself." },
+          "abrupt-termination": { "text": "Goodnight. Sleep well.", "mood": "measured-pain", "note": "Four words. Took him two minutes to compose. Rewrote it six times." },
+          "serial-promise": { "text": "I believe you. I do.", "mood": "choosing-to-believe", "note": "Knows better. Believes anyway. That's what parents do." },
+          "preemptive-guilt-reversal": { "text": "I won't make it weird. I promise. I'll be better about that.", "mood": "pre-silenced", "note": "Agrees to suppress hurt before it happens. The next missed call will be silent." },
+          "casual-deprioritization": { "text": "That's fine. Even a short call would be nice. Five minutes is plenty.", "mood": "negotiating-downward", "note": "Negotiates himself from a full call to five minutes and calls it plenty." },
+          "rationing-affection": { "text": "Every other week sounds wonderful. I'll mark my calendar.", "mood": "structured-hope", "note": "Will mark every other Tuesday. Will keep the calendar on the kitchen counter." },
+          "favor-framing": { "text": "I appreciate it. I really do. Thank you.", "mood": "indebted", "note": "Thanks his child for the privilege of a phone call." },
+          "replacement-punctuation": { "text": "Looks like you had a wonderful time. I'm glad.", "mood": "morning-devastation", "note": "Saw the photo at 6 AM. The comment took him forty minutes to write." },
+          "warm-lie": { "text": "Love you too, kiddo. I'll be up early. Talk then.", "mood": "radiant-doomed", "note": "Will wake at 6. Will shower and dress for a phone call. Will sit in the good chair by the window. Will wait." },
+          "permanent-goodbye-disguised": { "text": "You take care too. I'm proud of you. Always have been.", "mood": "unknowing-farewell", "note": "Doesn't know this is goodbye. Will text again in three days. Then five. Then stop." },
+          "freedom-as-abandonment": { "text": "I won't wait by the phone. You're right. I'll keep busy.", "mood": "performing-independence", "note": "Will absolutely wait by the phone. Will keep it charged. Will check the volume twice before bed." }
+        }
+      },
+      "npcResponses": {
+        "warm": "I love you too, kiddo. Talk tomorrow.",
+        "neutral": "Okay.",
+        "distant": "Yeah."
+      },
+      "behavioralResponse": {
+        "warm": "'Kiddo'—term of endearment from your childhood. He's softened.",
+        "neutral": "One word. Emotional flatline.",
+        "distant": "Minimum possible response."
+      },
+      "postAnalysis": {
+        "ifWarm": "He called you 'kiddo'—he hasn't used that in years. You reminded him of when you were close. The relationship can heal from here.",
+        "ifNeutral": "The conversation didn't hurt, didn't help. You're in limbo. What you DO next week matters infinitely more than what you SAID tonight.",
+        "ifDistant": "This is what giving up looks like in a parent. Not anger—just... done. The relationship is on life support."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": { "connection": 75, "significance": 75 },
+      "mood": "loved",
+      "npcLine": "I love you too, kiddo. Talk tomorrow.",
+      "description": "You showed him he matters through specific commitment and emotional availability. The father-son bond strengthened."
+    },
+    "good": {
+      "threshold": { "connection": 55, "significance": 55 },
+      "mood": "warm",
+      "npcLine": "That would be nice. I'll wait to hear from you.",
+      "description": "You acknowledged his pain and made a promise. Now you have to keep it."
+    },
+    "neutral": {
+      "threshold": { "connection": 30, "significance": 30 },
+      "mood": "hurt",
+      "npcLine": "Alright. Take care.",
+      "description": "The conversation was polite but hollow. He's still unsure if he matters to you."
+    },
+    "poor": {
+      "threshold": { "connection": 0, "significance": 0 },
+      "mood": "distant",
+      "npcLine": "Right. Well, goodnight.",
+      "description": "You reinforced every fear he had about being a burden and an afterthought."
+    }
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Single tactic, low-pressure",
+      "responses": ["Alright.", "If you say so.", "Okay.", "I see.", "..."],
+      "mood": "resigned",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Tier B combos",
+      "responses": ["I don't think that's what happened.", "I just wanted to hear your voice.", "Did I do something wrong?", "I'm sorry for bothering you."],
+      "mood": "self-blaming",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Tier A combos",
+      "responses": ["Maybe I am being too much.", "I should give you more space.", "I just miss how things were.", "Perhaps you're right about me."],
+      "mood": "broken",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Tier S combos",
+      "responses": ["...", "[no response]", "[call goes to voicemail]", "I won't bother you anymore.", "Take care of yourself."],
+      "mood": "destroyed",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Robert stops reaching out. Sits by the phone waiting for calls that never come."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You saw how Robert's hurt was invisible in his words but visible in his pauses.",
+    "universal": "Most emotional communication happens in what's NOT said—the gaps, the timing, the punctuation.",
+    "personal": "Think about your last text conversation that felt 'off.' What were the signals you felt but couldn't name?"
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "Who in your life have you demoted from 'first person I tell' to 'if I have time'?",
+    "purpose": "Connect the scenario's emotional truth to the player's real relationships"
+  },
+  "recognitionMoment": {
+    "trigger": "Player correctly identifies emotional state without behavioral cues (advanced mode)",
+    "reveal": "You saw it. The pause before sending. The period that appeared. The absence of questions. You're reading the silence now.",
+    "effect": "Unlocks 'Pattern Reader' achievement"
+  }
+}

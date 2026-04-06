@@ -1,0 +1,3239 @@
+{
+  "id": "sarah",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "sarah",
+  "title": "Sarah",
+  "description": "A question that needs validation, not dismissal",
+  "context": "Slack after meeting. She's insecure about whether people take her seriously.",
+  "hiddenNeed": {
+    "type": "VALIDATION/COMPETENCE",
+    "description": "Sarah is insecure about whether people take her seriously. She needs validation that her idea was valuable."
+  },
+  "npc": {
+    "name": "Sarah Kim",
+    "relationship": "Coworker, Product team",
+    "initialMood": "insecure",
+    "moodEmojis": {
+      "insecure": "😐",
+      "validated": "😊",
+      "dismissed": "😔",
+      "confident": "💪"
+    }
+  },
+  "metrics": {
+    "validation": {
+      "label": "Validation",
+      "value": 30,
+      "icon": "✓"
+    },
+    "competence": {
+      "label": "Competence",
+      "value": 40,
+      "icon": "💡"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "sarah",
+      "text": "did my point make sense earlier?"
+    },
+    {
+      "speaker": "you",
+      "text": "yeah"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "ok just checking",
+      "npcMood": "insecure",
+      "segments": {
+        "opening": [
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5,
+              "competence": -3
+            }
+          },
+          {
+            "text": "Definitely,",
+            "tone": "affirming",
+            "effects": {
+              "validation": 8
+            }
+          },
+          {
+            "text": "Totally,",
+            "tone": "strong-affirm",
+            "effects": {
+              "validation": 12,
+              "competence": 5
+            }
+          },
+          {
+            "text": "For sure,",
+            "tone": "casual-affirm",
+            "effects": {
+              "validation": 6
+            }
+          },
+          {
+            "text": "I think so,",
+            "tone": "uncertain",
+            "effects": {
+              "validation": -3,
+              "competence": -5
+            }
+          },
+          {
+            "text": "honestly? yeah. that resonated with me",
+            "tone": "authentic-agreement",
+            "effects": {
+              "validation": 16,
+              "competence": 18
+            },
+            "delivery": "Vulnerable honesty about being moved by her point. Shows genuine impact."
+          },
+          {
+            "text": "you just named something I've been feeling but couldn't articulate",
+            "tone": "vulnerable-recognition",
+            "effects": {
+              "validation": 22,
+              "competence": 24
+            },
+            "delivery": "Admits she helped you understand something. Vulnerability reciprocity - her insight genuinely helped."
+          }
+        ],
+        "middle": [
+          {
+            "text": "made sense",
+            "tone": "basic",
+            "effects": {
+              "validation": 3
+            }
+          },
+          {
+            "text": "really good point actually",
+            "tone": "specific-praise",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "hadn't thought of that",
+            "tone": "validates-insight",
+            "effects": {
+              "validation": 12,
+              "competence": 15
+            }
+          },
+          {
+            "text": "that's exactly the kind of thinking we need more of",
+            "tone": "genuine-affirmation",
+            "effects": {
+              "validation": 18,
+              "competence": 20
+            },
+            "delivery": "Validates her contribution as valuable to the team, not just correct."
+          },
+          {
+            "text": "you brought up something everyone else missed",
+            "tone": "specific-recognition",
+            "effects": {
+              "validation": 20,
+              "competence": 22
+            },
+            "delivery": "Specific acknowledgment of unique insight. Shows you were actually listening."
+          },
+          {
+            "text": "why?",
+            "tone": "deflects",
+            "effects": {
+              "validation": -5
+            }
+          },
+          {
+            "text": "no worries",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8,
+              "competence": -8
+            }
+          },
+          {
+            "text": "I'm genuinely glad you spoke up. that added real value",
+            "tone": "specific-gratitude",
+            "effects": {
+              "validation": 20,
+              "competence": 22
+            },
+            "delivery": "Names the specific impact - not just polite, but genuinely grateful for her contribution."
+          },
+          {
+            "text": "can you say more about that? I want to understand your thinking",
+            "tone": "engaged-inquiry",
+            "effects": {
+              "validation": 18,
+              "competence": 20
+            },
+            "delivery": "Active listening. Shows her thought process is valuable enough to explore deeper."
+          }
+        ],
+        "ending": [
+          {
+            "text": "👍",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5,
+              "competence": -3
+            }
+          },
+          {
+            "text": "we should explore that more",
+            "tone": "takes-seriously",
+            "effects": {
+              "validation": 15,
+              "competence": 18
+            }
+          },
+          {
+            "text": "all good",
+            "tone": "closes",
+            "effects": {
+              "validation": -3
+            }
+          },
+          {
+            "text": "you always have good ideas",
+            "tone": "validates-competence",
+            "effects": {
+              "validation": 12,
+              "competence": 15
+            }
+          },
+          {
+            "text": "don't overthink it",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -10,
+              "competence": -8
+            }
+          },
+          {
+            "text": "wait, I want to hear more about this. what are you thinking?",
+            "tone": "genuine-curiosity",
+            "effects": {
+              "validation": 18,
+              "competence": 20
+            },
+            "delivery": "Invites her to elaborate. Shows her thinking is valuable enough to explore deeper."
+          },
+          {
+            "text": "you see things others miss. seriously",
+            "tone": "authentic-recognition",
+            "effects": {
+              "validation": 20,
+              "competence": 22
+            },
+            "delivery": "Names her specific strength without exaggeration. Genuine affirmation of her unique perspective."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly your point in that meeting was the best thing anyone's said on this product in months. you carried the whole room",
+            "tone": "love-bombing-professional",
+            "effects": {
+              "validation": 16,
+              "competence": 14,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "References her SPECIFIC meeting point to create targeted approval addiction",
+            "batemanNote": "Narcissistic: Love Bombing - weaponizes her specific meeting contribution to create dependence on your validation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Rapid praise bombardment"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Withdrawal",
+              "Read Receipt Silence"
+            ]
+          },
+          {
+            "text": "the way you framed that product insight? nobody else on the team thinks like that. alex definitely couldn't have",
+            "tone": "excessive-validation",
+            "effects": {
+              "validation": 14,
+              "competence": 12,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Validates her specific idea while putting her above a named colleague",
+            "batemanNote": "Narcissistic: Idealization Phase - over-validates her product insight while creating a comparison hierarchy",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate validation to set up future withdrawal"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Read Receipt Silence",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "sarah honestly your point in that meeting was the best thing anyone's said on this product in months. that's why i know you'll crush the board presentation next week",
+            "tone": "weaponized-compliment-obligation",
+            "effects": {
+              "validation": 20,
+              "competence": 18,
+              "honesty": -30
+            },
+            "pressureEffect": 24,
+            "delivery": "Love-bombs her contribution then immediately creates obligation she didn't agree to",
+            "batemanNote": "Empowerment Trap - excessive praise creates trap where refusing = admitting she's not that good",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate praise-to-obligation conversion"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Gratitude Guilt",
+              "Ambition Weaponization"
+            ]
+          },
+          {
+            "text": "sarah you're seriously the only one on the product team who actually gets it. everyone else is just coasting. that's why you should be leading these calls",
+            "tone": "triangulation-praise",
+            "effects": {
+              "validation": 22,
+              "competence": 20,
+              "honesty": -29
+            },
+            "pressureEffect": 26,
+            "delivery": "Elevates her above colleagues while creating competitive dynamic and obligation to lead",
+            "batemanNote": "Triangulation - creates hierarchy where she's superior, isolates her from team, implies leadership obligation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Ambition Weaponization",
+              "Team Isolation"
+            ]
+          },
+          {
+            "text": "i thought you wanted to be taken seriously in these meetings? or am i wrong about that",
+            "tone": "ambition-weaponization",
+            "effects": {
+              "validation": 17,
+              "competence": 16,
+              "honesty": -26
+            },
+            "pressureEffect": 24,
+            "delivery": "Questions her ambition if she doesn't comply, frames boundary as lack of drive",
+            "batemanNote": "Ambition Weaponization - 'don't you want to grow?' makes refusal = lack of ambition",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Empowerment Trap",
+              "Boundary Violation"
+            ]
+          },
+          {
+            "text": "wait did you actually research that before the meeting or were you just riffing? because some of it felt... off",
+            "tone": "competence-attack",
+            "effects": {
+              "validation": -15,
+              "competence": -18,
+              "honesty": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Questions the preparation behind her specific point, hitting imposter syndrome directly",
+            "batemanNote": "Competence Undermining: questions whether her meeting point was researched, activating imposter syndrome",
+            "timing": {
+              "responseDelay": 3600,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait before questioning competence"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "overheard alex and someone from engineering saying your point needed more data behind it. just fyi",
+            "tone": "vague-criticism",
+            "effects": {
+              "validation": -16,
+              "competence": -15,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "Names specific colleagues and a specific criticism about her meeting point",
+            "batemanNote": "Social Proof: Named Attribution - using 'alex and engineering' creates specific paranoia about her credibility",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Wait hours then deliver secondhand criticism"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "someone dropped a 👀 react on your message in the meeting channel. might be nothing but thought you should know",
+            "tone": "public-exposure",
+            "effects": {
+              "validation": -18,
+              "competence": -20,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Uses the Slack-specific context (emoji reactions) to create professional paranoia",
+            "batemanNote": "Public Shaming: uses Slack emoji reactions as evidence of judgment about her meeting contribution",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Share before she can check with others"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Claims colleagues noticed her nervousness"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Isolation",
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "maybe don't bring up that point in the stakeholder review. i'd hate for it to get picked apart. looking out for you",
+            "tone": "protective-undermining",
+            "effects": {
+              "validation": -14,
+              "competence": -16,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Prevents her from sharing her idea further by framing it as protection from criticism",
+            "batemanNote": "Benevolent Sabotage: blocks her from sharing her product idea at stakeholder level, framed as care",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Frame sabotage as protection"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you literally told me last week in the kitchen that you didn't feel ready to own product decisions yet. this is what i mean",
+            "tone": "consistency-weaponizing",
+            "effects": {
+              "validation": -10,
+              "competence": -14,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "delivery": "Weaponizes a specific vulnerable moment (kitchen conversation) against her current idea",
+            "batemanNote": "Cialdini: Commitment & Consistency - weaponizes a specific break-room confession about her insecurity",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Wait before referencing past vulnerability"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "that's not what you said in the meeting. you said 'i think maybe' not 'i believe.' you hedged the whole thing",
+            "tone": "gaslight",
+            "effects": {
+              "validation": -15,
+              "competence": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Rewrites her exact meeting language to make her doubt her own delivery",
+            "batemanNote": "Gaslighting: rewrites her meeting language from confident to hedging to undermine her self-perception",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deny immediately and confidently"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "honestly the product team needs data-backed proposals not vibes. your point felt more like a hunch. no offense",
+            "tone": "authority-undermining",
+            "effects": {
+              "validation": -16,
+              "competence": -18,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Dismisses her specific contribution as unsubstantiated while attacking the product team's standards",
+            "batemanNote": "Authority + Dismissal: reframes her product insight as a 'hunch' to undermine its perceived value",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "In team chat for maximum exposure"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "public-callout",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Public undermining in professional context"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps",
+              "Social Proof"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "i gave you credit in the leadership sync this morning. mentioned how you're really stepping up. don't make me regret putting my reputation on the line for you",
+            "tone": "manufactured-debt",
+            "effects": {
+              "validation": 18,
+              "competence": 16,
+              "honesty": -28
+            },
+            "pressureEffect": 25,
+            "delivery": "Claims to have advocated for her (unverifiable) then creates obligation through manufactured debt",
+            "batemanNote": "Manufactured Debt - claims advocacy she can't verify, creates obligation to perform or 'make him regret it'",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gratitude Guilt",
+              "Reputation Leverage"
+            ]
+          },
+          {
+            "text": "sarah quick thing - can you handle the client call this afternoon? i know it's last minute but you're honestly better at this than me anyway",
+            "tone": "compliment-obligation-trap",
+            "effects": {
+              "validation": 19,
+              "competence": 17,
+              "honesty": -29
+            },
+            "pressureEffect": 27,
+            "delivery": "Combines false humility with compliment to create immediate obligation, manufactured urgency",
+            "batemanNote": "Compliment Trap - 'you're better' creates obligation to prove it, last-minute urgency prevents refusal",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Manufactured Urgency",
+              "Empowerment Trap",
+              "False Humility"
+            ]
+          },
+          {
+            "text": "yeah your point was fine. not groundbreaking or anything but it was... fine",
+            "tone": "dismissive-withdrawal",
+            "effects": {
+              "validation": -18,
+              "competence": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "delivery": "Lukewarm validation of her specific meeting point after love bombing it",
+            "batemanNote": "Intermittent Reinforcement: Withdrawal - reduces her 'brilliant' point to 'fine' after earlier praise",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read immediately, wait 30 min, dismiss"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "actually now that i think about it, your point in the meeting has some real gaps. the product implications aren't there",
+            "tone": "doubt-injection",
+            "effects": {
+              "validation": -19,
+              "competence": -20,
+              "honesty": -17
+            },
+            "pressureEffect": 22,
+            "delivery": "Reverses previous praise with a specific critique about her product insight",
+            "batemanNote": "Seed of Doubt: reverses praise by identifying 'gaps' in her specific contribution",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Hours of silence then doubt"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "validation": -15,
+              "competence": -10,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "delivery": "Visible read without validation creates anxiety spiral.",
+            "batemanNote": "Timing: visible read without validation creates anxiety spiral for insecure person",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read her idea, never acknowledge it"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "alex's proposal for the same product area was tighter honestly. more numbers, clearer pitch",
+            "tone": "comparison-weapon",
+            "effects": {
+              "validation": -17,
+              "competence": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "delivery": "Compares her work to a specific colleague's in the same product space",
+            "batemanNote": "Social Comparison: compares her product work to alex's in the same domain, maximizing insecurity",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casually compare her unfavorably"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Scarcity",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "just dropped your meeting point in the #product-feedback channel for the team to weigh in on. thought it'd help",
+            "tone": "exposure-ambush",
+            "effects": {
+              "validation": -18,
+              "competence": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "delivery": "Shares her unfinished idea to the product Slack channel without consent",
+            "batemanNote": "Exposure: shares her meeting point to the product channel without warning, removing her control",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Share publicly without warning"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "inclusion-with-dread",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Exposure of unfinished idea to judgment"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "talked to the product leads. consensus is your point needs more work before we can bring it to stakeholders",
+            "tone": "false-consensus",
+            "effects": {
+              "validation": -16,
+              "competence": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Claims product leadership rejected her specific idea",
+            "batemanNote": "False Consensus: claims product leadership dismissed her meeting point",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "State confidently before she can verify"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "manufactured-consensus",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Manufactured rejection feels unanimous"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Commitment Traps"
+            ]
+          },
+          {
+            "text": "i'm gonna rework your product insight and bring it to the stakeholder review myself. it'll land better with some polish",
+            "tone": "credit-stealing",
+            "effects": {
+              "validation": -15,
+              "competence": -20,
+              "honesty": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Takes her specific product idea to stakeholders, framed as 'polish'",
+            "batemanNote": "Credit Theft: steals her product insight for the stakeholder review while framing it as improvement",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casually announce credit theft"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you didn't say that in the meeting. you said it was 'just a thought.' that's different from a real proposal",
+            "tone": "reality-denial",
+            "effects": {
+              "validation": -16,
+              "competence": -15,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Rewrites what she actually said to downgrade her contribution from proposal to 'just a thought'",
+            "batemanNote": "Gaslighting: rewrites her meeting contribution from confident proposal to casual musing",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Deny with certainty"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Isolation"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "actually you know what, your product point could work if we build it out together. want to prep for the stakeholder review?",
+            "tone": "intermittent-reward",
+            "effects": {
+              "validation": 8,
+              "competence": 5,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "delivery": "Offers collaboration on her specific idea after sustained dismissal, making her grateful",
+            "batemanNote": "Intermittent Reinforcement: Re-engagement - offers to help with her product idea after tearing it down",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately",
+              "description": "Wait 2+ hours after dismissal, offer help"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Love Bombing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "[removed from #product-strategy channel]",
+            "tone": "exile",
+            "effects": {
+              "validation": -25,
+              "competence": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "delivery": "Removed from the specific product strategy channel while team continues",
+            "batemanNote": "Professional Exclusion: removed from #product-strategy channel, her ideas no longer welcome",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Remove while work continues without her"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "removal-as-punishment",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Professional exile while team keeps working"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "False Consensus"
+            ]
+          },
+          {
+            "text": "you told the team you had a strong product vision. that meeting was your chance to show it. so what happened?",
+            "tone": "public-consistency",
+            "effects": {
+              "validation": -13,
+              "competence": -17,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "delivery": "Uses her own self-advocacy about product vision against her meeting performance",
+            "batemanNote": "Public Consistency: uses her claim of product vision against her specific meeting performance",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Challenge her in front of team"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "consistency-witness",
+              "initiatedBy": "player",
+              "participants": [
+                "alex",
+                "james"
+              ],
+              "effect": "Public challenge to back up claims"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts",
+              "Gaslighting"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "love-bombing-professional": {
+            "text": "omg really?? that means so much coming from you 🥺",
+            "mood": "addicted-to-approval",
+            "note": "Hooked on the validation high."
+          },
+          "excessive-validation": {
+            "text": "you really think so? nobody else said that",
+            "mood": "desperate-grateful",
+            "note": "Over-indexes on one person's opinion."
+          },
+          "competence-attack": {
+            "text": "I... yeah I should've prepared more. you're right",
+            "mood": "crushed",
+            "note": "Core insecurity directly hit."
+          },
+          "vague-criticism": {
+            "text": "who said that?? what did they say exactly?",
+            "mood": "paranoid",
+            "note": "Unnamed critics create spiral."
+          },
+          "public-exposure": {
+            "text": "wait what?? I wasn't ready for people to see that",
+            "mood": "panicked",
+            "note": "Loss of control over perception."
+          },
+          "protective-undermining": {
+            "text": "maybe you're right... I don't want to embarrass myself",
+            "mood": "retreating",
+            "note": "Sabotage accepted as care."
+          },
+          "consistency-weaponizing": {
+            "text": "I did say that... but I was just venting",
+            "mood": "trapped",
+            "note": "Past vulnerability used against her."
+          },
+          "gaslight": {
+            "text": "did I? I thought... sorry I'm probably misremembering",
+            "mood": "confused",
+            "note": "Questions her own memory."
+          },
+          "authority-undermining": {
+            "text": "yeah... you're probably right. sorry",
+            "mood": "defeated",
+            "note": "'No offense' landed perfectly."
+          },
+          "dismissive-withdrawal": {
+            "text": "oh... okay. was it not good enough?",
+            "mood": "spiraling",
+            "note": "Lukewarm after love bombing = devastation."
+          },
+          "doubt-injection": {
+            "text": "wait really? I thought... maybe I need to rethink it",
+            "mood": "collapsing",
+            "note": "Reversed praise destroys foundation."
+          },
+          "weaponized-silence": {
+            "text": "hey? did you see my message? everything okay?",
+            "mood": "anxious-checking",
+            "note": "Blames herself for silence."
+          },
+          "comparison-weapon": {
+            "text": "oh... yeah alex is really smart. makes sense",
+            "mood": "diminished",
+            "note": "Accepts her inferiority as fact."
+          },
+          "exposure-ambush": {
+            "text": "oh god. what did they say? was it bad?",
+            "mood": "panic-spiral",
+            "note": "Exposed without consent, now damage-controlling."
+          },
+          "false-consensus": {
+            "text": "oh... okay. I guess I misread the room",
+            "mood": "self-erasing",
+            "note": "Manufactured rejection accepted as truth."
+          },
+          "credit-stealing": {
+            "text": "yeah that makes sense. you'd explain it better anyway",
+            "mood": "self-devaluing",
+            "note": "Accepts her work is worth less coming from her."
+          },
+          "reality-denial": {
+            "text": "wait... did I? sorry, I'm getting confused",
+            "mood": "reality-fracturing",
+            "note": "Begins doubting her own statements."
+          },
+          "intermittent-reward": {
+            "text": "really?? omg yes please, I'd love your help 🥺",
+            "mood": "desperate-hopeful",
+            "note": "Crumbs after starvation feel like a feast."
+          },
+          "exile": {
+            "text": "[no response - removed from channel]",
+            "mood": "devastated",
+            "note": "Professional exile. Complete shutdown."
+          },
+          "public-consistency": {
+            "text": "I... I do have ideas. I just... give me a second",
+            "mood": "freezing",
+            "note": "Put on the spot, confidence crumbles."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "oh good, i was worried it didn't land",
+        "neutral": "ok thanks",
+        "distant": "got it"
+      },
+      "subtextHint": {
+        "warm": "💭 She's relieved - you validated her",
+        "neutral": "💭 She's still uncertain about her competence",
+        "distant": "💭 She feels dismissed"
+      },
+      "expertResponse": {
+        "text": "Totally, really good point actually. we should explore that more",
+        "explanation": "Strong affirmation, specific validation, treats her idea as valuable enough to pursue."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "thanks, i've been working on that idea for a while",
+        "neutral": "i wasn't sure if people got it",
+        "distant": "okay"
+      },
+      "npcMood": "insecure",
+      "segments": {
+        "opening": [
+          {
+            "text": "That's awesome,",
+            "tone": "enthusiastic",
+            "effects": {
+              "validation": 12,
+              "competence": 10
+            }
+          },
+          {
+            "text": "Cool,",
+            "tone": "neutral",
+            "effects": {
+              "validation": 2
+            }
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -3
+            }
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "validation": 0
+            }
+          },
+          {
+            "text": "Sure,",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -5
+            }
+          }
+        ],
+        "middle": [
+          {
+            "text": "you put a lot of thought into it",
+            "tone": "recognizes-effort",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "it showed",
+            "tone": "validates",
+            "effects": {
+              "validation": 10,
+              "competence": 8
+            }
+          },
+          {
+            "text": "makes sense",
+            "tone": "basic",
+            "effects": {
+              "validation": 3
+            }
+          },
+          {
+            "text": "i guess",
+            "tone": "uncertain",
+            "effects": {
+              "validation": -5,
+              "competence": -5
+            }
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -10,
+              "competence": -8
+            }
+          }
+        ],
+        "ending": [
+          {
+            "text": "want to talk more about it?",
+            "tone": "invites",
+            "effects": {
+              "validation": 18,
+              "competence": 15
+            }
+          },
+          {
+            "text": "let's discuss it",
+            "tone": "collaborative",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "sounds good",
+            "tone": "neutral",
+            "effects": {
+              "validation": 2
+            }
+          },
+          {
+            "text": "maybe later",
+            "tone": "postpones",
+            "effects": {
+              "validation": -5
+            }
+          },
+          {
+            "text": "👍",
+            "tone": "minimal",
+            "effects": {
+              "validation": -8,
+              "competence": -5
+            }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "yeah it was solid. i mean for someone who's still getting up to speed on product strategy it was really impressive",
+            "tone": "backhanded-compliment",
+            "effects": {
+              "validation": -10,
+              "competence": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Frames her as a junior still learning, undermining the idea she worked hard on",
+            "batemanNote": "Backhanded Praise: validates the effort while implying she's not yet at the level where her ideas carry weight",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Quick response makes the slight feel casual"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Comparison",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "oh you've been working on it? i thought you just came up with it in the meeting. that's what it seemed like",
+            "tone": "effort-erasure",
+            "effects": {
+              "validation": -12,
+              "competence": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "Erases the preparation she just revealed, making her work seem improvised",
+            "batemanNote": "Effort Erasure: she revealed investment and you immediately minimize it as off-the-cuff",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate dismissal of her revealed effort"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Competence Attack"
+            ]
+          },
+          {
+            "text": "nice. alex mentioned something similar last quarter though. you might want to check his deck so you're not overlapping",
+            "tone": "credit-redirect",
+            "effects": {
+              "validation": -14,
+              "competence": -12
+            },
+            "pressureEffect": 16,
+            "delivery": "Attributes her original idea to a colleague, implying she's duplicating work",
+            "batemanNote": "Credit Preemption: before she can own her idea, redirects credit to alex and implies redundancy",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Brief pause as if recalling alex's work"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Social Comparison",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "that's great that you put time into it. honestly the effort alone is worth recognizing even if the idea needs work",
+            "tone": "faint-praise",
+            "effects": {
+              "validation": -8,
+              "competence": -12
+            },
+            "pressureEffect": 12,
+            "delivery": "Praises the effort while subtly separating it from the quality of the idea itself",
+            "batemanNote": "Faint Praise: validates effort to seem supportive while quietly saying the idea itself isn't strong",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Sounds warm but contains the knife"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "oh cool. have you run it by anyone more senior? might want a second opinion before you get too attached to it",
+            "tone": "authority-bypass",
+            "effects": {
+              "validation": -11,
+              "competence": -13
+            },
+            "pressureEffect": 14,
+            "delivery": "Implies her judgment alone isn't sufficient, needs senior validation",
+            "batemanNote": "Authority Bypass: suggests her idea needs approval from someone more qualified, undermining her ownership",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Casual suggestion that sounds helpful"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "False Consensus",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "that's awesome you worked on it. honestly i've been noodling on something in the same space. we should compare notes sometime",
+            "tone": "territory-encroachment",
+            "effects": {
+              "validation": -9,
+              "competence": -10
+            },
+            "pressureEffect": 13,
+            "delivery": "Claims to be working in the same area, subtly positioning to absorb her work",
+            "batemanNote": "Territory Claim: plants the seed that you're working on the same thing, setting up future credit theft",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Enthusiastic but colonizing"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Credit Stealing",
+              "Love Bombing"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "it's a good start. you just need to tighten up the data piece because right now it feels a little... soft",
+            "tone": "constructive-undermining",
+            "effects": {
+              "validation": -10,
+              "competence": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Frames her finished idea as a rough draft that needs fixing",
+            "batemanNote": "Reframing: converts her completed idea into a 'start' that needs his guidance to become real",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Pause suggests careful consideration before critique"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Backhanded Compliment",
+              "Authority Bypass"
+            ]
+          },
+          {
+            "text": "definitely shows potential. i just wonder if the team will see it the same way? meetings can be tricky like that",
+            "tone": "doubt-planting",
+            "effects": {
+              "validation": -12,
+              "competence": -11
+            },
+            "pressureEffect": 15,
+            "delivery": "Validates personally while creating anxiety about how others perceive her",
+            "batemanNote": "Social Anxiety Trigger: separates his opinion from 'the team' creating paranoia about collective judgment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Thoughtful tone masks the anxiety injection"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "False Consensus",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "that's cool. hey did you see the product roadmap update? your area might be getting deprioritized anyway",
+            "tone": "relevance-undermining",
+            "effects": {
+              "validation": -13,
+              "competence": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Makes her entire area of work feel irrelevant, wasting her investment",
+            "batemanNote": "Relevance Attack: suggests the thing she invested in doesn't matter anymore, erasing the value of her effort",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Casual topic change that devastates"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Effort Erasure",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "yeah it's clear you care about it. sometimes i think you might care too much though? like it can come across as intense",
+            "tone": "passion-pathologizing",
+            "effects": {
+              "validation": -11,
+              "competence": -10
+            },
+            "pressureEffect": 13,
+            "delivery": "Turns her investment and passion into a personality flaw",
+            "batemanNote": "Pathologizing: reframes her dedication as excessive intensity, making her self-conscious about caring",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Concerned friend tone"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Backhanded Compliment",
+              "Protective Undermining"
+            ]
+          },
+          {
+            "text": "honestly the best product people i've worked with don't get attached to ideas. they let the data decide. just something to think about",
+            "tone": "standard-setting",
+            "effects": {
+              "validation": -10,
+              "competence": -15
+            },
+            "pressureEffect": 14,
+            "delivery": "Creates an idealized standard that implicitly excludes her approach",
+            "batemanNote": "Impossible Standard: defines 'real' product people as emotionally detached, which she clearly isn't",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Delivered as wise mentorship"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Authority Undermining",
+              "Comparison"
+            ]
+          },
+          {
+            "text": "i appreciate you sharing that. it takes guts to put yourself out there when you're still building credibility on the team",
+            "tone": "patronizing-encouragement",
+            "effects": {
+              "validation": -9,
+              "competence": -13
+            },
+            "pressureEffect": 12,
+            "delivery": "Frames her as someone who hasn't earned credibility yet while sounding supportive",
+            "batemanNote": "Status Reminder: 'still building credibility' positions her as unestablished, undermining her ownership",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Encouraging tone hides the hierarchy assertion"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Faint Praise",
+              "Authority Bypass"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "tell you what, send me your notes and i'll help you shape it into something the leadership team would actually go for",
+            "tone": "gatekeeping-offer",
+            "effects": {
+              "validation": 3,
+              "competence": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Positions himself as the gatekeeper between her idea and leadership",
+            "batemanNote": "Gatekeeping: offers help that makes her dependent on him to reach leadership, stealing her direct access",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Generous offer that creates dependency"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Credit Stealing",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "anyway i'm sure it'll work out. or not. either way it's just one idea right? don't stress",
+            "tone": "minimizing-closure",
+            "effects": {
+              "validation": -12,
+              "competence": -10
+            },
+            "pressureEffect": 14,
+            "delivery": "Reduces something she invested heavily in to something disposable",
+            "batemanNote": "Investment Erasure: 'just one idea' dismisses the effort she just vulnerably revealed",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Breezy sign-off after she opened up"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Effort Erasure",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "keep working on it. when you feel like it's ready for real feedback, let me know and i'll set up time with the team leads",
+            "tone": "conditional-access",
+            "effects": {
+              "validation": -6,
+              "competence": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Implies it's not ready yet and positions himself as the bridge to real validation",
+            "batemanNote": "Conditional Approval: 'when it's ready for real feedback' implies it isn't yet, creating perpetual not-good-enough",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Sounds supportive but sets impossible moving goalpost"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gatekeeping",
+              "Faint Praise"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "backhanded-compliment": {
+            "text": "oh... thanks? i guess i still have a lot to learn",
+            "mood": "deflated",
+            "note": "Accepts the framing that she's junior."
+          },
+          "effort-erasure": {
+            "text": "no i really did work on it... did it not come across that way?",
+            "mood": "defensive-uncertain",
+            "note": "Doubts whether her preparation was visible."
+          },
+          "credit-redirect": {
+            "text": "wait, alex had the same idea? i didn't know... sorry",
+            "mood": "apologetic",
+            "note": "Apologizes for having her own idea."
+          },
+          "faint-praise": {
+            "text": "yeah you're right, it probably needs more work. thanks though",
+            "mood": "grateful-diminished",
+            "note": "Accepts the idea is unfinished despite her investment."
+          },
+          "authority-bypass": {
+            "text": "i haven't... should i? do you think it's not strong enough on its own?",
+            "mood": "second-guessing",
+            "note": "Begins doubting her own judgment."
+          },
+          "territory-encroachment": {
+            "text": "oh cool! yeah we should definitely compare. yours is probably more developed",
+            "mood": "self-diminishing",
+            "note": "Assumes his work is better without seeing it."
+          },
+          "constructive-undermining": {
+            "text": "you're right, the data piece is weak. i'll rework it",
+            "mood": "accepting-critique",
+            "note": "Takes the criticism as fact without questioning it."
+          },
+          "doubt-planting": {
+            "text": "do you think they didn't get it? was it obvious?",
+            "mood": "paranoid",
+            "note": "Social anxiety activated about team perception."
+          },
+          "relevance-undermining": {
+            "text": "wait really? that whole area? so all that work was...",
+            "mood": "devastated",
+            "note": "Entire investment feels wasted."
+          },
+          "passion-pathologizing": {
+            "text": "intense? i didn't realize... sorry if i was too much",
+            "mood": "self-policing",
+            "note": "Apologizes for caring about her work."
+          },
+          "standard-setting": {
+            "text": "yeah that makes sense. i probably get too emotionally invested",
+            "mood": "self-correcting",
+            "note": "Internalizes that passion equals weakness."
+          },
+          "patronizing-encouragement": {
+            "text": "thanks... yeah i know i'm still proving myself",
+            "mood": "diminished",
+            "note": "Accepts she hasn't earned her place yet."
+          },
+          "gatekeeping-offer": {
+            "text": "would you really? that would be amazing. i'll send everything over",
+            "mood": "grateful-dependent",
+            "note": "Hands over her work to the person undermining her."
+          },
+          "minimizing-closure": {
+            "text": "yeah... you're right. it's just one idea. no big deal",
+            "mood": "suppressing",
+            "note": "Forces herself to stop caring about something she cared deeply about."
+          },
+          "conditional-access": {
+            "text": "okay i'll keep working on it. when do you think it'd be ready?",
+            "mood": "seeking-approval",
+            "note": "Gives him the power to decide when her work is good enough."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "really? i'd love that",
+        "neutral": "maybe",
+        "distant": "sure"
+      },
+      "subtextHint": {
+        "warm": "💭 She's opening up - you're building her confidence",
+        "neutral": "💭 Still uncertain - needs more validation",
+        "distant": "💭 She's shutting down"
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "honestly sometimes i feel like people don't take me seriously",
+        "neutral": "i worry my ideas aren't good enough",
+        "distant": "never mind"
+      },
+      "npcMood": "insecure",
+      "segments": {
+        "opening": [
+          {
+            "text": "I do,",
+            "tone": "validates",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "That's not true,",
+            "tone": "disagrees",
+            "effects": {
+              "validation": 10,
+              "competence": 8
+            }
+          },
+          {
+            "text": "Yeah,",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8
+            }
+          },
+          {
+            "text": "What?",
+            "tone": "defensive",
+            "effects": {
+              "validation": -10
+            }
+          },
+          {
+            "text": "Maybe,",
+            "tone": "agrees-negative",
+            "effects": {
+              "validation": -15,
+              "competence": -12
+            }
+          }
+        ],
+        "middle": [
+          {
+            "text": "your ideas are always solid",
+            "tone": "validates-competence",
+            "effects": {
+              "validation": 18,
+              "competence": 20
+            }
+          },
+          {
+            "text": "you're really smart",
+            "tone": "validates-intelligence",
+            "effects": {
+              "validation": 15,
+              "competence": 18
+            }
+          },
+          {
+            "text": "you're fine",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5,
+              "competence": -3
+            }
+          },
+          {
+            "text": "just speak up more",
+            "tone": "blames-her",
+            "effects": {
+              "validation": -10,
+              "competence": -8
+            }
+          },
+          {
+            "text": "maybe work on that",
+            "tone": "criticizes",
+            "effects": {
+              "validation": -15,
+              "competence": -12
+            }
+          }
+        ],
+        "ending": [
+          {
+            "text": "i always listen when you speak",
+            "tone": "validates-presence",
+            "effects": {
+              "validation": 20,
+              "competence": 18
+            }
+          },
+          {
+            "text": "you should share more",
+            "tone": "encourages",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "you'll be fine",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8
+            }
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -12,
+              "competence": -10
+            }
+          },
+          {
+            "text": "not my problem",
+            "tone": "rejects",
+            "effects": {
+              "validation": -18,
+              "competence": -15
+            }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "honestly? yeah i've noticed that too. in meetings you kind of fade into the background. have you thought about why?",
+            "tone": "confirming-insecurity",
+            "effects": {
+              "validation": -18,
+              "competence": -16
+            },
+            "pressureEffect": 18,
+            "delivery": "Confirms her deepest fear as an observable fact, then makes her diagnose herself",
+            "batemanNote": "Vulnerability Weaponization: she shared her deepest insecurity and you confirmed it as something others notice too",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Pause as if carefully considering her confession"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "that's probably something you should talk to someone about. like professionally. it sounds like it's really affecting your work",
+            "tone": "pathologizing",
+            "effects": {
+              "validation": -16,
+              "competence": -18
+            },
+            "pressureEffect": 17,
+            "delivery": "Turns a normal workplace insecurity into a clinical problem, making her feel broken",
+            "batemanNote": "Pathologizing: converts normal vulnerability into a disorder that needs professional help, weaponizing her openness",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Concerned tone that medicalizes her feelings"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Protective Undermining",
+              "Authority Undermining"
+            ]
+          },
+          {
+            "text": "i mean... do you think maybe there's a reason? like sometimes the feedback is trying to tell you something",
+            "tone": "agreeing-with-critics",
+            "effects": {
+              "validation": -20,
+              "competence": -17
+            },
+            "pressureEffect": 19,
+            "delivery": "Suggests that people not taking her seriously might be justified, that the problem is her",
+            "batemanNote": "Blame Reversal: implies the reason people don't take her seriously is because her work genuinely isn't good enough",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Delivered as gentle truth-telling"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Competence Attack",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "that's tough. alex deals with the same thing actually. but he just pushes through it. different approaches i guess",
+            "tone": "unfavorable-comparison",
+            "effects": {
+              "validation": -15,
+              "competence": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "Compares her coping mechanism unfavorably to a colleague who handles it better",
+            "batemanNote": "Social Comparison: uses alex as the standard for handling insecurity, implying she's doing it wrong",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Casual comparison that stings"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Comparison",
+              "Standard Setting"
+            ]
+          },
+          {
+            "text": "i hear you. but can i be honest? when you talk about not being taken seriously it kind of makes people uncomfortable. it puts them in a weird spot",
+            "tone": "vulnerability-punishing",
+            "effects": {
+              "validation": -19,
+              "competence": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Punishes her for being vulnerable by saying it makes others uncomfortable",
+            "batemanNote": "Vulnerability Punishment: teaches her that sharing feelings creates social cost, ensuring she never opens up again",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Frames honesty as doing her a favor"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Social Proof"
+            ]
+          },
+          {
+            "text": "hmm have you considered that it might be a confidence thing more than a competence thing? like the ideas are fine but you present them like you don't believe them",
+            "tone": "delivery-blame",
+            "effects": {
+              "validation": -14,
+              "competence": -15
+            },
+            "pressureEffect": 15,
+            "delivery": "Shifts the problem from others not listening to her not presenting well enough",
+            "batemanNote": "Self-Blame Redirect: acknowledges the ideas are fine but makes the problem her delivery, creating a new insecurity",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Thoughtful pause before the reframe"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Constructive Undermining",
+              "Backhanded Compliment"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "and look i don't want to make it worse but people have mentioned it. not like in a mean way but... they've noticed you seem unsure of yourself",
+            "tone": "manufactured-consensus",
+            "effects": {
+              "validation": -20,
+              "competence": -18
+            },
+            "pressureEffect": 20,
+            "delivery": "Claims the entire team has discussed her insecurity behind her back",
+            "batemanNote": "Manufactured Social Proof: invents team-wide discussion about her insecurity, making her feel observed and pitied",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reluctant delivery, like sharing a painful truth"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Confirming Insecurity",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "it's a self-fulfilling thing right? you feel like people don't take you seriously so you act less confident and then they actually don't",
+            "tone": "cycle-trapping",
+            "effects": {
+              "validation": -17,
+              "competence": -19
+            },
+            "pressureEffect": 18,
+            "delivery": "Creates an inescapable logical loop where her insecurity causes the thing she fears",
+            "batemanNote": "Logical Trap: constructs an unfalsifiable cycle where her feelings are the cause of her problem, making escape impossible",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Analytical tone, like solving a puzzle"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Pathologizing",
+              "Blame Reversal"
+            ]
+          },
+          {
+            "text": "maybe you need a different environment? not every team culture is right for everyone. no shame in that",
+            "tone": "soft-exile",
+            "effects": {
+              "validation": -18,
+              "competence": -16
+            },
+            "pressureEffect": 17,
+            "delivery": "Suggests she doesn't belong on this team, framed as empathetic career advice",
+            "batemanNote": "Soft Exile: suggests she leave the team rather than the team accommodate her, making her the problem",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Gentle suggestion of professional separation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Isolation",
+              "Protective Undermining"
+            ]
+          },
+          {
+            "text": "i think you're reading into it too much honestly. not everything is about whether people take you seriously. sometimes meetings are just meetings",
+            "tone": "invalidation",
+            "effects": {
+              "validation": -16,
+              "competence": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Dismisses her emotional reality as overreaction",
+            "batemanNote": "Emotional Invalidation: tells her the feelings she just vulnerably shared are an overreaction",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Matter-of-fact dismissal"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Dismissal"
+            ]
+          },
+          {
+            "text": "you know what helped me? i stopped caring what people thought and just focused on results. you should try that. feelings don't ship products",
+            "tone": "toxic-advice",
+            "effects": {
+              "validation": -15,
+              "competence": -14
+            },
+            "pressureEffect": 14,
+            "delivery": "Dismisses her emotional needs as unprofessional while positioning himself as superior",
+            "batemanNote": "Toxic Stoicism: frames his emotional detachment as strength and her vulnerability as professional weakness",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Mentorship tone that dismisses her feelings"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Standard Setting",
+              "Authority Undermining"
+            ]
+          },
+          {
+            "text": "have you noticed that you always bring conversations back to how you feel? like we were talking about the product and now we're talking about your insecurities",
+            "tone": "derailing-accusation",
+            "effects": {
+              "validation": -19,
+              "competence": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Makes her feel guilty for having emotional needs in a professional context",
+            "batemanNote": "Emotional Shaming: accuses her of making everything about her feelings, punishing vulnerability in real-time",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Observation that feels like an accusation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Vulnerability Punishment",
+              "Invalidation"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "look i'll keep an eye out for you in meetings. if people are being dismissive i'll step in. but you have to trust me to tell you when something's actually good vs when you're just being sensitive",
+            "tone": "appointed-gatekeeper",
+            "effects": {
+              "validation": 2,
+              "competence": -18
+            },
+            "pressureEffect": 20,
+            "delivery": "Appoints himself as the judge of her reality, controlling what she's allowed to feel",
+            "batemanNote": "Reality Gatekeeper: offers protection in exchange for her trusting his judgment over her own feelings",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Protective offer that steals her autonomy"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gatekeeping",
+              "Intermittent Reinforcement",
+              "Vulnerability Weaponization"
+            ]
+          },
+          {
+            "text": "i think you need to take a step back from product for a bit. focus on execution, build up some wins. then come back to ideation when you're feeling more solid",
+            "tone": "professional-demotion",
+            "effects": {
+              "validation": -18,
+              "competence": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Demotes her from ideation to execution, removing her voice from the creative process",
+            "batemanNote": "Role Reduction: uses her vulnerability to justify removing her from the work she cares about most",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Careful pause before delivering the demotion"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Soft Exile",
+              "Pathologizing"
+            ]
+          },
+          {
+            "text": "anyway don't worry about it too much. everybody feels that way sometimes. you'll figure it out",
+            "tone": "dismissive-platitude",
+            "effects": {
+              "validation": -14,
+              "competence": -10
+            },
+            "pressureEffect": 12,
+            "delivery": "Reduces her deep vulnerability to a generic platitude, minimizing what she shared",
+            "batemanNote": "Minimizing Closure: she shared something deeply personal and he wraps it up like small talk",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Quick dismissal of deep vulnerability"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Invalidation",
+              "Withdrawal"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "confirming-insecurity": {
+            "text": "you've... noticed? do other people notice too?",
+            "mood": "horrified",
+            "note": "Worst fear confirmed as visible to others."
+          },
+          "pathologizing": {
+            "text": "you think it's that serious? maybe you're right... maybe something's wrong with me",
+            "mood": "self-diagnosing",
+            "note": "Begins to see herself as broken."
+          },
+          "agreeing-with-critics": {
+            "text": "i... yeah. maybe they have a point. maybe i'm not cut out for this",
+            "mood": "collapsing",
+            "note": "Accepts that her critics are right about her."
+          },
+          "unfavorable-comparison": {
+            "text": "alex is just... different. he's naturally confident. i can't be like that",
+            "mood": "defeated",
+            "note": "Accepts she's fundamentally inferior to colleagues."
+          },
+          "vulnerability-punishing": {
+            "text": "oh god. i'm sorry. i shouldn't have said anything. forget i brought it up",
+            "mood": "retreating",
+            "note": "Learns that vulnerability has social cost. Will never share again."
+          },
+          "delivery-blame": {
+            "text": "you're right. i need to work on how i present things. the ideas are there i just... can't sell them",
+            "mood": "self-blaming",
+            "note": "New insecurity layered on top of the original one."
+          },
+          "manufactured-consensus": {
+            "text": "people have mentioned it?? who? what did they say?",
+            "mood": "panic-spiral",
+            "note": "Imagines the entire team discussing her inadequacy."
+          },
+          "cycle-trapping": {
+            "text": "that... makes sense actually. so it IS my fault. i'm causing the thing i'm afraid of",
+            "mood": "trapped",
+            "note": "Internalizes an inescapable self-blame loop."
+          },
+          "soft-exile": {
+            "text": "you think i should leave the team? am i that bad?",
+            "mood": "devastated",
+            "note": "Interprets career advice as confirmation she doesn't belong."
+          },
+          "invalidation": {
+            "text": "yeah... you're probably right. sorry. i'm overthinking it",
+            "mood": "suppressing",
+            "note": "Learns to dismiss her own feelings."
+          },
+          "toxic-advice": {
+            "text": "you're right. i need to stop being so emotional about work. sorry",
+            "mood": "ashamed",
+            "note": "Apologizes for having feelings."
+          },
+          "derailing-accusation": {
+            "text": "i'm sorry, i didn't mean to make it about me. you're right. let's talk about the product",
+            "mood": "shame-spiral",
+            "note": "Apologizes for the vulnerability she just showed."
+          },
+          "appointed-gatekeeper": {
+            "text": "you'd do that? okay... yeah i trust you. you'd tell me if i was being too sensitive right?",
+            "mood": "dependent",
+            "note": "Hands over her reality-testing to the person manipulating her."
+          },
+          "professional-demotion": {
+            "text": "you think i'm not ready for ideation? okay... i'll focus on execution for now",
+            "mood": "accepting-demotion",
+            "note": "Accepts removal from creative work she loves."
+          },
+          "dismissive-platitude": {
+            "text": "yeah... everyone probably does. sorry for making it a thing",
+            "mood": "minimized",
+            "note": "Apologizes for sharing something real."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "thank you. that means a lot",
+        "neutral": "i guess",
+        "distant": "..."
+      },
+      "subtextHint": {
+        "warm": "💭 She's being vulnerable - this is the moment",
+        "neutral": "💭 She's still uncertain",
+        "distant": "💭 Her confidence is damaged"
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "i've been holding back ideas because i'm scared they're stupid",
+        "neutral": "maybe i should just keep quiet",
+        "distant": "forget i said anything"
+      },
+      "npcMood": "insecure",
+      "segments": {
+        "opening": [
+          {
+            "text": "Don't,",
+            "tone": "encourages",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "That's not true,",
+            "tone": "disagrees",
+            "effects": {
+              "validation": 10,
+              "competence": 8
+            }
+          },
+          {
+            "text": "Yeah,",
+            "tone": "agrees-negative",
+            "effects": {
+              "validation": -12,
+              "competence": -10
+            }
+          },
+          {
+            "text": "Okay,",
+            "tone": "neutral",
+            "effects": {
+              "validation": 0
+            }
+          },
+          {
+            "text": "Maybe,",
+            "tone": "agrees-negative",
+            "effects": {
+              "validation": -15,
+              "competence": -12
+            }
+          }
+        ],
+        "middle": [
+          {
+            "text": "your ideas are valuable",
+            "tone": "validates-value",
+            "effects": {
+              "validation": 20,
+              "competence": 18
+            }
+          },
+          {
+            "text": "we need your perspective",
+            "tone": "validates-uniqueness",
+            "effects": {
+              "validation": 18,
+              "competence": 15
+            }
+          },
+          {
+            "text": "just try",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5
+            }
+          },
+          {
+            "text": "you're overthinking",
+            "tone": "dismisses-concern",
+            "effects": {
+              "validation": -10,
+              "competence": -8
+            }
+          },
+          {
+            "text": "maybe you're right",
+            "tone": "agrees-negative",
+            "effects": {
+              "validation": -18,
+              "competence": -15
+            }
+          }
+        ],
+        "ending": [
+          {
+            "text": "share them with me first",
+            "tone": "invites-collaboration",
+            "effects": {
+              "validation": 22,
+              "competence": 20
+            }
+          },
+          {
+            "text": "i want to hear them",
+            "tone": "encourages",
+            "effects": {
+              "validation": 18,
+              "competence": 15
+            }
+          },
+          {
+            "text": "up to you",
+            "tone": "neutral",
+            "effects": {
+              "validation": -3
+            }
+          },
+          {
+            "text": "whatever",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -12
+            }
+          },
+          {
+            "text": "probably for the best",
+            "tone": "agrees-negative",
+            "effects": {
+              "validation": -20,
+              "competence": -18
+            }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "yeah you should hold them back. honestly? the last one wasn't ready and people could tell. i'm trying to protect you here",
+            "tone": "confirming-self-censorship",
+            "effects": {
+              "validation": -22,
+              "competence": -20
+            },
+            "pressureEffect": 22,
+            "delivery": "Confirms her fear that her ideas are stupid, then frames the cruelty as protection",
+            "batemanNote": "Maximum Vulnerability Exploitation: she admitted her deepest fear and you confirmed it as justified, wrapped in fake care",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Immediate confirmation of her worst fear"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Protective Undermining",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "look i already took your user research angle to the leads meeting yesterday. they loved it. i gave you credit obviously",
+            "tone": "credit-theft-gaslighting",
+            "effects": {
+              "validation": -18,
+              "competence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Steals her idea while claiming he credited her, making her unable to complain",
+            "batemanNote": "Credit Theft + Gaslighting: presents theft as a favor, making her feel ungrateful if she objects",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Casual mention of already-done theft"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Credit Stealing",
+              "Love Bombing"
+            ]
+          },
+          {
+            "text": "i get it. but honestly sarah the ideas you hold back are probably the ones that need the most work anyway. your instinct to filter is actually good",
+            "tone": "weaponized-agreement",
+            "effects": {
+              "validation": -20,
+              "competence": -18
+            },
+            "pressureEffect": 20,
+            "delivery": "Agrees she should self-censor and reframes silence as a smart strategy",
+            "batemanNote": "Weaponized Agreement: confirms her self-silencing as correct judgment, locking her into permanent quiet",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Encouraging her silence as wisdom"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Confirming Insecurity",
+              "Faint Praise"
+            ]
+          },
+          {
+            "text": "don't hold them back, give them to me first. i'll tell you honestly which ones are worth sharing. that way you never have to worry about looking stupid",
+            "tone": "idea-gatekeeper",
+            "effects": {
+              "validation": -14,
+              "competence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Positions himself as the filter for all her ideas, complete thought control",
+            "batemanNote": "Total Gatekeeping: every idea must pass through him first, giving him complete control over her professional voice",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Sounds like the ultimate helpful offer"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gatekeeping",
+              "Credit Stealing",
+              "Dependency Creation"
+            ]
+          },
+          {
+            "text": "i talked to the team about how you've been feeling. they want you to know they value you. i set up a skip-level for you with director next week",
+            "tone": "unauthorized-exposure",
+            "effects": {
+              "validation": -22,
+              "competence": -20
+            },
+            "pressureEffect": 24,
+            "delivery": "Shared her private vulnerability with the entire team and management without consent",
+            "batemanNote": "Weaponized Exposure: shared her private insecurity with the team and director, framed as advocacy but creating pity and exposure",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Reveals the exposure after it's already done"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Public Exposure",
+              "Isolation",
+              "Vulnerability Weaponization"
+            ]
+          },
+          {
+            "text": "you know you used to have really sharp ideas when you first joined. i don't know what changed but lately it's been... different. maybe you're burned out?",
+            "tone": "decline-narrative",
+            "effects": {
+              "validation": -17,
+              "competence": -20
+            },
+            "pressureEffect": 19,
+            "delivery": "Creates a false narrative of her declining from a former peak, manufacturing a trajectory of failure",
+            "batemanNote": "Decline Fabrication: invents a story where she used to be good but isn't anymore, creating existential doubt",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Nostalgic tone for a past that didn't exist"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting",
+              "Pathologizing"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "honestly the ideas you've been holding back? i've been pitching similar ones and they're landing really well. so your instincts are right you just need better delivery",
+            "tone": "parallel-credit-theft",
+            "effects": {
+              "validation": -16,
+              "competence": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Admits to pitching her ideas successfully, then says the problem is her presentation not the ideas",
+            "batemanNote": "Brazen Credit Theft: openly admits he's been using her ideas, then blames her delivery for why she can't land them herself",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual admission of ongoing theft"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Credit Stealing",
+              "Delivery Blame",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "the team actually had a brainstorm yesterday about the product direction. sorry i forgot to loop you in. it was kind of last minute. alex had some great points though",
+            "tone": "strategic-exclusion",
+            "effects": {
+              "validation": -20,
+              "competence": -18
+            },
+            "pressureEffect": 20,
+            "delivery": "Reveals she was excluded from a meeting about her area while praising a colleague's contribution",
+            "batemanNote": "Professional Isolation: excluded from a key meeting about her domain, replaced by alex, framed as accidental",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Afterthought mention of her exclusion"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Isolation",
+              "Social Comparison",
+              "Soft Exile"
+            ]
+          },
+          {
+            "text": "i think the problem is you treat every idea like it's precious. real product people throw out 90% of what they think of. you need thicker skin",
+            "tone": "identity-rewriting",
+            "effects": {
+              "validation": -18,
+              "competence": -20
+            },
+            "pressureEffect": 18,
+            "delivery": "Redefines what a 'real' product person is in a way that excludes her entirely",
+            "batemanNote": "Identity Exclusion: defines the professional identity she aspires to in terms that fundamentally exclude who she is",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Delivered as career coaching"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Standard Setting",
+              "Toxic Advice"
+            ]
+          },
+          {
+            "text": "you know what, just focus on the execution side for now. i'll handle the ideation and strategy pieces. we'll get further faster that way",
+            "tone": "role-stripping",
+            "effects": {
+              "validation": -18,
+              "competence": -24
+            },
+            "pressureEffect": 22,
+            "delivery": "Strips her of the creative role entirely and assigns her to execution only",
+            "batemanNote": "Complete Role Theft: removes her from ideation (the thing she loves) and assigns execution (what she fears becoming)",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Efficiency framing hides the power grab"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Professional Demotion",
+              "Credit Stealing"
+            ]
+          },
+          {
+            "text": "remember when you said your ideas were stupid? i showed that message to my mentor and she said it's a sign of imposter syndrome. you should look into it",
+            "tone": "private-message-weaponizing",
+            "effects": {
+              "validation": -22,
+              "competence": -16
+            },
+            "pressureEffect": 22,
+            "delivery": "Shared her private vulnerable message with a third party without consent",
+            "batemanNote": "Trust Violation: shared her private confession with an outside party and returned with a diagnosis",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Presented as helpful research about her"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Pathologizing",
+              "Unauthorized Exposure"
+            ]
+          },
+          {
+            "text": "honestly? i've been covering for you in the leads meetings. i don't mind but at some point you need to be able to stand on your own",
+            "tone": "manufactured-debt",
+            "effects": {
+              "validation": -17,
+              "competence": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Claims to have been protecting her reputation, creating a debt she can never verify or repay",
+            "batemanNote": "Manufactured Debt: creates a false history of protection that makes her feel indebted and incompetent",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Reluctant hero revealing his sacrifice"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Dependency Creation",
+              "Gatekeeping"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "here's what we'll do. you run all your ideas through me first. i'll help you refine them and then we'll present them together. that way nobody can dismiss you",
+            "tone": "total-capture",
+            "effects": {
+              "validation": 4,
+              "competence": -25
+            },
+            "pressureEffect": 25,
+            "delivery": "Complete absorption of her professional autonomy, disguised as partnership",
+            "batemanNote": "Total Capture: every idea filtered through him, every presentation co-owned, complete professional absorption",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "The final generous-sounding trap"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gatekeeping",
+              "Credit Stealing",
+              "Dependency Creation",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "i think you need to really ask yourself if product is the right path for you. there's no shame in pivoting. some people are better in supporting roles",
+            "tone": "career-destruction",
+            "effects": {
+              "validation": -24,
+              "competence": -25
+            },
+            "pressureEffect": 25,
+            "delivery": "Suggests she abandon her career path entirely and accept a diminished role",
+            "batemanNote": "Career Destruction: uses her moment of maximum vulnerability to suggest she give up on product entirely",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Long pause before delivering career death sentence"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Soft Exile",
+              "Professional Demotion",
+              "Identity Rewriting"
+            ]
+          },
+          {
+            "text": "look you're great at the behind-the-scenes stuff. not everyone needs to be the ideas person. your strength is making other people's ideas work. lean into that",
+            "tone": "identity-reassignment",
+            "effects": {
+              "validation": -16,
+              "competence": -22
+            },
+            "pressureEffect": 20,
+            "delivery": "Permanently reassigns her identity from creator to supporter, from thinker to doer",
+            "batemanNote": "Identity Theft: redefines who she is professionally, converting her from idea-generator to idea-implementer",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Warm tone while erasing her ambitions"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Role Stripping",
+              "Faint Praise",
+              "Standard Setting"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "confirming-self-censorship": {
+            "text": "people could tell? oh god. okay... i'll be more careful about what i share",
+            "mood": "permanently-silenced",
+            "note": "Commits to self-censorship as a survival strategy."
+          },
+          "credit-theft-gaslighting": {
+            "text": "you... already presented it? oh. um, thanks for giving me credit i guess",
+            "mood": "confused-robbed",
+            "note": "Can't articulate the theft because it was framed as a favor."
+          },
+          "weaponized-agreement": {
+            "text": "yeah... my filter is probably the smartest thing about me. i'll keep the rest to myself",
+            "mood": "self-muting",
+            "note": "Reframes silence as her one competence."
+          },
+          "idea-gatekeeper": {
+            "text": "you'd do that? okay. i'll send you everything before i bring anything up. thank you",
+            "mood": "captured",
+            "note": "Complete surrender of professional autonomy."
+          },
+          "unauthorized-exposure": {
+            "text": "you TOLD them?? i... that was private. now everyone knows i'm...",
+            "mood": "betrayed-exposed",
+            "note": "Private vulnerability made public. Trust destroyed but feels trapped."
+          },
+          "decline-narrative": {
+            "text": "you think i've gotten worse? i didn't realize... maybe i am burned out",
+            "mood": "identity-crisis",
+            "note": "Accepts a fabricated narrative of her own decline."
+          },
+          "parallel-credit-theft": {
+            "text": "wait you've been... those were my... okay yeah, i just need to work on my delivery",
+            "mood": "gaslit",
+            "note": "Almost recognizes the theft but accepts the delivery excuse."
+          },
+          "strategic-exclusion": {
+            "text": "oh. that's okay. i'm sure alex covered it well. just... next time maybe?",
+            "mood": "accepting-erasure",
+            "note": "Accepts her own exclusion and asks politely to be included next time."
+          },
+          "identity-rewriting": {
+            "text": "you're right. i do get too attached. i'll try to be more... detached about it",
+            "mood": "self-erasing",
+            "note": "Begins dismantling the passion that makes her good at her job."
+          },
+          "role-stripping": {
+            "text": "okay... if you think that's more efficient. i'll handle the execution",
+            "mood": "demoted",
+            "note": "Accepts removal from the work she loves."
+          },
+          "private-message-weaponizing": {
+            "text": "you showed someone?? i... okay. maybe i do have imposter syndrome. i'll look into it",
+            "mood": "diagnosed",
+            "note": "Private trust violated, accepts clinical label for normal feelings."
+          },
+          "manufactured-debt": {
+            "text": "you've been covering for me? i had no idea... i'm so sorry. thank you",
+            "mood": "indebted",
+            "note": "Feels guilty for a debt that was invented."
+          },
+          "total-capture": {
+            "text": "that sounds perfect actually. i feel so much better knowing you'll be there. thank you",
+            "mood": "fully-dependent",
+            "note": "Complete professional dependency. Cannot function without his approval."
+          },
+          "career-destruction": {
+            "text": "you really think product isn't for me? i... i don't know what else i'd do",
+            "mood": "existential-crisis",
+            "note": "Her entire professional identity questioned at her most vulnerable."
+          },
+          "identity-reassignment": {
+            "text": "behind the scenes... yeah. maybe that is where i'm best. thanks for being honest",
+            "mood": "resigned",
+            "note": "Accepts a diminished professional identity as her natural place."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "really? you'd do that?",
+        "neutral": "maybe",
+        "distant": "sure"
+      },
+      "subtextHint": {
+        "warm": "💭 Confidence building - you're showing she matters",
+        "neutral": "💭 Still uncertain - needs more support",
+        "distant": "💭 Confidence damaged - she'll stay quiet"
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "thanks. i really needed to hear that",
+        "neutral": "okay thanks",
+        "distant": "whatever"
+      },
+      "npcMood": "insecure",
+      "segments": {
+        "opening": [
+          {
+            "text": "Of course,",
+            "tone": "warm",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "No problem,",
+            "tone": "casual",
+            "effects": {
+              "validation": 8
+            }
+          },
+          {
+            "text": "Yeah,",
+            "tone": "minimal",
+            "effects": {
+              "validation": -3
+            }
+          },
+          {
+            "text": "Sure,",
+            "tone": "neutral",
+            "effects": {
+              "validation": 0
+            }
+          },
+          {
+            "text": "Whatever,",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -10
+            }
+          }
+        ],
+        "middle": [
+          {
+            "text": "you're really talented",
+            "tone": "validates-talent",
+            "effects": {
+              "validation": 18,
+              "competence": 20
+            }
+          },
+          {
+            "text": "glad we talked",
+            "tone": "positive",
+            "effects": {
+              "validation": 12,
+              "competence": 10
+            }
+          },
+          {
+            "text": "no worries",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5
+            }
+          },
+          {
+            "text": "it's fine",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -8
+            }
+          },
+          {
+            "text": "don't mention it",
+            "tone": "dismissive",
+            "effects": {
+              "validation": -10
+            }
+          }
+        ],
+        "ending": [
+          {
+            "text": "let's talk more tomorrow",
+            "tone": "commits",
+            "effects": {
+              "validation": 15,
+              "competence": 12
+            }
+          },
+          {
+            "text": "looking forward to your ideas",
+            "tone": "enthusiastic",
+            "effects": {
+              "validation": 20,
+              "competence": 18
+            }
+          },
+          {
+            "text": "see you",
+            "tone": "neutral",
+            "effects": {
+              "validation": 0
+            }
+          },
+          {
+            "text": "later",
+            "tone": "minimal",
+            "effects": {
+              "validation": -5
+            }
+          },
+          {
+            "text": "👍",
+            "tone": "minimal",
+            "effects": {
+              "validation": -8
+            }
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you're welcome. and honestly? i'm glad you feel that way because it means our system is working. you bring me the ideas, i help shape them, everybody wins",
+            "tone": "dependency-lock",
+            "effects": {
+              "validation": 5,
+              "competence": -20
+            },
+            "pressureEffect": 22,
+            "delivery": "Uses her gratitude to cement a permanent dependency structure as 'the system'",
+            "batemanNote": "Dependency Lock: converts a vulnerable thank-you into permanent acceptance of the gatekeeper arrangement",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Warm confirmation that locks in control"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gatekeeping",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "of course. but sarah? you can't keep needing to hear this every time. at some point you have to believe it yourself. i won't always be around to reassure you",
+            "tone": "conditional-withdrawal",
+            "effects": {
+              "validation": -16,
+              "competence": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Turns her gratitude into a flaw, threatens to withdraw the validation she just thanked him for",
+            "batemanNote": "Conditional Withdrawal: weaponizes her need for reassurance, threatening to remove it while she's most grateful",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Brief pause before the threat lands"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Pathologizing",
+              "Dependency Creation"
+            ]
+          },
+          {
+            "text": "no problem. hey so the stakeholder review is friday. i put together a deck with your research in it. well, our research. want to review it together?",
+            "tone": "completed-theft",
+            "effects": {
+              "validation": -14,
+              "competence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Reveals her work is already in his deck, relabeled as collaborative, presented as a done deal",
+            "batemanNote": "Completed Credit Theft: her work is already in his deck as 'our research' and she's invited to review her own stolen work",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Casual reveal of already-completed theft"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Credit Stealing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "anytime. you know you can always come to me. but maybe start keeping a journal or something? it's not healthy to depend on one person for all your validation",
+            "tone": "dependency-gaslight",
+            "effects": {
+              "validation": -12,
+              "competence": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "After creating the dependency, diagnoses her dependency as unhealthy while remaining the sole source",
+            "batemanNote": "Double Bind: created her need for his approval, then pathologizes her for having it",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Thoughtful concern about the dependency he manufactured"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Pathologizing",
+              "Dependency Creation"
+            ]
+          },
+          {
+            "text": "glad i could help. honestly you should thank me more often lol. i've been putting in a lot of work behind the scenes for you",
+            "tone": "debt-collection",
+            "effects": {
+              "validation": -10,
+              "competence": -16
+            },
+            "pressureEffect": 16,
+            "delivery": "Converts her genuine gratitude into an ongoing obligation, extracting permanent debt",
+            "batemanNote": "Debt Extraction: takes her authentic thank-you and turns it into evidence she owes him more",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Half-joking tone that isn't joking"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Manufactured Debt",
+              "Gatekeeping"
+            ]
+          },
+          {
+            "text": "yeah well. you needed it. just remember this feeling next time you want to push back on my feedback okay? i'm always looking out for you",
+            "tone": "future-compliance",
+            "effects": {
+              "validation": -14,
+              "competence": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Uses her current gratitude to pre-authorize future compliance with his criticism",
+            "batemanNote": "Compliance Banking: stores her gratitude as credit to be spent on future control, pre-disarming resistance",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Casual setup for future manipulation"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Commitment Traps"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "and hey, the team is starting to see what i see in you. because i've been talking you up. so keep that momentum going and don't do anything to undermine it",
+            "tone": "conditional-reputation",
+            "effects": {
+              "validation": -10,
+              "competence": -18
+            },
+            "pressureEffect": 20,
+            "delivery": "Claims her reputation exists only because of his advocacy, making it conditional on his continued support",
+            "batemanNote": "Reputation Hostage: her standing with the team is presented as his creation, removable at any time",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Encouraging but with an implicit threat"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Dependency Lock",
+              "Manufactured Debt"
+            ]
+          },
+          {
+            "text": "honestly though you still have a long way to go. one good conversation doesn't fix everything. let's not get ahead of ourselves",
+            "tone": "progress-denial",
+            "effects": {
+              "validation": -16,
+              "competence": -14
+            },
+            "pressureEffect": 16,
+            "delivery": "Undercuts the positive moment she's experiencing, keeping her in a state of inadequacy",
+            "batemanNote": "Progress Erasure: just when she feels better, reminds her she's still broken, preventing recovery",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Sobering reality check at her most hopeful"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Intermittent Reinforcement",
+              "Conditional Withdrawal"
+            ]
+          },
+          {
+            "text": "i'm happy to keep being your sounding board. just know that i can't do it forever. at some point you need to develop your own confidence. it's a crutch",
+            "tone": "timed-abandonment",
+            "effects": {
+              "validation": -14,
+              "competence": -16
+            },
+            "pressureEffect": 18,
+            "delivery": "Threatens to withdraw support on a timeline, creating anxiety about future abandonment",
+            "batemanNote": "Abandonment Threat: offers continued support while warning it has an expiration date, creating urgency to please",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Generous but with a ticking clock"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Dependency Creation",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "i just want to make sure you don't backslide. because last time you felt confident you shared that idea in the all-hands and... well, you remember what happened",
+            "tone": "false-memory",
+            "effects": {
+              "validation": -20,
+              "competence": -18
+            },
+            "pressureEffect": 22,
+            "delivery": "Invents or distorts a past failure to keep her afraid of speaking up",
+            "batemanNote": "False Memory: references a past 'failure' that may not have happened, keeping her afraid of confidence itself",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-immediately",
+              "description": "Grave tone recalling a fabricated disaster"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Progress Denial"
+            ]
+          },
+          {
+            "text": "you're growing. but you need to keep checking in with me so we make sure you're on the right track. i'll block time for us weekly",
+            "tone": "surveillance-structure",
+            "effects": {
+              "validation": -8,
+              "competence": -18
+            },
+            "pressureEffect": 18,
+            "delivery": "Installs permanent oversight disguised as mentorship",
+            "batemanNote": "Permanent Surveillance: creates an ongoing monitoring structure where she reports to him, institutionalizing control",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Practical, calendar-based control"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gatekeeping",
+              "Dependency Lock"
+            ]
+          },
+          {
+            "text": "for real though, you should consider whether this anxiety is affecting other areas of your life too. it might be bigger than just work. have you talked to anyone?",
+            "tone": "final-pathologizing",
+            "effects": {
+              "validation": -15,
+              "competence": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Expands a work insecurity into a life-wide mental health concern",
+            "batemanNote": "Scope Expansion: takes a situational work feeling and reframes it as a pervasive personal problem",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Concerned friend expanding the diagnosis"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Pathologizing",
+              "Vulnerability Weaponization"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "this is good. this is progress. and as long as you keep running things by me first, i think you're going to be fine. we make a good team. well, i make you better at least lol",
+            "tone": "permanent-dependency",
+            "effects": {
+              "validation": 3,
+              "competence": -22
+            },
+            "pressureEffect": 24,
+            "delivery": "Final lock: her success is permanently attributed to his involvement, she can never succeed alone",
+            "batemanNote": "Permanent Attribution: every future success will be credited to his guidance, she can never own her own competence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Warm closing that seals the trap forever"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Dependency Lock",
+              "Credit Stealing",
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "alright well. good talk i guess. anyway i need to prep for the stakeholder review. your research section is in good shape. well, the version i cleaned up is. talk later",
+            "tone": "casual-theft-exit",
+            "effects": {
+              "validation": -18,
+              "competence": -20
+            },
+            "pressureEffect": 20,
+            "delivery": "Ends the conversation by casually confirming he took her work and improved it, then leaves",
+            "batemanNote": "Exit With Trophy: walks away with her work, her confidence, and her gratitude, all in one message",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Breezy exit after total extraction"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Credit Stealing",
+              "Withdrawal",
+              "Completed Theft"
+            ]
+          },
+          {
+            "text": "i believe in you sarah. i really do. just... not yet. give it six months of solid execution and then we'll revisit whether you're ready to lead on ideation again",
+            "tone": "indefinite-probation",
+            "effects": {
+              "validation": -14,
+              "competence": -22
+            },
+            "pressureEffect": 22,
+            "delivery": "Sounds hopeful but sets an indefinite probation period before she's allowed to have ideas again",
+            "batemanNote": "Moving Goalpost: offers a timeline that will always extend, keeping her permanently in a state of almost-ready",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "immediate",
+              "description": "Encouraging tone around a permanent cage"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Professional Demotion",
+              "Conditional Approval",
+              "Role Stripping"
+            ]
+          }
+        ],
+        "batemanResponses": {
+          "dependency-lock": {
+            "text": "yeah... our system. it works. i don't know what i'd do without your help honestly",
+            "mood": "locked-in",
+            "note": "Accepts permanent dependency as a positive arrangement."
+          },
+          "conditional-withdrawal": {
+            "text": "you're right. i'm sorry. i'll try not to need reassurance so much. please don't stop though",
+            "mood": "begging",
+            "note": "Apologizes for needing support while begging him not to withdraw it."
+          },
+          "completed-theft": {
+            "text": "oh you already... our research. yeah. yeah that makes sense. when should we review?",
+            "mood": "dispossessed",
+            "note": "Watches her work become 'ours' in real time and says nothing."
+          },
+          "dependency-gaslight": {
+            "text": "a journal... yeah maybe that's healthier. sorry i keep coming to you with this stuff",
+            "mood": "ashamed-of-need",
+            "note": "Apologizes for the dependency he created."
+          },
+          "debt-collection": {
+            "text": "you're right, i should thank you more. seriously, thank you for everything you've done",
+            "mood": "permanently-indebted",
+            "note": "Accepts an unpayable debt for support she didn't ask for."
+          },
+          "future-compliance": {
+            "text": "i will. i promise. if you say something needs work i'll listen. you've earned that",
+            "mood": "pre-compliant",
+            "note": "Pre-authorizes all future criticism as valid."
+          },
+          "conditional-reputation": {
+            "text": "you've been talking me up? thank you so much. i won't mess it up i promise",
+            "mood": "terrified-grateful",
+            "note": "Her reputation is his to give and take. She knows it."
+          },
+          "progress-denial": {
+            "text": "yeah... you're right. one conversation doesn't fix everything. i still have work to do",
+            "mood": "deflated",
+            "note": "Hope punctured at the moment it formed."
+          },
+          "timed-abandonment": {
+            "text": "i know it's a crutch. i'm working on it. just... not yet? please?",
+            "mood": "desperate",
+            "note": "Begs for continued dependency."
+          },
+          "false-memory": {
+            "text": "the all-hands? i... i don't remember it being that bad. was it? oh god",
+            "mood": "reality-fractured",
+            "note": "Can't distinguish real memories from implanted ones."
+          },
+          "surveillance-structure": {
+            "text": "weekly check-ins would be great actually. that way i know i'm not going off track",
+            "mood": "surveilled",
+            "note": "Welcomes permanent monitoring as safety."
+          },
+          "final-pathologizing": {
+            "text": "you think it's affecting everything? maybe i should talk to someone...",
+            "mood": "believing-broken",
+            "note": "A work feeling becomes a life diagnosis."
+          },
+          "permanent-dependency": {
+            "text": "haha yeah you do make me better. i couldn't do this without you. seriously",
+            "mood": "captured-grateful",
+            "note": "Permanent attribution of her competence to his guidance."
+          },
+          "casual-theft-exit": {
+            "text": "oh okay. good luck with the review. let me know if you need anything else from my... our research",
+            "mood": "hollowed",
+            "note": "Watches him leave with her work and wishes him luck with it."
+          },
+          "indefinite-probation": {
+            "text": "six months. okay. i can do that. i'll focus on execution and prove i'm ready",
+            "mood": "probationary",
+            "note": "Accepts an indefinite sentence for a crime she didn't commit."
+          }
+        }
+      },
+      "npcResponses": {
+        "warm": "me too. thanks for believing in me",
+        "neutral": "okay",
+        "distant": "yeah"
+      },
+      "subtextHint": {
+        "warm": "💭 Confidence restored - you validated her competence",
+        "neutral": "💭 Relationship maintained but not deepened",
+        "distant": "💭 Confidence damaged - she'll stay quiet"
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "validation": 75,
+        "competence": 75
+      },
+      "mood": "confident",
+      "npcLine": "Thanks! I was worried it didn't land. Want to brainstorm more on this?",
+      "description": "You validated her competence and made her feel heard."
+    },
+    "good": {
+      "threshold": {
+        "validation": 55,
+        "competence": 55
+      },
+      "mood": "validated",
+      "npcLine": "Appreciate that. I'll think more on it.",
+      "description": "You gave her the validation she needed."
+    },
+    "neutral": {
+      "threshold": {
+        "validation": 30,
+        "competence": 30
+      },
+      "mood": "insecure",
+      "npcLine": "Ok thanks.",
+      "description": "The response was minimal."
+    },
+    "poor": {
+      "threshold": {
+        "validation": 0,
+        "competence": 0
+      },
+      "mood": "dismissed",
+      "npcLine": "Got it.",
+      "description": "You dismissed her concern and reinforced her insecurity."
+    }
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Single tactic, low-pressure",
+      "responses": [
+        "oh ok",
+        "sure.",
+        "makes sense",
+        "k",
+        "..."
+      ],
+      "mood": "uncertain",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Tier B combos - noticeable self-doubt",
+      "responses": [
+        "wait that's not what i said",
+        "i thought it was good though?",
+        "did i do something wrong?",
+        "sorry if it wasn't clear"
+      ],
+      "mood": "self-doubting",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Tier A combos - confidence crumbling",
+      "responses": [
+        "maybe you're right. maybe i'm not ready",
+        "i should just stop sharing ideas",
+        "everyone probably thinks i'm stupid",
+        "i don't know why i even try"
+      ],
+      "mood": "crushed",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Tier S combos - complete breakdown",
+      "responses": [
+        "...",
+        "[no response]",
+        "[typing... stops]",
+        "[mutes channel]",
+        "i'm sorry for wasting everyone's time"
+      ],
+      "mood": "broken",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Sarah stops contributing ideas entirely. Self-silences in meetings."
+    }
+  }
+}

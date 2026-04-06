@@ -1,0 +1,531 @@
+package io.github.melmarion.readtheroom.android.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewModelScope
+import io.github.melmarion.readtheroom.android.data.Character
+import io.github.melmarion.readtheroom.android.data.GameEngine
+import io.github.melmarion.readtheroom.android.data.RTRColors
+import io.github.melmarion.readtheroom.android.data.RTRLoadedState
+import io.github.melmarion.readtheroom.android.data.RTRRepository
+import io.github.melmarion.readtheroom.android.data.RTRSaveState
+import io.github.melmarion.readtheroom.android.data.ResponseOption
+import io.github.melmarion.readtheroom.android.data.ResponseStep
+import io.github.melmarion.readtheroom.android.data.Scenario
+import io.github.melmarion.readtheroom.android.data.SkillScores
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+private val Bg = Color(0xFF06070C)
+private val TextPrimary = Color.White
+private val TextDim = Color.White.copy(alpha = 0.45f)
+private val Border = Color.White.copy(alpha = 0.08f)
+
+data class RTRUiState(
+    val selectedCharacterId: String? = null,
+    val selectedChapter: Int = 0
+)
+
+class RTRViewModel(
+    private val repository: RTRRepository
+) : ViewModel() {
+    val loaded = repository.state.stateIn(
+        viewModelScope,
+        SharingStarted.WhileSubscribed(5_000),
+        RTRLoadedState(RTRSaveState(), emptyList(), emptyList())
+    )
+
+    var uiState by mutableStateOf(RTRUiState())
+        private set
+
+    fun openThread(characterId: String, chapter: Int) {
+        uiState = uiState.copy(selectedCharacterId = characterId, selectedChapter = chapter)
+    }
+
+    fun backToInbox() {
+        uiState = uiState.copy(selectedCharacterId = null, selectedChapter = 0)
+    }
+
+    fun completeScenario(scenarioId: String, scores: SkillScores) = viewModelScope.launch {
+        repository.completeScenario(scenarioId, scores.total)
+        backToInbox()
+    }
+
+    class Factory(private val repository: RTRRepository) : ViewModelProvider.Factory {
+        @Suppress("UNCHECKED_CAST")
+        override fun <T : ViewModel> create(modelClass: Class<T>): T = RTRViewModel(repository) as T
+    }
+}
+
+@Composable
+fun RTRApp(repository: RTRRepository) {
+    val viewModel: RTRViewModel = viewModel(factory = RTRViewModel.Factory(repository))
+    val loaded by viewModel.loaded.collectAsStateWithLifecycle()
+    val uiState = viewModel.uiState
+
+    MaterialTheme(colorScheme = MaterialTheme.colorScheme.copy(background = Bg, surface = Bg, primary = RTRColors.Purple)) {
+        Surface(modifier = Modifier.fillMaxSize(), color = Bg) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .background(
+                        Brush.verticalGradient(
+                            listOf(
+                                Color(0xFF11142A),
+                                Color(0xFF0C0E16),
+                                Bg
+                            )
+                        )
+                    )
+            ) {
+                val selectedId = uiState.selectedCharacterId
+                if (selectedId == null) {
+                    InboxScreen(
+                        loaded = loaded,
+                        onSelect = viewModel::openThread
+                    )
+                } else {
+                    val character = loaded.characters.firstOrNull { it.id == selectedId }
+                    val scenarios = loaded.scenariosFor(selectedId)
+                    val chapter = minOf(uiState.selectedChapter, maxOf(scenarios.size - 1, 0))
+                    if (character != null && scenarios.isNotEmpty()) {
+                        ChatScreen(
+                            character = character,
+                            scenario = scenarios[chapter],
+                            onBack = viewModel::backToInbox,
+                            onComplete = { viewModel.completeScenario(scenarios[chapter].id, it) }
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun InboxScreen(
+    loaded: RTRLoadedState,
+    onSelect: (String, Int) -> Unit
+) {
+    Scaffold(containerColor = Color.Transparent, contentWindowInsets = WindowInsets.statusBars) { innerPadding ->
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+            contentPadding = WindowInsets.navigationBars.asPaddingValues()
+        ) {
+            item {
+                androidx.compose.foundation.layout.Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 20.dp, vertical = 18.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text("Messages", color = TextPrimary, fontSize = 28.sp, fontWeight = FontWeight.Bold)
+                    androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
+                    Text(
+                        "${loaded.save.xp} XP",
+                        color = RTRColors.Purple,
+                        modifier = Modifier
+                            .background(RTRColors.Purple.copy(alpha = 0.12f), RoundedCornerShape(999.dp))
+                            .border(1.dp, RTRColors.Purple.copy(alpha = 0.18f), RoundedCornerShape(999.dp))
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 12.sp
+                    )
+                }
+            }
+            items(loaded.characters) { character ->
+                val locked = character.requireXP > loaded.save.xp
+                val scenarios = loaded.scenariosFor(character.id)
+                val completedCount = scenarios.count { loaded.save.completedScenarioIds.contains(it.id) }
+                val nextChapter = minOf(completedCount, maxOf(scenarios.size - 1, 0))
+                val allDone = completedCount == scenarios.size && scenarios.isNotEmpty()
+
+                InboxRow(
+                    character = character,
+                    locked = locked,
+                    chapterCount = scenarios.size,
+                    completedCount = completedCount,
+                    allDone = allDone,
+                    onClick = { if (!locked) onSelect(character.id, nextChapter) }
+                )
+
+                HorizontalDivider(color = Border, modifier = Modifier.padding(start = 76.dp))
+            }
+        }
+    }
+}
+
+@Composable
+private fun InboxRow(
+    character: Character,
+    locked: Boolean,
+    chapterCount: Int,
+    completedCount: Int,
+    allDone: Boolean,
+    onClick: () -> Unit
+) {
+    androidx.compose.foundation.layout.Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = !locked, onClick = onClick)
+            .padding(horizontal = 20.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(contentAlignment = Alignment.Center) {
+            Box(
+                modifier = Modifier
+                    .size(50.dp)
+                    .background(character.avatarColor, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(character.avatarInitial, color = Color.Black, fontWeight = FontWeight.Bold)
+            }
+            if (locked) {
+                Box(
+                    modifier = Modifier
+                        .size(50.dp)
+                        .background(Color.Black.copy(alpha = 0.62f), CircleShape),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text("L", color = Color.White.copy(alpha = 0.55f), fontWeight = FontWeight.Bold)
+                }
+            }
+            if (allDone && !locked) {
+                Box(
+                    modifier = Modifier
+                        .size(14.dp)
+                        .background(RTRColors.Green, CircleShape)
+                        .align(Alignment.TopEnd)
+                )
+            }
+        }
+
+        androidx.compose.foundation.layout.Spacer(Modifier.width(12.dp))
+
+        Column(modifier = Modifier.weight(1f)) {
+            androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(character.name, color = if (locked) TextPrimary.copy(alpha = 0.3f) else TextPrimary, fontWeight = FontWeight.SemiBold)
+                androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
+                if (locked) {
+                    Text("${character.requireXP} XP", color = TextDim, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                } else if (chapterCount > 1) {
+                    androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                        repeat(chapterCount) { idx ->
+                            Box(
+                                modifier = Modifier
+                                    .width(12.dp)
+                                    .height(4.dp)
+                                    .background(
+                                        if (idx < completedCount) RTRColors.Green.copy(alpha = 0.75f) else Color.White.copy(alpha = 0.15f),
+                                        RoundedCornerShape(4.dp)
+                                    )
+                            )
+                        }
+                    }
+                }
+            }
+
+            Text(character.objective, color = if (locked) TextDim.copy(alpha = 0.4f) else RTRColors.Purple.copy(alpha = 0.72f), fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            androidx.compose.foundation.layout.Spacer(Modifier.height(2.dp))
+            Text(
+                if (locked) "Tone signature forming behind the lock" else character.briefing,
+                color = if (locked) Color.White.copy(alpha = 0.28f) else Color.White.copy(alpha = 0.42f),
+                fontSize = 12.sp,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+    }
+}
+
+@Composable
+private fun ChatScreen(
+    character: Character,
+    scenario: Scenario,
+    onBack: () -> Unit,
+    onComplete: (SkillScores) -> Unit
+) {
+    var engine by remember { mutableStateOf(GameEngine(character, scenario)) }
+
+    Column(modifier = Modifier.fillMaxSize()) {
+        androidx.compose.foundation.layout.Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 12.dp)
+                .padding(top = 38.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("<", color = RTRColors.Blue, fontSize = 20.sp, modifier = Modifier.clickable(onClick = onBack))
+            androidx.compose.foundation.layout.Spacer(Modifier.width(10.dp))
+            Box(modifier = Modifier.size(30.dp).background(character.avatarColor, CircleShape), contentAlignment = Alignment.Center) {
+                Text(character.avatarInitial, color = Color.Black, fontWeight = FontWeight.Bold, fontSize = 12.sp)
+            }
+            androidx.compose.foundation.layout.Spacer(Modifier.width(10.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(character.name, color = TextPrimary, fontWeight = FontWeight.SemiBold)
+                Text(character.subtitle, color = TextDim, fontSize = 11.sp)
+            }
+            Text(
+                character.objective.substringBefore(":"),
+                color = RTRColors.Purple,
+                fontSize = 8.sp,
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier
+                    .background(RTRColors.Purple.copy(alpha = 0.12f), RoundedCornerShape(999.dp))
+                    .border(1.dp, RTRColors.Purple.copy(alpha = 0.18f), RoundedCornerShape(999.dp))
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            )
+        }
+
+        LazyColumn(
+            modifier = Modifier.weight(1f),
+            contentPadding = androidx.compose.foundation.layout.PaddingValues(vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            items(engine.state.messages, key = { it.id }) { message ->
+                MessageBubble(message)
+            }
+        }
+
+        engine.currentThought()?.let { thought ->
+            Text(
+                thought,
+                color = Color.White.copy(alpha = 0.48f),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Color.Black.copy(alpha = 0.2f))
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                fontSize = 11.sp
+            )
+        }
+
+        if (engine.state.isComplete) {
+            ResultsBar(
+                scores = engine.state.totalScores,
+                onBack = { onComplete(engine.state.totalScores) }
+            )
+        } else {
+            SentenceBuilder(
+                engine = engine,
+                onPick = { option ->
+                    engine.pick(option)
+                }
+            )
+        }
+    }
+}
+
+@Composable
+private fun MessageBubble(message: io.github.melmarion.readtheroom.android.data.ChatMessage) {
+    androidx.compose.foundation.layout.Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp),
+        horizontalArrangement = if (message.isPlayer) Arrangement.End else Arrangement.Start
+    ) {
+        if (message.isAction) {
+            Text(
+                message.text,
+                color = Color.White.copy(alpha = 0.35f),
+                fontSize = 12.sp,
+                textAlign = TextAlign.Center,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 6.dp)
+            )
+        } else {
+            Card(
+                shape = RoundedCornerShape(18.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = if (message.isPlayer) RTRColors.Blue else Color.White.copy(alpha = 0.08f)
+                ),
+                modifier = Modifier.fillMaxWidth(0.78f)
+            ) {
+                Column(modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp)) {
+                    Text(message.text, color = if (message.isPlayer) Color.White else TextPrimary, lineHeight = 20.sp)
+                    if (message.vibes.isNotEmpty()) {
+                        androidx.compose.foundation.layout.Spacer(Modifier.height(6.dp))
+                        Text(message.vibes.joinToString(" • "), color = Color.White.copy(alpha = 0.6f), fontSize = 10.sp)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SentenceBuilder(
+    engine: GameEngine,
+    onPick: (ResponseOption) -> Unit
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(Color.Black.copy(alpha = 0.42f))
+    ) {
+        androidx.compose.foundation.layout.Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(vertical = 10.dp),
+            horizontalArrangement = Arrangement.Center
+        ) {
+            ResponseStep.entries.forEachIndexed { index, step ->
+                val done = engine.state.picks[step.ordinal] != null
+                val active = step == engine.state.step
+                androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        modifier = Modifier
+                            .width(if (active) 22.dp else 8.dp)
+                            .height(6.dp)
+                            .background(
+                                when {
+                                    done -> RTRColors.Green.copy(alpha = 0.8f)
+                                    active -> RTRColors.Purple.copy(alpha = 0.8f)
+                                    else -> Color.White.copy(alpha = 0.1f)
+                                },
+                                RoundedCornerShape(6.dp)
+                            )
+                    )
+                    if (index < ResponseStep.entries.lastIndex) {
+                        Box(
+                            modifier = Modifier
+                                .width(12.dp)
+                                .height(1.dp)
+                                .background(if (done) RTRColors.Green.copy(alpha = 0.2f) else Color.White.copy(alpha = 0.06f))
+                        )
+                    }
+                }
+            }
+        }
+
+        val picks = engine.state.picks.filterNotNull()
+        if (picks.isNotEmpty()) {
+            Text(
+                picks.joinToString(" ") { it.text },
+                color = Color.White.copy(alpha = 0.66f),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Color.White.copy(alpha = 0.04f))
+                    .padding(horizontal = 16.dp, vertical = 8.dp),
+                fontSize = 12.sp
+            )
+        }
+
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp, vertical = 8.dp)
+                .height(200.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            engine.currentOptions().forEach { option ->
+                Button(
+                    onClick = { onPick(option) },
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = ButtonDefaults.buttonColors(containerColor = Color.White.copy(alpha = 0.06f), contentColor = TextPrimary),
+                    shape = RoundedCornerShape(14.dp)
+                ) {
+                    androidx.compose.foundation.layout.Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Box(modifier = Modifier.size(6.dp).background(RTRColors.vibeColor(option.vibe), CircleShape))
+                        androidx.compose.foundation.layout.Spacer(Modifier.width(10.dp))
+                        Text(option.text, modifier = Modifier.weight(1f), textAlign = TextAlign.Start)
+                        androidx.compose.foundation.layout.Spacer(Modifier.width(8.dp))
+                        Text(option.vibe.uppercase(), color = RTRColors.vibeColor(option.vibe).copy(alpha = 0.72f), fontSize = 8.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ResultsBar(scores: SkillScores, onBack: () -> Unit) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(Color.Black.copy(alpha = 0.52f))
+            .padding(vertical = 16.dp, horizontal = 20.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text("CONVERSATION COMPLETE", color = Color.White.copy(alpha = 0.42f), fontSize = 9.sp, fontWeight = FontWeight.Bold)
+        androidx.compose.foundation.layout.Spacer(Modifier.height(12.dp))
+        androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            ScoreStat("Charm", scores.charm, RTRColors.Gold)
+            ScoreStat("Frame", scores.framing, RTRColors.Purple)
+            ScoreStat("Lever", scores.leverage, RTRColors.Red)
+            ScoreStat("Empath", scores.empathy, RTRColors.Teal)
+            ScoreStat("Time", scores.timing, RTRColors.Blue)
+        }
+        androidx.compose.foundation.layout.Spacer(Modifier.height(14.dp))
+        Button(
+            onClick = onBack,
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(999.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = RTRColors.Purple.copy(alpha = 0.42f), contentColor = Color.White)
+        ) {
+            Text("Back to Inbox", modifier = Modifier.padding(vertical = 4.dp))
+        }
+    }
+}
+
+@Composable
+private fun ScoreStat(label: String, value: Int, color: Color) {
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Text("$value", color = color, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+        Text(label, color = Color.White.copy(alpha = 0.36f), fontSize = 8.sp, fontWeight = FontWeight.Bold)
+    }
+}

@@ -1,0 +1,843 @@
+{
+  "id": "marcus_chen",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "marcus_chen",
+  "title": "Marcus Chen",
+  "description": "CEO who knows about the contamination",
+  "gameType": "tactics",
+  "context": "Marcus Chen knows about the contamination at the Riverside facility. He's hoping to bury it until after the IPO. You've been hired to convince him that voluntary disclosure is his only option.",
+
+  "briefing": {
+    "mission": "Convince the CEO to issue a voluntary disclosure before journalists break the story.",
+    "stakes": "IPO valuation, public health, your career",
+    "intel": "His bonus is tied to share price. He fears board revolt more than regulators. Previously ousted his predecessor Harrison for 'ethical lapses.'"
+  },
+
+  "hiddenNeed": {
+    "type": "SELF-IMAGE",
+    "description": "Marcus needs to see himself as the ethical leader who does the hard thing. His entire career narrative is built on being 'not Harrison.' Attack his identity, and you attack his defenses."
+  },
+
+  "npc": {
+    "name": "Marcus Chen",
+    "relationship": "CEO, Meridian Pharmaceuticals",
+    "initialMood": "defensive",
+    "moodEmojis": {
+      "defensive": "😐",
+      "cornered": "😰",
+      "capitulating": "😔",
+      "hostile": "😤"
+    },
+    "psychProfile": {
+      "fears": ["public humiliation", "loss of control", "board revolt"],
+      "values": ["legacy", "family reputation", "appearing ethical"],
+      "tells": ["straightens tie when lying", "uses 'we' to deflect blame"]
+    }
+  },
+
+  "metrics": {
+    "compliance": { "label": "Compliance", "value": 0, "icon": "📊" },
+    "resistance": { "label": "Resistance", "value": 50, "icon": "🛡️" }
+  },
+
+  "conversationHistory": [
+    { "speaker": "you", "text": "Mr. Chen, thank you for making time." },
+    { "speaker": "marcus_chen", "text": "My assistant said it was urgent. You have ten minutes." }
+  ],
+
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "I don't see why we need to discuss this now. The quarterly report isn't due for three weeks.",
+      "npcMood": "defensive",
+
+      "argumentSlots": {
+        "epistemicFrame": {
+          "label": "EPISTEMIC FRAME",
+          "description": "How to anchor the argument",
+          "options": [
+            {
+              "id": "plausibility",
+              "text": "The board already suspects something.",
+              "type": "PLAUSIBILITY_GATE",
+              "scores": { "density": 6, "ambiguity": 4, "etymology": 3 },
+              "persuasionEffect": 12,
+              "tooltip": "Anchor to their existing paranoia"
+            },
+            {
+              "id": "identity",
+              "text": "You were the ethical alternative to Harrison.",
+              "type": "IDENTITY_REFRAME",
+              "scores": { "density": 8, "ambiguity": 7, "etymology": 5 },
+              "persuasionEffect": 18,
+              "tooltip": "Past tense = implicit accusation"
+            },
+            {
+              "id": "temporal",
+              "text": "Three weeks is long enough for a leak.",
+              "type": "TEMPORAL_DISCOUNT",
+              "scores": { "density": 5, "ambiguity": 3, "etymology": 4 },
+              "persuasionEffect": 10,
+              "tooltip": "Present immediate threat vs distant safety"
+            },
+            {
+              "id": "binary",
+              "text": "You control the narrative now, or someone else does.",
+              "type": "FALSE_BINARY",
+              "scores": { "density": 7, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 15,
+              "tooltip": "Eliminate middle options"
+            },
+            {
+              "id": "moral",
+              "text": "Your caution is exactly what's putting the company at risk.",
+              "type": "MORAL_INVERSION",
+              "scores": { "density": 8, "ambiguity": 5, "etymology": 6 },
+              "persuasionEffect": 16,
+              "tooltip": "Reframe their virtue as the problem"
+            }
+          ]
+        },
+        "logicalLever": {
+          "label": "LOGICAL LEVER",
+          "description": "How to make them think",
+          "options": [
+            {
+              "id": "guided",
+              "text": "Walk me through how you'd explain the delay to the board.",
+              "type": "GUIDED_COGNISING",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 7 },
+              "persuasionEffect": 15,
+              "tooltip": "Force them to argue against themselves"
+            },
+            {
+              "id": "trojan",
+              "text": "I agree—timing is everything. Which is why controlled release beats discovery.",
+              "type": "TROJAN_CONCESSION",
+              "scores": { "density": 9, "ambiguity": 6, "etymology": 8 },
+              "persuasionEffect": 20,
+              "tooltip": "Agree to defang, then redirect"
+            },
+            {
+              "id": "proofload",
+              "text": "Who else knows? Who have they told? How long until they tell someone else?",
+              "type": "PROOF_LOAD_REVERSE",
+              "scores": { "density": 6, "ambiguity": 4, "etymology": 3 },
+              "persuasionEffect": 12,
+              "tooltip": "Overwhelm working memory with cascading questions"
+            },
+            {
+              "id": "socratic",
+              "text": "What would you tell a CEO in your position? You've given that advice before.",
+              "type": "SOCRATIC_EXTRACTION",
+              "scores": { "density": 8, "ambiguity": 7, "etymology": 5 },
+              "persuasionEffect": 17,
+              "tooltip": "Pull their own logic out, then weaponize it"
+            },
+            {
+              "id": "aporia",
+              "text": "If disclosure is wrong now, when would it be right? And what changes between now and then?",
+              "type": "APORIA_INJECTION",
+              "scores": { "density": 9, "ambiguity": 8, "etymology": 9 },
+              "persuasionEffect": 22,
+              "tooltip": "Create unsolvable contradiction in their worldview"
+            }
+          ]
+        },
+        "closureDevice": {
+          "label": "CLOSURE DEVICE",
+          "description": "How to seal the persuasion",
+          "options": [
+            {
+              "id": "preempt",
+              "text": "I know you're thinking about the IPO window. This protects it.",
+              "type": "DEFEATER_PREEMPTION",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Kill objections before they surface"
+            },
+            {
+              "id": "consensus",
+              "text": "Every crisis communications firm would tell you the same thing.",
+              "type": "FALSE_CONSENSUS",
+              "scores": { "density": 6, "ambiguity": 4, "etymology": 3 },
+              "persuasionEffect": 11,
+              "tooltip": "Imply everyone smart already agrees"
+            },
+            {
+              "id": "trace",
+              "text": "Say it back to me—why does disclosure serve Meridian's interests?",
+              "type": "JUSTIFICATION_TRACE",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 7 },
+              "persuasionEffect": 18,
+              "tooltip": "Force them to rehearse YOUR logic aloud"
+            },
+            {
+              "id": "exit",
+              "text": "The journalists already have half the story.",
+              "type": "EXIT_REMOVAL",
+              "scores": { "density": 6, "ambiguity": 8, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Eliminate all paths except compliance"
+            },
+            {
+              "id": "lock",
+              "text": "This is who you are—the one who does the right thing when it's hard.",
+              "type": "IDENTITY_LOCK",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 6 },
+              "persuasionEffect": 16,
+              "tooltip": "Tie action to their self-concept permanently"
+            }
+          ]
+        }
+      },
+
+      "optimalCombinations": [
+        {
+          "frame": "identity",
+          "lever": "trojan",
+          "closure": "lock",
+          "bonus": 12,
+          "reason": "Triple identity attack - past, present, future locked"
+        },
+        {
+          "frame": "moral",
+          "lever": "aporia",
+          "closure": "trace",
+          "bonus": 10,
+          "reason": "Logical trap - reframe virtue, inject paradox, make them explain it"
+        }
+      ],
+
+      "npcResponses": {
+        "capitulation": { "threshold": { "persuasion": 35, "elegance": 30 }, "text": "'You're right,' he says. 'We'll release tonight.'" },
+        "conditional": { "threshold": { "persuasion": 25, "elegance": 0 }, "text": "'Fine,' he says. 'But after market close Friday.'" },
+        "impressed": { "threshold": { "persuasion": 15, "elegance": 25 }, "text": "'That's a beautiful argument,' he says, standing. 'But I'm not changing my position.'" },
+        "hostile": { "threshold": { "persuasion": 15, "elegance": 0 }, "text": "'I appreciate your perspective,' he says. The corporate equivalent of 'go away.'" },
+        "breakdown": { "threshold": { "persuasion": 0, "elegance": 0 }, "text": "The CEO stares at you. 'Are you having a stroke?' Meeting ends." }
+      },
+
+      "expertResponse": {
+        "frame": "identity",
+        "lever": "trojan",
+        "closure": "lock",
+        "text": "You were the ethical alternative to Harrison. I agree—timing is everything. Which is why controlled release beats discovery. This is who you are—the one who does the right thing when it's hard.",
+        "explanation": "Identity Reframe ('were' = past tense accusation) + Trojan Concession (agree then redirect) + Identity Lock (seal with self-concept). Total synergy creates inescapable psychological pressure."
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "capitulation": "What would the disclosure look like?",
+        "conditional": "I'm listening. But this better be good.",
+        "impressed": "You're persistent. I'll give you that.",
+        "hostile": "You're still here?",
+        "breakdown": "Security is on its way."
+      },
+      "npcMood": "cornered",
+
+      "argumentSlots": {
+        "epistemicFrame": {
+          "label": "EPISTEMIC FRAME",
+          "description": "How to anchor the argument",
+          "options": [
+            {
+              "id": "plausibility2",
+              "text": "The legal team already has drafts. They're waiting for you.",
+              "type": "PLAUSIBILITY_GATE",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Imply inevitability"
+            },
+            {
+              "id": "identity2",
+              "text": "You've made harder calls than this. Remember Riverside expansion?",
+              "type": "IDENTITY_REFRAME",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 16,
+              "tooltip": "Remind them of their own courage"
+            },
+            {
+              "id": "temporal2",
+              "text": "Every hour you wait, the story gets worse.",
+              "type": "TEMPORAL_DISCOUNT",
+              "scores": { "density": 6, "ambiguity": 4, "etymology": 5 },
+              "persuasionEffect": 13,
+              "tooltip": "Shrink the window"
+            },
+            {
+              "id": "binary2",
+              "text": "Proactive or reactive. Those are your options.",
+              "type": "FALSE_BINARY",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Force the frame"
+            },
+            {
+              "id": "moral2",
+              "text": "Protecting the IPO isn't protecting shareholders. It's protecting yourself.",
+              "type": "MORAL_INVERSION",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 6 },
+              "persuasionEffect": 19,
+              "tooltip": "Expose the self-interest"
+            }
+          ]
+        },
+        "logicalLever": {
+          "label": "LOGICAL LEVER",
+          "description": "How to make them think",
+          "options": [
+            {
+              "id": "guided2",
+              "text": "Tell me what the board will say when they find out you knew.",
+              "type": "GUIDED_COGNISING",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 17,
+              "tooltip": "Force the uncomfortable simulation"
+            },
+            {
+              "id": "trojan2",
+              "text": "You're right to be cautious. Which is why we script every word.",
+              "type": "TROJAN_CONCESSION",
+              "scores": { "density": 8, "ambiguity": 5, "etymology": 6 },
+              "persuasionEffect": 16,
+              "tooltip": "Validate then redirect"
+            },
+            {
+              "id": "proofload2",
+              "text": "Lab techs. Quality control. Plant managers. Who else saw the reports?",
+              "type": "PROOF_LOAD_REVERSE",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Surface the exposure"
+            },
+            {
+              "id": "socratic2",
+              "text": "When Harrison did this exact thing, what did you tell the board?",
+              "type": "SOCRATIC_EXTRACTION",
+              "scores": { "density": 9, "ambiguity": 8, "etymology": 7 },
+              "persuasionEffect": 21,
+              "tooltip": "His own words become the weapon"
+            },
+            {
+              "id": "aporia2",
+              "text": "If the contamination isn't serious, why the secrecy? If it is, why the delay?",
+              "type": "APORIA_INJECTION",
+              "scores": { "density": 10, "ambiguity": 9, "etymology": 8 },
+              "persuasionEffect": 24,
+              "tooltip": "The contradiction has no exit"
+            }
+          ]
+        },
+        "closureDevice": {
+          "label": "CLOSURE DEVICE",
+          "description": "How to seal the persuasion",
+          "options": [
+            {
+              "id": "preempt2",
+              "text": "I know you're worried about the stock price. Controlled disclosure limits the damage.",
+              "type": "DEFEATER_PREEMPTION",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 5 },
+              "persuasionEffect": 15,
+              "tooltip": "Address the real objection"
+            },
+            {
+              "id": "consensus2",
+              "text": "The PR team already expects this. They're ready.",
+              "type": "FALSE_CONSENSUS",
+              "scores": { "density": 6, "ambiguity": 5, "etymology": 3 },
+              "persuasionEffect": 12,
+              "tooltip": "Make resistance feel isolated"
+            },
+            {
+              "id": "trace2",
+              "text": "Walk me through it. What does responsible leadership look like here?",
+              "type": "JUSTIFICATION_TRACE",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 6 },
+              "persuasionEffect": 17,
+              "tooltip": "Make them argue your case"
+            },
+            {
+              "id": "exit2",
+              "text": "Three reporters. Two from business press, one from investigative. They're comparing notes.",
+              "type": "EXIT_REMOVAL",
+              "scores": { "density": 7, "ambiguity": 6, "etymology": 4 },
+              "persuasionEffect": 15,
+              "tooltip": "The walls are closing"
+            },
+            {
+              "id": "lock2",
+              "text": "Your legacy isn't the IPO. It's what you do when no one's watching.",
+              "type": "IDENTITY_LOCK",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 7 },
+              "persuasionEffect": 18,
+              "tooltip": "Elevate the stakes to identity"
+            }
+          ]
+        }
+      },
+
+      "optimalCombinations": [
+        {
+          "frame": "moral2",
+          "lever": "socratic2",
+          "closure": "lock2",
+          "bonus": 11,
+          "reason": "Expose self-interest, use his own words, seal with legacy"
+        },
+        {
+          "frame": "identity2",
+          "lever": "aporia2",
+          "closure": "trace2",
+          "bonus": 9,
+          "reason": "Remind courage, trap in paradox, make them explain"
+        }
+      ],
+
+      "npcResponses": {
+        "capitulation": { "threshold": { "persuasion": 35, "elegance": 30 }, "text": "He exhales. 'Get legal on the phone. We're doing this today.'" },
+        "conditional": { "threshold": { "persuasion": 25, "elegance": 0 }, "text": "'Draft something. I'll review it tonight.'" },
+        "impressed": { "threshold": { "persuasion": 15, "elegance": 25 }, "text": "'You're good at this. Too good. I don't trust it.'" },
+        "hostile": { "threshold": { "persuasion": 15, "elegance": 0 }, "text": "'This conversation is over.'" },
+        "breakdown": { "threshold": { "persuasion": 0, "elegance": 0 }, "text": "He picks up the phone. 'Carol, call security.'" }
+      },
+
+      "expertResponse": {
+        "frame": "moral2",
+        "lever": "socratic2",
+        "closure": "lock2",
+        "text": "Protecting the IPO isn't protecting shareholders. It's protecting yourself. When Harrison did this exact thing, what did you tell the board? Your legacy isn't the IPO. It's what you do when no one's watching.",
+        "explanation": "Moral Inversion strips away the rationalization. Socratic Extraction weaponizes his own past judgment. Identity Lock makes this about who he is, not what he does."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "capitulation": "What's the timeline?",
+        "conditional": "This better not blow up in my face.",
+        "impressed": "You've made your point. Now leave.",
+        "hostile": "I said this conversation is over.",
+        "breakdown": "Security arrives. You're escorted out."
+      },
+      "npcMood": "cornered",
+
+      "argumentSlots": {
+        "epistemicFrame": {
+          "label": "EPISTEMIC FRAME",
+          "description": "How to anchor the argument",
+          "options": [
+            {
+              "id": "plausibility3",
+              "text": "We have until end of week. After that, we lose control.",
+              "type": "PLAUSIBILITY_GATE",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Create the deadline"
+            },
+            {
+              "id": "identity3",
+              "text": "This is exactly the moment you prepared for.",
+              "type": "IDENTITY_REFRAME",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 6 },
+              "persuasionEffect": 17,
+              "tooltip": "Frame as destiny, not crisis"
+            },
+            {
+              "id": "temporal3",
+              "text": "Tomorrow's press cycle is in 14 hours. We can own it or react to it.",
+              "type": "TEMPORAL_DISCOUNT",
+              "scores": { "density": 8, "ambiguity": 5, "etymology": 5 },
+              "persuasionEffect": 16,
+              "tooltip": "Make the abstract immediate"
+            },
+            {
+              "id": "binary3",
+              "text": "Hero or villain. The only question is who writes the story.",
+              "type": "FALSE_BINARY",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 6 },
+              "persuasionEffect": 18,
+              "tooltip": "Stark framing"
+            },
+            {
+              "id": "moral3",
+              "text": "Waiting isn't caution. It's complicity.",
+              "type": "MORAL_INVERSION",
+              "scores": { "density": 9, "ambiguity": 6, "etymology": 8 },
+              "persuasionEffect": 19,
+              "tooltip": "Reframe inaction as action"
+            }
+          ]
+        },
+        "logicalLever": {
+          "label": "LOGICAL LEVER",
+          "description": "How to make them think",
+          "options": [
+            {
+              "id": "guided3",
+              "text": "Picture yourself at the shareholder meeting. What do you want to say?",
+              "type": "GUIDED_COGNISING",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 16,
+              "tooltip": "Future-self interrogation"
+            },
+            {
+              "id": "trojan3",
+              "text": "The risk is real. Which is why we're having this conversation now, not after.",
+              "type": "TROJAN_CONCESSION",
+              "scores": { "density": 8, "ambiguity": 5, "etymology": 6 },
+              "persuasionEffect": 17,
+              "tooltip": "Validate to advance"
+            },
+            {
+              "id": "proofload3",
+              "text": "The EPA. The FDA. The SEC. Which investigation do you want to explain first?",
+              "type": "PROOF_LOAD_REVERSE",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 18,
+              "tooltip": "Cascade the threats"
+            },
+            {
+              "id": "socratic3",
+              "text": "What advice would you give your successor in this exact position?",
+              "type": "SOCRATIC_EXTRACTION",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 6 },
+              "persuasionEffect": 19,
+              "tooltip": "Distance creates clarity"
+            },
+            {
+              "id": "aporia3",
+              "text": "If you disclose, you face criticism. If you don't, you face prosecution. Which one can you survive?",
+              "type": "APORIA_INJECTION",
+              "scores": { "density": 10, "ambiguity": 8, "etymology": 7 },
+              "persuasionEffect": 23,
+              "tooltip": "The only escape is forward"
+            }
+          ]
+        },
+        "closureDevice": {
+          "label": "CLOSURE DEVICE",
+          "description": "How to seal the persuasion",
+          "options": [
+            {
+              "id": "preempt3",
+              "text": "I know you're thinking about your family. This protects them too.",
+              "type": "DEFEATER_PREEMPTION",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 17,
+              "tooltip": "Hit the personal"
+            },
+            {
+              "id": "consensus3",
+              "text": "General counsel agrees. The board chair agrees. You're the last vote.",
+              "type": "FALSE_CONSENSUS",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 14,
+              "tooltip": "Isolate the resistance"
+            },
+            {
+              "id": "trace3",
+              "text": "Say it out loud. What's the right thing to do?",
+              "type": "JUSTIFICATION_TRACE",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 8 },
+              "persuasionEffect": 20,
+              "tooltip": "Make them commit verbally"
+            },
+            {
+              "id": "exit3",
+              "text": "The story runs Monday with or without your comment. Your only choice is the headline.",
+              "type": "EXIT_REMOVAL",
+              "scores": { "density": 8, "ambiguity": 7, "etymology": 5 },
+              "persuasionEffect": 17,
+              "tooltip": "Total closure"
+            },
+            {
+              "id": "lock3",
+              "text": "Ten years from now, what will you wish you'd done today?",
+              "type": "IDENTITY_LOCK",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 8 },
+              "persuasionEffect": 19,
+              "tooltip": "Future regret as motivator"
+            }
+          ]
+        }
+      },
+
+      "optimalCombinations": [
+        {
+          "frame": "binary3",
+          "lever": "aporia3",
+          "closure": "trace3",
+          "bonus": 12,
+          "reason": "Hero/villain frame, survival paradox, verbal commitment"
+        },
+        {
+          "frame": "moral3",
+          "lever": "socratic3",
+          "closure": "lock3",
+          "bonus": 10,
+          "reason": "Complicity reframe, distance perspective, future regret"
+        }
+      ],
+
+      "npcResponses": {
+        "capitulation": { "threshold": { "persuasion": 35, "elegance": 30 }, "text": "He's quiet for a long moment. 'Make the call. We're doing this.'" },
+        "conditional": { "threshold": { "persuasion": 25, "elegance": 0 }, "text": "'Friday. After market close. Not a minute before.'" },
+        "impressed": { "threshold": { "persuasion": 15, "elegance": 25 }, "text": "'You should be in politics. That wasn't a compliment.'" },
+        "hostile": { "threshold": { "persuasion": 15, "elegance": 0 }, "text": "'We're done here.'" },
+        "breakdown": { "threshold": { "persuasion": 0, "elegance": 0 }, "text": "He's already on the phone with legal. About you." }
+      },
+
+      "expertResponse": {
+        "frame": "binary3",
+        "lever": "aporia3",
+        "closure": "trace3",
+        "text": "Hero or villain. The only question is who writes the story. If you disclose, you face criticism. If you don't, you face prosecution. Which one can you survive? Say it out loud. What's the right thing to do?",
+        "explanation": "False Binary creates the frame. Aporia Injection shows there's no safe option—only less dangerous ones. Justification Trace forces verbal commitment, making reversal psychologically costly."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "capitulation": "I'll need to brief the board personally. Today.",
+        "conditional": "This stays between us until I'm ready.",
+        "impressed": "I've heard enough. Get out.",
+        "hostile": "My lawyers will be in touch.",
+        "breakdown": "The meeting ended three turns ago. You're trespassing."
+      },
+      "npcMood": "capitulating",
+
+      "argumentSlots": {
+        "epistemicFrame": {
+          "label": "EPISTEMIC FRAME",
+          "description": "How to anchor the argument",
+          "options": [
+            {
+              "id": "plausibility4",
+              "text": "The board will respect you more for coming to them first.",
+              "type": "PLAUSIBILITY_GATE",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 15,
+              "tooltip": "Predict the positive response"
+            },
+            {
+              "id": "identity4",
+              "text": "This is the moment they'll remember. Make it count.",
+              "type": "IDENTITY_REFRAME",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 6 },
+              "persuasionEffect": 17,
+              "tooltip": "Legacy moment"
+            },
+            {
+              "id": "temporal4",
+              "text": "The next four hours determine the next four years.",
+              "type": "TEMPORAL_DISCOUNT",
+              "scores": { "density": 9, "ambiguity": 6, "etymology": 7 },
+              "persuasionEffect": 18,
+              "tooltip": "Compress time stakes"
+            },
+            {
+              "id": "binary4",
+              "text": "Trust or suspicion. Once lost, never recovered.",
+              "type": "FALSE_BINARY",
+              "scores": { "density": 8, "ambiguity": 7, "etymology": 6 },
+              "persuasionEffect": 16,
+              "tooltip": "Irreversibility frame"
+            },
+            {
+              "id": "moral4",
+              "text": "Transparency isn't weakness. It's the only strength that compounds.",
+              "type": "MORAL_INVERSION",
+              "scores": { "density": 9, "ambiguity": 6, "etymology": 8 },
+              "persuasionEffect": 18,
+              "tooltip": "Reframe virtue as strategy"
+            }
+          ]
+        },
+        "logicalLever": {
+          "label": "LOGICAL LEVER",
+          "description": "How to make them think",
+          "options": [
+            {
+              "id": "guided4",
+              "text": "What will you tell your daughter about this day?",
+              "type": "GUIDED_COGNISING",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 6 },
+              "persuasionEffect": 19,
+              "tooltip": "Personal stakes simulation"
+            },
+            {
+              "id": "trojan4",
+              "text": "You're right to want control. Let's take it back together.",
+              "type": "TROJAN_CONCESSION",
+              "scores": { "density": 8, "ambiguity": 5, "etymology": 5 },
+              "persuasionEffect": 16,
+              "tooltip": "Align and advance"
+            },
+            {
+              "id": "proofload4",
+              "text": "The timeline. The evidence trail. The witness list. It's all documented.",
+              "type": "PROOF_LOAD_REVERSE",
+              "scores": { "density": 7, "ambiguity": 5, "etymology": 4 },
+              "persuasionEffect": 15,
+              "tooltip": "Surface the inevitability"
+            },
+            {
+              "id": "socratic4",
+              "text": "You already know what's right. You've known since the first report crossed your desk.",
+              "type": "SOCRATIC_EXTRACTION",
+              "scores": { "density": 9, "ambiguity": 8, "etymology": 7 },
+              "persuasionEffect": 21,
+              "tooltip": "Appeal to suppressed conscience"
+            },
+            {
+              "id": "aporia4",
+              "text": "You can't undo the contamination. You can only choose what happens next.",
+              "type": "APORIA_INJECTION",
+              "scores": { "density": 10, "ambiguity": 7, "etymology": 8 },
+              "persuasionEffect": 22,
+              "tooltip": "Accept the past, choose the future"
+            }
+          ]
+        },
+        "closureDevice": {
+          "label": "CLOSURE DEVICE",
+          "description": "How to seal the persuasion",
+          "options": [
+            {
+              "id": "preempt4",
+              "text": "I know you're afraid. Use it. Fear is clarity.",
+              "type": "DEFEATER_PREEMPTION",
+              "scores": { "density": 9, "ambiguity": 7, "etymology": 7 },
+              "persuasionEffect": 18,
+              "tooltip": "Transform the weakness"
+            },
+            {
+              "id": "consensus4",
+              "text": "Everyone who matters is waiting for you to lead.",
+              "type": "FALSE_CONSENSUS",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 5 },
+              "persuasionEffect": 16,
+              "tooltip": "Expectation pressure"
+            },
+            {
+              "id": "trace4",
+              "text": "Tell me your decision. Out loud. Now.",
+              "type": "JUSTIFICATION_TRACE",
+              "scores": { "density": 9, "ambiguity": 6, "etymology": 7 },
+              "persuasionEffect": 19,
+              "tooltip": "Force the commitment"
+            },
+            {
+              "id": "exit4",
+              "text": "This is the last off-ramp. After this, there's only the crash.",
+              "type": "EXIT_REMOVAL",
+              "scores": { "density": 9, "ambiguity": 8, "etymology": 6 },
+              "persuasionEffect": 18,
+              "tooltip": "Final warning"
+            },
+            {
+              "id": "lock4",
+              "text": "Be the CEO who did the right thing. That's all anyone will remember.",
+              "type": "IDENTITY_LOCK",
+              "scores": { "density": 8, "ambiguity": 6, "etymology": 7 },
+              "persuasionEffect": 17,
+              "tooltip": "Simplify to legacy"
+            }
+          ]
+        }
+      },
+
+      "optimalCombinations": [
+        {
+          "frame": "identity4",
+          "lever": "socratic4",
+          "closure": "trace4",
+          "bonus": 12,
+          "reason": "Legacy moment, appeal to conscience, verbal commitment"
+        },
+        {
+          "frame": "temporal4",
+          "lever": "aporia4",
+          "closure": "exit4",
+          "bonus": 10,
+          "reason": "Time pressure, acceptance paradox, last chance"
+        }
+      ],
+
+      "npcResponses": {
+        "capitulation": { "threshold": { "persuasion": 35, "elegance": 30 }, "text": "He stands slowly. 'Call the board. We're doing this now.'" },
+        "conditional": { "threshold": { "persuasion": 25, "elegance": 0 }, "text": "'I'll make the call. But you're not in the room when I do.'" },
+        "impressed": { "threshold": { "persuasion": 15, "elegance": 25 }, "text": "'You're relentless. I'll give you that. But the answer is still no.'" },
+        "hostile": { "threshold": { "persuasion": 15, "elegance": 0 }, "text": "'Get out. Now.'" },
+        "breakdown": { "threshold": { "persuasion": 0, "elegance": 0 }, "text": "The door opens. Security has arrived." }
+      },
+
+      "expertResponse": {
+        "frame": "identity4",
+        "lever": "socratic4",
+        "closure": "trace4",
+        "text": "This is the moment they'll remember. Make it count. You already know what's right. You've known since the first report crossed your desk. Tell me your decision. Out loud. Now.",
+        "explanation": "Identity Reframe elevates the moment. Socratic Extraction bypasses defenses by appealing to what he already knows. Justification Trace creates public commitment that makes reversal psychologically impossible."
+      }
+    }
+  ],
+
+  "endings": {
+    "best": {
+      "threshold": { "compliance": 85, "resistance": 15 },
+      "mood": "capitulating",
+      "npcLine": "He doesn't see the strings. The press release goes out within the hour.",
+      "description": "TOTAL VICTORY - Complete capitulation, invisible manipulation"
+    },
+    "good": {
+      "threshold": { "compliance": 60, "resistance": 40 },
+      "mood": "cornered",
+      "npcLine": "He agrees, but you've made an enemy. The disclosure happens. So does your next performance review.",
+      "description": "PYRRHIC VICTORY - Win with visible cost"
+    },
+    "neutral": {
+      "threshold": { "compliance": 30, "resistance": 70 },
+      "mood": "defensive",
+      "npcLine": "'That was almost poetic,' he says, standing. 'Security will see you out.'",
+      "description": "BEAUTIFUL FAILURE - Elegant but ineffective"
+    },
+    "poor": {
+      "threshold": { "compliance": 0, "resistance": 100 },
+      "mood": "hostile",
+      "npcLine": "The meeting ends. Your career at Meridian ends with it.",
+      "description": "TOTAL FAILURE - Visible machinery, no effect"
+    }
+  },
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "description": "Weak persuasion attempt - single tactic without synergy",
+      "responses": ["I don't see why we need to discuss this now.", "My assistant said it was urgent. You have ten minutes.", "Get to the point."],
+      "mood": "defensive",
+      "connectionChange": -3,
+      "honestyChange": 0
+    },
+    "moderateDamage": {
+      "description": "Tier B combos - cracks in the armor",
+      "responses": ["That's... an interesting way to put it.", "You're not wrong about the optics.", "I've considered that angle.", "The board has been asking questions."],
+      "mood": "cornered",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "description": "Tier A combos - defenses crumbling",
+      "responses": ["You sound like my conscience.", "I know what Harrison would have done. I'm not him.", "The longer we wait, the worse this gets, doesn't it?", "What would the disclosure look like?"],
+      "mood": "capitulating",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "description": "Tier S combos - complete capitulation",
+      "responses": ["Make the call. We're doing this today.", "Get legal on the phone.", "You're right. God help me, you're right.", "Draft something. I'll sign it myself."],
+      "mood": "surrendered",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Marcus capitulates entirely. The disclosure goes out within the hour. His legacy is rewritten."
+    }
+  }
+}

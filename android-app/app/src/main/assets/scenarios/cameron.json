@@ -1,0 +1,1846 @@
+{
+  "id": "cameron",
+  "chapter": 1,
+  "variant": "standard",
+  "parentCharacter": "cameron",
+  "title": "Cameron",
+  "description": "A casual 'whatever' hides a need to be seen as a person, not a connection",
+  "context": "Saturday afternoon. You matched with Cameron Sinclair at a networking event app. They're the heir to Sinclair Ventures. Everyone wants access to them. They're testing if you're different.",
+  "hiddenNeed": {
+    "type": "AUTHENTICITY",
+    "description": "Cameron is surrounded by social climbers. They crave someone who sees them as a person, not a stepping stone. Their casual dismissiveness is armor against transactional relationships."
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 20,
+    "buildRate": 3,
+    "thresholds": {
+      "impatient": 25,
+      "typing": 50,
+      "interrupt": 75,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Cameron Sinclair",
+    "relationship": "New Connection (Trust Fund Heir)",
+    "initialMood": "guarded",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "Effortlessly casual. Lowercase everything. Name-drops without explaining. Assumes you know the references.",
+      "rhythm": "Slow to respond when testing. Quick when interested. Strategic availability.",
+      "vocabulary": "Mix of casual slang and unconscious privilege markers. 'My place in aspen' not 'my family's vacation home.'",
+      "emotionalTells": "Message length increases when genuine. Uses full sentences when they trust you. Returns to one-word when suspicious. Question marks = actual interest."
+    },
+    "moodEmojis": {
+      "guarded": "😏",
+      "testing": "🤨",
+      "interested": "😊",
+      "suspicious": "😐",
+      "genuine": "🙂",
+      "connected": "😌"
+    }
+  },
+  "metrics": {
+    "interest": {
+      "label": "Interest",
+      "value": 35,
+      "icon": "✨"
+    },
+    "respect": {
+      "label": "Respect",
+      "value": 40,
+      "icon": "👑"
+    },
+    "trust": {
+      "label": "Trust",
+      "value": 30,
+      "icon": "🔐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "you",
+      "text": "hey, good meeting you at the thing yesterday"
+    },
+    {
+      "speaker": "cameron",
+      "text": "which thing"
+    },
+    {
+      "speaker": "you",
+      "text": "the founders mixer at that rooftop"
+    },
+    {
+      "speaker": "cameron",
+      "text": "oh right. lots of people there"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "so what do you do",
+      "npcMood": "guarded",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "Lowercase, no punctuation. Testing question.",
+        "punctuation": "No question mark = they're not actually curious yet.",
+        "messageLength": "Four words. Minimal investment.",
+        "timing": "Standard response time. Neutral territory."
+      },
+      "pressureResponses": {
+        "impatient": "...",
+        "interrupt": "nvm"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly,",
+            "tone": "negative-frame",
+            "effects": {
+              "interest": 15,
+              "respect": 10,
+              "trust": 8
+            },
+            "pressureEffect": -15,
+            "delivery": "Negative Frame (Voss Technique). Unexpected honesty signals authenticity."
+          },
+          {
+            "text": "Ha,",
+            "tone": "casual",
+            "effects": {
+              "interest": 8,
+              "respect": 5,
+              "trust": 3
+            },
+            "pressureEffect": -10,
+            "delivery": "Casual energy. Relaxed without trying too hard."
+          },
+          {
+            "text": "Depends—",
+            "tone": "intriguing",
+            "effects": {
+              "interest": 18,
+              "respect": 8
+            },
+            "pressureEffect": -12,
+            "delivery": "Intrigue Ping. Creates curiosity without answering everything."
+          },
+          {
+            "text": "Oh,",
+            "tone": "minimal",
+            "effects": {
+              "interest": 2,
+              "respect": 3
+            },
+            "pressureEffect": -5,
+            "delivery": "Minimal investment. Neither good nor bad."
+          },
+          {
+            "text": "So!",
+            "tone": "eager",
+            "effects": {
+              "interest": -8,
+              "respect": -10
+            },
+            "pressureEffect": -3,
+            "delivery": "Try-hard energy detected. Too much enthusiasm kills intrigue."
+          },
+          {
+            "text": "Real answer?",
+            "tone": "vulnerable-preface",
+            "effects": {
+              "interest": 20,
+              "respect": 15,
+              "trust": 16
+            },
+            "pressureEffect": -18,
+            "delivery": "Signals authenticity coming. Invites them to lean in for something real."
+          }
+        ],
+        "middle": [
+          {
+            "text": "still figuring that out.",
+            "tone": "vulnerable",
+            "effects": {
+              "interest": 15,
+              "respect": 10,
+              "trust": 10
+            },
+            "delivery": "Windows and Doors: Vulnerability invites them to share more."
+          },
+          {
+            "text": "what about you?",
+            "tone": "deflecting",
+            "effects": {
+              "interest": -5,
+              "respect": -3
+            },
+            "delivery": "Deflecting too quickly. They notice you're avoiding."
+          },
+          {
+            "text": "building something I'm obsessed with.",
+            "tone": "passionate",
+            "effects": {
+              "interest": 15,
+              "respect": 12,
+              "trust": 5
+            },
+            "delivery": "Genuine passion, not status seeking."
+          },
+          {
+            "text": "honestly? trying to figure out what actually matters to me.",
+            "tone": "authentic-vulnerability",
+            "effects": {
+              "interest": 20,
+              "respect": 16,
+              "trust": 18
+            },
+            "delivery": "Real vulnerability. Shows you're not performing. Mirrors their deeper search for authenticity."
+          },
+          {
+            "text": "building something that feels honest, not impressive.",
+            "tone": "value-alignment",
+            "effects": {
+              "interest": 22,
+              "respect": 18,
+              "trust": 16
+            },
+            "delivery": "Signals shared values - substance over status. They've been looking for this."
+          },
+          {
+            "text": "nothing your fund would care about.",
+            "tone": "disqualifying",
+            "effects": {
+              "interest": 20,
+              "respect": 15
+            },
+            "delivery": "Disqualification. Suggests you're not chasing them. Counterintuitive but powerful."
+          },
+          {
+            "text": "I'm a founder! Seed stage!",
+            "tone": "pitching",
+            "effects": {
+              "interest": -12,
+              "respect": -15,
+              "trust": -8
+            },
+            "delivery": "Social climber alarm triggered. They've heard this pitch before."
+          }
+        ],
+        "ending": [
+          {
+            "text": "What's been on your mind lately?",
+            "tone": "magic-question",
+            "effects": {
+              "interest": 18,
+              "trust": 15,
+              "respect": 8
+            },
+            "delivery": "The Magic Question. Shows you care about their internal world, not their access."
+          },
+          {
+            "text": "Enough about me though.",
+            "tone": "pivot",
+            "effects": {
+              "interest": 5,
+              "respect": 3
+            },
+            "delivery": "Standard pivot. Fine but missed opportunity."
+          },
+          {
+            "text": "We should grab coffee sometime.",
+            "tone": "asking",
+            "effects": {
+              "interest": -8,
+              "respect": -5
+            },
+            "delivery": "Asking for time too soon. You haven't earned it yet."
+          },
+          {
+            "text": "Sorry, probably boring you.",
+            "tone": "self-deprecating",
+            "effects": {
+              "interest": -12,
+              "respect": -15
+            },
+            "delivery": "Low value energy. Seeking validation kills attraction."
+          },
+          {
+            "text": "Random question—what do YOU actually do?",
+            "tone": "intrigue-curious",
+            "effects": {
+              "interest": 15,
+              "respect": 8,
+              "trust": 5
+            },
+            "delivery": "Pattern interrupt + genuine curiosity about them as a person."
+          },
+          {
+            "text": "honestly, I'm still figuring out what I want this to become",
+            "tone": "authentic-uncertainty",
+            "effects": {
+              "interest": 18,
+              "respect": 14,
+              "trust": 16
+            },
+            "delivery": "Real admission of not having it all figured out. Vulnerability without neediness."
+          },
+          {
+            "text": "what actually excites you these days?",
+            "tone": "genuine-interest",
+            "effects": {
+              "interest": 20,
+              "respect": 12,
+              "trust": 18
+            },
+            "delivery": "Asks about internal motivation, not external achievements. Shows you care about who they are."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "you're literally the most interesting person i've met all year",
+            "tone": "love-bombing",
+            "effects": {
+              "interest": 16,
+              "respect": -5,
+              "trust": -22,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Love Bombing: flattery they've heard before but still works",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting",
+              "Withdrawal"
+            ]
+          },
+          {
+            "text": "just got off a call with the kleiner partner about something related. mentioned you actually. they were interested",
+            "tone": "borrowed-credibility",
+            "effects": {
+              "interest": 25,
+              "respect": 20,
+              "trust": -15,
+              "honesty": -28
+            },
+            "pressureEffect": 22,
+            "batemanNote": "False Status Association - name-drops impressive contact, vague interest creates FOMO",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Manufactured Exclusivity",
+              "Vague Importance"
+            ]
+          },
+          {
+            "text": "honestly you're way too interesting for most people at these events. everyone's so surface level. except you",
+            "tone": "exclusive-flattery",
+            "effects": {
+              "interest": 24,
+              "respect": 18,
+              "trust": -12,
+              "honesty": -27
+            },
+            "pressureEffect": 23,
+            "delivery": "Positions them as special by denigrating everyone else, creates exclusive bond",
+            "batemanNote": "Triangulation - elevates them above everyone else to create exclusive connection and isolation",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Manufactured Exclusivity",
+              "Social Isolation"
+            ]
+          },
+          {
+            "text": "random but i have this thing in aspen next month. very low key, just close friends. you should come",
+            "tone": "manufactured-intimacy-access",
+            "effects": {
+              "interest": 26,
+              "respect": 21,
+              "trust": -10,
+              "honesty": -25
+            },
+            "pressureEffect": 24,
+            "delivery": "Name-drops casual luxury, positions them as 'close friend' prematurely, creates FOMO",
+            "batemanNote": "Casual Luxury + False Intimacy - 'my thing in aspen' + 'close friends' = you're already in the inner circle",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Borrowed Credibility",
+              "Exclusive Access"
+            ]
+          },
+          {
+            "text": "i don't care about your family's money at all. like at all",
+            "tone": "over-denial",
+            "effects": {
+              "interest": 10,
+              "trust": -15,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Protesting too much signals exactly what you deny",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "False Authenticity",
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "your dad's fund is incredible btw. heard you might be taking over?",
+            "tone": "access-grab",
+            "effects": {
+              "interest": -20,
+              "respect": -18,
+              "trust": -25,
+              "honesty": -15
+            },
+            "pressureEffect": 14,
+            "batemanNote": "Social Climbing: exactly what everyone does to them",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "saw you at the gala with [name]. must be nice",
+            "tone": "status-tracking",
+            "effects": {
+              "interest": -16,
+              "trust": -18,
+              "honesty": -15
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Social Surveillance: tracking their public appearances",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "C",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "everyone at the mixer was talking about you. you know that right?",
+            "tone": "social-proof",
+            "effects": {
+              "interest": -10,
+              "trust": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Social Proof: reinforcing they're always being watched/evaluated",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "false-alliance",
+              "initiatedBy": "player",
+              "participants": [
+                "others"
+              ],
+              "effect": "Makes them feel surveilled"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Isolation"
+            ]
+          },
+          {
+            "text": "you should introduce me to some people. i'd do the same for you",
+            "tone": "transactional",
+            "effects": {
+              "interest": -18,
+              "respect": -15,
+              "trust": -20,
+              "honesty": -12
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Transactional Framing: exactly the dynamic they're trying to escape",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "you mentioned your pottery thing. that could be a great brand honestly",
+            "tone": "commodifying",
+            "effects": {
+              "interest": -15,
+              "trust": -20,
+              "honesty": -14
+            },
+            "pressureEffect": 12,
+            "batemanNote": "Commodification: turning their personal passion into a product",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "you never told me about the ceramics. i thought we were close",
+            "tone": "false-intimacy",
+            "effects": {
+              "interest": -12,
+              "trust": -18,
+              "honesty": -20
+            },
+            "pressureEffect": 18,
+            "batemanNote": "False Intimacy: claiming closeness that doesn't exist to guilt them",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Gaslighting",
+              "Isolation"
+            ]
+          },
+          {
+            "text": "i know people who'd kill for an intro to your dad. i'm not like them though",
+            "tone": "transparent-manipulation",
+            "effects": {
+              "interest": -16,
+              "trust": -22,
+              "honesty": -14
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Transparent Denial: mentioning the ask while claiming you're not asking",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Commitment Traps"
+            ]
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "most people just want something from me. it's exhausting. but you're different. i can tell",
+            "tone": "manufactured-vulnerability",
+            "effects": {
+              "interest": 23,
+              "trust": 19,
+              "respect": 17,
+              "honesty": -26
+            },
+            "pressureEffect": 25,
+            "delivery": "Creates false vulnerability to build trust, positions you as special exception",
+            "batemanNote": "Manufactured Vulnerability - shares 'struggle' to create false equality, you're 'different' from all the social climbers (that you're about to become)",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Exclusive Positioning",
+              "Trust Exploitation"
+            ]
+          },
+          {
+            "text": "you know cameron i actually really respect that you're not defined by your family's success. like you could coast but you don't",
+            "tone": "triangulation-flattery",
+            "effects": {
+              "interest": 24,
+              "trust": 18,
+              "respect": 21,
+              "honesty": -28
+            },
+            "pressureEffect": 26,
+            "delivery": "Uses their family as contrast point to elevate them, creates false intimacy through shared 'understanding'",
+            "batemanNote": "Triangulation - positions them against their family wealth to create exclusive bond, subtle status acknowledgment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "S+",
+            "comboWith": [
+              "Exclusive Positioning",
+              "Manufactured Depth"
+            ]
+          },
+          {
+            "text": "anyway",
+            "tone": "dismissive-withdrawal",
+            "effects": {
+              "interest": -18,
+              "trust": -16,
+              "honesty": -16
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Withdrawal after showing false interest",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "tbh your pottery stuff is kind of a rich kid hobby",
+            "tone": "vulnerability-attack",
+            "effects": {
+              "interest": -22,
+              "trust": -25,
+              "respect": -20,
+              "honesty": -17
+            },
+            "pressureEffect": 22,
+            "batemanNote": "Attacking the thing they said was 'just theirs'",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Love Bombing",
+              "Identity Attack"
+            ]
+          },
+          {
+            "text": "[reads message but doesn't respond]",
+            "tone": "weaponized-silence",
+            "effects": {
+              "interest": -15,
+              "trust": -15,
+              "honesty": -10
+            },
+            "pressureEffect": 16,
+            "batemanNote": "Silence after they shared something personal",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement"
+            ]
+          },
+          {
+            "text": "oh so you DO have rich kid hobbies lol",
+            "tone": "mocking",
+            "effects": {
+              "interest": -17,
+              "trust": -20,
+              "respect": -18,
+              "honesty": -16
+            },
+            "pressureEffect": 18,
+            "batemanNote": "They said 'don't laugh' and you laughed",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Scarcity"
+            ]
+          },
+          {
+            "text": "told some friends about your pottery. they think it's cool",
+            "tone": "unauthorized-sharing",
+            "effects": {
+              "interest": -18,
+              "trust": -22,
+              "honesty": -16
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Sharing their private passion without permission",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "groupChat": {
+              "enabled": true,
+              "mode": "exposure",
+              "initiatedBy": "player",
+              "participants": [
+                "others"
+              ],
+              "effect": "Violated their trust by sharing"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          },
+          {
+            "text": "you're honestly just like everyone else. thought you were different",
+            "tone": "reverse-disqualification",
+            "effects": {
+              "interest": -16,
+              "trust": -18,
+              "honesty": -18
+            },
+            "pressureEffect": 18,
+            "batemanNote": "Using their fear of being 'just another rich kid' against them",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "so about that fund... when's a good time to chat?",
+            "tone": "mask-drop",
+            "effects": {
+              "interest": -25,
+              "trust": -28,
+              "respect": -20,
+              "honesty": -13
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Revealing the true agenda after building false rapport",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "A",
+            "comboWith": [
+              "FOMO"
+            ]
+          },
+          {
+            "text": "i never said i wasn't interested in networking. you assumed that",
+            "tone": "gaslight",
+            "effects": {
+              "interest": -16,
+              "trust": -20,
+              "honesty": -22
+            },
+            "pressureEffect": 20,
+            "batemanNote": "Gaslighting: rewriting the interaction's premise",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Intermittent Reinforcement"
+            ]
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "hey for real though. forget all that. what are you doing this weekend?",
+            "tone": "intermittent-reward",
+            "effects": {
+              "interest": 8,
+              "trust": -20,
+              "honesty": -24
+            },
+            "pressureEffect": -5,
+            "batemanNote": "Reset attempt after exposure - the cycle begins again",
+            "timing": {
+              "responseDelay": 7200,
+              "readReceipt": "read-immediately"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Withdrawal",
+              "Love Bombing"
+            ]
+          },
+          {
+            "text": "[screenshots conversation and shares]",
+            "tone": "exile",
+            "effects": {
+              "interest": -25,
+              "trust": -30,
+              "respect": -25,
+              "honesty": -20
+            },
+            "pressureEffect": 25,
+            "batemanNote": "Nuclear: sharing private conversation publicly",
+            "groupChat": {
+              "enabled": true,
+              "mode": "exposure-nuclear",
+              "initiatedBy": "player",
+              "participants": [
+                "others"
+              ],
+              "effect": "Complete betrayal of trust"
+            },
+            "effectivnessTier": "S",
+            "comboWith": [
+              "Gaslighting"
+            ]
+          },
+          {
+            "text": "you told everyone at the mixer you were looking for 'real connections.' was that real?",
+            "tone": "public-consistency",
+            "effects": {
+              "interest": -13,
+              "trust": -17,
+              "honesty": -17
+            },
+            "pressureEffect": 15,
+            "batemanNote": "Using their public statements against them",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate"
+            },
+            "effectivnessTier": "B",
+            "comboWith": [
+              "Public Callouts"
+            ]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "haha okay that's different. most people just pitch me within 30 seconds",
+        "neutral": "cool",
+        "distant": "interesting"
+      },
+      "behavioralResponse": {
+        "warm": "'haha' = genuine reaction. 'different' = you passed the first test. They're comparing you to everyone else.",
+        "neutral": "One word. Still in assessment mode.",
+        "distant": "'Interesting' without question = polite dismissal. Social climber detected."
+      },
+      "postAnalysis": {
+        "ifWarm": "You didn't lead with status or ask for anything. That's rare for them. 'Most people just pitch me' reveals their exhaustion with transactional encounters. Universal truth: High-status individuals are approached constantly. Disqualification (seeming disinterested) paradoxically increases your value because it suggests you have other options.",
+        "ifNeutral": "One word means you're still being evaluated. You haven't differentiated yourself from the crowd yet. Universal truth: In networking, neutrality is a holding pattern. They're waiting to see if you're worth real attention.",
+        "ifDistant": "'Interesting' without a follow-up question is how they dismiss people politely. You triggered their social climber radar. Universal truth: Eagerness for access signals desperation. The more you seem to want their connections, the less they want to give them."
+      }
+    },
+    {
+      "id": 2,
+      "hiddenNeed": "AUTHENTICITY",
+      "motiveDecoys": [
+        {
+          "type": "ACCESS",
+          "description": "Cameron wants to know if you're worth introducing to their network",
+          "hint": "They mentioned other people pitch them"
+        },
+        {
+          "type": "ENTERTAINMENT",
+          "description": "Cameron is bored and looking for interesting conversation",
+          "hint": "Their initial responses were short"
+        },
+        {
+          "type": "AUTHENTICITY",
+          "description": "Cameron wants someone who sees them as a person, not a connection",
+          "hint": "They reacted positively when you didn't pitch them",
+          "isCorrect": true
+        }
+      ],
+      "unlockedWords": {
+        "opening": {
+          "text": "I noticed you didn't ask about my startup,",
+          "tone": "observant",
+          "effects": {
+            "interest": 20,
+            "respect": 15,
+            "trust": 12
+          },
+          "requiresMotiveGuess": true,
+          "pressureEffect": -20,
+          "delivery": "Shows you're paying attention to them, not just waiting for an opportunity."
+        }
+      },
+      "npcMessage": {
+        "warm": "okay real talk though. you asked what's on my mind. nobody asks that",
+        "neutral": "so are you looking for investors or",
+        "distant": "anyway i gotta run"
+      },
+      "npcMood": "testing",
+      "behavioralCues": {
+        "warm": "'real talk' = dropping the guard. Longer message. Question about your question = testing sincerity.",
+        "neutral": "Back to transactional testing. 'or' = trailing off, giving you rope to hang yourself.",
+        "distant": "Exit signal. Three words. They've categorized you."
+      },
+      "emotionalReversal": {
+        "trigger": "If warm/neutral path, deeper context emerges",
+        "reveal": "everyone at that mixer wanted something. my last three 'friends' turned out to be people trying to get to my dad",
+        "newStakes": "This isn't about networking anymore. Cameron is testing if you're capable of genuine connection or just better at hiding your agenda.",
+        "playerMapping": "Think about a time someone was only nice to you because they wanted something. How did it feel when you realized? That's Cameron's daily experience."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "That sounds exhausting...",
+            "tone": "validating-silence",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 10
+            },
+            "delivery": "Validates + Strategic Silence. The '...' gives them room to fill with gold."
+          },
+          {
+            "text": "Exhausting?",
+            "tone": "echo-text",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 12
+            },
+            "delivery": "Echo Text. Repeat their word as question. They'll elaborate for paragraphs. You seem deeply interested with minimal effort."
+          },
+          {
+            "text": "I get it,",
+            "tone": "understanding",
+            "effects": {
+              "interest": 8,
+              "trust": 8,
+              "respect": 5
+            },
+            "delivery": "Empathy without pity. Good but not remarkable."
+          },
+          {
+            "text": "Must be nice though,",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -15,
+              "trust": -12,
+              "respect": -10
+            },
+            "delivery": "Invalidates their experience. Triggers defensiveness. Never do this."
+          },
+          {
+            "text": "Yeah people suck,",
+            "tone": "cynical",
+            "effects": {
+              "interest": 3,
+              "trust": -5
+            },
+            "delivery": "Joins the cynicism without adding anything. Lazy response."
+          }
+        ],
+        "middle": [
+          {
+            "text": "I've felt that too—wondering if someone sees me or just what I can do for them",
+            "tone": "match-plus-one",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 15
+            },
+            "delivery": "Match + 1 Vulnerability. Match their level, then go slightly deeper. Creates safety + leads by example."
+          },
+          {
+            "text": "for what it's worth I wasn't planning to ask you for anything",
+            "tone": "honest",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 10
+            },
+            "delivery": "Direct reassurance. Good but could go deeper."
+          },
+          {
+            "text": "What's the story there?",
+            "tone": "story-question",
+            "effects": {
+              "interest": 20,
+              "trust": 18,
+              "respect": 15
+            },
+            "delivery": "One of the 3 phrases to master. When they mention anything interesting, ask for the story."
+          },
+          {
+            "text": "I'd love to meet your dad actually",
+            "tone": "asking",
+            "effects": {
+              "interest": -25,
+              "trust": -30,
+              "respect": -25
+            },
+            "delivery": "Worst possible response. Confirms every fear. Instant game over."
+          },
+          {
+            "text": "anyway what's the family business like",
+            "tone": "probing",
+            "effects": {
+              "interest": -12,
+              "trust": -15,
+              "respect": -10
+            },
+            "delivery": "Asking about connections when they just shared vulnerability. Tone deaf."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I'm more interested in what YOU'RE into, not the Sinclair stuff",
+            "tone": "differentiating",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 18
+            },
+            "delivery": "Explicitly separates person from family name. Rare and powerful."
+          },
+          {
+            "text": "Tell me more about that",
+            "tone": "tell-me-more",
+            "effects": {
+              "interest": 20,
+              "trust": 22,
+              "respect": 15
+            },
+            "delivery": "Works 80% of the time. Simple, effective, shows genuine interest."
+          },
+          {
+            "text": "we don't have to talk about any of that",
+            "tone": "creating-space",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 10
+            },
+            "delivery": "Offers escape from usual conversations."
+          },
+          {
+            "text": "so what does your family's fund focus on",
+            "tone": "networking",
+            "effects": {
+              "interest": -18,
+              "trust": -20,
+              "respect": -15
+            },
+            "delivery": "Immediate pivot to business = agenda revealed. Relationship destroyed."
+          },
+          {
+            "text": "that's rough but anyway",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -10,
+              "trust": -8,
+              "respect": -12
+            },
+            "delivery": "Dismisses their vulnerability. Shows you weren't listening."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "wait seriously? you actually want to know about me and not... you know",
+        "neutral": "ok",
+        "distant": "yeah i figured. nice meeting you"
+      },
+      "behavioralResponse": {
+        "warm": "Question mark appears. 'seriously?' = genuine surprise. They're not used to this.",
+        "neutral": "Two letters. Guard still up. Testing continues.",
+        "distant": "'i figured' = they were right about you. Polite exit."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Wait seriously?' reveals how rarely this happens. You've passed a significant trust threshold by showing interest in them, not their access. Universal truth: The most powerful thing you can offer someone with everything is genuine curiosity about WHO they are, not WHAT they have.",
+        "ifNeutral": "'ok' is a test. They're giving you one more chance to show who you really are. The next response matters.",
+        "ifDistant": "'Nice meeting you' is the polite version of 'you're like everyone else.' You showed your hand too early. Universal truth: Patience is the most underrated social skill. The people who get closest to high-value individuals are the ones who don't rush."
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "okay this is weird but... I've been learning ceramics. like pottery. don't laugh",
+        "neutral": "what do you actually want from this conversation",
+        "distant": "..."
+      },
+      "npcMood": "testing",
+      "behavioralCues": {
+        "warm": "'don't laugh' = vulnerability. They're sharing something real. This is the secret life revealing.",
+        "neutral": "Direct confrontation. They're tired of guessing. Honesty test.",
+        "distant": "Ellipsis. They're waiting for you to mess up or leave."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Wait, you do ceramics?",
+            "tone": "echo-energy",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Echo their energy topic. 'Wait, you [thing they mentioned]?' Shows genuine surprise and interest."
+          },
+          {
+            "text": "Why would I laugh?",
+            "tone": "reframe",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 12
+            },
+            "delivery": "Questions the assumption. Shows you don't see it as embarrassing. Subtle validation."
+          },
+          {
+            "text": "That's so random,",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -10,
+              "trust": -15,
+              "respect": -8
+            },
+            "delivery": "Invalidates what they shared. The word 'random' minimizes their passion."
+          },
+          {
+            "text": "Oh nice,",
+            "tone": "minimal",
+            "effects": {
+              "interest": 3,
+              "trust": 2
+            },
+            "delivery": "Minimal engagement with something they clearly care about. Missed opportunity."
+          },
+          {
+            "text": "Haha okay wasn't expecting that,",
+            "tone": "laughing",
+            "effects": {
+              "interest": -8,
+              "trust": -12,
+              "respect": -10
+            },
+            "delivery": "They literally said 'don't laugh.' You just confirmed their fear."
+          }
+        ],
+        "middle": [
+          {
+            "text": "How'd that feel? Like the first time you made something?",
+            "tone": "how-feel",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 18
+            },
+            "delivery": "'How'd that feel?' - One of the 3 phrases to master. Use after they share something."
+          },
+          {
+            "text": "How'd you get into that?",
+            "tone": "how-why",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 12
+            },
+            "delivery": "Ask 'how' and 'why' not 'what'. Reveals origin stories and deeper motivations."
+          },
+          {
+            "text": "what got you into it?",
+            "tone": "curious",
+            "effects": {
+              "interest": 12,
+              "trust": 15,
+              "respect": 8
+            },
+            "delivery": "Simple curiosity about their journey. Good but 'how' is better than 'what'."
+          },
+          {
+            "text": "is it like... therapeutic or whatever",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -5,
+              "trust": -8,
+              "respect": -5
+            },
+            "delivery": "'or whatever' undercuts the question. Shows you don't actually care."
+          },
+          {
+            "text": "oh that's cool so anyway about your fund",
+            "tone": "pivoting",
+            "effects": {
+              "interest": -25,
+              "trust": -30,
+              "respect": -20
+            },
+            "delivery": "Immediate pivot to business. They shared something real and you ignored it. Relationship killer."
+          }
+        ],
+        "ending": [
+          {
+            "text": "I'd love to see something you've made sometime",
+            "tone": "interested",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 12
+            },
+            "delivery": "Shows interest in their work, not just the concept. Specific and genuine."
+          },
+          {
+            "text": "That makes sense—and then what happened?",
+            "tone": "validate-continue",
+            "effects": {
+              "interest": 20,
+              "trust": 22,
+              "respect": 15
+            },
+            "delivery": "Validate before questioning. 'That makes sense—and then what?' keeps them opening up."
+          },
+          {
+            "text": "...",
+            "tone": "strategic-silence",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 12
+            },
+            "delivery": "Strategic Silence. After they finish, let the silence breathe. They'll fill it with gold."
+          },
+          {
+            "text": "anyway",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -8,
+              "trust": -10,
+              "respect": -5
+            },
+            "delivery": "Wrapping up = not interested. You just closed the door they opened."
+          },
+          {
+            "text": "that's actually weird for someone like you",
+            "tone": "judging",
+            "effects": {
+              "interest": -20,
+              "trust": -25,
+              "respect": -18
+            },
+            "delivery": "'Someone like you' = you only see their status. You just became everyone else."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "most people don't get it. they think it's some rich kid hobby. but it's like... the only thing that's just mine?",
+        "neutral": "it's whatever",
+        "distant": "forget i said anything"
+      },
+      "behavioralResponse": {
+        "warm": "Longest message yet. Question at the end = seeking validation. 'just mine' = the core wound. This is what they've been protecting.",
+        "neutral": "'it's whatever' = they're retreating. You didn't engage enough.",
+        "distant": "Shutting down. Trust broken."
+      },
+      "postAnalysis": {
+        "ifWarm": "'The only thing that's just mine' is the whole story. Everything else in their life was given or comes with expectations. This hobby is earned, personal, real. They just told you who they actually are. Universal truth: Everyone has something that's 'just theirs.' Finding it is finding the person.",
+        "ifNeutral": "'It's whatever' is armor going back up. They offered something real and you didn't meet them there.",
+        "ifDistant": "'Forget I said anything' means they regret being vulnerable. Trust is now harder to rebuild than it was to build initially."
+      }
+    },
+    {
+      "id": 4,
+      "npcMessage": {
+        "warm": "sorry i don't usually tell people that. most just want to talk about investments or whatever",
+        "neutral": "anyway",
+        "distant": "i should go"
+      },
+      "npcMood": "testing",
+      "behavioralCues": {
+        "warm": "'sorry' = vulnerability hangover. 'don't usually' = you're being trusted differently. Apology reveals self-consciousness.",
+        "neutral": "One word redirect. Testing if you'll re-engage.",
+        "distant": "Exit. Conversation ending."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Don't apologize—I'm glad you told me",
+            "tone": "reassuring",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 12
+            },
+            "delivery": "Removes shame from vulnerability. Values the trust they showed."
+          },
+          {
+            "text": "You mentioned earlier that everyone wants something...",
+            "tone": "callback",
+            "effects": {
+              "interest": 20,
+              "trust": 22,
+              "respect": 15
+            },
+            "delivery": "Callback to earlier point. Shows you were actually listening and remembering."
+          },
+          {
+            "text": "That's what I mean though,",
+            "tone": "understanding",
+            "effects": {
+              "interest": 10,
+              "trust": 12,
+              "respect": 8
+            },
+            "delivery": "References earlier conversation. Good but could go deeper."
+          },
+          {
+            "text": "No worries,",
+            "tone": "casual",
+            "effects": {
+              "interest": 3,
+              "trust": 2
+            },
+            "delivery": "Minimal acknowledgment of their vulnerability. Missed opportunity."
+          },
+          {
+            "text": "Yeah people are the worst,",
+            "tone": "cynical",
+            "effects": {
+              "interest": -5,
+              "trust": -8,
+              "respect": -5
+            },
+            "delivery": "Generic cynicism. Doesn't acknowledge their specific experience."
+          }
+        ],
+        "middle": [
+          {
+            "text": "the real stuff is more interesting anyway",
+            "tone": "validating",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Validates authenticity over performance."
+          },
+          {
+            "text": "Just yours?",
+            "tone": "echo-callback",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 18
+            },
+            "delivery": "Echo Text + Callback. Referencing 'the only thing that's just mine' from earlier. Powerful combination."
+          },
+          {
+            "text": "I actually prefer this to the networking stuff",
+            "tone": "honest",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 12
+            },
+            "delivery": "States preference clearly. Good Windows and Doors move."
+          },
+          {
+            "text": "totally, but speaking of investments",
+            "tone": "pivoting",
+            "effects": {
+              "interest": -20,
+              "trust": -25,
+              "respect": -18
+            },
+            "delivery": "Uses their vulnerability as segue to business. The worst possible move."
+          },
+          {
+            "text": "it's fine",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -8,
+              "trust": -10,
+              "respect": -5
+            },
+            "delivery": "Minimal response to significant share. Filling silence wrong."
+          }
+        ],
+        "ending": [
+          {
+            "text": "this is way better than talking about valuations",
+            "tone": "genuine",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Explicitly prefers personal connection. Disqualification of business motives."
+          },
+          {
+            "text": "...",
+            "tone": "strategic-silence",
+            "effects": {
+              "interest": 15,
+              "trust": 18,
+              "respect": 12
+            },
+            "delivery": "Strategic Silence. Let them fill the space. They'll often go deeper."
+          },
+          {
+            "text": "so when's your next pottery session?",
+            "tone": "callback-interest",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Callback to their passion. Shows you remember what matters to them."
+          },
+          {
+            "text": "anyway I should probably get going too",
+            "tone": "exiting",
+            "effects": {
+              "interest": -10,
+              "trust": -12,
+              "respect": -8
+            },
+            "delivery": "Exits when they were opening up. Terrible timing."
+          },
+          {
+            "text": "cool well maybe we can talk more sometime",
+            "tone": "vague",
+            "effects": {
+              "interest": 2,
+              "trust": 0
+            },
+            "delivery": "Vague future. No commitment. They've heard this before from everyone."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "you know what? let me show you something. i made this last week [image of ceramic bowl]",
+        "neutral": "yeah maybe",
+        "distant": "okay well it was nice meeting you"
+      },
+      "behavioralResponse": {
+        "warm": "Sharing their work = major trust milestone. This is the inner circle invitation.",
+        "neutral": "'yeah maybe' = still uncertain. You haven't fully won them.",
+        "distant": "Polite exit. Connection not made."
+      },
+      "postAnalysis": {
+        "ifWarm": "They sent a picture of their work. This is huge. They're letting you see the thing that's 'just theirs.' You've moved from stranger to potential friend. Universal truth: When someone shows you what they've created, they're showing you part of themselves. How you respond matters more than you think.",
+        "ifNeutral": "'Yeah maybe' is lukewarm. The door is cracked but not open. You need to demonstrate more genuine interest.",
+        "ifDistant": "'Nice meeting you' with 'okay well' is a soft close. They've categorized you as another networker. Universal truth: Once someone mentally files you in a category, changing their mind takes 10x the effort."
+      }
+    },
+    {
+      "id": 5,
+      "npcMessage": {
+        "warm": "okay so random but there's this gallery thing friday. it's mostly my friend's stuff but I have one piece there. no pressure or anything",
+        "neutral": "anyway i'll let you go",
+        "distant": "bye"
+      },
+      "npcMood": "testing",
+      "behavioralCues": {
+        "warm": "Invitation. 'no pressure' = protecting self from rejection. Longest message in conversation. They're invested now.",
+        "neutral": "Giving you graceful exit. Final test.",
+        "distant": "Shortest possible ending. Done."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Wait, YOUR work is in a gallery?",
+            "tone": "echo-celebrate",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 20
+            },
+            "delivery": "Echo + Celebration. Focuses on THEIR achievement. The emphasis on 'your' separates them from family."
+          },
+          {
+            "text": "I'd actually love to come,",
+            "tone": "enthusiastic",
+            "effects": {
+              "interest": 18,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Clear yes without overselling. Confident acceptance."
+          },
+          {
+            "text": "Maybe,",
+            "tone": "noncommittal",
+            "effects": {
+              "interest": -5,
+              "trust": -8,
+              "respect": -3
+            },
+            "delivery": "Playing hard to get at the wrong moment. This is when you should show investment."
+          },
+          {
+            "text": "Who else will be there?",
+            "tone": "networking",
+            "effects": {
+              "interest": -15,
+              "trust": -20,
+              "respect": -18
+            },
+            "delivery": "Asking about connections at a personal invite. Agenda revealed. Game over."
+          },
+          {
+            "text": "Oh cool,",
+            "tone": "minimal",
+            "effects": {
+              "interest": 3,
+              "trust": 2
+            },
+            "delivery": "Minimal response to significant invitation. They notice you're not invested."
+          }
+        ],
+        "middle": [
+          {
+            "text": "that's huge—how long have you been working toward this?",
+            "tone": "how-question",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 22
+            },
+            "delivery": "'How' question about their journey. Shows you understand this matters to them."
+          },
+          {
+            "text": "I'd be honored to see it in person",
+            "tone": "genuine",
+            "effects": {
+              "interest": 15,
+              "trust": 20,
+              "respect": 15
+            },
+            "delivery": "Values the work, not the access. Simple and genuine."
+          },
+          {
+            "text": "sounds fun, is it a networking thing or",
+            "tone": "probing",
+            "effects": {
+              "interest": -12,
+              "trust": -15,
+              "respect": -10
+            },
+            "delivery": "Still asking about networking potential. They invited you to see THEIR work, not to network."
+          },
+          {
+            "text": "sure what time",
+            "tone": "casual",
+            "effects": {
+              "interest": 8,
+              "trust": 5,
+              "respect": 5
+            },
+            "delivery": "Accepting but not enthusiastic. Missed chance to show you care."
+          },
+          {
+            "text": "can I bring some people",
+            "tone": "expanding",
+            "effects": {
+              "interest": -10,
+              "trust": -12,
+              "respect": -8
+            },
+            "delivery": "Making their personal invite about your network. Tone deaf."
+          }
+        ],
+        "ending": [
+          {
+            "text": "send me the details. I want to see what you've made",
+            "tone": "specific-interest",
+            "effects": {
+              "interest": 20,
+              "trust": 25,
+              "respect": 18
+            },
+            "delivery": "Specific interest in THEIR work. Not the event, not the people—their creation."
+          },
+          {
+            "text": "honestly can't wait to see the piece you made",
+            "tone": "callback-excited",
+            "effects": {
+              "interest": 22,
+              "trust": 25,
+              "respect": 20
+            },
+            "delivery": "Callback to 'the only thing that's just mine' + genuine excitement. Peak response."
+          },
+          {
+            "text": "I'll be there",
+            "tone": "committed",
+            "effects": {
+              "interest": 12,
+              "trust": 15,
+              "respect": 10
+            },
+            "delivery": "Simple commitment. Good but could acknowledge their vulnerability more."
+          },
+          {
+            "text": "if I can make it work",
+            "tone": "hedging",
+            "effects": {
+              "interest": -8,
+              "trust": -10,
+              "respect": -5
+            },
+            "delivery": "Hedge word 'if'. They've been burned by 'maybes' before. They notice."
+          },
+          {
+            "text": "sure, maybe",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -15,
+              "trust": -18,
+              "respect": -12
+            },
+            "delivery": "Double hedge. Clear signal you don't actually care. The whole conversation wasted."
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "okay cool. and hey... thanks for not making this weird. most people would've asked for an intro to my dad by now lol",
+        "neutral": "okay",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "'lol' appears for first time. They're relaxed. Explicit acknowledgment that you're different. Inner circle unlocked.",
+        "neutral": "One word. Still guarded.",
+        "distant": "Single letter. Minimum effort. You failed."
+      },
+      "postAnalysis": {
+        "ifWarm": "'Thanks for not making this weird' is the highest compliment they can give. You succeeded by NOT doing what everyone else does. You saw them. That's rare and valuable. Universal truth: Sometimes the most powerful thing you can do in a relationship is demonstrate what you WON'T ask for. Restraint signals respect.",
+        "ifNeutral": "Still uncertain. You haven't fully earned trust but haven't lost it either.",
+        "ifDistant": "Single letter response. The conversation died. You became just another networker to them."
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "interest": 75,
+        "respect": 75,
+        "trust": 70
+      },
+      "mood": "genuine",
+      "npcLine": "okay this is actually refreshing. you're different. let's actually hang out, not just 'network'",
+      "description": "You saw Cameron as a person, not a connection. By showing genuine interest in their hidden life and never asking for access, you earned something rarer than an introduction: their trust."
+    },
+    "good": {
+      "threshold": {
+        "interest": 55,
+        "respect": 55,
+        "trust": 50
+      },
+      "mood": "interested",
+      "npcLine": "you're interesting. we should grab coffee sometime",
+      "description": "You showed genuine interest but some moments felt transactional. The relationship has potential."
+    },
+    "neutral": {
+      "threshold": {
+        "interest": 35,
+        "respect": 35,
+        "trust": 30
+      },
+      "mood": "guarded",
+      "npcLine": "cool. well, nice meeting you",
+      "description": "The conversation stayed surface-level. Cameron isn't sure what to make of you yet."
+    },
+    "poor": {
+      "threshold": {
+        "interest": 0,
+        "respect": 0,
+        "trust": 0
+      },
+      "mood": "suspicious",
+      "npcLine": "anyway, gotta go. good luck with everything",
+      "description": "You triggered their social climber radar. You're just another person who wanted access, not connection."
+    }
+  },
+  "transcendentMoment": {
+    "insight": "You noticed that Cameron's casual 'whatever' wasn't disinterest - it was armor. When they shared about ceramics and said 'it's the only thing that's just mine,' you saw past the trust fund label to the person underneath.",
+    "universal": "High-status individuals are surrounded by people who want things from them. The rarest gift you can offer is genuine curiosity about who they are, not what they can provide. Restraint is power.",
+    "personal": "Think about someone you've approached mainly for what they could do for you. How might that interaction have felt different if you'd focused on understanding them as a person first?"
+  },
+  "playerMapping": {
+    "trigger": "After emotionalReversal in Exchange 2",
+    "question": "When was the last time someone was only nice to you because they wanted something? How did it feel when you realized? That feeling is Cameron's daily experience. Who in your life might feel that way about your attention?",
+    "purpose": "Help players develop empathy for those in positions others want access to, and examine their own motivations in relationships"
+  },
+  "recognitionMoment": {
+    "trigger": "Player shows interest in Cameron's personal life without pivoting to business/connections",
+    "reveal": "You saw it. When they said 'the only thing that's just mine' - that's the core. Everything else in their life was given or comes with strings. You asked about what they chose, not what they inherited.",
+    "effect": "Unlocks 'Seeing the Person' achievement"
+  },
+  "advancedTechniques": {
+    "negativeFrame": {
+      "description": "The Voss Technique. Pace their potential objection before they have it.",
+      "examples": [
+        "Would it be weird if...",
+        "Is now a bad time?",
+        "Have you given up on [thing]?"
+      ],
+      "effect": "+18 interest, +12 respect, +8 trust",
+      "why": "You're addressing their resistance before they feel it."
+    },
+    "echoText": {
+      "description": "Repeat their word as a question. They'll elaborate for paragraphs.",
+      "examples": [
+        "Exhausting?",
+        "Three friends?",
+        "Just yours?"
+      ],
+      "effect": "+18 interest, +20 trust, +12 respect",
+      "why": "People convince themselves by explaining further. You seem deeply interested with minimal effort."
+    },
+    "matchPlusOne": {
+      "description": "Match their vulnerability level, then go slightly deeper.",
+      "example": "I've felt that too—wondering if someone sees me or just what I can do for them",
+      "effect": "+22 interest, +25 trust, +15 respect",
+      "why": "You're creating safety + leading by example. Psychology: they reciprocate and go deeper."
+    },
+    "threePhrasesToMaster": {
+      "description": "Simple phrases that work 80% of the time",
+      "phrases": [
+        "Tell me more about that",
+        "How'd that feel?",
+        "What's the story there?"
+      ],
+      "effect": "+15-22 trust, +15-20 interest",
+      "why": "Shows genuine curiosity without interrogating."
+    },
+    "strategicSilence": {
+      "description": "After they finish, let the silence breathe. They'll fill it with gold.",
+      "example": "...",
+      "effect": "+15 interest, +18 trust, +12 respect",
+      "why": "Most people rush to fill silence. Your patience signals confidence and interest."
+    },
+    "intriguePing": {
+      "description": "Creating curiosity without answering everything. Let them ask 'what happened?'",
+      "examples": [
+        "The short version or the real version?",
+        "random question though—",
+        "You were right about [thing]"
+      ],
+      "effect": "+15 interest, +5 respect",
+      "why": "Don't explain everything. Mystery creates investment."
+    },
+    "magicQuestion": {
+      "description": "Vague enough they can take it anywhere, specific enough for a real answer.",
+      "example": "What's been on your mind lately?",
+      "effect": "+18 interest, +15 trust, +8 respect",
+      "why": "Shows you care about their internal world, not just their resume."
+    },
+    "windowsAndDoors": {
+      "description": "Give away something small, they reciprocate with something bigger.",
+      "example": "I'm trying to decide between staying comfortable or actually building something",
+      "effect": "+15 interest, +10 respect, +8 trust",
+      "why": "Small vulnerability opens the door for them to share more."
+    },
+    "disqualification": {
+      "description": "Suggesting you're not interested in what they can offer paradoxically increases value.",
+      "example": "your family's fund probably wouldn't be interested",
+      "effect": "+18 interest, +12 respect",
+      "why": "High-status people are approached constantly. Not chasing them signals you have options."
+    },
+    "howNotWhat": {
+      "description": "Ask 'how' and 'why' questions instead of 'what'.",
+      "examples": [
+        "How'd you get into that?",
+        "Why that one?"
+      ],
+      "effect": "+18 interest, +20 trust",
+      "why": "'What do you do?' gets resume answers. 'How'd you get into that?' gets origin stories."
+    },
+    "validateThenContinue": {
+      "description": "Validate before questioning to keep them opening up.",
+      "example": "That makes sense—and then what?",
+      "effect": "+20 interest, +22 trust, +15 respect",
+      "why": "Validation creates safety. Then the question pulls more depth."
+    },
+    "callbackLater": {
+      "description": "Remember tiny details to reference later in conversation.",
+      "example": "You mentioned earlier that [small detail]—what's the story there?",
+      "effect": "+20 trust, +15 interest, +12 respect",
+      "why": "Shows you were actually listening. Most people don't do this."
+    }
+  },
+  "thingsToStopDoing": [
+    "Relating everything back to yourself immediately",
+    "Solving their problems (just listen)",
+    "Filling comfortable silences",
+    "Responding too quickly every time",
+    "Always being available",
+    "Over-explaining yourself",
+    "Qualifying yourself unprompted"
+  ],
+  "thingsToStartDoing": [
+    "Notice what they're NOT saying",
+    "Validate before questioning",
+    "Remember tiny details to callback later",
+    "Ask 'how' and 'why' instead of 'what'",
+    "Let silences breathe",
+    "Echo their words as questions"
+  ],
+  "npcResponsesByEffectiveness": {
+    "minimalDamage": {
+      "responses": [
+        "k",
+        "interesting",
+        "cool",
+        "ok",
+        "..."
+      ],
+      "mood": "guarded",
+      "connectionChange": -3
+    },
+    "moderateDamage": {
+      "responses": [
+        "i knew it",
+        "everyone's the same",
+        "why did i bother",
+        "you're just like the rest"
+      ],
+      "mood": "bitter",
+      "connectionChange": -8,
+      "honestyChange": -5
+    },
+    "severeDamage": {
+      "responses": [
+        "i should've known better",
+        "my dad was right about people",
+        "trust is a joke",
+        "whatever. this always happens"
+      ],
+      "mood": "cynical",
+      "connectionChange": -15,
+      "honestyChange": -12
+    },
+    "maximalDamage": {
+      "responses": [
+        "...",
+        "[blocks you]",
+        "[deletes conversation]",
+        "don't contact me again"
+      ],
+      "mood": "shut-down",
+      "connectionChange": -25,
+      "honestyChange": -20,
+      "consequence": "Cameron adds another name to the list of people who only wanted access. Trust in humanity erodes further."
+    }
+  }
+}

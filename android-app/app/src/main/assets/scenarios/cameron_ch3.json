@@ -1,0 +1,1200 @@
+{
+  "id": "cameron_ch3",
+  "chapter": 3,
+  "variant": "standard",
+  "parentCharacter": "cameron",
+  "title": "Cameron - Chapter 3",
+  "subtitle": "I'm cutting off my family's money",
+  "description": "Cameron wants to walk away from everything to prove they can make it on their own",
+  "skillTested": "Honest counsel with high stakes - telling hard truths without crushing someone's spirit",
+  "unlockConditions": {
+    "requiredScenarios": [
+      {
+        "scenarioId": "cameron_ch2",
+        "minimumEnding": "good"
+      },
+      {
+        "scenarioId": "alex_ch2",
+        "minimumEnding": "any"
+      },
+      {
+        "scenarioId": "marcus_chen",
+        "minimumEnding": "any"
+      }
+    ],
+    "daysToWait": 3
+  },
+  "openingVariants": {
+    "best": [
+      {
+        "speaker": "cameron",
+        "text": "ok so i'm thinking about something kind of insane and i need someone who'll be honest with me",
+        "mood": "serious"
+      }
+    ],
+    "good": [
+      {
+        "speaker": "cameron",
+        "text": "i'm thinking about cutting off my family's money. like all of it.",
+        "mood": "determined"
+      }
+    ]
+  },
+  "context": "Sunday afternoon. Cameron just told you they're considering walking away from their family's wealth completely. Living on whatever they can make themselves. This isn't a drunk text - they're stone sober and serious. They specifically came to you because they trust you to be honest.",
+  "hiddenNeed": {
+    "type": "HONEST_COUNSEL",
+    "description": "Cameron needs someone who will validate the impulse while asking hard questions. Too supportive feels like enabling drama. Too cautious feels like judgment. The sweet spot is 'I respect this. What's your plan?'"
+  },
+  "pressureConfig": {
+    "enabled": true,
+    "startDelay": 20,
+    "buildRate": 4,
+    "thresholds": {
+      "impatient": 30,
+      "typing": 60,
+      "interrupt": 80,
+      "disconnect": 100
+    }
+  },
+  "npc": {
+    "name": "Cameron Sinclair",
+    "relationship": "Friend (Trust Fund Heir)",
+    "initialMood": "serious",
+    "voiceProfile": {
+      "age": 27,
+      "speech": "More structured than usual. Capitalized some words. They've thought about this.",
+      "rhythm": "Measured. Waiting for your reaction. This matters.",
+      "vocabulary": "Mix of casual and serious. 'Like all of it' shows they're still Cameron, but the tone is different.",
+      "emotionalTells": "Defensive if you're too cautious. Suspicious if you're too supportive. They swing between both when testing your honesty."
+    },
+    "moodEmojis": {
+      "serious": "😐",
+      "defensive": "😤",
+      "vulnerable": "😔",
+      "trusting": "😌",
+      "suspicious": "🤨"
+    }
+  },
+  "metrics": {
+    "interest": {
+      "label": "Interest",
+      "value": 52,
+      "icon": "✨"
+    },
+    "respect": {
+      "label": "Respect",
+      "value": 50,
+      "icon": "👑"
+    },
+    "trust": {
+      "label": "Trust",
+      "value": 48,
+      "icon": "🔐"
+    }
+  },
+  "conversationHistory": [
+    {
+      "speaker": "cameron",
+      "text": "you free to talk?"
+    },
+    {
+      "speaker": "you",
+      "text": "yeah what's up"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": 1,
+      "npcMessage": "i'm thinking about cutting off my family's money. like all of it.",
+      "npcMood": "serious",
+      "timeSensitive": false,
+      "hiddenExchange": false,
+      "behavioralCues": {
+        "typing": "lowercase but the period gives it weight. They're serious.",
+        "punctuation": "Period = finality. They've decided something.",
+        "messageLength": "Eleven words. Direct. Watching for your reaction.",
+        "timing": "Sunday afternoon. Clear head. This isn't impulse."
+      },
+      "pressureResponses": {
+        "impatient": "forget it",
+        "interrupt": "nvm"
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "That's huge,",
+            "tone": "validating-impulse",
+            "effects": {
+              "interest": 8,
+              "respect": 10,
+              "trust": 9
+            },
+            "pressureEffect": -15,
+            "delivery": "Takes the decision seriously without judgment."
+          },
+          {
+            "text": "Wow,",
+            "tone": "surprised",
+            "effects": {
+              "interest": 5,
+              "respect": 4,
+              "trust": 4
+            },
+            "pressureEffect": -8,
+            "delivery": "Genuine surprise but no depth."
+          },
+          {
+            "text": "Are you sure?",
+            "tone": "cautious",
+            "effects": {
+              "interest": 2,
+              "respect": -3,
+              "trust": -8
+            },
+            "pressureEffect": 5,
+            "delivery": "Immediately questions. Feels like doubt."
+          },
+          {
+            "text": "Do it,",
+            "tone": "cheerleading",
+            "effects": {
+              "interest": 3,
+              "respect": -5,
+              "trust": -10
+            },
+            "pressureEffect": 8,
+            "delivery": "Too supportive. Suspicious. Are you cheering for drama?"
+          },
+          {
+            "text": "Why?",
+            "tone": "questioning",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 6
+            },
+            "pressureEffect": -10,
+            "delivery": "Direct question. Opens space."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "omg yes do it! this is so brave cameron. finally doing something real instead of just coasting on your family",
+            "tone": "excessive-cheerleading",
+            "effects": {
+              "interest": -12,
+              "respect": -15,
+              "trust": -14
+            },
+            "pressureEffect": 18,
+            "delivery": "Over-enthusiastic support that insults their past",
+            "batemanNote": "False support - excitement that reveals judgment",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with excessive enthusiasm"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Backhanded Support", "Drama Seeking"]
+          },
+          {
+            "text": "lol what? cameron you can't be serious. you wouldn't last a month without your family's money",
+            "tone": "mocking-dismissal",
+            "effects": {
+              "interest": -16,
+              "respect": -18,
+              "trust": -15
+            },
+            "pressureEffect": 20,
+            "delivery": "Mocks the capability while dismissing the decision",
+            "batemanNote": "Direct mockery - laughs at idea while insulting competence",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with disbelief and mockery"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Mockery", "Competence Attack"]
+          },
+          {
+            "text": "okay so this is clearly some kind of crisis. are you okay? did something happen with your family?",
+            "tone": "pathologizing",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Treats serious decision as emotional breakdown",
+            "batemanNote": "Pathologizing - reframes agency as crisis",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before treating as mental health issue"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Concern Trolling", "Infantilization"]
+          },
+          {
+            "text": "cameron that's literally financial suicide. you have no skills, no resume, nothing. what are you gonna do, work retail?",
+            "tone": "cruel-realism",
+            "effects": {
+              "interest": -15,
+              "respect": -17,
+              "trust": -16
+            },
+            "pressureEffect": 19,
+            "delivery": "Lists their incompetencies as objective facts",
+            "batemanNote": "Weaponized realism - uses harsh truth to crush",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with brutal assessment"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Cruelty", "Competence Attack"]
+          },
+          {
+            "text": "i mean that's cool but like... you know you can just not use it right? you don't have to make a big dramatic statement",
+            "tone": "minimizing-drama",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Frames meaningful decision as performative drama",
+            "batemanNote": "Drama accusation - suggests it's attention seeking",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with dismissive framing"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Minimization", "Attention Seeking Accusation"]
+          },
+          {
+            "text": "okay but you literally grew up with a trust fund. you have no idea what real financial stress is like. this is cosplaying poverty",
+            "tone": "privilege-attack",
+            "effects": {
+              "interest": -17,
+              "respect": -19,
+              "trust": -16
+            },
+            "pressureEffect": 21,
+            "delivery": "Attacks decision as privilege performance",
+            "batemanNote": "Class warfare - weaponizes privilege against agency",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with class-based attack"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Privilege Weaponization", "Authenticity Attack"]
+          },
+          {
+            "text": "honestly this sounds like you're running from something instead of toward something. what's really going on?",
+            "tone": "psychoanalyzing",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Reframes decision as avoidance behavior",
+            "batemanNote": "Armchair psychology - suggests hidden dysfunction",
+            "timing": {
+              "responseDelay": 600,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before diagnosing motivations"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Psychoanalysis", "Dismissal"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "what's your plan?",
+            "tone": "practical",
+            "effects": {
+              "interest": 9,
+              "respect": 10,
+              "trust": 9
+            },
+            "delivery": "Respects the decision, asks the hard question."
+          },
+          {
+            "text": "I respect that,",
+            "tone": "validating",
+            "effects": {
+              "interest": 8,
+              "respect": 9,
+              "trust": 8
+            },
+            "delivery": "Takes it seriously."
+          },
+          {
+            "text": "that's scary",
+            "tone": "empathetic",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Names the emotional reality."
+          },
+          {
+            "text": "think it through",
+            "tone": "cautionary",
+            "effects": {
+              "interest": 1,
+              "respect": -4,
+              "trust": -8
+            },
+            "delivery": "Sounds parental. Feels like doubt."
+          },
+          {
+            "text": "tell me more",
+            "tone": "curious",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Opens space for explanation."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "k",
+            "tone": "dismissive",
+            "effects": {
+              "interest": -14,
+              "respect": -12,
+              "trust": -13
+            },
+            "pressureEffect": 17,
+            "delivery": "One letter after major announcement",
+            "batemanNote": "Minimization through brevity - treats huge decision as trivial",
+            "timing": {
+              "responseDelay": 1800,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait 30min, send single letter"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Dismissal", "Withdrawal"]
+          },
+          {
+            "text": "i mean i guess but you're gonna regret this. you have no idea how hard real life is",
+            "tone": "condescending-prediction",
+            "effects": {
+              "interest": -13,
+              "respect": -15,
+              "trust": -14
+            },
+            "pressureEffect": 17,
+            "delivery": "Predicts failure while infantilizing experience",
+            "batemanNote": "Condescension - treats them as naive child",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with superior wisdom"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Infantilization", "Doomerism"]
+          },
+          {
+            "text": "honestly cameron you're being selfish. your family built that wealth. walking away is kind of a slap in the face to them",
+            "tone": "guilt-trip",
+            "effects": {
+              "interest": -14,
+              "respect": -16,
+              "trust": -15
+            },
+            "pressureEffect": 18,
+            "delivery": "Weaponizes family loyalty against autonomy",
+            "batemanNote": "Guilt manipulation - uses family duty as weapon",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with moral judgment"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Guilt Trip", "Loyalty Test"]
+          },
+          {
+            "text": "lol this is gonna be such a disaster. can i watch?",
+            "tone": "mocking-spectacle",
+            "effects": {
+              "interest": -15,
+              "respect": -17,
+              "trust": -16
+            },
+            "pressureEffect": 19,
+            "delivery": "Treats serious decision as entertainment",
+            "batemanNote": "Mockery - turns their life into spectacle",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with cruel amusement"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Mockery", "Schadenfreude"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "I believe in you",
+            "tone": "supportive",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Simple faith."
+          },
+          {
+            "text": "you can do this",
+            "tone": "encouraging",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Belief in capability."
+          },
+          {
+            "text": "be careful",
+            "tone": "cautious",
+            "effects": {
+              "interest": 2,
+              "respect": -2,
+              "trust": -6
+            },
+            "delivery": "Sounds like doubt."
+          },
+          {
+            "text": "I'm here",
+            "tone": "present",
+            "effects": {
+              "interest": 9,
+              "respect": 9,
+              "trust": 9
+            },
+            "delivery": "Commitment to support."
+          },
+          {
+            "text": "good luck",
+            "tone": "distant",
+            "effects": {
+              "interest": 3,
+              "respect": 1,
+              "trust": -3
+            },
+            "delivery": "Polite but not invested."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "well let me know how it goes i guess",
+            "tone": "detached-curiosity",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Treats it like a show to watch",
+            "batemanNote": "Spectator positioning - watches from safety",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with detached interest"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Dismissal", "Schadenfreude"]
+          },
+          {
+            "text": "you're making a huge mistake but it's your life",
+            "tone": "washing-hands",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Declares failure while claiming neutrality",
+            "batemanNote": "Prophecy + abandonment - predicts doom then distances",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with grim prediction and distance"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Doomerism", "Withdrawal"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "i need to prove i can do this. that people would care about me even if i wasn't... this",
+        "neutral": "i've been thinking about it for a while",
+        "distant": "forget it. this was stupid"
+      },
+      "behavioralResponse": {
+        "warm": "Cameron is opening up about the real reason. It's not about money—it's about identity.",
+        "neutral": "Factual statement. They're not sharing the deeper reason yet.",
+        "distant": "Shutdown. They're embarrassed they brought it up."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron shared the real reason: they need to know if anyone would care about them without the Sinclair name. You validated the impulse while treating it seriously. Universal truth: Sometimes the biggest decisions aren't about what you're walking toward—they're about proving to yourself who you are without the thing that defines you to everyone else.",
+        "ifNeutral": "Cameron stayed surface-level. They're not sure if you're taking this seriously or just being polite. Universal truth: When someone shares a major decision, neutral responses read as ambivalence. Neutrality is safe, but it doesn't build trust in moments that require courage.",
+        "ifDistant": "Cameron retreated. You either dismissed the decision, mocked it, or made them feel stupid. Universal truth: When someone shares a decision that requires enormous courage, treating it as foolish or dramatic makes them regret trusting you with it. 'This was stupid' means 'I shouldn't have told you.'"
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Weak support or mild caution",
+          "responses": [
+            "yeah",
+            "okay",
+            "if you think so"
+          ],
+          "mood": "unsure",
+          "interestChange": -2,
+          "respectChange": -3,
+          "trustChange": -5
+        },
+        "moderateDamage": {
+          "description": "Excessive cheerleading or dismissal",
+          "responses": [
+            "lol ok",
+            "if you say so",
+            "sure cameron"
+          ],
+          "mood": "defensive",
+          "interestChange": -10,
+          "respectChange": -12,
+          "trustChange": -13
+        },
+        "severeDamage": {
+          "description": "Mockery or harsh judgment",
+          "responses": [
+            "forget it",
+            "this was stupid",
+            "nvm"
+          ],
+          "mood": "closed",
+          "interestChange": -16,
+          "respectChange": -18,
+          "trustChange": -16
+        }
+      }
+    },
+    {
+      "id": 2,
+      "npcMessage": {
+        "warm": "okay. so honest opinion. you think i can actually do this? or am i delusional",
+        "neutral": "what would you do?",
+        "distant": "whatever"
+      },
+      "npcMood": "testing",
+      "behavioralCues": {
+        "warm": "Cameron is asking for real honesty. This is the test. Do you tell the truth or what they want to hear?",
+        "neutral": "Deflecting to your opinion. Hasn't committed to trusting your answer yet.",
+        "distant": "One word. Done with this."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "Honestly?",
+            "tone": "direct",
+            "effects": {
+              "interest": 9,
+              "respect": 10,
+              "trust": 9
+            },
+            "delivery": "Signals real honesty coming."
+          },
+          {
+            "text": "I think you can,",
+            "tone": "belief",
+            "effects": {
+              "interest": 7,
+              "respect": 8,
+              "trust": 7
+            },
+            "delivery": "Direct faith."
+          },
+          {
+            "text": "I don't know,",
+            "tone": "uncertain",
+            "effects": {
+              "interest": 3,
+              "respect": 2,
+              "trust": -5
+            },
+            "delivery": "Honest but not helpful."
+          },
+          {
+            "text": "Of course you can,",
+            "tone": "cheerleading",
+            "effects": {
+              "interest": 2,
+              "respect": -4,
+              "trust": -9
+            },
+            "delivery": "Too easy. Sounds hollow."
+          },
+          {
+            "text": "It'll be hard,",
+            "tone": "realistic",
+            "effects": {
+              "interest": 8,
+              "respect": 9,
+              "trust": 8
+            },
+            "delivery": "Honest without crushing."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "cameron of course you can! you're literally one of the smartest people i know. you'll figure it out!",
+            "tone": "empty-cheerleading",
+            "effects": {
+              "interest": -11,
+              "respect": -13,
+              "trust": -13
+            },
+            "pressureEffect": 16,
+            "delivery": "Generic cheerleading without substance",
+            "batemanNote": "Cheerleading - enthusiasm without honesty",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with instant positivity"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Love Bombing", "False Support"]
+          },
+          {
+            "text": "honestly? no. i think you're gonna crash and burn and come crawling back in like three months",
+            "tone": "cruel-honesty",
+            "effects": {
+              "interest": -17,
+              "respect": -19,
+              "trust": -17
+            },
+            "pressureEffect": 21,
+            "delivery": "Weaponizes honesty to crush",
+            "batemanNote": "Weaponized honesty - uses truth as cruelty",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with brutal prediction"
+            },
+            "effectivnessTier": "F",
+            "comboWith": ["Cruelty", "Doomerism"]
+          },
+          {
+            "text": "i mean you're asking the wrong person. i've never had a trust fund to walk away from lol",
+            "tone": "deflection-resentment",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -14
+            },
+            "pressureEffect": 17,
+            "delivery": "Deflects while expressing class resentment",
+            "batemanNote": "Resentful deflection - uses privilege to avoid engagement",
+            "timing": {
+              "responseDelay": 300,
+              "readReceipt": "read-then-wait",
+              "description": "Pause before deflecting with resentment"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Deflection", "Class Resentment"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "but it'll take work",
+            "tone": "realistic",
+            "effects": {
+              "interest": 9,
+              "respect": 10,
+              "trust": 9
+            },
+            "delivery": "Validates while being real."
+          },
+          {
+            "text": "you're capable",
+            "tone": "affirming",
+            "effects": {
+              "interest": 7,
+              "respect": 8,
+              "trust": 7
+            },
+            "delivery": "Belief in capacity."
+          },
+          {
+            "text": "I'm not sure",
+            "tone": "hesitant",
+            "effects": {
+              "interest": 1,
+              "respect": -2,
+              "trust": -7
+            },
+            "delivery": "Wishy-washy. Not helpful."
+          },
+          {
+            "text": "and planning",
+            "tone": "practical",
+            "effects": {
+              "interest": 8,
+              "respect": 9,
+              "trust": 8
+            },
+            "delivery": "Names what's needed."
+          },
+          {
+            "text": "definitely",
+            "tone": "overconfident",
+            "effects": {
+              "interest": 3,
+              "respect": -3,
+              "trust": -8
+            },
+            "delivery": "Too certain. Sounds fake."
+          }
+        ],
+        "batemanMiddle": [
+          {
+            "text": "idk",
+            "tone": "unhelpful",
+            "effects": {
+              "interest": -13,
+              "respect": -11,
+              "trust": -12
+            },
+            "pressureEffect": 15,
+            "delivery": "Three letters after they asked for honesty",
+            "batemanNote": "Withdrawal after request - refuses engagement",
+            "timing": {
+              "responseDelay": 1200,
+              "readReceipt": "read-immediately",
+              "description": "Read instantly, wait, send three letters"
+            },
+            "effectivnessTier": "C",
+            "comboWith": ["Withdrawal", "Dismissal"]
+          }
+        ],
+        "ending": [
+          {
+            "text": "You'll find out",
+            "tone": "empowering",
+            "effects": {
+              "interest": 8,
+              "respect": 9,
+              "trust": 8
+            },
+            "delivery": "Puts agency on them."
+          },
+          {
+            "text": "if you want it",
+            "tone": "conditional",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Names the variable."
+          },
+          {
+            "text": "probably not",
+            "tone": "discouraging",
+            "effects": {
+              "interest": -8,
+              "respect": -10,
+              "trust": -12
+            },
+            "delivery": "Crushes the spirit."
+          },
+          {
+            "text": "I think so",
+            "tone": "supportive",
+            "effects": {
+              "interest": 6,
+              "respect": 7,
+              "trust": 6
+            },
+            "delivery": "Gentle faith."
+          },
+          {
+            "text": "definitely",
+            "tone": "certain",
+            "effects": {
+              "interest": 4,
+              "respect": -2,
+              "trust": -7
+            },
+            "delivery": "Too certain. Rings false."
+          }
+        ],
+        "batemanEnding": [
+          {
+            "text": "honestly i think this is a mistake but you do you",
+            "tone": "passive-aggressive",
+            "effects": {
+              "interest": -12,
+              "respect": -14,
+              "trust": -13
+            },
+            "pressureEffect": 15,
+            "delivery": "Criticizes while claiming neutrality",
+            "batemanNote": "Passive aggression - judges while pretending not to",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with passive aggressive honesty"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Passive Aggression", "Judgment"]
+          }
+        ]
+      },
+      "npcResponses": {
+        "warm": "okay. i needed to hear that. the real version not the cheerleading version",
+        "neutral": "yeah. maybe",
+        "distant": "cool"
+      },
+      "behavioralResponse": {
+        "warm": "Cameron is grateful for honest counsel. You balanced belief with realism.",
+        "neutral": "Unconvinced. Your answer didn't land.",
+        "distant": "One word. They're done."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron thanked you for 'the real version not the cheerleading version.' You gave honest counsel—belief mixed with realism. You didn't crush their spirit, but you didn't blow smoke either. Universal truth: The best support isn't blind cheerleading. It's 'I believe you can do this AND it's going to be harder than you think.' Honest faith is more powerful than false confidence.",
+        "ifNeutral": "Your answer landed in the middle. Not inspiring, not crushing. Cameron is still calibrating whether you're being real. Universal truth: When someone asks for honesty, hedging reads as cowardice or doubt. 'Maybe' doesn't help someone about to leap.",
+        "ifDistant": "Cameron shut down. You either gave empty cheerleading, crushed them with doom, or deflected. Universal truth: When someone asks 'can I do this,' they're really asking 'do you believe in me?' The wrong answer ends the conversation."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Weak or uncertain answer",
+          "responses": [
+            "yeah maybe",
+            "okay",
+            "if you think so"
+          ],
+          "mood": "unconvinced",
+          "interestChange": -3,
+          "respectChange": -4,
+          "trustChange": -6
+        },
+        "moderateDamage": {
+          "description": "Cheerleading or dismissal",
+          "responses": [
+            "cool",
+            "sure",
+            "ok"
+          ],
+          "mood": "suspicious",
+          "interestChange": -11,
+          "respectChange": -13,
+          "trustChange": -13
+        },
+        "severeDamage": {
+          "description": "Crushing or mocking",
+          "responses": [
+            "cool",
+            "whatever",
+            "k"
+          ],
+          "mood": "closed",
+          "interestChange": -17,
+          "respectChange": -19,
+          "trustChange": -17
+        }
+      }
+    },
+    {
+      "id": 3,
+      "npcMessage": {
+        "warm": "thanks for being real with me. everyone else either thinks it's crazy or is way too supportive. you actually get it",
+        "neutral": "appreciate it",
+        "distant": "k"
+      },
+      "npcMood": "grateful",
+      "behavioralCues": {
+        "warm": "Cameron is thanking you for balance. You threaded the needle between cheerleading and crushing.",
+        "neutral": "Polite but not deep.",
+        "distant": "One letter. Done."
+      },
+      "segments": {
+        "opening": [
+          {
+            "text": "I'm here,",
+            "tone": "present",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Commitment to support."
+          },
+          {
+            "text": "You've got this,",
+            "tone": "encouraging",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Belief without hovering."
+          },
+          {
+            "text": "No problem,",
+            "tone": "casual",
+            "effects": {
+              "interest": 4,
+              "respect": 5,
+              "trust": 4
+            },
+            "delivery": "Light. No weight."
+          },
+          {
+            "text": "Call me anytime,",
+            "tone": "supportive",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Availability offered."
+          },
+          {
+            "text": "Good luck,",
+            "tone": "distant",
+            "effects": {
+              "interest": 2,
+              "respect": 1,
+              "trust": -3
+            },
+            "delivery": "Polite but uninvested."
+          }
+        ],
+        "batemanOpening": [
+          {
+            "text": "of course! honestly i'm so excited to see how this goes for you. it's gonna be amazing",
+            "tone": "spectacle-excitement",
+            "effects": {
+              "interest": -10,
+              "respect": -12,
+              "trust": -12
+            },
+            "pressureEffect": 14,
+            "delivery": "Treats their life as entertainment",
+            "batemanNote": "Spectacle framing - excited to watch not support",
+            "timing": {
+              "responseDelay": 0,
+              "readReceipt": "immediate",
+              "description": "Respond with viewer excitement"
+            },
+            "effectivnessTier": "D",
+            "comboWith": ["Schadenfreude", "Drama Seeking"]
+          }
+        ],
+        "middle": [
+          {
+            "text": "whatever you need",
+            "tone": "supportive",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Open-ended support."
+          },
+          {
+            "text": "I believe in you",
+            "tone": "affirming",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Simple faith."
+          },
+          {
+            "text": "anytime",
+            "tone": "casual",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 5
+            },
+            "delivery": "Light acknowledgment."
+          },
+          {
+            "text": "keep me posted",
+            "tone": "interested",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Wants updates."
+          },
+          {
+            "text": "you'll be fine",
+            "tone": "reassuring",
+            "effects": {
+              "interest": 5,
+              "respect": 5,
+              "trust": 4
+            },
+            "delivery": "Generic reassurance."
+          }
+        ],
+        "batemanMiddle": [],
+        "ending": [
+          {
+            "text": "proud of you",
+            "tone": "affirming",
+            "effects": {
+              "interest": 8,
+              "respect": 8,
+              "trust": 8
+            },
+            "delivery": "Affirms the courage."
+          },
+          {
+            "text": "🙂",
+            "tone": "warm",
+            "effects": {
+              "interest": 6,
+              "respect": 6,
+              "trust": 6
+            },
+            "delivery": "Warmth without words."
+          },
+          {
+            "text": "talk soon",
+            "tone": "connected",
+            "effects": {
+              "interest": 7,
+              "respect": 7,
+              "trust": 7
+            },
+            "delivery": "Implies continuity."
+          },
+          {
+            "text": "yeah",
+            "tone": "minimal",
+            "effects": {
+              "interest": 3,
+              "respect": 3,
+              "trust": 2
+            },
+            "delivery": "Bare minimum."
+          },
+          {
+            "text": "later",
+            "tone": "casual",
+            "effects": {
+              "interest": 4,
+              "respect": 4,
+              "trust": 3
+            },
+            "delivery": "Light exit."
+          }
+        ],
+        "batemanEnding": []
+      },
+      "npcResponses": {
+        "warm": "appreciate you",
+        "neutral": "yeah. later",
+        "distant": "k"
+      },
+      "behavioralResponse": {
+        "warm": "Two words of genuine gratitude. Cameron feels seen and supported.",
+        "neutral": "Polite close. No depth.",
+        "distant": "One letter. Conversation over."
+      },
+      "postAnalysis": {
+        "ifWarm": "Cameron thanked you for understanding what they needed: not cheerleading, not doom, but honest counsel. You threaded the needle between belief and realism. Universal truth: The hardest thing about supporting someone through a big decision is resisting the urge to either save them from it or push them into it. Real support is 'I believe you can do this, here's what it'll take, and I'm here either way.'",
+        "ifNeutral": "The conversation ended neutrally. No damage, no depth. Cameron got what they needed but didn't feel particularly connected. Universal truth: Neutral support is forgettable. It's not bad, but it's not memorable either.",
+        "ifDistant": "Cameron shut down. You either treated it as spectacle, gave empty cheerleading, or made it about you. Universal truth: When someone makes a life-changing decision, they remember who took it seriously and who didn't. You'll be in one category or the other."
+      },
+      "npcResponsesByEffectiveness": {
+        "minimalDamage": {
+          "description": "Weak support",
+          "responses": [
+            "yeah later",
+            "cool",
+            "ok"
+          ],
+          "mood": "neutral",
+          "interestChange": 0,
+          "respectChange": 0,
+          "trustChange": 0
+        },
+        "moderateDamage": {
+          "description": "Spectacle or agenda",
+          "responses": [
+            "k",
+            "sure",
+            "whatever"
+          ],
+          "mood": "detached",
+          "interestChange": -10,
+          "respectChange": -12,
+          "trustChange": -12
+        }
+      }
+    }
+  ],
+  "endings": {
+    "best": {
+      "threshold": {
+        "interest": 75,
+        "respect": 70,
+        "trust": 70
+      },
+      "mood": "trusting",
+      "npcLine": "thanks for being real with me. everyone else either thinks it's crazy or is way too supportive. you actually get it.",
+      "description": "Cameron asked for honesty and you delivered—validating the impulse while asking hard questions. You didn't cheerle or crush. The friendship deepened through honest counsel."
+    },
+    "good": {
+      "threshold": {
+        "interest": 55,
+        "respect": 50,
+        "trust": 50
+      },
+      "mood": "grateful",
+      "npcLine": "appreciate it. means a lot.",
+      "description": "You took Cameron seriously and offered balanced perspective. The support registered even if it wasn't perfect."
+    },
+    "neutral": {
+      "threshold": {
+        "interest": 35,
+        "respect": 30,
+        "trust": 30
+      },
+      "mood": "polite",
+      "npcLine": "yeah. later.",
+      "description": "The conversation stayed surface-level. Cameron got input but didn't feel particularly supported or challenged."
+    },
+    "poor": {
+      "threshold": {
+        "interest": 0,
+        "respect": 0,
+        "trust": 0
+      },
+      "mood": "closed",
+      "npcLine": "forget it. this was stupid.",
+      "description": "You either cheerled without substance, crushed their spirit, or made it about spectacle. Cameron regrets asking for your opinion."
+    }
+  },
+  "postAnalysis": {
+    "overall": "Cameron's chapter tested whether you could give honest counsel on a high-stakes decision. Too supportive feels like cheerleading. Too cautious feels like judgment. The sweet spot is validating the impulse ('I respect this') while asking hard questions ('What's your plan?'). Cameron needed someone who wouldn't save them from the decision or push them into it—just someone who'd be real. That's the rarest form of support."
+  }
+}
