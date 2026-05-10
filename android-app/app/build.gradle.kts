@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "io.github.melmarion.readtheroom.android"
+    namespace = "io.github.moranetz.readtheroom.android"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "io.github.melmarion.readtheroom.android"
+        applicationId = "io.github.moranetz.readtheroom.android"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

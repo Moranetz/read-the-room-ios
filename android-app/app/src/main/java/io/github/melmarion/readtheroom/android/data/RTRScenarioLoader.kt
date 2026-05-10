@@ -1,4 +1,4 @@
-package io.github.melmarion.readtheroom.android.data
+package io.github.moranetz.readtheroom.android.data
 
 import android.content.Context
 import kotlinx.serialization.json.Json

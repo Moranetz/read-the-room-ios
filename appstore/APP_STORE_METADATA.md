@@ -42,4 +42,4 @@ social skills,influence,persuasion,conversation,EQ,emotional intelligence,commun
 Initial release.
 
 ## Support URL
-https://github.com/melmarion/read-the-room-ios
+https://github.com/moranetz/read-the-room-ios

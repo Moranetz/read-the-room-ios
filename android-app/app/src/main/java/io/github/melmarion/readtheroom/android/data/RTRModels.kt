@@ -1,4 +1,4 @@
-package io.github.melmarion.readtheroom.android.data
+package io.github.moranetz.readtheroom.android.data
 
 import androidx.compose.ui.graphics.Color
 import kotlinx.serialization.Serializable

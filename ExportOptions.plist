@@ -6,7 +6,7 @@
   <key>teamID</key><string>Q242KWQD56</string>
   <key>signingStyle</key><string>manual</string>
   <key>provisioningProfiles</key>
-  <dict><key>com.melmarion.ReadTheRoom</key><string>com.melmarion.ReadTheRoom AppStore</string></dict>
+  <dict><key>com.moranetz.ReadTheRoom</key><string>com.moranetz.ReadTheRoom AppStore</string></dict>
   <key>signingCertificate</key><string>Apple Distribution: MARION MORANETZ (Q242KWQD56)</string>
 </dict>
 </plist>

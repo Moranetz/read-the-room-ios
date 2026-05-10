@@ -1,7 +1,7 @@
 # Read the Room
 
-[![iOS CI](https://github.com/melmarion/read-the-room-ios/actions/workflows/ios-ci.yml/badge.svg)](https://github.com/melmarion/read-the-room-ios/actions/workflows/ios-ci.yml)
-[![Status](https://img.shields.io/badge/status-native%20prototype-0f172a)](https://github.com/melmarion/read-the-room-ios)
+[![iOS CI](https://github.com/moranetz/read-the-room-ios/actions/workflows/ios-ci.yml/badge.svg)](https://github.com/moranetz/read-the-room-ios/actions/workflows/ios-ci.yml)
+[![Status](https://img.shields.io/badge/status-native%20prototype-0f172a)](https://github.com/moranetz/read-the-room-ios)
 
 Native iOS 17 SwiftUI persuasion simulator for practicing social judgment, tension management, and influence under pressure.
 

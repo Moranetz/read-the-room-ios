@@ -1,4 +1,4 @@
-package io.github.melmarion.readtheroom.android.ui
+package io.github.moranetz.readtheroom.android.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -50,16 +50,16 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.lifecycle.viewModelScope
-import io.github.melmarion.readtheroom.android.data.Character
-import io.github.melmarion.readtheroom.android.data.GameEngine
-import io.github.melmarion.readtheroom.android.data.RTRColors
-import io.github.melmarion.readtheroom.android.data.RTRLoadedState
-import io.github.melmarion.readtheroom.android.data.RTRRepository
-import io.github.melmarion.readtheroom.android.data.RTRSaveState
-import io.github.melmarion.readtheroom.android.data.ResponseOption
-import io.github.melmarion.readtheroom.android.data.ResponseStep
-import io.github.melmarion.readtheroom.android.data.Scenario
-import io.github.melmarion.readtheroom.android.data.SkillScores
+import io.github.moranetz.readtheroom.android.data.Character
+import io.github.moranetz.readtheroom.android.data.GameEngine
+import io.github.moranetz.readtheroom.android.data.RTRColors
+import io.github.moranetz.readtheroom.android.data.RTRLoadedState
+import io.github.moranetz.readtheroom.android.data.RTRRepository
+import io.github.moranetz.readtheroom.android.data.RTRSaveState
+import io.github.moranetz.readtheroom.android.data.ResponseOption
+import io.github.moranetz.readtheroom.android.data.ResponseStep
+import io.github.moranetz.readtheroom.android.data.Scenario
+import io.github.moranetz.readtheroom.android.data.SkillScores
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
@@ -366,7 +366,7 @@ private fun ChatScreen(
 }
 
 @Composable
-private fun MessageBubble(message: io.github.melmarion.readtheroom.android.data.ChatMessage) {
+private fun MessageBubble(message: io.github.moranetz.readtheroom.android.data.ChatMessage) {
     androidx.compose.foundation.layout.Row(
         modifier = Modifier
             .fillMaxWidth()
