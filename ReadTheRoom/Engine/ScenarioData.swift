@@ -17,9 +17,36 @@ enum ScenarioData {
         scenarios(for: characterId).count
     }
 
+    // One typed constant per scenario. As a single 2,600-line literal this took the compiler
+    // more than 26 GB of memory.
     static let all: [Scenario] = [
-        // ─── MAYA ──────────────────────────────────────────────
-        Scenario(id: "maya", characterId: "maya", firstMessage: "ok.", firstAction: nil,
+        s_maya,
+        s_danny,
+        s_mia,
+        s_james,
+        s_omar,
+        s_lena,
+        s_alex,
+        s_apology,
+        s_cameron,
+        s_cameron_ch2,
+        s_cameron_ch3,
+        s_confrontation,
+        s_dad,
+        s_dad_ch2,
+        s_dismissive_healing,
+        s_girlschat,
+        s_interview,
+        s_james_ch2,
+        s_maya_ch2,
+        s_memory_mom,
+        s_sarah,
+        s_sarah_ch2,
+        s_sarah_ch3,
+    ]
+
+    // ─── MAYA ──────────────────────────────────────────────
+    private static let s_maya: Scenario = Scenario(id: "maya", characterId: "maya", firstMessage: "ok.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "you", text: "heading home"),
                     HistoryMessage(speaker: "maya", text: "ok"),
@@ -65,10 +92,10 @@ enum ScenarioData {
                     ResponseOption(text: "Let's start over. Tonight. Right now.", vibe: "bold", scores: SkillScores(charm: 3, timing: 3), technique: "[URGENCY]", npcInnerReaction: "I missed you."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── DANNY ─────────────────────────────────────────────
-        Scenario(id: "danny", characterId: "danny", firstMessage: "yo rent's due friday you good?", firstAction: nil, conversationHistory: nil, nodes: [
+    // ─── DANNY ─────────────────────────────────────────────
+    private static let s_danny: Scenario = Scenario(id: "danny", characterId: "danny", firstMessage: "yo rent's due friday you good?", firstAction: nil, conversationHistory: nil, nodes: [
             ConversationNode(
                 npcMessage: "yo rent's due friday you good?", npcAction: nil,
                 thought: "He's worried. Give him a role to play.", innerState: "Please don't say it's late.",
@@ -105,10 +132,10 @@ enum ScenarioData {
                     ResponseOption(text: "Don't tell anyone? I'm embarrassed.", vibe: "vulnerable", scores: SkillScores(charm: 2, framing: 3), technique: "Shared secrets bond.", npcInnerReaction: "Between us."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── MIA ───────────────────────────────────────────────
-        Scenario(id: "mia", characterId: "mia", firstMessage: nil,
+    // ─── MIA ───────────────────────────────────────────────
+    private static let s_mia: Scenario = Scenario(id: "mia", characterId: "mia", firstMessage: nil,
                  firstAction: "[1:04 AM — She watched your story in 4 minutes.]", conversationHistory: nil, nodes: [
             ConversationNode(
                 npcMessage: nil, npcAction: "[1:04 AM — She watched your story in 4 minutes.]",
@@ -147,10 +174,10 @@ enum ScenarioData {
                     ResponseOption(text: "I miss this. Talking to you.", vibe: "vulnerable", scores: SkillScores(charm: 3, empathy: 3), technique: "Not 'I miss you' — 'I miss THIS.'", npcInnerReaction: "Me too."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── JAMES ─────────────────────────────────────────────
-        Scenario(id: "james", characterId: "james", firstMessage: "idk man I'm not really feeling going out", firstAction: nil, conversationHistory: nil, nodes: [
+    // ─── JAMES ─────────────────────────────────────────────
+    private static let s_james: Scenario = Scenario(id: "james", characterId: "james", firstMessage: "idk man I'm not really feeling going out", firstAction: nil, conversationHistory: nil, nodes: [
             ConversationNode(
                 npcMessage: "idk man I'm not really feeling going out", npcAction: nil,
                 thought: "'idk' is not 'no.'", innerState: "I want to stay home. But not alone.",
@@ -170,10 +197,10 @@ enum ScenarioData {
                     ResponseOption(text: "Come on do it for me. Please?", vibe: "trap", scores: SkillScores(charm: -1, leverage: -1), technique: "Begging = selfish.", npcInnerReaction: "About what YOU want."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── OMAR ──────────────────────────────────────────────
-        Scenario(id: "omar", characterId: "omar", firstMessage: nil,
+    // ─── OMAR ──────────────────────────────────────────────
+    private static let s_omar: Scenario = Scenario(id: "omar", characterId: "omar", firstMessage: nil,
                  firstAction: "He's alone at the bar. Nursing a whiskey.", conversationHistory: nil, nodes: [
             ConversationNode(
                 npcMessage: nil, npcAction: "He's alone at the bar. Nursing a whiskey.",
@@ -195,10 +222,10 @@ enum ScenarioData {
                     ResponseOption(text: "We should hang out! Let me get your number!", vibe: "trap", scores: SkillScores(charm: -2, timing: -1), technique: "Too eager.", npcInnerReaction: "Pump the brakes."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── LENA (Therapist) ──────────────────────────────────
-        Scenario(id: "lena", characterId: "lena",
+    // ─── LENA (Therapist) ──────────────────────────────────
+    private static let s_lena: Scenario = Scenario(id: "lena", characterId: "lena",
                  firstMessage: "You do this thing where you say something that sounds vulnerable but it's actually a move. You know that, right?",
                  firstAction: nil, conversationHistory: nil, nodes: [
             ConversationNode(
@@ -220,13 +247,12 @@ enum ScenarioData {
                     ResponseOption(text: "You're really good at this.", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), technique: "Flattery. In therapy.", npcInnerReaction: "Back to performing."),
                 ]
             ),
-        ]),
+        ])
 
-        // ═══════════════════════════════════════════════════════
-        // CHARISMA SCENARIOS (generated from JSON)
-        // ═══════════════════════════════════════════════════════
-
-        // ─── ALEX ──────────────────────────────────────────────
+    // ═══════════════════════════════════════════════════════
+    // CHARISMA SCENARIOS (generated from JSON)
+    // ═══════════════════════════════════════════════════════
+    private static let s_alex: Scenario = // ─── ALEX ──────────────────────────────────────────────
         Scenario(id: "alex", characterId: "alex", firstMessage: "Progress means?", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "alex", text: "Status on the Johnson project?"),
@@ -437,10 +463,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "thanks for being so clear. really appreciate it", "neutral": "okay thanks", "distant": "i'll check in monday"]
             ),
-        ]),
+        ])
 
-        // ─── APOLOGY ───────────────────────────────────────────
-        Scenario(id: "apology", characterId: "apology", firstMessage: "Cool.", firstAction: nil,
+    // ─── APOLOGY ───────────────────────────────────────────
+    private static let s_apology: Scenario = Scenario(id: "apology", characterId: "apology", firstMessage: "Cool.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "sam", text: "You said you'd be there."),
                     HistoryMessage(speaker: "sam", text: "I was looking for you all night."),
@@ -568,10 +594,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "Thank you for this. Let's move forward.", "neutral": "I appreciate you owning this. We'll see.", "distant": "Okay."]
             ),
-        ]),
+        ])
 
-        // ─── CAMERON ───────────────────────────────────────────
-        Scenario(id: "cameron", characterId: "cameron", firstMessage: "so what do you do", firstAction: nil,
+    // ─── CAMERON ───────────────────────────────────────────
+    private static let s_cameron: Scenario = Scenario(id: "cameron", characterId: "cameron", firstMessage: "so what do you do", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "you", text: "hey, good meeting you at the thing yesterday"),
                     HistoryMessage(speaker: "cameron", text: "which thing"),
@@ -737,10 +763,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "okay so random but there's this gallery thing friday. it's mostly my friend's stuff but I have one piece there. no pressure or anything", "neutral": "anyway i'll let you go", "distant": "bye"]
             ),
-        ]),
+        ])
 
-        // ─── CAMERON_CH2 ───────────────────────────────────────
-        Scenario(id: "cameron_ch2", characterId: "cameron", firstMessage: "ever feel like everyone wants something from you", firstAction: nil,
+    // ─── CAMERON_CH2 ───────────────────────────────────────
+    private static let s_cameron_ch2: Scenario = Scenario(id: "cameron_ch2", characterId: "cameron", firstMessage: "ever feel like everyone wants something from you", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "cameron", text: "hey can i ask you something weird"),
                  ], nodes: [
@@ -855,10 +881,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "anyway. thanks for not making this weird", "neutral": "i should probably sleep", "distant": "night"]
             ),
-        ]),
+        ])
 
-        // ─── CAMERON_CH3 ───────────────────────────────────────
-        Scenario(id: "cameron_ch3", characterId: "cameron", firstMessage: "i'm thinking about cutting off my family's money. like all of it.", firstAction: nil,
+    // ─── CAMERON_CH3 ───────────────────────────────────────
+    private static let s_cameron_ch3: Scenario = Scenario(id: "cameron_ch3", characterId: "cameron", firstMessage: "i'm thinking about cutting off my family's money. like all of it.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "cameron", text: "you free to talk?"),
                     HistoryMessage(speaker: "you", text: "yeah what's up"),
@@ -959,10 +985,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "thanks for being real with me. everyone else either thinks it's crazy or is way too supportive. you actually get it", "neutral": "appreciate it", "distant": "k"]
             ),
-        ]),
+        ])
 
-        // ─── CONFRONTATION ─────────────────────────────────────
-        Scenario(id: "confrontation", characterId: "confrontation", firstMessage: "Cool.", firstAction: nil,
+    // ─── CONFRONTATION ─────────────────────────────────────
+    private static let s_confrontation: Scenario = Scenario(id: "confrontation", characterId: "confrontation", firstMessage: "Cool.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "alex", text: "You never make time for me anymore."),
                     HistoryMessage(speaker: "alex", text: "It's like I don't even exist to you."),
@@ -1090,10 +1116,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "Thank you for hearing me. For really hearing me.", "neutral": "We'll see what happens.", "distant": "Okay."]
             ),
-        ]),
+        ])
 
-        // ─── DAD ───────────────────────────────────────────────
-        Scenario(id: "dad", characterId: "dad", firstMessage: "Never slow down, do you.", firstAction: nil,
+    // ─── DAD ───────────────────────────────────────────────
+    private static let s_dad: Scenario = Scenario(id: "dad", characterId: "dad", firstMessage: "Never slow down, do you.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "dad", text: "How are you?"),
                     HistoryMessage(speaker: "you", text: "good, busy"),
@@ -1315,10 +1341,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "Looking forward to hearing from you tomorrow.", "neutral": "We'll see how it goes.", "distant": "Okay."]
             ),
-        ]),
+        ])
 
-        // ─── DAD_CH2 ───────────────────────────────────────────
-        Scenario(id: "dad_ch2", characterId: "dad", firstMessage: "Your mother would have been so proud of you.", firstAction: nil,
+    // ─── DAD_CH2 ───────────────────────────────────────────
+    private static let s_dad_ch2: Scenario = Scenario(id: "dad_ch2", characterId: "dad", firstMessage: "Your mother would have been so proud of you.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "you", text: "Got the promotion!"),
                     HistoryMessage(speaker: "dad", text: "That's wonderful news."),
@@ -1443,10 +1469,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "You were wearing this little blue backpack that was almost as big as you were. She helped you pick it out the week before. You insisted on the one with the planets on it.", "neutral": "It was a long time ago. But I remember it clearly.", "distant": "I should let you get back to celebrating."]
             ),
-        ]),
+        ])
 
-        // ─── DISMISSIVE_HEALING ────────────────────────────────
-        Scenario(id: "dismissive_healing", characterId: "dismissive_healing", firstMessage: "Fine. Busy.", firstAction: nil,
+    // ─── DISMISSIVE_HEALING ────────────────────────────────
+    private static let s_dismissive_healing: Scenario = Scenario(id: "dismissive_healing", characterId: "dismissive_healing", firstMessage: "Fine. Busy.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "you", text: "Hey! Taylor? I thought that was you!"),
                     HistoryMessage(speaker: "taylor", text: "Oh. Hey."),
@@ -1517,10 +1543,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["vulnerable": "I didn't think anyone would actually... I've been pushing everyone away for months. I don't know why.", "remorseful": "I've been doing that to everyone lately. Being cold. I think I'm trying to see who'll stay.", "softening": "I miss how things used to be. Before everything got complicated.", "surprised": "I didn't expect you to be kind about this.", "confused": "I was testing you, I guess. That's messed up. I'm sorry."]
             ),
-        ]),
+        ])
 
-        // ─── GIRLSCHAT ─────────────────────────────────────────
-        Scenario(id: "girlschat", characterId: "girlschat", firstMessage: "like she literally invited everyone except me lol", firstAction: nil,
+    // ─── GIRLSCHAT ─────────────────────────────────────────
+    private static let s_girlschat: Scenario = Scenario(id: "girlschat", characterId: "girlschat", firstMessage: "like she literally invited everyone except me lol", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "priya", text: "ok so"),
                     HistoryMessage(speaker: "priya", text: "did you guys see kira's story"),
@@ -1735,10 +1761,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "[nadia] ok so i talked to kira\n[nadia] she feels terrible. she said it genuinely was last minute and she didn't think about it\n[nadia] she wants to reach out to you priya\n[priya] ... ok\n[priya] she can text me i guess", "neutral": "[nadia] priya are you still there\n[priya] yeah\n[priya] just thinking\n[nadia] about what", "distant": "[nadia] she left the chat.\n[nadia] what do we do now"]
             ),
-        ]),
+        ])
 
-        // ─── INTERVIEW ─────────────────────────────────────────
-        Scenario(id: "interview", characterId: "interview", firstMessage: "Walk me through why you left your last role.", firstAction: nil,
+    // ─── INTERVIEW ─────────────────────────────────────────
+    private static let s_interview: Scenario = Scenario(id: "interview", characterId: "interview", firstMessage: "Walk me through why you left your last role.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "interviewer", text: "Thanks for coming in today. Tell me about yourself."),
                     HistoryMessage(speaker: "you", text: "I've been in the industry for 5 years, mostly focused on product development..."),
@@ -1911,10 +1937,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "Last question: Why should we hire you?", "neutral": "What questions do you have for me?", "distant": "We'll be in touch."]
             ),
-        ]),
+        ])
 
-        // ─── JAMES_CH2 ─────────────────────────────────────────
-        Scenario(id: "james_ch2", characterId: "james", firstMessage: "you free friday?", firstAction: nil,
+    // ─── JAMES_CH2 ─────────────────────────────────────────
+    private static let s_james_ch2: Scenario = Scenario(id: "james_ch2", characterId: "james", firstMessage: "you free friday?", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "james", text: "hey man"),
                     HistoryMessage(speaker: "james", text: "you free friday?"),
@@ -2000,10 +2026,10 @@ enum ScenarioData {
                     ResponseOption(text: "If nothing else comes up.", vibe: "warm", scores: SkillScores(framing: -3, empathy: -3), technique: "Makes him backup plan."),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── MAYA_CH2 ──────────────────────────────────────────
-        Scenario(id: "maya_ch2", characterId: "maya", firstMessage: "you up?", firstAction: nil,
+    // ─── MAYA_CH2 ──────────────────────────────────────────
+    private static let s_maya_ch2: Scenario = Scenario(id: "maya_ch2", characterId: "maya", firstMessage: "you up?", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "maya", text: "you up?"),
                  ], nodes: [
@@ -2142,10 +2168,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "i've been missing this. like... actually talking. we used to do this all the time", "neutral": "so what do we do", "distant": "[no message - ended conversation]"]
             ),
-        ]),
+        ])
 
-        // ─── MEMORY_MOM ────────────────────────────────────────
-        Scenario(id: "memory_mom", characterId: "memory_mom", firstMessage: nil, firstAction: nil,
+    // ─── MEMORY_MOM ────────────────────────────────────────
+    private static let s_memory_mom: Scenario = Scenario(id: "memory_mom", characterId: "memory_mom", firstMessage: nil, firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "mom", text: "How was your day honey?"),
                     HistoryMessage(speaker: "you", text: "fine"),
@@ -2185,10 +2211,10 @@ enum ScenarioData {
                     ResponseOption(text: "Goodbye mom", vibe: "warm", scores: SkillScores(empathy: 3)),
                 ]
             ),
-        ]),
+        ])
 
-        // ─── SARAH ─────────────────────────────────────────────
-        Scenario(id: "sarah", characterId: "sarah", firstMessage: "ok just checking", firstAction: nil,
+    // ─── SARAH ─────────────────────────────────────────────
+    private static let s_sarah: Scenario = Scenario(id: "sarah", characterId: "sarah", firstMessage: "ok just checking", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "sarah", text: "did my point make sense earlier?"),
                     HistoryMessage(speaker: "you", text: "yeah"),
@@ -2415,10 +2441,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "thanks. i really needed to hear that", "neutral": "okay thanks", "distant": "whatever"]
             ),
-        ]),
+        ])
 
-        // ─── SARAH_CH2 ─────────────────────────────────────────
-        Scenario(id: "sarah_ch2", characterId: "sarah", firstMessage: "so they went with jake's idea for the sprint. his version of MY idea lol", firstAction: nil,
+    // ─── SARAH_CH2 ─────────────────────────────────────────
+    private static let s_sarah_ch2: Scenario = Scenario(id: "sarah_ch2", characterId: "sarah", firstMessage: "so they went with jake's idea for the sprint. his version of MY idea lol", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "sarah", text: "sprint planning just ended"),
                     HistoryMessage(speaker: "you", text: "how'd it go?"),
@@ -2517,10 +2543,10 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "thanks for not just telling me what to do btw. actually helped to talk it through", "neutral": "anyway. back to work lol", "distant": "gotta go"]
             ),
-        ]),
+        ])
 
-        // ─── SARAH_CH3 ─────────────────────────────────────────
-        Scenario(id: "sarah_ch3", characterId: "sarah", firstMessage: "ok so. they want me to present to the exec team. like the EXEC team.", firstAction: nil,
+    // ─── SARAH_CH3 ─────────────────────────────────────────
+    private static let s_sarah_ch3: Scenario = Scenario(id: "sarah_ch3", characterId: "sarah", firstMessage: "ok so. they want me to present to the exec team. like the EXEC team.", firstAction: nil,
                  conversationHistory: [
                     HistoryMessage(speaker: "sarah", text: "hey you around?"),
                     HistoryMessage(speaker: "you", text: "yeah what's up?"),
@@ -2644,8 +2670,6 @@ enum ScenarioData {
                 ],
                 branchMessages: ["warm": "I DID IT. they loved it. like genuinely loved it. i can't believe it", "neutral": "it went okay. they seemed to like it", "distant": "it's over. didn't bomb at least"]
             ),
-        ]),
+        ])
 
-
-    ]
 }

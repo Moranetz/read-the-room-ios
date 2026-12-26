@@ -19,6 +19,5 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
       - uses: gradle/wrapper-validation-action@v3
       - run: ./gradlew :app:assembleDebug
