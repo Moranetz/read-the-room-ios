@@ -1,17 +1,9 @@
-Practice reading rooms before the room reads you.
+Read the Room is a game about answering a text well.
 
-Read the Room is a persuasion simulator for practicing social judgment, influence timing, and conversational framing in structured scenarios.
+You get someone's messages, work out what they mean, and build a reply from three pieces. Then you see how they took it and why.
 
-STRUCTURED CONVERSATION PLAY
-Enter social situations with clear objectives. Choose your words. Read the reactions. Adjust your approach. Every conversation is a training ground for real-world social intelligence.
+Some of what you want is kind, like making up with a friend whose big day you missed. Some of it is selfish, like getting a coworker's client list. The game scores both.
 
-INFLUENCE & TIMING
-Knowing what to say is only half the skill. Knowing when to say it is the other half. The simulator rewards patience, observation, and precise timing.
+There are 16 characters and 23 conversations. One is with your late mother, and every reply to her scores the same. The last is with your therapist, who sees through all of it.
 
-FRAMING PRACTICE
-The same message framed differently gets completely different results. Practice reframing until the right frame becomes instinct.
-
-SOCIAL JUDGMENT
-Not every situation calls for the same approach. Learn to read context, power dynamics, emotional states, and social norms — then respond accordingly.
-
-Built for anyone who wants to be better with people. Not manipulative. Not sleazy. Just more aware, more intentional, and more effective in every conversation.
+The points are my judgment about made-up people. They can't tell you how a real person will react.
