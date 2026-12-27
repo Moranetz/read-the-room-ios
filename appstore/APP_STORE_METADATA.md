@@ -36,7 +36,7 @@ Not every situation calls for the same approach. Learn to read context, power dy
 Built for anyone who wants to be better with people. Not manipulative. Not sleazy. Just more aware, more intentional, and more effective in every conversation.
 
 ## Keywords
-social skills,influence,persuasion,conversation,EQ,emotional intelligence,communication,practice,simulation,people
+social skills,influence,persuasion,conversation,EQ,emotional,communication,practice,story,people
 
 ## What's New (Version 1.0.0)
 Initial release.
