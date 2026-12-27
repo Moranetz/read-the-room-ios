@@ -1,12 +1,18 @@
 # Read the Room
 
-An iPhone game about reading people over text. You get someone's messages, work out what they're really saying, and build a reply from three pieces: an opening, a middle and an ending.
+Honesty starts to look like a tactic once you've practised it for points.
 
-There are 16 characters and 23 conversations, with 1,670 lines to choose from. Some are easy to want to get right, like apologizing to a friend whose big day you missed. Others hand you a selfish goal, like getting a coworker to give up her client list. The last character is your therapist, who has watched you do this for six months.
+You get someone's messages, work out what they mean, and build a reply from three pieces. There are 16 characters. One is a friend whose big day you missed. Another is a coworker, and your goal is to make her want to share her client list. The game doesn't pretend those are the same kind of goal, and it scores you on both.
+
+Then you reach Lena, your therapist, who has watched you do this for six months. Her best answers are labelled "No technique." They still earn points, which is a problem the game can't get out of.
+
+One conversation works differently. The last texts from your mother are about soup on Sunday, and she was last active two years ago. Every reply to her scores the same.
+
+I wrote all 1,670 lines and set the points, so a high score means you chose what I would have. It hasn't been tried against real conversations.
 
 ## How scoring works
 
-Each line carries points for charm, framing, leverage, empathy and timing. I wrote the lines and set the points myself, so a high score means you picked what I'd have picked. It hasn't been tested on real conversations.
+There are 23 conversations. Each line carries points for charm, framing, leverage, empathy and timing.
 
 Your progress is saved on the phone. Replaying a conversation only earns points if you beat your best score.
 
