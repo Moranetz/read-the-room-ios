@@ -121,8 +121,15 @@ data class GameState(
 
 class GameEngine(
     val character: Character,
-    val scenario: Scenario
+    source: Scenario
 ) {
+    /** The strongest reply is usually written first, so each conversation shows its replies in a new order. */
+    val scenario: Scenario = source.copy(
+        nodes = source.nodes.map {
+            it.copy(opening = it.opening.shuffled(), middle = it.middle.shuffled(), ending = it.ending.shuffled())
+        }
+    )
+
     var state: GameState = GameState(messages = seedMessages())
         private set
 

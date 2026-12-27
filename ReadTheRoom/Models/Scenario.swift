@@ -112,3 +112,20 @@ struct SkillScores {
         self.timing = timing
     }
 }
+
+// MARK: - Reply order
+
+extension Scenario {
+    /// The strongest reply is usually written first in the data, so tapping the top one every time
+    /// used to earn most of the points. Each conversation now shows its replies in a new order.
+    func withShuffledReplies() -> Scenario {
+        Scenario(id: id, characterId: characterId, firstMessage: firstMessage, firstAction: firstAction,
+                 conversationHistory: conversationHistory,
+                 nodes: nodes.map { node in
+                    ConversationNode(npcMessage: node.npcMessage, npcAction: node.npcAction,
+                                     thought: node.thought, innerState: node.innerState,
+                                     opening: node.opening.shuffled(), middle: node.middle.shuffled(),
+                                     ending: node.ending.shuffled(), branchMessages: node.branchMessages)
+                 })
+    }
+}

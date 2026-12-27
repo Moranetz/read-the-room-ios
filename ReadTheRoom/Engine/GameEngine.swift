@@ -10,7 +10,7 @@ final class GameEngine {
 
     init(character: Character, scenario: Scenario) {
         self.character = character
-        self.scenario = scenario
+        self.scenario = scenario.withShuffledReplies()
         self.state = GameState()
         seedMessages()
     }

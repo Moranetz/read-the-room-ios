@@ -12,7 +12,7 @@ I wrote all 1,670 lines and set the points, so a high score means you chose what
 
 ## How scoring works
 
-There are 23 conversations. Each line carries points for charm, framing, leverage, empathy and timing.
+There are 23 conversations. Each line carries points for charm, framing, leverage, empathy and timing. The replies come in a new order each time, because I had written the best one first so often that always tapping the top line earned 84% of the points.
 
 Your progress is saved on the phone. Replaying a conversation only earns points if you beat your best score.
 
