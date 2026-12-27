@@ -71,7 +71,7 @@ struct ChatView: View {
                     .foregroundStyle(.white)
                 Text(character.subtitle)
                     .font(.system(size: 11, weight: .medium))
-                    .foregroundStyle(.white.opacity(0.4))
+                    .foregroundStyle(.white.opacity(0.6))
             }
 
             Spacer()
@@ -81,7 +81,7 @@ struct ChatView: View {
             } label: {
                 Image(systemName: audioDirector.musicEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
                     .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(audioDirector.musicEnabled ? RTRColors.blue : .white.opacity(0.45))
+                    .foregroundStyle(audioDirector.musicEnabled ? RTRColors.blue : .white.opacity(0.65))
                     .frame(width: 30, height: 30)
                     .background(
                         Circle()
@@ -96,7 +96,7 @@ struct ChatView: View {
             } label: {
                 Image(systemName: audioDirector.sfxEnabled ? "waveform.circle.fill" : "waveform.circle")
                     .font(.system(size: 13, weight: .semibold))
-                    .foregroundStyle(audioDirector.sfxEnabled ? RTRColors.teal : .white.opacity(0.45))
+                    .foregroundStyle(audioDirector.sfxEnabled ? RTRColors.teal : .white.opacity(0.65))
                     .frame(width: 30, height: 30)
                     .background(
                         Circle()
@@ -108,9 +108,9 @@ struct ChatView: View {
 
             // Objective badge
             Text(character.objective.components(separatedBy: ":").first ?? "")
-                .font(.system(size: 8, weight: .heavy))
+                .font(.system(size: 10, weight: .heavy))
                 .tracking(0.5)
-                .foregroundStyle(RTRColors.purple)
+                .foregroundStyle(RTRColors.goal)
                 .padding(.horizontal, 8)
                 .padding(.vertical, 4)
                 .background(
@@ -155,10 +155,10 @@ struct ChatView: View {
         HStack(spacing: 6) {
             Image(systemName: "brain.head.profile")
                 .font(.system(size: 10))
-                .foregroundStyle(.white.opacity(0.3))
+                .foregroundStyle(.white.opacity(0.6))
             Text(thought)
                 .font(.system(size: 11, weight: .medium))
-                .foregroundStyle(.white.opacity(0.45))
+                .foregroundStyle(.white.opacity(0.65))
                 .italic()
         }
         .padding(.horizontal, 16)
@@ -224,9 +224,9 @@ struct ChatView: View {
                     let active = step == engine.state.step
 
                     Text(step.label)
-                        .font(.system(size: 7, weight: .heavy))
+                        .font(.system(size: 10, weight: .heavy))
                         .tracking(0.8)
-                        .foregroundStyle(done ? RTRColors.green.opacity(0.6) : active ? RTRColors.purple.opacity(0.7) : .white.opacity(0.15))
+                        .foregroundStyle(done ? RTRColors.green : active ? RTRColors.goal : .white.opacity(0.5))
                         .frame(width: 55)
                 }
             }
@@ -285,9 +285,9 @@ struct ChatView: View {
 
                 // Vibe tag
                 Text(option.vibe.uppercased())
-                    .font(.system(size: 7, weight: .heavy))
+                    .font(.system(size: 10, weight: .heavy))
                     .tracking(0.5)
-                    .foregroundStyle(VibeColor.color(for: option.vibe).opacity(0.7))
+                    .foregroundStyle(VibeColor.color(for: option.vibe))
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 11)
@@ -311,9 +311,9 @@ struct ChatView: View {
     private var resultsBar: some View {
         VStack(spacing: 12) {
             Text("CONVERSATION COMPLETE")
-                .font(.system(size: 8, weight: .heavy))
+                .font(.system(size: 10, weight: .heavy))
                 .tracking(2)
-                .foregroundStyle(.white.opacity(0.4))
+                .foregroundStyle(.white.opacity(0.6))
 
             // Score summary
             HStack(spacing: 16) {
@@ -352,9 +352,9 @@ struct ChatView: View {
                 .foregroundStyle(color)
                 .monospacedDigit()
             Text(label)
-                .font(.system(size: 7, weight: .heavy))
+                .font(.system(size: 10, weight: .heavy))
                 .tracking(0.5)
-                .foregroundStyle(.white.opacity(0.35))
+                .foregroundStyle(.white.opacity(0.6))
         }
     }
 }

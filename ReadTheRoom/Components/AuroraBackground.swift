@@ -6,40 +6,46 @@ struct AuroraBackground: View {
     @State private var animate = false
 
     var body: some View {
-        ZStack {
-            // Base gradient
-            LinearGradient(
-                colors: [
-                    Color(hex: "0d1b2a"),
-                    Color(hex: "1b2838"),
-                    Color(hex: "1a3a5c"),
-                    Color(hex: "1a4a5e"),
-                    Color(hex: "1e5a4a"),
-                    Color(hex: "1a3a2e"),
-                ],
-                startPoint: .topLeading,
-                endPoint: .bottomTrailing
-            )
+        // The blobs are wider than a phone. In an overlay they can't stretch the screens in front of them.
+        Color.clear
+            .overlay {
+            ZStack {
+                // Base gradient
+                LinearGradient(
+                    colors: [
+                        Color(hex: "0d1b2a"),
+                        Color(hex: "1b2838"),
+                        Color(hex: "1a3a5c"),
+                        Color(hex: "1a4a5e"),
+                        Color(hex: "1e5a4a"),
+                        Color(hex: "1a3a2e"),
+                    ],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                )
 
-            // Aurora blobs
-            ForEach(0..<4, id: \.self) { i in
-                Circle()
-                    .fill(auroraColor(i).opacity(0.3))
-                    .blur(radius: 80)
-                    .frame(width: auroraSize(i), height: auroraSize(i))
-                    .offset(auroraOffset(i))
-                    .animation(
-                        .easeInOut(duration: Double(12 + i * 3))
-                        .repeatForever(autoreverses: true),
-                        value: animate
-                    )
+                // Aurora blobs
+                ForEach(0..<4, id: \.self) { i in
+                    Circle()
+                        .fill(auroraColor(i).opacity(0.3))
+                        .blur(radius: 80)
+                        .frame(width: auroraSize(i), height: auroraSize(i))
+                        .offset(auroraOffset(i))
+                        .animation(
+                            .easeInOut(duration: Double(12 + i * 3))
+                            .repeatForever(autoreverses: true),
+                            value: animate
+                        )
+                }
+
+                // Bokeh particles
+                BokehField()
             }
-
-            // Bokeh particles
-            BokehField()
-        }
-        .ignoresSafeArea()
-        .onAppear { animate = true }
+            }
+            .clipped()
+            .ignoresSafeArea()
+            .accessibilityHidden(true)
+            .onAppear { animate = true }
     }
 
     private func auroraColor(_ i: Int) -> Color {

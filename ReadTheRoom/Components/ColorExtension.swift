@@ -20,6 +20,8 @@ enum RTRColors {
     static let orange = Color(hex: "FF9F0A")
     static let red = Color(hex: "FF453A")
     static let purple = Color(hex: "BF5AF2")
+    /// Purple for words on the blue-green background; the darker one is too faint to read there.
+    static let goal = Color(hex: "DDB3FA")
     static let teal = Color(hex: "5ED4C8")
     static let gold = Color(hex: "FFD700")
 

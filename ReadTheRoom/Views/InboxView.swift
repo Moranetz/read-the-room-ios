@@ -49,7 +49,7 @@ struct InboxView: View {
 
                 Text("\(xp) XP")
                     .font(.system(size: 12, weight: .bold))
-                    .foregroundStyle(RTRColors.purple)
+                    .foregroundStyle(RTRColors.goal)
                     .padding(.horizontal, 10)
                     .padding(.vertical, 5)
                     .background(
@@ -134,7 +134,7 @@ struct InboxView: View {
                         .frame(width: 50, height: 50)
                     Image(systemName: "lock.fill")
                         .font(.system(size: 14))
-                        .foregroundStyle(.white.opacity(0.4))
+                        .foregroundStyle(.white.opacity(0.65))
                 }
 
                 // Completion badge
@@ -155,7 +155,7 @@ struct InboxView: View {
                 HStack {
                     Text(character.name)
                         .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(locked ? .white.opacity(0.3) : .white)
+                        .foregroundStyle(locked ? .white.opacity(0.5) : .white)
                     Spacer()
                     if locked {
                         Text("\(character.requireXP) XP")
@@ -175,7 +175,7 @@ struct InboxView: View {
 
                 Text(character.objective)
                     .font(.system(size: 12, weight: .medium))
-                    .foregroundStyle(locked ? .white.opacity(0.15) : RTRColors.purple.opacity(0.7))
+                    .foregroundStyle(locked ? .white.opacity(0.4) : RTRColors.goal)
                     .lineLimit(1)
 
                 if locked {
@@ -186,13 +186,13 @@ struct InboxView: View {
 
                         Text("Tone signature forming behind the lock")
                             .font(.system(size: 12, weight: .regular))
-                            .foregroundStyle(.white.opacity(0.28))
+                            .foregroundStyle(.white.opacity(0.5))
                             .lineLimit(1)
                     }
                 } else {
                     Text(character.briefing)
                         .font(.system(size: 12, weight: .regular))
-                        .foregroundStyle(.white.opacity(0.4))
+                        .foregroundStyle(.white.opacity(0.65))
                         .lineLimit(1)
                 }
             }
