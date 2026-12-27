@@ -4,6 +4,7 @@ struct ContentView: View {
     @Environment(RTRAudioDirector.self) private var audioDirector
     @State private var selectedCharacterId: String?
     @State private var selectedChapter: Int = 0
+    @State private var attempt = 0
     @State private var progressStore = ProgressStore()
 
     var body: some View {
@@ -18,6 +19,7 @@ struct ContentView: View {
                     ChatView(
                         character: character,
                         scenario: scenarios[chapter],
+                        previousBest: progressStore.bestScoreIfPlayed(for: scenarios[chapter].id),
                         onBack: {
                             audioDirector.play(.threadClose)
                             audioDirector.transition(to: .inbox, fadeDuration: 0.35, inboxLift: progressStore.totalXP > 0 ? 0.35 : 0)
@@ -31,14 +33,22 @@ struct ContentView: View {
                             }
                             audioDirector.transition(to: .inbox, fadeDuration: 0.5, inboxLift: progressStore.totalXP > 0 ? 1 : 0.5)
                             selectedCharacterId = nil
+                        },
+                        onRetry: { scores in
+                            if progressStore.recordCompletion(for: scenarios[chapter].id, scores: scores) > 0 {
+                                audioDirector.play(.xpGain)
+                            }
+                            attempt += 1
                         }
                     )
+                    .id(attempt)
                     .transition(.move(edge: .trailing).combined(with: .opacity))
                 }
             } else {
                 InboxView(
                     xp: progressStore.totalXP,
                     completedScenarios: progressStore.completedScenarios,
+                    bestScore: progressStore.bestScore,
                     onSelect: { id, chapter in
                         selectedChapter = chapter
                         audioDirector.play(.threadOpen)

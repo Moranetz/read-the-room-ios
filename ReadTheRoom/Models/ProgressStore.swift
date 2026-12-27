@@ -45,6 +45,11 @@ final class ProgressStore {
         bestScenarioTotals[scenarioID, default: 0]
     }
 
+    /// Nil until the chapter has been finished once.
+    func bestScoreIfPlayed(for scenarioID: String) -> Int? {
+        completedScenarioIDs.contains(scenarioID) ? bestScore(for: scenarioID) : nil
+    }
+
     @discardableResult
     func recordCompletion(for scenarioID: String, scores: SkillScores) -> Int {
         let previousBest = bestScenarioTotals[scenarioID, default: 0]

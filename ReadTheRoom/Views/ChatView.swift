@@ -7,15 +7,20 @@ struct ChatView: View {
     let character: Character
     let scenario: Scenario
     let onBack: () -> Void
+    let previousBest: Int?
     let onComplete: (SkillScores) -> Void
+    let onRetry: (SkillScores) -> Void
 
     @State private var engine: GameEngine
 
-    init(character: Character, scenario: Scenario, onBack: @escaping () -> Void, onComplete: @escaping (SkillScores) -> Void) {
+    init(character: Character, scenario: Scenario, previousBest: Int?, onBack: @escaping () -> Void,
+         onComplete: @escaping (SkillScores) -> Void, onRetry: @escaping (SkillScores) -> Void) {
         self.character = character
         self.scenario = scenario
         self.onBack = onBack
+        self.previousBest = previousBest
         self.onComplete = onComplete
+        self.onRetry = onRetry
         self._engine = State(initialValue: GameEngine(character: character, scenario: scenario))
     }
 
@@ -271,23 +276,13 @@ struct ChatView: View {
             }
         } label: {
             HStack(spacing: 10) {
-                // Vibe indicator
-                Circle()
-                    .fill(VibeColor.color(for: option.vibe))
-                    .frame(width: 6, height: 6)
-
                 Text(option.text)
                     .font(.system(size: 13, weight: .medium))
                     .foregroundStyle(.white.opacity(0.85))
                     .multilineTextAlignment(.leading)
 
                 Spacer()
-
-                // Vibe tag
-                Text(option.vibe.uppercased())
-                    .font(.system(size: 10, weight: .heavy))
-                    .tracking(0.5)
-                    .foregroundStyle(VibeColor.color(for: option.vibe))
+                // No label here: "trap" would give the answer away. It shows once the message is sent.
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 11)
@@ -324,6 +319,26 @@ struct ChatView: View {
                 scoreLabel("Time", engine.state.totalScores.timing, RTRColors.blue)
             }
 
+            if scenario.hasBestScore {
+                Text(totalLine)
+                    .font(.system(size: 13, weight: .medium))
+                    .foregroundStyle(.white.opacity(0.75))
+            }
+
+            Button {
+                audioDirector.play(.threadOpen)
+                onRetry(engine.state.totalScores)
+            } label: {
+                Text(scenario.hasBestScore ? "Try again" : "Say something else")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 12)
+                    .background(Capsule().stroke(.white.opacity(0.35), lineWidth: 1))
+                    .contentShape(Capsule())
+            }
+            .padding(.horizontal, 20)
+
             Button {
                 audioDirector.play(.threadClose)
                 onComplete(engine.state.totalScores)
@@ -343,6 +358,12 @@ struct ChatView: View {
         }
         .padding(.vertical, 16)
         .background(.black.opacity(0.5))
+    }
+
+    private var totalLine: String {
+        let total = engine.state.totalScores.total
+        guard let best = previousBest else { return "Total \(total)" }
+        return total > best ? "Total \(total), your best yet (was \(best))" : "Total \(total). Your best is \(best)"
     }
 
     private func scoreLabel(_ label: String, _ value: Int, _ color: Color) -> some View {

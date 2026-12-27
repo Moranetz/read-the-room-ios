@@ -37,12 +37,20 @@ class RTRRepository(
         )
     }
 
-    suspend fun completeScenario(scenarioId: String, gainedXp: Int) {
+    suspend fun completeScenario(scenarioId: String, total: Int) {
         context.dataStore.edit { prefs ->
             val current = prefs[saveKey]?.let { runCatching { json.decodeFromString<RTRSaveState>(it) }.getOrDefault(RTRSaveState()) } ?: RTRSaveState()
+            // XP is only paid for beating your best, so repeating a chapter can't farm it
+            // and a bad run can't take any away. Chapters finished before bests were saved
+            // have already been paid once, so their first replay only sets the best.
+            val known = current.bestTotals[scenarioId]
+            val paidBefore = known == null && scenarioId in current.completedScenarioIds
+            val previousBest = known ?: 0
+            val best = maxOf(previousBest, total)
             val next = current.copy(
-                xp = current.xp + gainedXp,
-                completedScenarioIds = (current.completedScenarioIds + scenarioId).distinct()
+                xp = current.xp + if (paidBefore) 0 else best - previousBest,
+                completedScenarioIds = (current.completedScenarioIds + scenarioId).distinct(),
+                bestTotals = current.bestTotals + (scenarioId to best)
             )
             prefs[saveKey] = json.encodeToString(next)
         }

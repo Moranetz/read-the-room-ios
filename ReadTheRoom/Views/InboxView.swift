@@ -6,8 +6,10 @@ struct InboxView: View {
     @Environment(RTRAudioDirector.self) private var audioDirector
     let xp: Int
     let completedScenarios: Set<String>
+    let bestScore: (String) -> Int
     let onSelect: (String, Int) -> Void
     @State private var auraPulse = false
+    @State private var replaying: Character?
 
     var body: some View {
         VStack(spacing: 0) {
@@ -73,7 +75,13 @@ struct InboxView: View {
                         let allDone = completedCount == scenarios.count
 
                         Button {
-                            if !locked { onSelect(character.id, nextChapter) }
+                            guard !locked else { return }
+                            // Everything here is finished, so ask which chapter to play again.
+                            if allDone && scenarios.count > 1 {
+                                replaying = character
+                            } else {
+                                onSelect(character.id, nextChapter)
+                            }
                         } label: {
                             conversationRow(
                                 character: character,
@@ -92,6 +100,18 @@ struct InboxView: View {
                 }
                 .padding(.bottom, 40)
             }
+        }
+        .confirmationDialog(
+            "Play a chapter again",
+            isPresented: Binding(get: { replaying != nil }, set: { if !$0 { replaying = nil } }),
+            titleVisibility: .visible,
+            presenting: replaying
+        ) { character in
+            ForEach(Array(ScenarioData.scenarios(for: character.id).enumerated()), id: \.element.id) { index, scenario in
+                Button("Chapter \(index + 1), best \(bestScore(scenario.id))") { onSelect(character.id, index) }
+            }
+        } message: { _ in
+            Text("Beating your best score earns the difference in XP.")
         }
         .onAppear {
             audioDirector.transition(to: .inbox, fadeDuration: 0.45, inboxLift: xp > 0 ? 0.25 : 0)

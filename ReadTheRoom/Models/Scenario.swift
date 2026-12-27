@@ -11,6 +11,9 @@ struct Scenario: Identifiable {
     let firstAction: String?     // e.g. "[1:04 AM — She watched your story]"
     let conversationHistory: [HistoryMessage]?
     let nodes: [ConversationNode]
+
+    /// Every reply to Mom scores the same, so there is no best to beat.
+    var hasBestScore: Bool { characterId != "memory_mom" }
 }
 
 struct HistoryMessage {

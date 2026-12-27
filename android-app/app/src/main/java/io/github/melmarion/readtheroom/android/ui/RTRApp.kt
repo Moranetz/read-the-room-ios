@@ -23,6 +23,10 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
+import androidx.compose.runtime.key
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -71,7 +75,8 @@ private val Border = Color.White.copy(alpha = 0.08f)
 
 data class RTRUiState(
     val selectedCharacterId: String? = null,
-    val selectedChapter: Int = 0
+    val selectedChapter: Int = 0,
+    val attempt: Int = 0
 )
 
 class RTRViewModel(
@@ -97,6 +102,11 @@ class RTRViewModel(
     fun completeScenario(scenarioId: String, scores: SkillScores) = viewModelScope.launch {
         repository.completeScenario(scenarioId, scores.total)
         backToInbox()
+    }
+
+    fun retryScenario(scenarioId: String, scores: SkillScores) = viewModelScope.launch {
+        repository.completeScenario(scenarioId, scores.total)
+        uiState = uiState.copy(attempt = uiState.attempt + 1)
     }
 
     class Factory(private val repository: RTRRepository) : ViewModelProvider.Factory {
@@ -137,12 +147,16 @@ fun RTRApp(repository: RTRRepository) {
                     val scenarios = loaded.scenariosFor(selectedId)
                     val chapter = minOf(uiState.selectedChapter, maxOf(scenarios.size - 1, 0))
                     if (character != null && scenarios.isNotEmpty()) {
-                        ChatScreen(
-                            character = character,
-                            scenario = scenarios[chapter],
-                            onBack = viewModel::backToInbox,
-                            onComplete = { viewModel.completeScenario(scenarios[chapter].id, it) }
-                        )
+                        key(uiState.attempt) {
+                            ChatScreen(
+                                character = character,
+                                scenario = scenarios[chapter],
+                                previousBest = loaded.save.bestIfPlayed(scenarios[chapter].id),
+                                onBack = viewModel::backToInbox,
+                                onComplete = { viewModel.completeScenario(scenarios[chapter].id, it) },
+                                onRetry = { viewModel.retryScenario(scenarios[chapter].id, it) }
+                            )
+                        }
                     }
                 }
             }
@@ -155,6 +169,30 @@ private fun InboxScreen(
     loaded: RTRLoadedState,
     onSelect: (String, Int) -> Unit
 ) {
+    var replaying by remember { mutableStateOf<Character?>(null) }
+    replaying?.let { character ->
+        AlertDialog(
+            onDismissRequest = { replaying = null },
+            containerColor = Color(0xFF1B1E30),
+            titleContentColor = TextPrimary,
+            textContentColor = Color.White.copy(alpha = 0.8f),
+            title = { Text("Play a chapter again") },
+            text = {
+                Column {
+                    Text("Beating your best score earns the difference in XP.")
+                    loaded.scenariosFor(character.id).forEachIndexed { index, scenario ->
+                        TextButton(onClick = {
+                            replaying = null
+                            onSelect(character.id, index)
+                        }) {
+                            Text("Chapter ${index + 1}, best ${loaded.save.bestTotals[scenario.id] ?: 0}", color = TextPrimary)
+                        }
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { replaying = null }) { Text("Cancel", color = TextPrimary) } }
+        )
+    }
     Scaffold(containerColor = Color.Transparent, contentWindowInsets = WindowInsets.statusBars) { innerPadding ->
         LazyColumn(
             modifier = Modifier
@@ -196,7 +234,13 @@ private fun InboxScreen(
                     chapterCount = scenarios.size,
                     completedCount = completedCount,
                     allDone = allDone,
-                    onClick = { if (!locked) onSelect(character.id, nextChapter) }
+                    onClick = {
+                        if (!locked) {
+                            // Everything here is finished, so ask which chapter to play again.
+                            if (allDone && scenarios.size > 1) replaying = character
+                            else onSelect(character.id, nextChapter)
+                        }
+                    }
                 )
 
                 HorizontalDivider(color = Border, modifier = Modifier.padding(start = 76.dp))
@@ -292,8 +336,10 @@ private fun InboxRow(
 private fun ChatScreen(
     character: Character,
     scenario: Scenario,
+    previousBest: Int?,
     onBack: () -> Unit,
-    onComplete: (SkillScores) -> Unit
+    onComplete: (SkillScores) -> Unit,
+    onRetry: (SkillScores) -> Unit
 ) {
     var engine by remember { mutableStateOf(GameEngine(character, scenario)) }
 
@@ -352,6 +398,10 @@ private fun ChatScreen(
         if (engine.state.isComplete) {
             ResultsBar(
                 scores = engine.state.totalScores,
+                previousBest = previousBest,
+                // Every reply to Mom scores the same, so there is no best to beat.
+                hasBestScore = scenario.characterId != "memory_mom",
+                onRetry = { onRetry(engine.state.totalScores) },
                 onBack = { onComplete(engine.state.totalScores) }
             )
         } else {
@@ -480,11 +530,8 @@ private fun SentenceBuilder(
                         modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Box(modifier = Modifier.size(6.dp).background(RTRColors.vibeColor(option.vibe), CircleShape))
-                        androidx.compose.foundation.layout.Spacer(Modifier.width(10.dp))
+                        // No label here: "trap" would give the answer away. It shows once the message is sent.
                         Text(option.text, modifier = Modifier.weight(1f), textAlign = TextAlign.Start)
-                        androidx.compose.foundation.layout.Spacer(Modifier.width(8.dp))
-                        Text(option.vibe.uppercase(), color = RTRColors.vibeColor(option.vibe).copy(alpha = 0.72f), fontSize = 8.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -493,7 +540,7 @@ private fun SentenceBuilder(
 }
 
 @Composable
-private fun ResultsBar(scores: SkillScores, onBack: () -> Unit) {
+private fun ResultsBar(scores: SkillScores, previousBest: Int?, hasBestScore: Boolean, onRetry: () -> Unit, onBack: () -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
@@ -510,7 +557,22 @@ private fun ResultsBar(scores: SkillScores, onBack: () -> Unit) {
             ScoreStat("Empath", scores.empathy, RTRColors.Teal)
             ScoreStat("Time", scores.timing, RTRColors.Blue)
         }
-        androidx.compose.foundation.layout.Spacer(Modifier.height(14.dp))
+        androidx.compose.foundation.layout.Spacer(Modifier.height(10.dp))
+        val total = scores.total
+        if (hasBestScore) Text(
+            when {
+                previousBest == null -> "Total $total"
+                total > previousBest -> "Total $total, your best yet (was $previousBest)"
+                else -> "Total $total. Your best is $previousBest"
+            },
+            color = Color.White.copy(alpha = 0.75f),
+            fontSize = 13.sp
+        )
+        androidx.compose.foundation.layout.Spacer(Modifier.height(12.dp))
+        OutlinedButton(onClick = onRetry, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(999.dp)) {
+            Text(if (hasBestScore) "Try again" else "Say something else", color = Color.White, modifier = Modifier.padding(vertical = 4.dp))
+        }
+        androidx.compose.foundation.layout.Spacer(Modifier.height(8.dp))
         Button(
             onClick = onBack,
             modifier = Modifier.fillMaxWidth(),

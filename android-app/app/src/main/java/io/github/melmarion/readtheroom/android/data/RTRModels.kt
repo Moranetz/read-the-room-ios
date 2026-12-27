@@ -139,7 +139,10 @@ class GameEngine(
             seeded += ChatMessage(text = history.text, isPlayer = history.speaker.equals("you", ignoreCase = true))
         }
         scenario.firstAction?.let { seeded += ChatMessage(text = it, isPlayer = false, isAction = true) }
-        scenario.firstMessage?.let { seeded += ChatMessage(text = it, isPlayer = false) }
+        // Some histories already end on the opening line; don't say it twice.
+        scenario.firstMessage
+            ?.takeIf { it != seeded.lastOrNull()?.text }
+            ?.let { seeded += ChatMessage(text = it, isPlayer = false) }
         return seeded
     }
 
@@ -204,8 +207,13 @@ class GameEngine(
 @Serializable
 data class RTRSaveState(
     val xp: Int = 0,
-    val completedScenarioIds: List<String> = emptyList()
-)
+    val completedScenarioIds: List<String> = emptyList(),
+    val bestTotals: Map<String, Int> = emptyMap()
+) {
+    /** Null until the chapter has been finished once. */
+    fun bestIfPlayed(scenarioId: String): Int? =
+        if (scenarioId in completedScenarioIds) bestTotals[scenarioId] ?: 0 else null
+}
 
 object RTRColors {
     val Blue = Color(0xFF0A84FF)

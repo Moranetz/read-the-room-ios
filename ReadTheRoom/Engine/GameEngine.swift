@@ -39,7 +39,8 @@ final class GameEngine {
             state.messages.append(ChatMessage(text: firstAction, isPlayer: false, isAction: true))
         }
 
-        if let firstMessage = scenario.firstMessage {
+        // Some histories already end on the opening line; don't say it twice.
+        if let firstMessage = scenario.firstMessage, state.messages.last?.text != firstMessage {
             state.messages.append(ChatMessage(text: firstMessage, isPlayer: false))
         }
     }
