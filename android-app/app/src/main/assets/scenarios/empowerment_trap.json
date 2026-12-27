@@ -1,12 +1,12 @@
 {
-  "id": "sheryl_empowerment_trap",
+  "id": "empowerment_trap",
   "title": "The Late-Night 'Opportunity'",
   "character": {
-    "id": "sheryl",
+    "id": "jennifer_boss",
     "name": "Jennifer (Boss)",
     "avatar": "👩‍💼",
     "role": "Your manager at TechCorp",
-    "manipulatorArchetype": "Sheryl Sandberg - Corporate Feminist Manipulator",
+    "manipulatorArchetype": "The Empowering Boss",
     "baselineState": {
       "mood": "performative_supportive",
       "agenda": "extract_labor_via_empowerment_language",

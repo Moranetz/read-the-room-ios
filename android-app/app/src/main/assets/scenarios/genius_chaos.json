@@ -1,12 +1,12 @@
 {
-  "id": "kanye_genius_chaos",
+  "id": "genius_chaos",
   "title": "The 3 AM 'Vision'",
   "character": {
-    "id": "kanye",
+    "id": "marcus_creative_director",
     "name": "Marcus (Creative Director)",
     "avatar": "🎨",
     "role": "Creative Director at your startup",
-    "manipulatorArchetype": "Kanye West - Genius Chaos Manipulator",
+    "manipulatorArchetype": "The Chaotic Genius",
     "baselineState": {
       "mood": "manic_grandiose",
       "agenda": "validate_genius_narrative_through_your_compliance",
@@ -18,7 +18,7 @@
   "description": "Your creative director texts at 3 AM with 'the vision.' Chaos as control. Unpredictability as weapon.",
   "unlockRequirements": {
     "skillLevel": { "boundaries": 3, "authenticity": 2 },
-    "completedScenarios": ["sheryl_empowerment_trap"]
+    "completedScenarios": ["empowerment_trap"]
   },
   "learningObjectives": [
     "Recognize chaos as a manipulation tactic",

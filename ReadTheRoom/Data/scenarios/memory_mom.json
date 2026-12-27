@@ -11,8 +11,7 @@
   "npc": {
     "name": "Mom",
     "relationship": "",
-    "initialMood": "warm",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face"
+    "initialMood": "warm"
   },
   "metrics": {
     "closure": { "label": "Closure", "value": 0, "icon": "🕊️", "hidden": true }
