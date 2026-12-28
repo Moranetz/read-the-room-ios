@@ -11,7 +11,10 @@ struct MessageBubble: View {
         if message.isAction {
             actionView
         } else {
-            bubbleView
+            VStack(spacing: 8) {
+                bubbleView
+                if let thought = message.innerReaction { thoughtView(thought) }
+            }
         }
     }
 
@@ -24,6 +27,26 @@ struct MessageBubble: View {
             .italic()
             .frame(maxWidth: .infinity)
             .padding(.vertical, 8)
+    }
+
+    // MARK: - What they thought and didn't say
+
+    private func thoughtView(_ thought: String) -> some View {
+        HStack(spacing: 7) {
+            Image(systemName: "ellipsis.bubble")
+                .font(.system(size: 12))
+                .foregroundStyle(.white.opacity(0.7))
+                .accessibilityHidden(true)
+            Text(thought)
+                .font(.system(size: 13))
+                .italic()
+                .foregroundStyle(.white.opacity(0.85))
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 40)
+        }
+        .padding(.leading, 40)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("They think: \(thought)")
     }
 
     // MARK: - Message Bubble

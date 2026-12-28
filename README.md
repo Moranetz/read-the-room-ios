@@ -14,6 +14,8 @@ I wrote all 1,670 lines and set the points, so a high score means you chose what
 
 There are 23 conversations. Each line carries points for charm, framing, leverage, empathy and timing. The replies come in a new order each time, because I had written the best one first so often that always tapping the top line earned 84% of the points.
 
+In six of them you also see, once you've sent a message, what they thought and didn't say. Text "Sorry, long day" and Maya thinks "YOUR long day?"
+
 A cold message gets a colder answer in ten of the conversations. In the other thirteen the story goes on as written, because the replies that follow only make sense after one line.
 
 Your progress is saved on the phone. Replaying a conversation only earns points if you beat your best score.

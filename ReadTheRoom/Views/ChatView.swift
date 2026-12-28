@@ -139,6 +139,7 @@ struct ChatView: View {
                     ForEach(engine.state.messages) { msg in
                         MessageBubble(message: msg, avatarInitial: msg.isPlayer ? nil : character.avatarInitial, avatarColor: msg.isPlayer ? nil : character.avatarColor)
                             .padding(.horizontal, 12)
+                            .padding(.bottom, msg.innerReaction == nil ? 0 : 8)
                             .id(msg.id)
                     }
                 }

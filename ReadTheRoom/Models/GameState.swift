@@ -56,7 +56,7 @@ struct ChatMessage: Identifiable {
     let isPlayer: Bool
     let vibes: [String]          // vibe tags to display
     let technique: String?       // technique used
-    let innerReaction: String?   // NPC's inner state after this message
+    let innerReaction: String?   // what they thought of this message and didn't say
     let isAction: Bool           // non-verbal action, not a message bubble
 
     init(text: String, isPlayer: Bool, vibes: [String] = [], technique: String? = nil,

@@ -82,14 +82,16 @@ final class GameEngine {
         let composed = ResponseOption.message(from: picks.map(\.text))
         let vibes = picks.map(\.vibe)
         let techniques = picks.compactMap(\.technique)
-        let innerReaction = picks.last?.npcInnerReaction
+        // The latest piece that made them think something they won't say.
+        let innerReaction = picks.last { $0.npcInnerReaction != nil }?.npcInnerReaction
 
         // Add player message
         state.messages.append(ChatMessage(
             text: composed,
             isPlayer: true,
             vibes: vibes,
-            technique: techniques.first
+            technique: techniques.first,
+            innerReaction: innerReaction
         ))
 
         // Update dominant tone
@@ -106,8 +108,7 @@ final class GameEngine {
             }
             if let msg = nextNode.message(forTone: state.dominantTone) {
                 state.messages.append(ChatMessage(
-                    text: msg, isPlayer: false,
-                    innerReaction: innerReaction
+                    text: msg, isPlayer: false
                 ))
             }
         } else {
