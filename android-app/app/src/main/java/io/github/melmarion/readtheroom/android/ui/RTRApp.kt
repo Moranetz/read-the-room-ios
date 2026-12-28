@@ -519,6 +519,14 @@ private fun SentenceBuilder(
                     .padding(horizontal = 16.dp, vertical = 8.dp),
                 fontSize = 12.sp
             )
+            Text(
+                "Undo",
+                color = Color.White,
+                fontSize = 13.sp,
+                modifier = Modifier
+                    .clickable { engine.takeBack() }
+                    .padding(horizontal = 16.dp, vertical = 10.dp)
+            )
         }
 
         Column(

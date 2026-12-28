@@ -256,10 +256,17 @@ struct ChatView: View {
 
     private var composedPreview: some View {
         let picks = engine.state.picks.compactMap { $0 }
-        return Text(ResponseOption.message(from: picks))   // exactly what will be sent
-            .font(.system(size: 13, weight: .medium))
-            .foregroundStyle(.white.opacity(0.85))
-            .fixedSize(horizontal: false, vertical: true)
+        return HStack(alignment: .top, spacing: 12) {
+            Text(ResponseOption.message(from: picks))   // exactly what will be sent
+                .font(.system(size: 13, weight: .medium))
+                .foregroundStyle(.white.opacity(0.85))
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            Button("Undo") { withAnimation(.spring(duration: 0.3)) { engine.takeBack() } }
+                .font(.system(size: 13, weight: .semibold))
+                .foregroundStyle(RTRColors.goal)
+                .accessibilityLabel("Take back the last piece")
+        }
         .padding(.horizontal, 16)
         .padding(.vertical, 6)
         .frame(maxWidth: .infinity, alignment: .leading)

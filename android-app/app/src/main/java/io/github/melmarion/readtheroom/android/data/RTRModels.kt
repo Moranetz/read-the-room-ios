@@ -161,7 +161,16 @@ class GameEngine(
 
     fun currentThought(): String? = if (!state.isComplete) currentNode?.thought else null
 
+    /** The game as it was before each piece of the message being written. */
+    private val before = mutableListOf<GameState>()
+
+    /** Take back the last piece, with its points. Once a message is sent it stays sent. */
+    fun takeBack() {
+        before.removeLastOrNull()?.let { state = it }
+    }
+
     fun pick(option: ResponseOption) {
+        before.add(state)
         val updatedPicks = state.picks.toMutableList().also { it[state.step.ordinal] = option }
         val updatedScores = state.totalScores + option.scores
         val comboGain = updatedPicks.filterNotNull().count { prior -> option.combosWith.contains(prior.text) }
@@ -178,6 +187,7 @@ class GameEngine(
     }
 
     private fun sendMessage() {
+        before.clear()
         val picks = state.picks.filterNotNull()
         val composed = composeReply(picks)
         val vibes = picks.map { it.vibe }

@@ -47,7 +47,16 @@ final class GameEngine {
 
     // MARK: - Pick an option
 
+    /// The game as it was before each piece of the message being written.
+    private var before: [GameState] = []
+
+    /// Take back the last piece, with its points. Once a message is sent it stays sent.
+    func takeBack() {
+        if let last = before.popLast() { state = last }
+    }
+
     func pick(_ option: ResponseOption) {
+        before.append(state)
         state.picks[state.step.rawValue] = option
 
         // Add scores
@@ -78,6 +87,7 @@ final class GameEngine {
     // MARK: - Send composed message
 
     private func sendMessage() {
+        before = []
         let picks = state.picks.compactMap(\.self)
         let composed = ResponseOption.message(from: picks)
         let vibes = picks.map(\.vibe)
