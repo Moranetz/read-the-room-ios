@@ -158,7 +158,7 @@ enum ScenarioData {
                 ]
             ),
             ConversationNode(
-                npcMessage: "ok that song is crazy for you to post rn lol", npcAction: nil,
+                npcMessage: "ok that story is crazy for you to post rn lol", npcAction: nil,
                 thought: "She texted. Wait 45 min. Be casual.", innerState: "He'll think I still care.",
                 opening: [
                     ResponseOption(text: "oh lol which one?", vibe: "sharp", scores: SkillScores(framing: 3, timing: 3), technique: "Make her explain.", npcInnerReaction: "He doesn't remember?"),
@@ -660,7 +660,7 @@ enum ScenarioData {
                 ]
             ),
             ConversationNode(
-                npcMessage: "okay real talk though. you asked what's on my mind. nobody asks that", npcAction: nil,
+                npcMessage: "okay real talk though. it's nice to talk to someone who isn't after something. most people are", npcAction: nil,
                 thought: nil, innerState: nil,
                 opening: [
                     ResponseOption(text: "That sounds exhausting...", vibe: "trap", scores: SkillScores(charm: 2, framing: 1, empathy: 3), technique: "Validates + Strategic Silence. The '...' gives them room to fill with gold."),
@@ -683,7 +683,7 @@ enum ScenarioData {
                     ResponseOption(text: "so what does your family's fund focus on", vibe: "warm", scores: SkillScores(charm: -3, framing: -3, empathy: -3), technique: "Immediate pivot to business = agenda revealed. Relationship destroyed."),
                     ResponseOption(text: "that's rough but anyway", vibe: "weak", scores: SkillScores(charm: -2, framing: -2, empathy: -2), technique: "Dismisses their vulnerability. Shows you weren't listening."),
                 ],
-                branchMessages: ["warm": "okay real talk though. you asked what's on my mind. nobody asks that", "neutral": "so are you looking for investors or", "distant": "anyway i gotta run"]
+                branchMessages: ["warm": "okay real talk though. it's nice to talk to someone who isn't after something. most people are", "neutral": "so are you looking for investors or", "distant": "anyway i gotta run"]
             ),
             ConversationNode(
                 npcMessage: "okay this is weird but... I've been learning ceramics. like pottery. don't laugh", npcAction: nil,

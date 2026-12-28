@@ -22,8 +22,9 @@ struct MessageBubble: View {
 
     private var actionView: some View {
         Text(message.text)
-            .font(.system(size: 11, weight: .medium))
-            .foregroundStyle(.white.opacity(0.4))
+            .font(.system(size: 13, weight: .medium))
+            .foregroundStyle(.white.opacity(0.75))
+            .multilineTextAlignment(.center)
             .italic()
             .frame(maxWidth: .infinity)
             .padding(.vertical, 8)
@@ -94,7 +95,7 @@ struct MessageBubble: View {
                     HStack(spacing: 3) {
                         ForEach(message.vibes, id: \.self) { vibe in
                             Text(vibe.uppercased())
-                                .font(.system(size: 7, weight: .heavy))
+                                .font(.system(size: 9, weight: .heavy))
                                 .tracking(0.3)
                                 .foregroundStyle(VibeColor.color(for: vibe))
                         }

@@ -256,13 +256,10 @@ struct ChatView: View {
 
     private var composedPreview: some View {
         let picks = engine.state.picks.compactMap { $0 }
-        return HStack(spacing: 4) {
-            ForEach(picks, id: \.id) { pick in
-                Text(pick.text)
-                    .font(.system(size: 12, weight: .medium))
-                    .foregroundStyle(.white.opacity(0.6))
-            }
-        }
+        return Text(ResponseOption.message(from: picks))   // exactly what will be sent
+            .font(.system(size: 13, weight: .medium))
+            .foregroundStyle(.white.opacity(0.85))
+            .fixedSize(horizontal: false, vertical: true)
         .padding(.horizontal, 16)
         .padding(.vertical, 6)
         .frame(maxWidth: .infinity, alignment: .leading)
