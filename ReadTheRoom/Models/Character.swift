@@ -45,7 +45,7 @@ enum AttachmentStyle: String, Codable {
     var icon: String {
         switch self {
         case .secure: return "shield.checkered"
-        case .anxiousPreoccupied: return "heart.text.clipboard"
+        case .anxiousPreoccupied: return "heart.text.square"
         case .dismissiveAvoidant: return "arrow.uturn.backward"
         case .fearfulAvoidant: return "exclamationmark.triangle"
         }
