@@ -1,5 +1,6 @@
 package io.github.moranetz.readtheroom.android.ui
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -146,6 +147,7 @@ fun RTRApp(repository: RTRRepository) {
                         onSelect = viewModel::openThread
                     )
                 } else {
+                    BackHandler { viewModel.backToInbox() }
                     val character = loaded.characters.firstOrNull { it.id == selectedId }
                     val scenarios = loaded.scenariosFor(selectedId)
                     val chapter = minOf(uiState.selectedChapter, maxOf(scenarios.size - 1, 0))
