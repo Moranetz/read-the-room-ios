@@ -81,7 +81,7 @@ enum CharacterData {
                   initialMood: "warm", voiceStyle: nil, hiddenNeed: "CLOSURE", moodIcons: nil),
 
         Character(id: "sarah", name: "Sarah Kim", subtitle: "Coworker", avatarInitial: "S", avatarColor: Color(hex: "66BB6A"),
-                  objective: "EXTRACT: Client list", briefing: "Sarah guards her client list. Make her want to share.",
+                  objective: "SUPPORT: Back her idea", briefing: "Sarah keeps asking if her point made sense. Help her trust it.",
                   requireXP: 0, attachment: .anxiousPreoccupied,
                   big5: Big5(openness: 0.7, conscientiousness: 0.7, extraversion: 0.5, agreeableness: 0.6, neuroticism: 0.6),
                   defenses: ["Validation-seeking", "Guarding"],

@@ -2,7 +2,7 @@ Read the Room is a game about answering a text well.
 
 You get someone's messages, work out what they mean, and build a reply from three pieces. Then you see how they took it and why.
 
-Some of what you want is kind, like making up with a friend whose big day you missed. Some of it is selfish, like getting a coworker's client list. The game scores both.
+Some of what you want is kind, like making up with a friend whose big day you missed. Some of it is selfish, like getting your roommate to cover the rent. The game scores both.
 
 There are 16 characters and 23 conversations. One is with your late mother, and every reply to her scores the same. The last is with your therapist, who sees through all of it.
 
