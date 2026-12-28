@@ -11,19 +11,27 @@ struct GameState {
     var dominantTone: String = "neutral"     // warm/neutral/distant
     var comboCount: Int = 0
     var isComplete: Bool = false
+    var trapsSent: [TrapSent] = []           // explained once the conversation is over
 
     // Pressure system (from Charisma)
     var pressureLevel: Double = 0
     var pressureActive: Bool = false
 
     var composedMessage: String {
-        ResponseOption.message(from: picks.compactMap { $0?.text })
+        ResponseOption.message(from: picks.compactMap { $0 })
     }
 
     mutating func resetPicks() {
         picks = [nil, nil, nil]
         step = .opening
     }
+}
+
+/// A line the player sent that works by pressure, and what it was doing.
+struct TrapSent: Identifiable {
+    let id = UUID()
+    let line: String
+    let note: String
 }
 
 enum ResponseStep: Int, CaseIterable {

@@ -79,7 +79,7 @@ final class GameEngine {
 
     private func sendMessage() {
         let picks = state.picks.compactMap(\.self)
-        let composed = ResponseOption.message(from: picks.map(\.text))
+        let composed = ResponseOption.message(from: picks)
         let vibes = picks.map(\.vibe)
         let techniques = picks.compactMap(\.technique)
         // The latest piece that made them think something they won't say.
@@ -93,6 +93,10 @@ final class GameEngine {
             technique: techniques.first,
             innerReaction: innerReaction
         ))
+
+        for pick in picks {
+            if let note = pick.batemanNote { state.trapsSent.append(TrapSent(line: pick.text, note: note)) }
+        }
 
         // Update dominant tone
         state.dominantTone = ResponseOption.tone(of: picks)

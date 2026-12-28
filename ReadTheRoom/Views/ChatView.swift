@@ -145,6 +145,18 @@ struct ChatView: View {
                 }
                 .padding(.vertical, 12)
             }
+            // Keep the line being answered in view when the chat opens and when the reply panel grows.
+            .background(GeometryReader { area in
+                Color.clear.onChange(of: area.size.height, initial: true) { _, _ in
+                    guard let last = engine.state.messages.last else { return }
+                    DispatchQueue.main.async { proxy.scrollTo(last.id, anchor: .bottom) }
+                    // Again once the panel has finished growing; the first one can land too early.
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) {
+                        guard let newest = engine.state.messages.last else { return }
+                        withAnimation(.easeOut(duration: 0.2)) { proxy.scrollTo(newest.id, anchor: .bottom) }
+                    }
+                }
+            })
             .onChange(of: engine.state.messages.count) { _, _ in
                 if let last = engine.state.messages.last {
                     withAnimation(.spring(duration: 0.3)) {
@@ -326,6 +338,8 @@ struct ChatView: View {
                     .foregroundStyle(.white.opacity(0.75))
             }
 
+            if !engine.state.trapsSent.isEmpty { trapNotes }
+
             Button {
                 audioDirector.play(.threadOpen)
                 onRetry(engine.state.totalScores)
@@ -359,6 +373,31 @@ struct ChatView: View {
         }
         .padding(.vertical, 16)
         .background(.black.opacity(0.5))
+    }
+
+    private var trapNotes: some View {
+        let sent = engine.state.trapsSent
+        return VStack(alignment: .leading, spacing: 8) {
+            Text(sent.count > 3 ? "What 3 of your \(sent.count) trap lines were doing" : "What that was doing")
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundStyle(.white.opacity(0.8))
+            ForEach(sent.prefix(3)) { trap in
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("“\(trap.line)”")
+                        .font(.system(size: 12))
+                        .italic()
+                        .foregroundStyle(.white.opacity(0.7))
+                        .lineLimit(1)
+                    Text(trap.note)
+                        .font(.system(size: 13))
+                        .foregroundStyle(.white.opacity(0.92))
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .accessibilityElement(children: .combine)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(.horizontal, 20)
     }
 
     private var totalLine: String {

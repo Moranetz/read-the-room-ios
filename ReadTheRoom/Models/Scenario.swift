@@ -96,13 +96,17 @@ struct ResponseOption: Identifiable {
 
 extension ResponseOption {
     /// The pieces as one message. A piece that starts with a capital starts a sentence, so the one
-    /// before it gets its full stop; lowercase pieces run on, the way people text.
-    static func message(from pieces: [String]) -> String {
-        pieces.reduce("") { soFar, next in
-            guard let last = soFar.last else { return next }
-            let newSentence = next.first?.isUppercase == true && (last.isLetter || last.isNumber)
-            return soFar + (newSentence ? ". " : " ") + next
+    /// before it gets its full stop. So does a trap line, which is always a whole statement. Other
+    /// lowercase pieces run on, the way people text.
+    static func message(from picks: [ResponseOption]) -> String {
+        var message = ""
+        for (i, pick) in picks.enumerated() {
+            guard let last = message.last else { message = pick.text; continue }
+            let whole = pick.text.first?.isUppercase == true
+                || (pick.text.first != "[" && (pick.vibe == "trap" || picks[i - 1].vibe == "trap"))
+            message += (whole && (last.isLetter || last.isNumber) ? ". " : " ") + pick.text
         }
+        return message
     }
 
     /// How a whole message lands. Two kind parts out of three make it warm. It takes a hurtful part
