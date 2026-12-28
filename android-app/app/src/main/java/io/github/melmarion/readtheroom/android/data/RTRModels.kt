@@ -1,5 +1,8 @@
 package io.github.moranetz.readtheroom.android.data
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 import kotlinx.serialization.Serializable
 import java.util.UUID
@@ -130,7 +133,8 @@ class GameEngine(
         }
     )
 
-    var state: GameState = GameState(messages = seedMessages())
+    /** Watched by the screen, so every pick and reply redraws it. */
+    var state by mutableStateOf(GameState(messages = seedMessages()))
         private set
 
     private fun seedMessages(): List<ChatMessage> {
@@ -175,7 +179,7 @@ class GameEngine(
 
     private fun sendMessage() {
         val picks = state.picks.filterNotNull()
-        val composed = composeReply(picks.map { it.text })
+        val composed = composeReply(picks)
         val vibes = picks.map { it.vibe }
         val techniques = picks.mapNotNull { it.technique }
         val innerReaction = picks.lastOrNull()?.npcInnerReaction
@@ -235,8 +239,20 @@ object RTRColors {
     }
 }
 
-/** The pieces as one message. A capitalised piece starts a sentence, so the one before it gets a full stop. */
-fun composeReply(pieces: List<String>): String = pieces.reduceOrNull { soFar, next ->
-    val newSentence = next.firstOrNull()?.isUpperCase() == true && soFar.lastOrNull()?.isLetterOrDigit() == true
-    soFar + (if (newSentence) ". " else " ") + next
-}.orEmpty()
+/**
+ * The pieces as one message. A capitalised piece starts a sentence, so the one before it gets a full stop.
+ * So does a trap line, which is always a whole statement.
+ */
+fun composeReply(picks: List<ResponseOption>): String {
+    var message = ""
+    picks.forEachIndexed { i, pick ->
+        if (message.isEmpty()) {
+            message = pick.text
+        } else {
+            val whole = pick.text.firstOrNull()?.isUpperCase() == true ||
+                (!pick.text.startsWith("[") && (pick.vibe == "trap" || picks[i - 1].vibe == "trap"))
+            message += (if (whole && message.last().isLetterOrDigit()) ". " else " ") + pick.text
+        }
+    }
+    return message
+}
