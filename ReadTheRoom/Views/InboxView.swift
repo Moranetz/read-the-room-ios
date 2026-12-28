@@ -175,13 +175,9 @@ struct InboxView: View {
                 HStack {
                     Text(character.name)
                         .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(locked ? .white.opacity(0.5) : .white)
+                        .foregroundStyle(locked ? .white.opacity(0.75) : .white)
                     Spacer()
-                    if locked {
-                        Text("\(character.requireXP) XP")
-                            .font(.system(size: 10, weight: .bold))
-                            .foregroundStyle(.white.opacity(0.25))
-                    } else if chapterCount > 1 {
+                    if !locked && chapterCount > 1 {
                         // Chapter progress
                         HStack(spacing: 3) {
                             ForEach(0..<chapterCount, id: \.self) { i in
@@ -195,7 +191,7 @@ struct InboxView: View {
 
                 Text(character.objective)
                     .font(.system(size: 12, weight: .medium))
-                    .foregroundStyle(locked ? .white.opacity(0.4) : RTRColors.goal)
+                    .foregroundStyle(locked ? .white.opacity(0.65) : RTRColors.goal)
                     .lineLimit(1)
 
                 if locked {
@@ -204,9 +200,9 @@ struct InboxView: View {
                             .font(.system(size: 10, weight: .bold))
                             .foregroundStyle(character.avatarColor.opacity(auraPulse ? 0.8 : 0.35))
 
-                        Text("Tone signature forming behind the lock")
+                        Text("Opens at \(character.requireXP) XP")
                             .font(.system(size: 12, weight: .regular))
-                            .foregroundStyle(.white.opacity(0.5))
+                            .foregroundStyle(.white.opacity(0.75))
                             .lineLimit(1)
                     }
                 } else {

@@ -32,6 +32,9 @@ struct ConversationNode: Identifiable {
 
     // Branching NPC messages (Charisma) — keyed by tone (warm/neutral/distant)
     let branchMessages: [String: String]?
+    /// The tones whose line the replies below still make sense after. Every reply was written to
+    /// answer `npcMessage`, so a cooler line that leaves them talking past each other isn't listed.
+    let fits: Set<String>
 
     // Three-segment player response (opening / middle / ending)
     let opening: [ResponseOption]
@@ -40,7 +43,7 @@ struct ConversationNode: Identifiable {
 
     init(npcMessage: String?, npcAction: String?, thought: String?, innerState: String?,
          opening: [ResponseOption], middle: [ResponseOption], ending: [ResponseOption],
-         branchMessages: [String: String]? = nil) {
+         branchMessages: [String: String]? = nil, fits: Set<String> = []) {
         self.npcMessage = npcMessage
         self.npcAction = npcAction
         self.thought = thought
@@ -49,14 +52,13 @@ struct ConversationNode: Identifiable {
         self.middle = middle
         self.ending = ending
         self.branchMessages = branchMessages
+        self.fits = fits
     }
 
-    /// Resolve the NPC message based on current dominant tone
+    /// What they say next, given how your last message landed.
     func message(forTone tone: String) -> String? {
-        if let branches = branchMessages, !branches.isEmpty {
-            return branches[tone] ?? branches["warm"] ?? branches.values.first
-        }
-        return npcMessage
+        guard fits.contains(tone), let line = branchMessages?[tone] else { return npcMessage }
+        return line
     }
 }
 
@@ -72,14 +74,13 @@ struct ResponseOption: Identifiable {
     let mayaInner: String?       // For dual-audience scenarios
 
     // Charisma extensions
-    let tone: String?            // warm/neutral/distant for branching
     let isBateman: Bool
     let batemanNote: String?
     let combosWith: [String]?
 
     init(text: String, vibe: String, scores: SkillScores, technique: String? = nil,
          npcInnerReaction: String? = nil, mayaInner: String? = nil,
-         tone: String? = nil, isBateman: Bool = false, batemanNote: String? = nil,
+         isBateman: Bool = false, batemanNote: String? = nil,
          combosWith: [String]? = nil) {
         self.text = text
         self.vibe = vibe
@@ -87,10 +88,31 @@ struct ResponseOption: Identifiable {
         self.technique = technique
         self.npcInnerReaction = npcInnerReaction
         self.mayaInner = mayaInner
-        self.tone = tone
         self.isBateman = isBateman
         self.batemanNote = batemanNote
         self.combosWith = combosWith
+    }
+}
+
+extension ResponseOption {
+    /// The pieces as one message. A piece that starts with a capital starts a sentence, so the one
+    /// before it gets its full stop; lowercase pieces run on, the way people text.
+    static func message(from pieces: [String]) -> String {
+        pieces.reduce("") { soFar, next in
+            guard let last = soFar.last else { return next }
+            let newSentence = next.first?.isUppercase == true && (last.isLetter || last.isNumber)
+            return soFar + (newSentence ? ". " : " ") + next
+        }
+    }
+
+    /// How a whole message lands. Two kind parts out of three make it warm. It takes a hurtful part
+    /// beside another cool one, or three weak ones, to make it cold: fumbling isn't cruelty.
+    static func tone(of picks: [ResponseOption]) -> String {
+        let warm = picks.filter { ["warm", "vulnerable"].contains($0.vibe) }.count
+        let hurtful = picks.filter { $0.vibe == "trap" }.count
+        let cool = hurtful + picks.filter { $0.vibe == "weak" }.count
+        if warm >= 2 { return "warm" }
+        return cool == 3 || (hurtful >= 1 && cool >= 2) ? "distant" : "neutral"
     }
 }
 
@@ -128,7 +150,7 @@ extension Scenario {
                     ConversationNode(npcMessage: node.npcMessage, npcAction: node.npcAction,
                                      thought: node.thought, innerState: node.innerState,
                                      opening: node.opening.shuffled(), middle: node.middle.shuffled(),
-                                     ending: node.ending.shuffled(), branchMessages: node.branchMessages)
+                                     ending: node.ending.shuffled(), branchMessages: node.branchMessages, fits: node.fits)
                  })
     }
 }

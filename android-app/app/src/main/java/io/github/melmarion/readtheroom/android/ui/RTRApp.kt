@@ -59,6 +59,7 @@ import io.github.moranetz.readtheroom.android.data.GameEngine
 import io.github.moranetz.readtheroom.android.data.RTRColors
 import io.github.moranetz.readtheroom.android.data.RTRLoadedState
 import io.github.moranetz.readtheroom.android.data.RTRRepository
+import io.github.moranetz.readtheroom.android.data.composeReply
 import io.github.moranetz.readtheroom.android.data.RTRSaveState
 import io.github.moranetz.readtheroom.android.data.ResponseOption
 import io.github.moranetz.readtheroom.android.data.ResponseStep
@@ -298,11 +299,9 @@ private fun InboxRow(
 
         Column(modifier = Modifier.weight(1f)) {
             androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(character.name, color = if (locked) TextPrimary.copy(alpha = 0.3f) else TextPrimary, fontWeight = FontWeight.SemiBold)
+                Text(character.name, color = if (locked) TextPrimary.copy(alpha = 0.75f) else TextPrimary, fontWeight = FontWeight.SemiBold)
                 androidx.compose.foundation.layout.Spacer(Modifier.weight(1f))
-                if (locked) {
-                    Text("${character.requireXP} XP", color = TextDim, fontSize = 11.sp, fontWeight = FontWeight.Bold)
-                } else if (chapterCount > 1) {
+                if (!locked && chapterCount > 1) {
                     androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                         repeat(chapterCount) { idx ->
                             Box(
@@ -319,11 +318,11 @@ private fun InboxRow(
                 }
             }
 
-            Text(character.objective, color = if (locked) TextDim.copy(alpha = 0.4f) else RTRColors.Purple.copy(alpha = 0.72f), fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(character.objective, color = if (locked) Color.White.copy(alpha = 0.65f) else RTRColors.Purple.copy(alpha = 0.72f), fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
             androidx.compose.foundation.layout.Spacer(Modifier.height(2.dp))
             Text(
-                if (locked) "Tone signature forming behind the lock" else character.briefing,
-                color = if (locked) Color.White.copy(alpha = 0.28f) else Color.White.copy(alpha = 0.42f),
+                if (locked) "Opens at ${character.requireXP} XP" else character.briefing,
+                color = if (locked) Color.White.copy(alpha = 0.75f) else Color.White.copy(alpha = 0.42f),
                 fontSize = 12.sp,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
@@ -501,7 +500,7 @@ private fun SentenceBuilder(
         val picks = engine.state.picks.filterNotNull()
         if (picks.isNotEmpty()) {
             Text(
-                picks.joinToString(" ") { it.text },
+                composeReply(picks.map { it.text }),
                 color = Color.White.copy(alpha = 0.66f),
                 modifier = Modifier
                     .fillMaxWidth()

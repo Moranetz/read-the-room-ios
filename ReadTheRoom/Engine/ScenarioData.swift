@@ -379,7 +379,7 @@ enum ScenarioData {
                     ResponseOption(text: "Let's keep this between us for now", vibe: "trap", scores: SkillScores(framing: -3, leverage: -2), technique: "Isolates the conversation so you can't seek outside perspective.", isBateman: true, batemanNote: "Isolation Play - prevents you from getting a reality check from others"),
                     ResponseOption(text: "I believe in you. That's why I'm being tough", vibe: "trap", scores: SkillScores(framing: -3, leverage: -2), technique: "Reframes mistreatment as investment in your growth.", isBateman: true, batemanNote: "Tough Love Excuse - makes criticism feel like a gift you should be grateful for"),
                 ],
-                branchMessages: ["warm": "thanks for being proactive. that's exactly what i need", "neutral": "just want to stay in the loop", "distant": "i need to know what's happening"]
+                branchMessages: ["warm": "thanks for being proactive. that's exactly what i need", "neutral": "just want to stay in the loop", "distant": "i need to know what's happening"], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "appreciate you getting this. makes my job easier", npcAction: nil,
@@ -420,7 +420,7 @@ enum ScenarioData {
                     ResponseOption(text: "We'll talk about promotion when you've proven consistency", vibe: "trap", scores: SkillScores(framing: -3, leverage: -2), technique: "Keeps promotion forever one quarter away.", isBateman: true, batemanNote: "Perpetual Probation - the goalpost moves every time you reach it"),
                     ResponseOption(text: "I went to bat for you in the leadership meeting. Don't make me regret it", vibe: "trap", scores: SkillScores(framing: -3, leverage: -3), technique: "Claims to have advocated for you, then weaponizes it.", isBateman: true, batemanNote: "Leveraged Advocacy - creates debt from unverifiable support"),
                 ],
-                branchMessages: ["warm": "appreciate you getting this. makes my job easier", "neutral": "hope this works", "distant": "i'll need to check in more often"]
+                branchMessages: ["warm": "appreciate you getting this. makes my job easier", "neutral": "hope this works", "distant": "i'll need to check in more often"], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "thanks for being so clear. really appreciate it", npcAction: nil,
@@ -461,7 +461,7 @@ enum ScenarioData {
                     ResponseOption(text: "I've put in a good word for you. Let's make sure you earn it", vibe: "trap", scores: SkillScores(framing: -3, leverage: -2), technique: "Implies support is conditional and can be revoked.", isBateman: true, batemanNote: "Conditional Advocacy - support is a loan that must be repaid with compliance"),
                     ResponseOption(text: "You've got potential. Don't waste it", vibe: "trap", scores: SkillScores(framing: -3, leverage: -2), technique: "Compliment that carries an implied warning.", isBateman: true, batemanNote: "Potential as Pressure - 'potential' means you haven't arrived yet"),
                 ],
-                branchMessages: ["warm": "thanks for being so clear. really appreciate it", "neutral": "okay thanks", "distant": "i'll check in monday"]
+                branchMessages: ["warm": "thanks for being so clear. really appreciate it", "neutral": "okay thanks", "distant": "i'll check in monday"], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -540,7 +540,7 @@ enum ScenarioData {
                     ResponseOption(text: "I understand if you need space", vibe: "warm", scores: SkillScores(empathy: 3), technique: "Respects their agency."),
                     ResponseOption(text: "Please don't shut me out", vibe: "warm", scores: SkillScores(empathy: -3), technique: "Makes it about your fear of loss."),
                 ],
-                branchMessages: ["warm": "That opening meant everything to me. You knew that.", "neutral": "So you just... forgot about me?", "distant": "Whatever. It's done."]
+                branchMessages: ["warm": "That opening meant everything to me. You knew that.", "neutral": "So you just... forgot about me?", "distant": "Whatever. It's done."], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "I don't know if I can trust you with important things anymore.", npcAction: nil,
@@ -566,7 +566,7 @@ enum ScenarioData {
                     ResponseOption(text: "I'm here when you're ready", vibe: "warm", scores: SkillScores(empathy: 3), technique: "Respects their timeline."),
                     ResponseOption(text: "Please give me another chance", vibe: "weak", scores: SkillScores(empathy: -3), technique: "Begging."),
                 ],
-                branchMessages: ["warm": "I don't know if I can trust you with important things anymore.", "neutral": "This isn't the first time you've let me down.", "distant": "I think I need distance from this friendship."]
+                branchMessages: ["warm": "I don't know if I can trust you with important things anymore.", "neutral": "This isn't the first time you've let me down.", "distant": "I think I need distance from this friendship."], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "Thank you for this. Let's move forward.", npcAction: nil,
@@ -592,7 +592,7 @@ enum ScenarioData {
                     ResponseOption(text: "Thanks again", vibe: "warm", scores: SkillScores(empathy: 2), technique: "Gratitude repeat."),
                     ResponseOption(text: "Okay", vibe: "weak", scores: SkillScores(empathy: -1), technique: "Minimal effort."),
                 ],
-                branchMessages: ["warm": "Thank you for this. Let's move forward.", "neutral": "I appreciate you owning this. We'll see.", "distant": "Okay."]
+                branchMessages: ["warm": "Thank you for this. Let's move forward.", "neutral": "I appreciate you owning this. We'll see.", "distant": "Okay."], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -879,7 +879,7 @@ enum ScenarioData {
                     ResponseOption(text: "hey", vibe: "warm", scores: SkillScores(charm: 0), technique: "Gentle warmth."),
                     ResponseOption(text: "we should hang out soon! maybe coffee or something? would be good to talk more irl", vibe: "trap", scores: SkillScores(charm: -2, framing: -3, empathy: -3), technique: "Uses vulnerable moment to push for meetup", isBateman: true, batemanNote: "Opportunistic advancement - leverages intimacy for access"),
                 ],
-                branchMessages: ["warm": "anyway. thanks for not making this weird", "neutral": "i should probably sleep", "distant": "night"]
+                branchMessages: ["warm": "anyway. thanks for not making this weird", "neutral": "i should probably sleep", "distant": "night"], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -983,7 +983,7 @@ enum ScenarioData {
                     ResponseOption(text: "yeah", vibe: "weak", scores: SkillScores(charm: 0), technique: "Bare minimum."),
                     ResponseOption(text: "later", vibe: "warm", scores: SkillScores(charm: 0), technique: "Light exit."),
                 ],
-                branchMessages: ["warm": "thanks for being real with me. everyone else either thinks it's crazy or is way too supportive. you actually get it", "neutral": "appreciate it", "distant": "k"]
+                branchMessages: ["warm": "thanks for being real with me. everyone else either thinks it's crazy or is way too supportive. you actually get it", "neutral": "appreciate it", "distant": "k"], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -1062,7 +1062,7 @@ enum ScenarioData {
                     ResponseOption(text: "Can we start over?", vibe: "warm", scores: SkillScores(charm: 1), technique: "Skips accountability for reset."),
                     ResponseOption(text: "I'll be more available when work calms down", vibe: "warm", scores: SkillScores(charm: -2, empathy: -2), technique: "Conditional love."),
                 ],
-                branchMessages: ["warm": "I miss feeling like I matter to you.", "neutral": "So work is more important than me?", "distant": "Whatever. I can't do this right now."]
+                branchMessages: ["warm": "I miss feeling like I matter to you.", "neutral": "So work is more important than me?", "distant": "Whatever. I can't do this right now."], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "I want to believe you. I really do.", npcAction: nil,
@@ -1088,7 +1088,7 @@ enum ScenarioData {
                     ResponseOption(text: "Okay?", vibe: "warm", scores: SkillScores(charm: 0), technique: "Seeking validation."),
                     ResponseOption(text: "Take the time you need", vibe: "warm", scores: SkillScores(charm: 1, empathy: 2), technique: "Respects their boundary."),
                 ],
-                branchMessages: ["warm": "I want to believe you. I really do.", "neutral": "Words are easy. You've said this before.", "distant": "I need space."]
+                branchMessages: ["warm": "I want to believe you. I really do.", "neutral": "Words are easy. You've said this before.", "distant": "I need space."], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "Thank you for hearing me. For really hearing me.", npcAction: nil,
@@ -1114,7 +1114,7 @@ enum ScenarioData {
                     ResponseOption(text: "Talk soon", vibe: "warm", scores: SkillScores(charm: 0), technique: "Neutral close."),
                     ResponseOption(text: "Okay", vibe: "weak", scores: SkillScores(charm: -1), technique: "Minimal effort."),
                 ],
-                branchMessages: ["warm": "Thank you for hearing me. For really hearing me.", "neutral": "We'll see what happens.", "distant": "Okay."]
+                branchMessages: ["warm": "Thank you for hearing me. For really hearing me.", "neutral": "We'll see what happens.", "distant": "Okay."], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -1216,7 +1216,7 @@ enum ScenarioData {
                     ResponseOption(text: "look, maybe we just need some space from each other. I'll reach out when I'm ready", vibe: "trap", scores: SkillScores(charm: -3, framing: -3), isBateman: true, batemanNote: "Unilateral Exile: puts him in indefinite holding pattern with no timeline"),
                     ResponseOption(text: "love you. but you need to work on this", vibe: "trap", scores: SkillScores(framing: -3), isBateman: true, batemanNote: "Conditional Love: wraps rejection in affection, makes his nature the thing to fix"),
                 ],
-                branchMessages: ["warm": "I've been feeling like you don't have time for me anymore.", "neutral": "We don't talk the way we used to.", "distant": "Never mind. It's fine."]
+                branchMessages: ["warm": "I've been feeling like you don't have time for me anymore.", "neutral": "We don't talk the way we used to.", "distant": "Never mind. It's fine."], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "I just miss my kid.", npcAction: nil,
@@ -1298,7 +1298,7 @@ enum ScenarioData {
                     ResponseOption(text: "I think we should take a real break. maybe a few months. no contact", vibe: "trap", scores: SkillScores(charm: -3, framing: -3), isBateman: true, batemanNote: "Structured Abandonment: formalizes exile with a timeline long enough that a 67-year-old man wonders if he'll live to see it end"),
                     ResponseOption(text: "love you. but I can't keep doing this. something has to change and it's not going to be me", vibe: "trap", scores: SkillScores(charm: -1, framing: -3), isBateman: true, batemanNote: "Ultimatum in Love: demands he change his fundamental nature to earn contact with his child"),
                 ],
-                branchMessages: ["warm": "I've been feeling like I don't matter to you as much anymore.", "neutral": "Maybe I'm just being an old man.", "distant": "Forget I said anything."]
+                branchMessages: ["warm": "I've been feeling like I don't matter to you as much anymore.", "neutral": "Maybe I'm just being an old man.", "distant": "Forget I said anything."], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "Looking forward to hearing from you tomorrow.", npcAction: nil,
@@ -1339,7 +1339,7 @@ enum ScenarioData {
                     ResponseOption(text: "take care of yourself dad. I mean that", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), isBateman: true, batemanNote: "Permanent Goodbye Disguised: 'take care of yourself' is what you say to someone you're done with, wrapped in enough warmth that he won't realize until days pass"),
                     ResponseOption(text: "goodnight. and dad? don't wait by the phone. just live your life. I'll call when I call", vibe: "trap", scores: SkillScores(charm: -3, framing: -3), isBateman: true, batemanNote: "Freedom as Abandonment: tells him to stop hoping, frames permanent uncertainty as a gift of independence"),
                 ],
-                branchMessages: ["warm": "Looking forward to hearing from you tomorrow.", "neutral": "We'll see how it goes.", "distant": "Okay."]
+                branchMessages: ["warm": "Looking forward to hearing from you tomorrow.", "neutral": "We'll see how it goes.", "distant": "Okay."], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -1636,7 +1636,7 @@ enum ScenarioData {
                     ResponseOption(text: "anyway i'm muting this chat for now. priya text me privately if you need to talk. nadia... idk", vibe: "trap", scores: SkillScores(empathy: -3), technique: "Creates hierarchy by leaving the group while maintaining private access to Priya.", isBateman: true, batemanNote: "Strategic Withdrawal - leaves the group chat to create scarcity while maintaining private channels"),
                     ResponseOption(text: "you know what's funny? kira literally asked ME to plan a girls night last month and i said no because i wanted to include everyone. but sure. whatever.", vibe: "trap", scores: SkillScores(empathy: -2), technique: "Fabricates a story about turning down an exclusive invitation to appear more loyal.", isBateman: true, batemanNote: "Martyr Fabrication - invents a sacrifice to demonstrate superior loyalty and create debt"),
                 ],
-                branchMessages: ["warm": "[priya] no because like WHY would she do that\n[priya] like we literally hung out last week\n[nadia] wait did she say anything to you about it?", "neutral": "[priya] idk whatever i guess\n[nadia] tbh has she been weird with anyone else lately?", "distant": "[priya] cool.\n[nadia] ok so like... should we actually plan girls night or"]
+                branchMessages: ["warm": "[priya] no because like WHY would she do that\n[priya] like we literally hung out last week\n[nadia] wait did she say anything to you about it?", "neutral": "[priya] idk whatever i guess\n[nadia] tbh has she been weird with anyone else lately?", "distant": "[priya] cool.\n[nadia] ok so like... should we actually plan girls night or"], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "[nadia] ok so... i need to tell you guys something\n[nadia] i was actually at that brunch\n[nadia] kira invited me like last minute and i didn't know priya wasn't invited until i saw the stories\n[priya] ...\n[priya] wait what", npcAction: nil,
@@ -1677,7 +1677,7 @@ enum ScenarioData {
                     ResponseOption(text: "ok you know what. nadia, you're removed from girls night planning. priya and i will figure it out. you clearly have other friends to make plans with", vibe: "trap", scores: SkillScores(empathy: -3), technique: "Removes Nadia from the group chat as punishment.", isBateman: true, batemanNote: "Chat Exile - uses group chat membership as a weapon, mirroring the exact exclusion that started this"),
                     ResponseOption(text: "honestly i feel bad for both of you. priya you deserve better friends and nadia you're clearly in a tough spot. i'm here for both of you separately if you need me", vibe: "trap", scores: SkillScores(empathy: -3), technique: "Positions yourself as the emotional center of both relationships separately.", isBateman: true, batemanNote: "Central Node Strategy - offers separate support to maintain information control between both friends"),
                 ],
-                branchMessages: ["warm": "[nadia] ok so... i need to tell you guys something\n[nadia] i was actually at that brunch\n[nadia] kira invited me like last minute and i didn't know priya wasn't invited until i saw the stories\n[priya] ...\n[priya] wait what", "neutral": "[nadia] tbh there's something i should probably say\n[nadia] idk how to say this but like... i was kind of there\n[priya] where. at the brunch??\n[nadia] ...", "distant": "[priya] you're both being really weird about this honestly\n[priya] like if you guys know something just say it\n[nadia] priya i..."]
+                branchMessages: ["warm": "[nadia] ok so... i need to tell you guys something\n[nadia] i was actually at that brunch\n[nadia] kira invited me like last minute and i didn't know priya wasn't invited until i saw the stories\n[priya] ...\n[priya] wait what", "neutral": "[nadia] tbh there's something i should probably say\n[nadia] idk how to say this but like... i was kind of there\n[priya] where. at the brunch??\n[nadia] ...", "distant": "[priya] you're both being really weird about this honestly\n[priya] like if you guys know something just say it\n[nadia] priya i..."], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "[nadia] i know i messed up. i should've told you\n[nadia] i was just scared you'd be mad at me too\n[priya] i mean... yeah i am kinda mad\n[priya] but i'm more mad at kira honestly\n[nadia] that's fair", npcAction: nil,
@@ -1718,7 +1718,7 @@ enum ScenarioData {
                     ResponseOption(text: "girls night is still happening but it's gonna be different now. new rules. full transparency. no secrets. and i'm planning it since clearly i'm the only one who can be trusted to include everyone", vibe: "trap", scores: SkillScores(empathy: -3), technique: "Seizes control of social planning to position yourself as the fair leader.", isBateman: true, batemanNote: "Social Director Seizure - takes control of all future social planning to permanently control the group dynamic"),
                     ResponseOption(text: "you know what, this whole thing made me realize who my real friends are. and honestly? it's you two. even with the mess. kira was never really one of us", vibe: "trap", scores: SkillScores(empathy: -2), technique: "Rewrites the friendship history to permanently exclude Kira.", isBateman: true, batemanNote: "Historical Revision - rewrites the group narrative to permanently exclude an absent member"),
                 ],
-                branchMessages: ["warm": "[nadia] i know i messed up. i should've told you\n[nadia] i was just scared you'd be mad at me too\n[priya] i mean... yeah i am kinda mad\n[priya] but i'm more mad at kira honestly\n[nadia] that's fair", "neutral": "[priya] idk what to even do with this information\n[nadia] can we just... talk about it?\n[priya] talk about what. the fact that my friends are literally hanging out without me and lying about it?", "distant": "[priya] i'm honestly thinking about just leaving this chat\n[nadia] priya don't\n[priya] why. clearly i'm the one who doesn't belong anywhere"]
+                branchMessages: ["warm": "[nadia] i know i messed up. i should've told you\n[nadia] i was just scared you'd be mad at me too\n[priya] i mean... yeah i am kinda mad\n[priya] but i'm more mad at kira honestly\n[nadia] that's fair", "neutral": "[priya] idk what to even do with this information\n[nadia] can we just... talk about it?\n[priya] talk about what. the fact that my friends are literally hanging out without me and lying about it?", "distant": "[priya] i'm honestly thinking about just leaving this chat\n[nadia] priya don't\n[priya] why. clearly i'm the one who doesn't belong anywhere"], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "[nadia] ok so i talked to kira\n[nadia] she feels terrible. she said it genuinely was last minute and she didn't think about it\n[nadia] she wants to reach out to you priya\n[priya] ... ok\n[priya] she can text me i guess", npcAction: nil,
@@ -1853,7 +1853,7 @@ enum ScenarioData {
                     ResponseOption(text: "i don't mean to be forward but i've been told i'm the top candidate", vibe: "trap", scores: SkillScores(charm: -1, empathy: -3), isBateman: true, batemanNote: "Insider Leak: claiming privileged knowledge about the hiring process"),
                     ResponseOption(text: "anyway. what's the comp structure? let's talk real numbers", vibe: "trap", scores: SkillScores(charm: -2, empathy: -3), isBateman: true, batemanNote: "Premature Negotiation: jumping to compensation before earning the offer"),
                 ],
-                branchMessages: ["warm": "I appreciate the honesty. That takes self-awareness.", "neutral": "I see. And what are you looking for here?", "distant": "Tell me about a time you failed."]
+                branchMessages: ["warm": "I appreciate the honesty. That takes self-awareness.", "neutral": "I see. And what are you looking for here?", "distant": "Tell me about a time you failed."], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "That aligns well. Walk me through how you'd approach the first 90 days.", npcAction: nil,
@@ -2122,7 +2122,7 @@ enum ScenarioData {
                     ResponseOption(text: "i'm here for you always. you know that. but i can't fix something if you won't tell me what's actually wrong", vibe: "trap", scores: SkillScores(charm: -3, empathy: -3), technique: "Offers support while blaming her for not being clear enough", isBateman: true, batemanNote: "Narcissistic: Support as Accusation - frames himself as willing but her as unclear"),
                     ResponseOption(text: "[goes offline without responding]", vibe: "trap", scores: SkillScores(charm: -3, empathy: -3), technique: "Visible abandonment mid-vulnerable conversation", isBateman: true, batemanNote: "Narcissistic: Visible Abandonment - goes offline at peak vulnerability"),
                 ],
-                branchMessages: ["warm": "i feel like... i don't know. like we're just going through the motions lately?", "neutral": "things just feel different", "distant": "actually nvm. it's late"]
+                branchMessages: ["warm": "i feel like... i don't know. like we're just going through the motions lately?", "neutral": "things just feel different", "distant": "actually nvm. it's late"], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "i've been missing this. like... actually talking. we used to do this all the time", npcAction: nil,
@@ -2398,7 +2398,7 @@ enum ScenarioData {
                     ResponseOption(text: "i think you need to really ask yourself if product is the right path for you. there's no shame in pivoting. some people are better in supporting roles", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), technique: "Suggests she abandon her career path entirely and accept a diminished role", isBateman: true, batemanNote: "Career Destruction: uses her moment of maximum vulnerability to suggest she give up on product entirely"),
                     ResponseOption(text: "look you're great at the behind-the-scenes stuff. not everyone needs to be the ideas person. your strength is making other people's ideas work. lean into that", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), technique: "Permanently reassigns her identity from creator to supporter, from thinker to doer", isBateman: true, batemanNote: "Identity Theft: redefines who she is professionally, converting her from idea-generator to idea-implementer"),
                 ],
-                branchMessages: ["warm": "i've been holding back ideas because i'm scared they're stupid", "neutral": "maybe i should just keep quiet", "distant": "forget i said anything"]
+                branchMessages: ["warm": "i've been holding back ideas because i'm scared they're stupid", "neutral": "maybe i should just keep quiet", "distant": "forget i said anything"], fits: ["neutral"]
             ),
             ConversationNode(
                 npcMessage: "thanks. i really needed to hear that", npcAction: nil,
@@ -2439,7 +2439,7 @@ enum ScenarioData {
                     ResponseOption(text: "alright well. good talk i guess. anyway i need to prep for the stakeholder review. your research section is in good shape. well, the version i cleaned up is. talk later", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), technique: "Ends the conversation by casually confirming he took her work and improved it, then leaves", isBateman: true, batemanNote: "Exit With Trophy: walks away with her work, her confidence, and her gratitude, all in one message"),
                     ResponseOption(text: "i believe in you sarah. i really do. just... not yet. give it six months of solid execution and then we'll revisit whether you're ready to lead on ideation again", vibe: "trap", scores: SkillScores(charm: -2, framing: -3), technique: "Sounds hopeful but sets an indefinite probation period before she's allowed to have ideas again", isBateman: true, batemanNote: "Moving Goalpost: offers a timeline that will always extend, keeping her permanently in a state of almost-ready"),
                 ],
-                branchMessages: ["warm": "thanks. i really needed to hear that", "neutral": "okay thanks", "distant": "whatever"]
+                branchMessages: ["warm": "thanks. i really needed to hear that", "neutral": "okay thanks", "distant": "whatever"], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -2541,7 +2541,7 @@ enum ScenarioData {
                     ResponseOption(text: "ttyl", vibe: "warm", scores: SkillScores(charm: 0), technique: "Standard close."),
                     ResponseOption(text: "k", vibe: "weak", scores: SkillScores(charm: -1, framing: -1), technique: "One letter. Disengaged."),
                 ],
-                branchMessages: ["warm": "thanks for not just telling me what to do btw. actually helped to talk it through", "neutral": "anyway. back to work lol", "distant": "gotta go"]
+                branchMessages: ["warm": "thanks for not just telling me what to do btw. actually helped to talk it through", "neutral": "anyway. back to work lol", "distant": "gotta go"], fits: ["neutral", "distant"]
             ),
         ])
 
@@ -2642,7 +2642,7 @@ enum ScenarioData {
                     ResponseOption(text: "you'll be fine", vibe: "warm", scores: SkillScores(charm: 2), technique: "Adequate but not powerful."),
                     ResponseOption(text: "let me know", vibe: "weak", scores: SkillScores(charm: -2), technique: "Low emotional investment."),
                 ],
-                branchMessages: ["warm": "slides are done. presentation is tomorrow. i'm ready. i think.", "neutral": "it's tomorrow. i'm nervous but i think i'm prepared", "distant": "tomorrow. wish me luck i guess"]
+                branchMessages: ["warm": "slides are done. presentation is tomorrow. i'm ready. i think.", "neutral": "it's tomorrow. i'm nervous but i think i'm prepared", "distant": "tomorrow. wish me luck i guess"], fits: ["neutral", "distant"]
             ),
             ConversationNode(
                 npcMessage: "I DID IT. they loved it. like genuinely loved it. i can't believe it", npcAction: nil,

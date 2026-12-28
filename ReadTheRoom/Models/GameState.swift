@@ -17,7 +17,7 @@ struct GameState {
     var pressureActive: Bool = false
 
     var composedMessage: String {
-        picks.compactMap { $0?.text }.joined(separator: " ")
+        ResponseOption.message(from: picks.compactMap { $0?.text })
     }
 
     mutating func resetPicks() {

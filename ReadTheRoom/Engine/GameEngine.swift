@@ -79,7 +79,7 @@ final class GameEngine {
 
     private func sendMessage() {
         let picks = state.picks.compactMap(\.self)
-        let composed = picks.map(\.text).joined(separator: " ")
+        let composed = ResponseOption.message(from: picks.map(\.text))
         let vibes = picks.map(\.vibe)
         let techniques = picks.compactMap(\.technique)
         let innerReaction = picks.last?.npcInnerReaction
@@ -93,11 +93,7 @@ final class GameEngine {
         ))
 
         // Update dominant tone
-        let tones = picks.compactMap(\.tone)
-        if !tones.isEmpty {
-            let toneCounts = Dictionary(grouping: tones, by: { $0 }).mapValues(\.count)
-            state.dominantTone = toneCounts.max(by: { $0.value < $1.value })?.key ?? "neutral"
-        }
+        state.dominantTone = ResponseOption.tone(of: picks)
 
         // Advance to next node
         state.currentNodeIndex += 1
@@ -108,7 +104,7 @@ final class GameEngine {
             if let action = nextNode.npcAction {
                 state.messages.append(ChatMessage(text: action, isPlayer: false, isAction: true))
             }
-            if let msg = nextNode.message(forTone: state.dominantTone) ?? nextNode.npcMessage {
+            if let msg = nextNode.message(forTone: state.dominantTone) {
                 state.messages.append(ChatMessage(
                     text: msg, isPlayer: false,
                     innerReaction: innerReaction

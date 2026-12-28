@@ -175,7 +175,7 @@ class GameEngine(
 
     private fun sendMessage() {
         val picks = state.picks.filterNotNull()
-        val composed = picks.joinToString(" ") { it.text }
+        val composed = composeReply(picks.map { it.text })
         val vibes = picks.map { it.vibe }
         val techniques = picks.mapNotNull { it.technique }
         val innerReaction = picks.lastOrNull()?.npcInnerReaction
@@ -234,3 +234,9 @@ object RTRColors {
         else -> Color.White.copy(alpha = 0.45f)
     }
 }
+
+/** The pieces as one message. A capitalised piece starts a sentence, so the one before it gets a full stop. */
+fun composeReply(pieces: List<String>): String = pieces.reduceOrNull { soFar, next ->
+    val newSentence = next.firstOrNull()?.isUpperCase() == true && soFar.lastOrNull()?.isLetterOrDigit() == true
+    soFar + (if (newSentence) ". " else " ") + next
+}.orEmpty()
