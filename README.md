@@ -1,5 +1,7 @@
 # Read the Room
 
+<img src="docs/call-mom.jpg" width="440" alt="A bowl of tomato alphabet soup. The noodles spell CALL MOM.">
+
 You get someone's messages, work out what they mean, and build a reply from three pieces. There are 16 characters. One is a friend whose big day you missed. Another is a roommate who just got a raise, and your goal is to make him offer to cover your rent without being asked. The game doesn't pretend those are the same kind of goal, and it scores you on both.
 
 Then you reach Lena, your therapist, who has watched you do this for six months. Her best answers are labelled "No technique." They still earn points, which is a problem the game can't get out of.
