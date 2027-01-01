@@ -14,6 +14,45 @@ struct Scenario: Identifiable {
 
     /// Every reply to Mom scores the same, so there is no best to beat.
     var hasBestScore: Bool { characterId != "memory_mom" }
+
+    // MARK: The soup
+
+    /// What they mean and don't say, spelled by the noodles.
+    var unsaid: String { Self.unsaidWords[id] ?? "HELLO" }
+
+    /// Taken from, or close to, lines each of them says or thinks in the script.
+    static let unsaidWords: [String: String] = [
+        "maya": "COME OVER", "maya_ch2": "TALK TO ME",
+        "danny": "LET ME HELP",
+        "mia": "STILL CARE",
+        "james": "NOT ALONE", "james_ch2": "GET ME OUT",
+        "omar": "NOTICE ME",
+        "lena": "BE REAL",
+        "alex": "MAKE IT EASY",
+        "apology": "IT MATTERED",
+        "cameron": "JUST TALK", "cameron_ch2": "SEE ME", "cameron_ch3": "CAN I DO IT",
+        "confrontation": "DO I MATTER",
+        "dad": "MISS YOU", "dad_ch2": "SO PROUD",
+        "dismissive_healing": "STAY",
+        "girlschat": "DONT BE MAD",
+        "interview": "WHY YOU",
+        "memory_mom": "SUNDAY",
+        "sarah": "WAS IT OK", "sarah_ch2": "MY IDEA", "sarah_ch3": "AM I READY",
+    ]
+
+    /// The most points this conversation can give.
+    var bestTotal: Int {
+        nodes.reduce(0) { sum, node in
+            sum + [node.opening, node.middle, node.ending].reduce(0) { $0 + ($1.map(\.scores.total).max() ?? 0) }
+        }
+    }
+
+    /// How many letters have landed for this many points. Four fifths of the best score spells it all.
+    func lettersLanded(for points: Int) -> Int {
+        let letters = unsaid.filter { $0 != " " }.count
+        guard bestTotal > 0, points > 0 else { return 0 }
+        return min(letters, points * letters * 5 / (bestTotal * 4))
+    }
 }
 
 struct HistoryMessage {

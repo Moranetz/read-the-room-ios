@@ -17,3 +17,6 @@ jobs:
 
       - name: Build app
         run: xcodebuild -project ReadTheRoom.xcodeproj -scheme ReadTheRoom -sdk iphonesimulator -configuration Debug CODE_SIGNING_ALLOWED=NO build
+
+      - name: Play every conversation
+        run: ./scripts/test.sh

@@ -1,6 +1,6 @@
 import SwiftUI
 
-// MARK: - Inbox (iMessage-style conversation list)
+// MARK: - The table: everyone's bowl
 
 struct InboxView: View {
     @Environment(RTRAudioDirector.self) private var audioDirector
@@ -8,99 +8,34 @@ struct InboxView: View {
     let completedScenarios: Set<String>
     let bestScore: (String) -> Int
     let onSelect: (String, Int) -> Void
-    @State private var auraPulse = false
     @State private var replaying: Character?
 
     var body: some View {
-        VStack(spacing: 0) {
-            // Header
-            HStack {
-                Text("Messages")
-                    .font(.system(size: 28, weight: .bold))
+        ScrollView {
+            VStack(spacing: 12) {
+                HStack {
+                    Text("\(xp) point\(xp == 1 ? "" : "s")")
+                        .font(.system(.headline, design: .rounded, weight: .bold)).foregroundStyle(.white)
+                        .padding(.leading, 6)
+                    Spacer()
+                    SoundButtons()
+                }
+                SoupBowl(words: "READ THE ROOM", settled: 11, plate: true)
+                    .frame(maxWidth: 330).aspectRatio(1.34, contentMode: .fit)
+                    .accessibilityLabel("Read the Room")
+                    .accessibilityAddTraits(.isHeader)
+                Text("The noodles spell what they won't say. Answer well and the letters settle.")
+                    .font(.system(.body, design: .rounded, weight: .semibold))
                     .foregroundStyle(.white)
-                Spacer()
-                Button {
-                    audioDirector.toggleMusic()
-                } label: {
-                    Image(systemName: audioDirector.musicEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill")
-                        .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(audioDirector.musicEnabled ? RTRColors.blue : .white.opacity(0.45))
-                        .frame(width: 34, height: 34)
-                        .background(
-                            Circle()
-                                .fill(.white.opacity(0.06))
-                                .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
-                        )
-                }
-                .buttonStyle(.plain)
-
-                Button {
-                    audioDirector.toggleSFX()
-                } label: {
-                    Image(systemName: audioDirector.sfxEnabled ? "waveform.circle.fill" : "waveform.circle")
-                        .font(.system(size: 14, weight: .semibold))
-                        .foregroundStyle(audioDirector.sfxEnabled ? RTRColors.teal : .white.opacity(0.45))
-                        .frame(width: 34, height: 34)
-                        .background(
-                            Circle()
-                                .fill(.white.opacity(0.06))
-                                .overlay(Circle().stroke(.white.opacity(0.08), lineWidth: 0.5))
-                        )
-                }
-                .buttonStyle(.plain)
-
-                Text("\(xp) XP")
-                    .font(.system(size: 12, weight: .bold))
-                    .foregroundStyle(RTRColors.goal)
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 5)
-                    .background(
-                        Capsule()
-                            .fill(RTRColors.purple.opacity(0.12))
-                            .overlay(Capsule().stroke(RTRColors.purple.opacity(0.2), lineWidth: 0.5))
-                    )
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 20).padding(.bottom, 6)
+                ForEach(CharacterData.all) { row($0) }
             }
-            .padding(.horizontal, 20)
-            .padding(.top, 56)
-            .padding(.bottom, 12)
-
-            // Conversation list
-            ScrollView(showsIndicators: false) {
-                LazyVStack(spacing: 0) {
-                    ForEach(CharacterData.all) { character in
-                        let locked = character.requireXP > xp
-                        let scenarios = ScenarioData.scenarios(for: character.id)
-                        let completedCount = scenarios.filter { completedScenarios.contains($0.id) }.count
-                        let nextChapter = min(completedCount, scenarios.count - 1)
-                        let allDone = completedCount == scenarios.count
-
-                        Button {
-                            guard !locked else { return }
-                            // Everything here is finished, so ask which chapter to play again.
-                            if allDone && scenarios.count > 1 {
-                                replaying = character
-                            } else {
-                                onSelect(character.id, nextChapter)
-                            }
-                        } label: {
-                            conversationRow(
-                                character: character,
-                                locked: locked,
-                                chapterCount: scenarios.count,
-                                completedCount: completedCount,
-                                allDone: allDone
-                            )
-                        }
-                        .disabled(locked)
-
-                        Divider()
-                            .background(.white.opacity(0.06))
-                            .padding(.leading, 76)
-                    }
-                }
-                .padding(.bottom, 40)
-            }
+            .padding(.horizontal, 14).padding(.bottom, 30)
         }
+        .scrollIndicators(.hidden)
+        .overlay(alignment: .top) { Color(hex: "14C25A").ignoresSafeArea(edges: .top).frame(height: 0) }
         .confirmationDialog(
             "Play a chapter again",
             isPresented: Binding(get: { replaying != nil }, set: { if !$0 { replaying = nil } }),
@@ -111,128 +46,86 @@ struct InboxView: View {
                 Button("Chapter \(index + 1), best \(bestScore(scenario.id))") { onSelect(character.id, index) }
             }
         } message: { _ in
-            Text("Beating your best score earns the difference in XP.")
+            Text("Beating your best score earns the difference in points.")
         }
-        .onAppear {
-            audioDirector.transition(to: .inbox, fadeDuration: 0.45, inboxLift: xp > 0 ? 0.25 : 0)
-            withAnimation(.easeInOut(duration: 2.4).repeatForever(autoreverses: true)) {
-                auraPulse = true
+        .onAppear { audioDirector.transition(to: .inbox, fadeDuration: 0.45, inboxLift: xp > 0 ? 0.25 : 0) }
+    }
+
+    private func row(_ character: Character) -> some View {
+        let locked = character.requireXP > xp
+        let scenarios = ScenarioData.scenarios(for: character.id)
+        let done = scenarios.filter { completedScenarios.contains($0.id) }
+        let allDone = done.count == scenarios.count
+        return Button {
+            // Everything here is finished, so ask which chapter to play again.
+            if allDone && scenarios.count > 1 { replaying = character }
+            else { onSelect(character.id, min(done.count, scenarios.count - 1)) }
+        } label: {
+            HStack(alignment: .center, spacing: 12) {
+                SoupBowl(words: character.avatarInitial, settled: 1, soup: Kitchen.soup(for: character.id))
+                    .frame(width: 70, height: 58)
+                    .saturation(locked ? 0.25 : 1)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(character.name)
+                        .font(.system(.headline, design: .rounded, weight: .bold)).foregroundStyle(Kitchen.ink)
+                    Text(locked ? "Opens at \(character.requireXP) points" : character.goal)
+                        .font(.system(.subheadline, design: .rounded, weight: .semibold)).foregroundStyle(locked ? Kitchen.soft : Kitchen.red)
+                    if !locked {
+                        Text(scenarios.count > 1 ? "\(character.subtitle). \(done.count) of \(scenarios.count) chapters" : character.subtitle)
+                            .font(.system(.footnote, design: .rounded, weight: .medium)).foregroundStyle(Kitchen.soft)
+                    }
+                    ForEach(done) { s in found(s) }
+                }
+                .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+                if locked { Image(systemName: "lock.fill").foregroundStyle(Kitchen.soft).accessibilityHidden(true) }
             }
+            .padding(.horizontal, 12).padding(.vertical, 11)
+            .background(RoundedRectangle(cornerRadius: 20).fill(locked ? Color(hex: "D6E6C9") : Kitchen.paper))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(Press())
+        .disabled(locked)
+    }
+
+    /// What you've read so far, with a gap for each letter still loose.
+    private func found(_ scenario: Scenario) -> some View {
+        let n = scenario.lettersLanded(for: bestScore(scenario.id))
+        return Text(SoupBowl.spelled(scenario.unsaid, settled: n))
+            .font(.system(.callout, design: .rounded, weight: .heavy)).tracking(2)
+            .foregroundStyle(Kitchen.ink)
+            .padding(.horizontal, 9).padding(.vertical, 3)
+            .background(Capsule().fill(Color(hex: "FBE7A6")))
+            .padding(.top, 3)
+            .accessibilityLabel(SoupBowl.spoken(scenario.unsaid, settled: n))
+    }
+}
+
+private struct Press: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label.scaleEffect(configuration.isPressed ? 0.98 : 1)
+            .animation(.spring(duration: 0.25, bounce: 0.5), value: configuration.isPressed)
+    }
+}
+
+struct SoundButtons: View {
+    @Environment(RTRAudioDirector.self) private var audio
+    var tint: Color = .white
+
+    var body: some View {
+        HStack(spacing: 0) {
+            button(audio.musicEnabled ? "music.note" : "music.note.slash", "Music", audio.musicEnabled) { audio.toggleMusic() }
+            button(audio.sfxEnabled ? "speaker.wave.2.fill" : "speaker.slash.fill", "Sounds", audio.sfxEnabled) { audio.toggleSFX() }
         }
     }
 
-    // MARK: - Row
-
-    private func conversationRow(character: Character, locked: Bool, chapterCount: Int, completedCount: Int, allDone: Bool) -> some View {
-        HStack(spacing: 12) {
-            // Avatar
-            ZStack {
-                AvatarCircle(initial: character.avatarInitial, color: character.avatarColor, size: 50)
-                    .overlay {
-                        if locked {
-                            Circle()
-                                .stroke(
-                                    LinearGradient(
-                                        colors: [
-                                            character.avatarColor.opacity(auraPulse ? 0.65 : 0.25),
-                                            RTRColors.purple.opacity(0.15),
-                                            .clear
-                                        ],
-                                        startPoint: .topLeading,
-                                        endPoint: .bottomTrailing
-                                    ),
-                                    lineWidth: 1.5
-                                )
-                                .frame(width: 62, height: 62)
-                                .blur(radius: auraPulse ? 0.8 : 2.8)
-                        }
-                    }
-
-                if locked {
-                    Circle()
-                        .fill(.black.opacity(0.6))
-                        .frame(width: 50, height: 50)
-                    Image(systemName: "lock.fill")
-                        .font(.system(size: 14))
-                        .foregroundStyle(.white.opacity(0.65))
-                }
-
-                // Completion badge
-                if allDone && !locked {
-                    Circle()
-                        .fill(RTRColors.green)
-                        .frame(width: 14, height: 14)
-                        .overlay(
-                            Image(systemName: "checkmark")
-                                .font(.system(size: 7, weight: .bold))
-                                .foregroundStyle(.black)
-                        )
-                        .offset(x: 18, y: -18)
-                }
-            }
-
-            VStack(alignment: .leading, spacing: 3) {
-                HStack {
-                    Text(character.name)
-                        .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(locked ? .white.opacity(0.75) : .white)
-                    Spacer()
-                    if !locked && chapterCount > 1 {
-                        // Chapter progress
-                        HStack(spacing: 3) {
-                            ForEach(0..<chapterCount, id: \.self) { i in
-                                RoundedRectangle(cornerRadius: 2)
-                                    .fill(i < completedCount ? RTRColors.green.opacity(0.7) : .white.opacity(0.15))
-                                    .frame(width: 12, height: 4)
-                            }
-                        }
-                    }
-                }
-
-                Text(character.objective)
-                    .font(.system(size: 12, weight: .medium))
-                    .foregroundStyle(locked ? .white.opacity(0.65) : RTRColors.goal)
-                    .lineLimit(1)
-
-                if locked {
-                    HStack(spacing: 6) {
-                        Image(systemName: "waveform.path.ecg")
-                            .font(.system(size: 10, weight: .bold))
-                            .foregroundStyle(character.avatarColor.opacity(auraPulse ? 0.8 : 0.35))
-
-                        Text("Opens at \(character.requireXP) XP")
-                            .font(.system(size: 12, weight: .regular))
-                            .foregroundStyle(.white.opacity(0.75))
-                            .lineLimit(1)
-                    }
-                } else {
-                    Text(character.briefing)
-                        .font(.system(size: 12, weight: .regular))
-                        .foregroundStyle(.white.opacity(0.65))
-                        .lineLimit(1)
-                }
-            }
+    private func button(_ icon: String, _ name: String, _ on: Bool, _ act: @escaping () -> Void) -> some View {
+        Button(action: act) {
+            Image(systemName: icon).font(.body.weight(.semibold)).foregroundStyle(tint)
+                .frame(width: 44, height: 44).contentShape(Rectangle())
         }
-        .padding(.horizontal, 20)
-        .padding(.vertical, 10)
-        .background(alignment: .leading) {
-            if locked {
-                RoundedRectangle(cornerRadius: 18)
-                    .fill(
-                        LinearGradient(
-                            colors: [
-                                character.avatarColor.opacity(auraPulse ? 0.12 : 0.04),
-                                RTRColors.purple.opacity(0.05),
-                                .clear
-                            ],
-                            startPoint: .leading,
-                            endPoint: .trailing
-                        )
-                    )
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 4)
-            }
-        }
-        .contentShape(Rectangle())
+        .accessibilityLabel(name).accessibilityValue(on ? "On" : "Off")
     }
 }

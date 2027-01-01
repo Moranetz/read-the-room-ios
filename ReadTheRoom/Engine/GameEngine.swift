@@ -84,13 +84,20 @@ final class GameEngine {
         }
     }
 
+    /// Points from messages already sent. Picking a piece doesn't move the soup, so it can't be used to peek.
+    private(set) var pointsSent = 0
+
+    var lettersLanded: Int { scenario.lettersLanded(for: pointsSent) }
+
     // MARK: - Send composed message
 
     private func sendMessage() {
         before = []
+        pointsSent = state.totalScores.total
         let picks = state.picks.compactMap(\.self)
         let composed = ResponseOption.message(from: picks)
-        let vibes = picks.map(\.vibe)
+        // Nobody grades what you say to Mom.
+        let vibes = scenario.hasBestScore ? picks.map(\.vibe).reduce(into: [String]()) { if !$0.contains($1) { $0.append($1) } } : []
         let techniques = picks.compactMap(\.technique)
         // The latest piece that made them think something they won't say.
         let innerReaction = picks.last { $0.npcInnerReaction != nil }?.npcInnerReaction

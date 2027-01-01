@@ -39,11 +39,11 @@ enum ResponseStep: Int, CaseIterable {
     case middle = 1
     case ending = 2
 
-    var label: String {
+    var prompt: String {
         switch self {
-        case .opening: return "OPEN"
-        case .middle: return "BUILD"
-        case .ending: return "CLOSE"
+        case .opening: return "How do you start?"
+        case .middle: return "Then what?"
+        case .ending: return "How do you end it?"
         }
     }
 

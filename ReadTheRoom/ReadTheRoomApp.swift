@@ -14,7 +14,7 @@ struct ReadTheRoomApp: App {
         WindowGroup {
             ContentView()
                 .environment(audioDirector)
-                .preferredColorScheme(.dark)
+                .preferredColorScheme(.light)
                 .task {
                     audioDirector.start()
                 }

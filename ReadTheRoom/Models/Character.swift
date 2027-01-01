@@ -24,6 +24,9 @@ struct Character: Identifiable {
     let hiddenNeed: String?
     let moodIcons: [String: String]?  // SF Symbol names keyed by mood
 
+    /// "FLIP: Make her apologize" without the code word in front.
+    var goal: String { objective.split(separator: ":", maxSplits: 1).last.map { $0.trimmingCharacters(in: .whitespaces) } ?? objective }
+
     // Computed
     var accentColor: Color {
         switch attachment {

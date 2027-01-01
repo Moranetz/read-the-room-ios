@@ -9,7 +9,7 @@ struct ContentView: View {
 
     var body: some View {
         ZStack {
-            AuroraBackground()
+            TableTop()
 
             if let charId = selectedCharacterId,
                let character = CharacterData.character(for: charId) {
